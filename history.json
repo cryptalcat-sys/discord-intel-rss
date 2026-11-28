@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/watch": 1795634454.579291,
-    "yt:video:P2Lwge8-Qno": 1795634454.579291,
-    "title:82 more Lionfish Small unmanned underwater vehicles for US Navy !": 1795634454.579291,
-    "https://www.youtube.com/shorts/LNmHcTmg-yM": 1795634465.2059488,
-    "yt:video:LNmHcTmg-yM": 1795634465.2059488,
-    "title:The Deadliest Day In Naval Special Warfare History": 1795634465.2059488,
-    "https://www.youtube.com/shorts/fry41inv8ts": 1795634465.2060285,
-    "yt:video:fry41inv8ts": 1795634465.2060285,
-    "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1795634465.2060285,
-    "https://www.youtube.com/shorts/LZGs4u0YllI": 1795634465.2061265,
-    "yt:video:LZGs4u0YllI": 1795634465.2061265,
-    "title:A Bird Drone Evaded Air Force Detection": 1795634465.2061265,
-    "https://www.youtube.com/shorts/_HRR2UikgVU": 1795634465.2062576,
-    "yt:video:_HRR2UikgVU": 1795634465.2062576,
-    "title:Marine artillery battalion trades in M777 for NMESIS anti-ship weapon #usmc #artillery #nmesis": 1795634465.2062576,
-    "https://www.youtube.com/shorts/qklE8rdlqxA": 1795634465.2062938,
-    "yt:video:qklE8rdlqxA": 1795634465.2062938,
-    "title:Army fires Typhon missile system in Europe for first time": 1795634465.2062938,
-    "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers": 1795634465.5599158,
-    "https://www.twz.com/?p=6610175": 1795634465.5599158,
-    "title:Ship-Killing ARRW Hypersonic Missile Variant Struggling To Get Full Support From Lawmakers": 1795634465.5599158,
-    "https://www.navalnews.com/naval-news/2026/11/italian-navy-bmd-ppa-bande-nere": 1795635631.7980263,
-    "https://www.navalnews.com/?p=94079": 1795635631.7980263,
-    "title:Italian Navy’s First ‘Full’ PPA Giovanni delle Bande Nere Demonstrates BMD Capabilities": 1795635631.7980263,
     "https://www.navalnews.com/naval-news/2026/11/kerch-bridge-attack-sea-of-azov-crimea": 1795635648.6979852,
     "https://www.navalnews.com/?p=94034": 1795635648.6979852,
     "title:Russia’s Grip On Crimea Much Weaker After Key Waterways Blocked": 1795635648.6979852,
@@ -1937,17 +1913,24 @@
     "title:Air Force issues Boeing $2.8 billion for more KC-46s": 1795893640.5364182,
     "https://breakingdefense.com/2026/11/the-us-is-racing-to-fix-its-missile-production-challenge-will-it-work-and-can-partners-help": 1795893640.5364819,
     "https://breakingdefense.com/?p=101905": 1795893640.5364819,
-    "title:The US is racing to fix its missile production challenge. Will it work, and can partners help?": 1795893640.5364819
+    "title:The US is racing to fix its missile production challenge. Will it work, and can partners help?": 1795893640.5364819,
+    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1795894829.8362007,
+    "https://warontherocks.com/?p=48808": 1795894829.8362007,
+    "title:Britain’s Balancing Act Between Washington and Brussels": 1795894829.8362007,
+    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1795894829.8362854,
+    "https://warontherocks.com/?p=48796": 1795894829.8362854,
+    "title:Does Congress Really Want Its War Powers Back?": 1795894829.8362854,
+    "https://jamestown.org/fall-of-politburos-chen-jining-marks-end-of-tsinghua-clique": 1795894835.4079952,
+    "https://jamestown.org/?p=887023": 1795894835.4079952,
+    "title:Fall of Politburo’s Chen Jining Marks End of Tsinghua Clique": 1795894835.4079952,
+    "https://jamestown.org/hong-kongs-police-training-advances-beijings-global-reach": 1795894835.4080613,
+    "https://jamestown.org/?p=887012": 1795894835.4080613,
+    "title:Hong Kong’s Police Training Advances Beijing’s Global Reach": 1795894835.4080613,
+    "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore": 1795894836.8915505,
+    "https://news.usni.org/?p=126837": 1795894836.8915505,
+    "title:Amphibs USS Makin Island, USS John P. Murtha Depart Singapore": 1795894836.8915505
   },
   "events": [
-    {
-      "key": "美軍採購獅子魚無人潛航器",
-      "timestamp": 1795634456.4783154
-    },
-    {
-      "key": "美軍AGM-183導彈預算受挫",
-      "timestamp": 1795634467.7395594
-    },
     {
       "key": "意海軍反彈導試射",
       "timestamp": 1795635640.6975958
