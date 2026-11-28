@@ -1,33 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/united-states/democracy-global-anti-authoritarian-wave-illusion": 1795629935.858462,
-    "1135780": 1795629935.858462,
-    "title:The Global Antiauthoritarian Wave Is an Illusion": 1795629935.858462,
-    "https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri": 1795629952.435916,
-    "1135789": 1795629952.435916,
-    "title:The Real Nvidia Scandal": 1795629952.435916,
-    "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal": 1795629967.4763944,
-    "https://one.sightlinemg.com/defensenews/news/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/": 1795629967.4763944,
-    "title:US Air Force buys final KC-46 lot under Boeing’s original tanker deal": 1795629967.4763944,
-    "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact": 1795629984.6374373,
-    "https://one.sightlinemg.com/defensenews/?p=88279": 1795629984.6374373,
-    "title:Japan to use Indian ranges for long-range missile training under new pact": 1795629984.6374373,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1795630830.4702928,
-    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1795630830.4702928,
-    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1795630844.6970608,
-    "title:Power, influence and the Australia–Solomon Islands treaty": 1795630844.6970608,
-    "https://news.usni.org/2026/11/25/marine-corps-trials-portable-5g-network-for-deployments": 1795630859.3598742,
-    "https://news.usni.org/?p=126889": 1795630859.3598742,
-    "title:Marine Corps Trials Portable 5G Network for Deployments": 1795630859.3598742,
-    "https://news.usni.org/2026/11/25/opening-remarks-from-richard-breckenridge-to-be-the-navys-chief-acquisition-official": 1795630879.2876823,
-    "https://news.usni.org/?p=126810": 1795630879.2876823,
-    "title:Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official": 1795630879.2876823,
-    "https://www.cna.com.tw/news/ait/202611240062.aspx": 1795632030.4533625,
-    "CNA/2026-11-24/202611240062": 1795632030.4533625,
-    "title:黃仁勳重掌輝達 國安與晶片轉運等6大調查未歇": 1795632030.4533625,
-    "https://www.cna.com.tw/news/ait/202611240039.aspx": 1795632048.5328038,
-    "CNA/2026-11-24/202611240039": 1795632048.5328038,
-    "title:黃仁勳閃電回鍋輝達 凸顯對AI產業龐大掌控力": 1795632048.5328038,
     "https://breakingdefense.com/2026/11/nato-sees-no-russian-naval-buildup-in-the-med-after-strike-near-libya-but-analysts-warn-of-wider-risks": 1795632098.853199,
     "https://breakingdefense.com/?p=101915": 1795632098.853199,
     "title:NATO sees no Russian naval buildup in the Med after strike near Libya, but analysts warn of wider risks": 1795632098.853199,
@@ -1949,45 +1921,12 @@
     "yt:video:A-qYTRC4KKM": 1795874450.372606,
     "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1795874450.372606,
     "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1795881665.8695064,
-    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1795881665.8695064
+    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1795881665.8695064,
+    "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1795891238.3225348,
+    "https://www.twz.com/?p=6611330": 1795891238.3225348,
+    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1795891238.3225348
   },
   "events": [
-    {
-      "key": "全球民主退潮",
-      "timestamp": 1795629944.435197
-    },
-    {
-      "key": "輝達晶片漏洞",
-      "timestamp": 1795629958.907387
-    },
-    {
-      "key": "美軍KC-46補給機採購",
-      "timestamp": 1795629976.637084
-    },
-    {
-      "key": "日印遠程彈藥演訓",
-      "timestamp": 1795629991.3030176
-    },
-    {
-      "key": "澳洲防範衝突戰略",
-      "timestamp": 1795630836.696673
-    },
-    {
-      "key": "澳所安全條約",
-      "timestamp": 1795630851.014189
-    },
-    {
-      "key": "陸戰隊5G戰網測試",
-      "timestamp": 1795630871.2872891
-    },
-    {
-      "key": "美海軍採購長提名聽證",
-      "timestamp": 1795630881.3596156
-    },
-    {
-      "key": "輝達黃仁勳調查",
-      "timestamp": 1795632040.532416
-    },
     {
       "key": "輝達CEO人事風波",
       "timestamp": 1795632090.1868095
@@ -2379,6 +2318,10 @@
     {
       "key": "台北市長連任選舉",
       "timestamp": 1795874452.6132698
+    },
+    {
+      "key": "俄軍搜捕烏軍無人艇母艦",
+      "timestamp": 1795891240.4762115
     }
   ]
 }
