@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/11/nato-sees-no-russian-naval-buildup-in-the-med-after-strike-near-libya-but-analysts-warn-of-wider-risks": 1795632098.853199,
-    "https://breakingdefense.com/?p=101915": 1795632098.853199,
-    "title:NATO sees no Russian naval buildup in the Med after strike near Libya, but analysts warn of wider risks": 1795632098.853199,
-    "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s": 1795632118.5129719,
-    "https://breakingdefense.com/?p=101928": 1795632118.5129719,
-    "title:Air Force issues Boeing $2.8 billion for more KC-46s": 1795632118.5129719,
-    "https://breakingdefense.com/2026/11/the-us-is-racing-to-fix-its-missile-production-challenge-will-it-work-and-can-partners-help": 1795632122.7423732,
-    "https://breakingdefense.com/?p=101905": 1795632122.7423732,
-    "title:The US is racing to fix its missile production challenge. Will it work, and can partners help?": 1795632122.7423732,
-    "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1795633245.9619095,
-    "https://news.usni.org/?p=126845": 1795633245.9619095,
-    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1795633245.9619095,
     "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore": 1795633261.9372072,
     "https://news.usni.org/?p=126837": 1795633261.9372072,
     "title:Amphibs USS Makin Island, USS John P. Murtha Depart Singapore": 1795633261.9372072,
@@ -1924,25 +1912,37 @@
     "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1795881665.8695064,
     "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1795891238.3225348,
     "https://www.twz.com/?p=6611330": 1795891238.3225348,
-    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1795891238.3225348
+    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1795891238.3225348,
+    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1795892447.2248244,
+    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1795892447.2248244,
+    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1795892447.2248785,
+    "title:Power, influence and the Australia–Solomon Islands treaty": 1795892447.2248785,
+    "https://news.usni.org/2026/11/25/marine-corps-trials-portable-5g-network-for-deployments": 1795892447.7180648,
+    "https://news.usni.org/?p=126889": 1795892447.7180648,
+    "title:Marine Corps Trials Portable 5G Network for Deployments": 1795892447.7180648,
+    "https://news.usni.org/2026/11/25/opening-remarks-from-richard-breckenridge-to-be-the-navys-chief-acquisition-official": 1795892447.7181256,
+    "https://news.usni.org/?p=126810": 1795892447.7181256,
+    "title:Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official": 1795892447.7181256,
+    "https://www.cna.com.tw/news/ait/202611240062.aspx": 1795892448.1273124,
+    "CNA/2026-11-24/202611240062": 1795892448.1273124,
+    "title:黃仁勳重掌輝達 國安與晶片轉運等6大調查未歇": 1795892448.1273124,
+    "https://www.cna.com.tw/news/ait/202611240039.aspx": 1795892448.1273491,
+    "CNA/2026-11-24/202611240039": 1795892448.1273491,
+    "title:黃仁勳閃電回鍋輝達 凸顯對AI產業龐大掌控力": 1795892448.1273491,
+    "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal": 1795892453.2603018,
+    "https://one.sightlinemg.com/defensenews/news/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/": 1795892453.2603018,
+    "title:US Air Force buys final KC-46 lot under Boeing’s original tanker deal": 1795892453.2603018,
+    "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact": 1795892453.2603512,
+    "https://one.sightlinemg.com/defensenews/?p=88279": 1795892453.2603512,
+    "title:Japan to use Indian ranges for long-range missile training under new pact": 1795892453.2603512,
+    "https://www.foreignaffairs.com/united-states/democracy-global-anti-authoritarian-wave-illusion": 1795892459.2089584,
+    "1135780": 1795892459.2089584,
+    "title:The Global Antiauthoritarian Wave Is an Illusion": 1795892459.2089584,
+    "https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri": 1795892459.2090364,
+    "1135789": 1795892459.2090364,
+    "title:The Real Nvidia Scandal": 1795892459.2090364
   },
   "events": [
-    {
-      "key": "輝達CEO人事風波",
-      "timestamp": 1795632090.1868095
-    },
-    {
-      "key": "烏軍遠程打擊利比亞",
-      "timestamp": 1795632110.5121055
-    },
-    {
-      "key": "美軍防空飛彈產能危機",
-      "timestamp": 1795632126.9804351
-    },
-    {
-      "key": "呂宋海峽布拉莫斯演訓",
-      "timestamp": 1795633253.9367507
-    },
     {
       "key": "美陸戰隊穿越馬六甲",
       "timestamp": 1795633272.2789001
