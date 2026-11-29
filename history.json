@@ -1713,7 +1713,13 @@
     "title:Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate": 1795947637.2977576,
     "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1795948829.6260147,
     "1135782": 1795948829.6260147,
-    "title:How Europe Comes Apart": 1795948829.6260147
+    "title:How Europe Comes Apart": 1795948829.6260147,
+    "https://www.cna.com.tw/news/acn/202611290151.aspx": 1795950045.394132,
+    "CNA/2026-11-29/202611290151": 1795950045.394132,
+    "title:川普住過 深圳飯店成為熱門打卡地": 1795950045.394132,
+    "https://www.youtube.com/shorts/bCmrgG8PmWE": 1795950058.4580052,
+    "yt:video:bCmrgG8PmWE": 1795950058.4580052,
+    "title:Philippine Scholar Debunks China’s ‘Torture’ Claim | Taiwan Talks #shorts": 1795950058.4580052
   },
   "events": [
     {
@@ -1859,6 +1865,10 @@
     {
       "key": "俄軍首艘極音速潛艦服役",
       "timestamp": 1795941634.8969257
+    },
+    {
+      "key": "深圳飯店名人效應與商機",
+      "timestamp": 1795950047.0558925
     }
   ]
 }
