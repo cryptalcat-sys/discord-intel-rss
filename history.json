@@ -1,31 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2026/policy-driven-trade-imbalances-case-sovereign-wealth-funds": 1795701649.4142716,
-    "title:Policy driven trade imbalances: The case of sovereign wealth funds": 1795701649.4142716,
-    "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal": 1795702837.99355,
-    "https://www.navalnews.com/?p=94139": 1795702837.99355,
-    "title:UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal": 1795702837.99355,
-    "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages": 1795705251.1611927,
-    "https://news.usni.org/?p=126801": 1795705251.1611927,
-    "title:GAO on How the Defense Department can Address Munitions Shortages": 1795705251.1611927,
-    "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party": 1795705269.1306918,
-    "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party/": 1795705269.1306918,
-    "title:Networked nationalism: The global ambitions of Spain’s Vox party": 1795705269.1306918,
-    "https://www.cna.com.tw/news/acn/202611260313.aspx": 1795705270.6715004,
-    "CNA/2026-11-26/202611260313": 1795705270.6715004,
-    "title:美301產能過剩關稅影響 中國實際稅率可能升至25%": 1795705270.6715004,
-    "https://www.cna.com.tw/news/acn/202611260307.aspx": 1795705272.0496306,
-    "CNA/2026-11-26/202611260307": 1795705272.0496306,
-    "title:中國前新聞廣電總局長蔡赴朝受賄 開除黨籍": 1795705272.0496306,
-    "https://www.cna.com.tw/news/acn/202611260306.aspx": 1795705294.7112179,
-    "CNA/2026-11-26/202611260306": 1795705294.7112179,
-    "title:前校長陳吉寧落馬 北京清大官網急刪資料": 1795705294.7112179,
-    "https://www.atlanticcouncil.org/content-series/inflection-points/post-midterms-trump-remains-a-striker-always-on-offense": 1795706445.4711163,
-    "https://www.atlanticcouncil.org/?p=963292": 1795706445.4711163,
-    "title:Post-midterms Trump remains a striker—always on offense": 1795706445.4711163,
-    "https://www.navalnews.com/naval-news/2026/11/euronaval-2026-french-startup-arsenals-unveils-modular-auv": 1795707631.898141,
-    "https://www.navalnews.com/?p=94141": 1795707631.898141,
-    "title:French Startup Arsenals Unveils Modular AUV Designed for Rapid Production": 1795707631.898141,
     "https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-social-safety-net-policies": 1795708848.463503,
     "title:【社安網篇】補助非萬靈丹，應強化社區支持體系、改變制度障礙與性別分工": 1795708848.463503,
     "https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policy-review-family-housing-education": 1795708848.463573,
@@ -1764,29 +1738,12 @@
     "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1795958442.2332175,
     "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace": 1795958447.132364,
     "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/": 1795958447.132364,
-    "title:Bosnia and Herzegovina: The price of peace": 1795958447.132364
+    "title:Bosnia and Herzegovina: The price of peace": 1795958447.132364,
+    "https://www.cna.com.tw/news/acn/202611290180.aspx": 1795966831.0486114,
+    "CNA/2026-11-29/202611290180": 1795966831.0486114,
+    "title:新手機愈來愈貴 中國年淘汰4億支多賣到新興市場": 1795966831.0486114
   },
   "events": [
-    {
-      "key": "英軍艦艇潛艦後勤合約",
-      "timestamp": 1795702844.6622648
-    },
-    {
-      "key": "美軍彈藥短缺防務規劃",
-      "timestamp": 1795705256.0673356
-    },
-    {
-      "key": "中國前高官落馬",
-      "timestamp": 1795705286.7108898
-    },
-    {
-      "key": "川普政府外交攻勢",
-      "timestamp": 1795706447.1952107
-    },
-    {
-      "key": "法企模組化水下無人載具",
-      "timestamp": 1795707634.1828678
-    },
     {
       "key": "中國伊朗戰爭定位",
       "timestamp": 1795708856.0565264
