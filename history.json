@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1795692034.491766,
-    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1795692034.491766,
-    "title:COP31 failed, but the green transition has not": 1795692034.491766,
-    "https://www.cna.com.tw/news/acn/202611260235.aspx": 1795692036.5371435,
-    "CNA/2026-11-26/202611260235": 1795692036.5371435,
-    "title:中國「無聲」軍演欲引關注 共軍稱反對炒作": 1795692036.5371435,
     "https://www.cna.com.tw/news/acn/202611260263.aspx": 1795692062.1045814,
     "CNA/2026-11-26/202611260263": 1795692062.1045814,
     "title:陸委會：台商赴中國投資比重降至1.1% 降幅驚人": 1795692062.1045814,
@@ -1719,13 +1713,15 @@
     "title:川普住過 深圳飯店成為熱門打卡地": 1795950045.394132,
     "https://www.youtube.com/shorts/bCmrgG8PmWE": 1795950058.4580052,
     "yt:video:bCmrgG8PmWE": 1795950058.4580052,
-    "title:Philippine Scholar Debunks China’s ‘Torture’ Claim | Taiwan Talks #shorts": 1795950058.4580052
+    "title:Philippine Scholar Debunks China’s ‘Torture’ Claim | Taiwan Talks #shorts": 1795950058.4580052,
+    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks": 1795951241.2236352,
+    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks/": 1795951241.2236352,
+    "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1795951241.2236352,
+    "https://www.cna.com.tw/news/ait/202611290153.aspx": 1795951242.9185114,
+    "CNA/2026-11-29/202611290153": 1795951242.9185114,
+    "title:路透：三星已向董事會展示人形機器人 擬1月CES發表": 1795951242.9185114
   },
   "events": [
-    {
-      "key": "共軍無聲軍演",
-      "timestamp": 1795692049.7710662
-    },
     {
       "key": "台商赴陸投資驟降",
       "timestamp": 1795692063.4068568
@@ -1869,6 +1865,10 @@
     {
       "key": "深圳飯店名人效應與商機",
       "timestamp": 1795950047.0558925
+    },
+    {
+      "key": "三星人形機器人發表",
+      "timestamp": 1795951246.253133
     }
   ]
 }
