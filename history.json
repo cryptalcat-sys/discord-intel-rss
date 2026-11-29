@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1795683650.950998,
-    "1135783": 1795683650.950998,
-    "title:The Paradox of Iranian Power": 1795683650.950998,
     "https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production": 1795683654.770088,
     "https://www.navalnews.com/?p=93337": 1795683654.770088,
     "title:Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production": 1795683654.770088,
@@ -1701,13 +1698,27 @@
     "title:Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm": 1795941632.8075902,
     "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1795941644.2911067,
     "https://warontherocks.com/?p=48724": 1795941644.2911067,
-    "title:George Washington’s Thanksgiving Proclamation": 1795941644.2911067
+    "title:George Washington’s Thanksgiving Proclamation": 1795941644.2911067,
+    "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer": 1795942846.1707277,
+    "1135786": 1795942846.1707277,
+    "title:The U.S.-China Endgame on AI": 1795942846.1707277,
+    "https://www.youtube.com/shorts/T7BbxE1MiXk": 1795942852.8225968,
+    "yt:video:T7BbxE1MiXk": 1795942852.8225968,
+    "title:洋流造勢全台風潮 催出藍綠對決基本盤｜ 公共電視 - 尖鋒對話": 1795942852.8225968,
+    "https://www.youtube.com/shorts/zPStr_-j_zs": 1795942852.8229284,
+    "yt:video:zPStr_-j_zs": 1795942852.8229284,
+    "title:走出藍綠同溫層 媒體還是溝通橋樑?｜ 公共電視 - 尖鋒對話": 1795942852.8229284,
+    "https://www.cna.com.tw/news/aopl/202611260186.aspx": 1795942853.0920975,
+    "CNA/2026-11-26/202611260186": 1795942853.0920975,
+    "title:金融時報：輝達暫停對東南亞4國出貨 防堵中國取得AI算力": 1795942853.0920975,
+    "https://www.lowyinstitute.org/the-interpreter/marape-reassures-beijing-after-png-s-pacts-with-the-west": 1795942853.4241138,
+    "title:Marape reassures Beijing after PNG’s pacts with the West": 1795942853.4241138,
+    "https://www.lowyinstitute.org/the-interpreter/jensen-huang-s-affair-exposes-silicon-valley-s-national-security-power": 1795942853.4251664,
+    "title:Jensen Huang’s affair exposes Silicon Valley’s national security power": 1795942853.4251664,
+    "https://www.lowyinstitute.org/the-interpreter/australia-talks-tough-on-sudan-but-won-t-confront-patrons-in-uae": 1795942853.4252036,
+    "title:Australia talks tough on Sudan but won’t confront patrons in UAE": 1795942853.4252036
   },
   "events": [
-    {
-      "key": "輝達暫停東南亞出貨",
-      "timestamp": 1795682456.2620125
-    },
     {
       "key": "灰鯊無人潛航器量產",
       "timestamp": 1795683658.7983518
