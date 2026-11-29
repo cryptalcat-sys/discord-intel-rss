@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611260066.aspx": 1795665644.0877545,
-    "CNA/2026-11-26/202611260066": 1795665644.0877545,
-    "title:中國快時尚希音Q3營收年減5.9% 歐洲收入承壓": 1795665644.0877545,
     "https://www.lowyinstitute.org/the-interpreter/bluey-is-a-triumph-but-not-a-soft-power-strategy": 1795665662.4669874,
     "title:Bluey is a triumph, but not a soft-power strategy": 1795665662.4669874,
     "https://www.lowyinstitute.org/the-interpreter/coalition-s-climate-backsliding-sells-the-young-short": 1795665662.467216,
@@ -1704,13 +1701,12 @@
     "CNA/2026-11-29/202611290033": 1795922443.512675,
     "title:九合一選舉結束 國台辦稱繼續深化兩岸交流合作": 1795922443.512675,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1795923639.560761,
-    "title:Australia’s next critical mineral step is metallisation": 1795923639.560761
+    "title:Australia’s next critical mineral step is metallisation": 1795923639.560761,
+    "https://www.cna.com.tw/news/ait/202611240071.aspx": 1795924848.857928,
+    "CNA/2026-11-24/202611240071": 1795924848.857928,
+    "title:聯合國秘書長籲管控AI 一年內建風險管理機制": 1795924848.857928
   },
   "events": [
-    {
-      "key": "希音歐洲營收下滑",
-      "timestamp": 1795665647.3692505
-    },
     {
       "key": "歐中企業制裁解除",
       "timestamp": 1795674034.137859
