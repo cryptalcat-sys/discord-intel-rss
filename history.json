@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/iGmajLDcJeg": 1795680046.846137,
-    "yt:video:iGmajLDcJeg": 1795680046.846137,
-    "title:政黨認同感越強烈 越容易產生極化現象｜ 公共電視 - 尖鋒對話": 1795680046.846137,
-    "https://www.navalnews.com/naval-news/2026/11/french-navy-trains-with-philippine-coast-guard-ship-from-taiwan": 1795680049.7279992,
-    "https://www.navalnews.com/?p=93984": 1795680049.7279992,
-    "title:French Navy Trains with Philippine Coast Guard Ship from Taiwan": 1795680049.7279992,
     "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1795681234.802553,
     "https://warontherocks.com/?p=48724": 1795681234.802553,
     "title:George Washington’s Thanksgiving Proclamation": 1795681234.802553,
@@ -1704,13 +1698,15 @@
     "title:NGINX釋重大安全更新 資安署籲儘速升級防範入侵": 1795936834.111656,
     "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1795936838.102978,
     "https://www.atlanticcouncil.org/?p=962202": 1795936838.102978,
-    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1795936838.102978
+    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1795936838.102978,
+    "https://www.cna.com.tw/news/acn/202611290096.aspx": 1795939244.0911367,
+    "CNA/2026-11-29/202611290096": 1795939244.0911367,
+    "title:海外華人觀選團讚台灣正面選戰 憂中共滲透與跨境鎮壓": 1795939244.0911367,
+    "https://www.cna.com.tw/news/acn/202611270143.aspx": 1795939245.0646005,
+    "CNA/2026-11-27/202611270143": 1795939245.0646005,
+    "title:中國「國家隊」入市護盤 學者：資本市場躍升宏觀經濟治理核心": 1795939245.0646005
   },
   "events": [
-    {
-      "key": "法菲蘇祿海聯合演訓",
-      "timestamp": 1795680052.173611
-    },
     {
       "key": "美國建國感恩節公告",
       "timestamp": 1795681236.5307713
