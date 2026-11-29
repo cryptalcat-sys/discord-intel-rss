@@ -1716,7 +1716,10 @@
     "title:路透：三星已向董事會展示人形機器人 擬1月CES發表": 1795951242.9185114,
     "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1795952439.0623376,
     "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1795952439.0623376,
-    "title:COP31 failed, but the green transition has not": 1795952439.0623376
+    "title:COP31 failed, but the green transition has not": 1795952439.0623376,
+    "https://www.cna.com.tw/news/acn/202611290158.aspx": 1795954833.5370657,
+    "CNA/2026-11-29/202611290158": 1795954833.5370657,
+    "title:共軍南海民主礁海空戰備警巡": 1795954833.5370657
   },
   "events": [
     {
@@ -1858,6 +1861,10 @@
     {
       "key": "三星人形機器人發表",
       "timestamp": 1795951246.253133
+    },
+    {
+      "key": "共軍民主礁海空警巡",
+      "timestamp": 1795954835.0691626
     }
   ]
 }
