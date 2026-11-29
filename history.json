@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1795662064.6785462,
-    "title:Australia’s next critical mineral step is metallisation": 1795662064.6785462,
     "https://www.cna.com.tw/news/ait/202611240071.aspx": 1795664438.739587,
     "CNA/2026-11-24/202611240071": 1795664438.739587,
     "title:聯合國秘書長籲管控AI 一年內建風險管理機制": 1795664438.739587,
@@ -1701,7 +1699,13 @@
     "title:Singapore and Japan at 60: Ageing well together": 1795916089.8085616,
     "https://www.cna.com.tw/news/ait/202611270043.aspx": 1795921254.9375145,
     "CNA/2026-11-27/202611270043": 1795921254.9375145,
-    "title:涉向未成年人傳性暗示訊息 蘋果下架AI聊天機器人Talkie": 1795921254.9375145
+    "title:涉向未成年人傳性暗示訊息 蘋果下架AI聊天機器人Talkie": 1795921254.9375145,
+    "https://www.cna.com.tw/news/acn/202611290040.aspx": 1795922433.2304807,
+    "CNA/2026-11-29/202611290040": 1795922433.2304807,
+    "title:回應國台辦發言 陸委會籲中共務實面對選舉結果": 1795922433.2304807,
+    "https://www.cna.com.tw/news/acn/202611290033.aspx": 1795922443.512675,
+    "CNA/2026-11-29/202611290033": 1795922443.512675,
+    "title:九合一選舉結束 國台辦稱繼續深化兩岸交流合作": 1795922443.512675
   },
   "events": [
     {
@@ -1879,6 +1883,14 @@
     {
       "key": "加拿大民主政治與地緣經濟",
       "timestamp": 1795910460.2986023
+    },
+    {
+      "key": "陸委會回應國台辦選舉",
+      "timestamp": 1795922434.477941
+    },
+    {
+      "key": "兩岸地方選舉互動",
+      "timestamp": 1795922444.8428526
     }
   ]
 }
