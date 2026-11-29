@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/bluey-is-a-triumph-but-not-a-soft-power-strategy": 1795665662.4669874,
-    "title:Bluey is a triumph, but not a soft-power strategy": 1795665662.4669874,
-    "https://www.lowyinstitute.org/the-interpreter/coalition-s-climate-backsliding-sells-the-young-short": 1795665662.467216,
-    "title:Coalition’s climate backsliding sells the young short": 1795665662.467216,
-    "https://www.lowyinstitute.org/the-interpreter/press-play-russia-s-push-to-recruit-through-gaming": 1795665662.4673402,
-    "title:Press play: Russia’s push to recruit through gaming": 1795665662.4673402,
-    "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1795665663.3924205,
-    "https://www.atlanticcouncil.org/?p=962202": 1795665663.3924205,
-    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1795665663.3924205,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say": 1795665663.6504798,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say/": 1795665663.6504798,
-    "title:‘Squad’ Nations to Establish Coordination Hub in the Philippines, Defense Chiefs Say": 1795665663.6504798,
-    "https://www.cna.com.tw/news/ait/202611210071.aspx": 1795666840.0985246,
-    "CNA/2026-11-21/202611210071": 1795666840.0985246,
-    "title:NGINX釋重大安全更新 資安署籲儘速升級防範入侵": 1795666840.0985246,
-    "https://www.cna.com.tw/news/ait/202611260095.aspx": 1795668039.5904005,
-    "CNA/2026-11-26/202611260095": 1795668039.5904005,
-    "title:歐洲探測器揭露小行星遭撞後樣貌 巨大撞擊坑覆蓋表面": 1795668039.5904005,
-    "https://www.youtube.com/shorts/7lcbXE_s-iU": 1795669247.2169616,
-    "yt:video:7lcbXE_s-iU": 1795669247.2169616,
-    "title:Corporate Cyber Security": 1795669247.2169616,
-    "https://www.cna.com.tw/news/acn/202611260126.aspx": 1795674032.3760605,
-    "CNA/2026-11-26/202611260126": 1795674032.3760605,
-    "title:歐盟中國制裁企業「一換一」 艾司摩爾供應商有望解除管制": 1795674032.3760605,
     "https://www.youtube.com/shorts/iGmajLDcJeg": 1795680046.846137,
     "yt:video:iGmajLDcJeg": 1795680046.846137,
     "title:政黨認同感越強烈 越容易產生極化現象｜ 公共電視 - 尖鋒對話": 1795680046.846137,
@@ -1704,13 +1680,12 @@
     "title:Australia’s next critical mineral step is metallisation": 1795923639.560761,
     "https://www.cna.com.tw/news/ait/202611240071.aspx": 1795924848.857928,
     "CNA/2026-11-24/202611240071": 1795924848.857928,
-    "title:聯合國秘書長籲管控AI 一年內建風險管理機制": 1795924848.857928
+    "title:聯合國秘書長籲管控AI 一年內建風險管理機制": 1795924848.857928,
+    "https://www.cna.com.tw/news/acn/202611270128.aspx": 1795935648.1276746,
+    "CNA/2026-11-27/202611270128": 1795935648.1276746,
+    "title:中國國常會：強化「國家隊」穩市作用 午後A股反彈": 1795935648.1276746
   },
   "events": [
-    {
-      "key": "歐中企業制裁解除",
-      "timestamp": 1795674034.137859
-    },
     {
       "key": "法菲蘇祿海聯合演訓",
       "timestamp": 1795680052.173611
