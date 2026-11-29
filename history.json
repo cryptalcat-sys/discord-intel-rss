@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production": 1795683654.770088,
-    "https://www.navalnews.com/?p=93337": 1795683654.770088,
-    "title:Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production": 1795683654.770088,
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1795683669.496667,
-    "https://warontherocks.com/?p=48709": 1795683669.496667,
-    "title:Battlefield Power Is Running Short": 1795683669.496667,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1795683669.4967244,
-    "https://warontherocks.com/?p=48759": 1795683669.4967244,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1795683669.4967244,
-    "https://www.youtube.com/shorts/cNYd_YsfpVM": 1795684836.2067058,
-    "yt:video:cNYd_YsfpVM": 1795684836.2067058,
-    "title:Could China Strike Philippines During a Taiwan Conflict? | Taiwan Talks #shorts": 1795684836.2067058,
     "https://www.cna.com.tw/news/acn/202611260213.aspx": 1795686039.2567956,
     "CNA/2026-11-26/202611260213": 1795686039.2567956,
     "title:陳吉寧落馬 陸委會：不特別評論但保持高度關注": 1795686039.2567956,
@@ -1716,13 +1704,12 @@
     "https://www.lowyinstitute.org/the-interpreter/jensen-huang-s-affair-exposes-silicon-valley-s-national-security-power": 1795942853.4251664,
     "title:Jensen Huang’s affair exposes Silicon Valley’s national security power": 1795942853.4251664,
     "https://www.lowyinstitute.org/the-interpreter/australia-talks-tough-on-sudan-but-won-t-confront-patrons-in-uae": 1795942853.4252036,
-    "title:Australia talks tough on Sudan but won’t confront patrons in UAE": 1795942853.4252036
+    "title:Australia talks tough on Sudan but won’t confront patrons in UAE": 1795942853.4252036,
+    "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1795944035.9462411,
+    "1135783": 1795944035.9462411,
+    "title:The Paradox of Iranian Power": 1795944035.9462411
   },
   "events": [
-    {
-      "key": "灰鯊無人潛航器量產",
-      "timestamp": 1795683658.7983518
-    },
     {
       "key": "川習會後美中博弈",
       "timestamp": 1795686050.5533445
