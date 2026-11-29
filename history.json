@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/content-series/fastthinking/what-the-trump-putin-xi-meeting-actually-achieved": 1795651254.7022953,
-    "https://www.atlanticcouncil.org/?p=962135": 1795651254.7022953,
-    "title:What the Trump-Putin-Xi meeting actually achieved": 1795651254.7022953,
-    "https://www.atlanticcouncil.org/blogs/econographics/congress-could-soon-rein-in-trumps-tariffs-on-canada-heres-what-that-could-look-like": 1795651254.702924,
-    "https://www.atlanticcouncil.org/?p=961080": 1795651254.702924,
-    "title:Congress could soon rein in Trump’s tariffs on Canada. Here’s what that could look like.": 1795651254.702924,
-    "https://news.usni.org/2026/11/16/vice-adm-oliver-lewis-takes-command-of-2nd-fleet": 1795651258.882541,
-    "https://news.usni.org/?p=126665": 1795651258.882541,
-    "title:Vice Adm. Oliver Lewis Takes Command of 2nd Fleet": 1795651258.882541,
-    "https://news.usni.org/2026/11/16/uss-theodore-roosevelt-now-in-the-middle-east-lincolns-last-escorts-finally-home": 1795651258.8825672,
-    "https://news.usni.org/?p=126655": 1795651258.8825672,
-    "title:USS Theodore Roosevelt Now in the Middle East, Lincoln’s Last Escorts Finally Home": 1795651258.8825672,
     "https://www.lowyinstitute.org/the-interpreter/cockroach-janata-party-how-india-tried-to-delete-its-protesters-app": 1795652436.2489643,
     "title:Cockroach Janata Party: how India tried to delete its protesters’ app": 1795652436.2489643,
     "https://www.twz.com/air/russian-bombers-arrive-in-vietnam-after-flurry-of-northeast-asia-air-alerts": 1795652439.6836221,
@@ -1665,7 +1653,17 @@
     "title:What does Putin really mean by dangling a “compromise” over Ukraine?": 1795909233.7252429,
     "https://jamestown.org/alice-huangs-shady-shanghai-ties-to-business-and-government": 1795909243.2114139,
     "https://jamestown.org/?p=886968": 1795909243.2114139,
-    "title:Alice Huang’s Shady Shanghai Ties to Business and Government": 1795909243.2114139
+    "title:Alice Huang’s Shady Shanghai Ties to Business and Government": 1795909243.2114139,
+    "https://www.atlanticcouncil.org/dispatches/why-cop31-climate-talks-collapsed-and-what-to-expect-next": 1795910449.4510348,
+    "https://www.atlanticcouncil.org/?p=962607": 1795910449.4510348,
+    "title:Why COP31 climate talks collapsed and what to expect next": 1795910449.4510348,
+    "https://www.atlanticcouncil.org/dispatches/the-us-didnt-have-a-strong-plan-for-the-shenzhen-summit-it-showed": 1795910449.4514713,
+    "https://www.atlanticcouncil.org/?p=962173": 1795910449.4514713,
+    "title:The US didn’t have a strong plan for the Shenzhen summit. It showed.": 1795910449.4514713,
+    "https://www.lowyinstitute.org/the-interpreter/how-pacific-islands-are-right-sizing-chinese-policing": 1795910458.256482,
+    "title:How Pacific Islands are right-sizing Chinese policing": 1795910458.256482,
+    "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy": 1795910458.6497753,
+    "title:Chrystia Freeland on power, politics, and the future of democracy": 1795910458.6497753
   },
   "events": [
     {
@@ -1847,6 +1845,10 @@
     {
       "key": "俄軍搜捕烏軍無人艇母艦",
       "timestamp": 1795891240.4762115
+    },
+    {
+      "key": "加拿大民主政治與地緣經濟",
+      "timestamp": 1795910460.2986023
     }
   ]
 }
