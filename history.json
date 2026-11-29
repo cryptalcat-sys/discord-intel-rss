@@ -1719,7 +1719,22 @@
     "title:COP31 failed, but the green transition has not": 1795952439.0623376,
     "https://www.cna.com.tw/news/acn/202611290158.aspx": 1795954833.5370657,
     "CNA/2026-11-29/202611290158": 1795954833.5370657,
-    "title:共軍南海民主礁海空戰備警巡": 1795954833.5370657
+    "title:共軍南海民主礁海空戰備警巡": 1795954833.5370657,
+    "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back": 1795956038.099995,
+    "https://www.navalnews.com/?p=94349": 1795956038.099995,
+    "title:Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned": 1795956038.099995,
+    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari": 1795956050.2916212,
+    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari/": 1795956050.2916212,
+    "title:Haitham al-Huwajari": 1795956050.2916212,
+    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab": 1795956050.2916567,
+    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab/": 1795956050.2916567,
+    "title:Mohannad Rajab": 1795956050.2916567,
+    "https://ecfr.eu/special/mapping_palestinian_politics/ali-al-amoudi": 1795956050.2916884,
+    "https://ecfr.eu/special/mapping_palestinian_politics/ali-al-amoudi/": 1795956050.2916884,
+    "title:Ali al-Amoudi": 1795956050.2916884,
+    "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih": 1795956050.2917202,
+    "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih/": 1795956050.2917202,
+    "title:Nafiz Sobaih": 1795956050.2917202
   },
   "events": [
     {
@@ -1865,6 +1880,10 @@
     {
       "key": "共軍民主礁海空警巡",
       "timestamp": 1795954835.0691626
+    },
+    {
+      "key": "俄艦地中海撤退與加密裝備遺棄",
+      "timestamp": 1795956039.6134472
     }
   ]
 }
