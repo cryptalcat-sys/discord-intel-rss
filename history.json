@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1795687256.6377366,
-    "1135782": 1795687256.6377366,
-    "title:How Europe Comes Apart": 1795687256.6377366,
     "https://www.youtube.com/shorts/bCmrgG8PmWE": 1795689634.7328672,
     "yt:video:bCmrgG8PmWE": 1795689634.7328672,
     "title:Philippine Scholar Debunks China’s ‘Torture’ Claim | Taiwan Talks #shorts": 1795689634.7328672,
@@ -1713,13 +1710,12 @@
     "title:Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings": 1795945232.4474356,
     "https://www.cna.com.tw/news/acn/202611270203.aspx": 1795946446.9759388,
     "CNA/2026-11-27/202611270203": 1795946446.9759388,
-    "title:中國整頓央企 國資委：合併精簡產能過剩業務": 1795946446.9759388
+    "title:中國整頓央企 國資委：合併精簡產能過剩業務": 1795946446.9759388,
+    "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate": 1795947637.2977576,
+    "https://www.navalnews.com/?p=93135": 1795947637.2977576,
+    "title:Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate": 1795947637.2977576
   },
   "events": [
-    {
-      "key": "歐盟內部政治危機",
-      "timestamp": 1795687299.7835274
-    },
     {
       "key": "共軍無聲軍演",
       "timestamp": 1795692049.7710662
