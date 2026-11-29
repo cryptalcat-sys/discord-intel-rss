@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611260263.aspx": 1795692062.1045814,
-    "CNA/2026-11-26/202611260263": 1795692062.1045814,
-    "title:陸委會：台商赴中國投資比重降至1.1% 降幅驚人": 1795692062.1045814,
-    "https://www.cna.com.tw/news/acn/202611260228.aspx": 1795692071.4072556,
-    "CNA/2026-11-26/202611260228": 1795692071.4072556,
-    "title:地方選舉將至 梁文傑：中共對台網路侵擾每天達258萬次": 1795692071.4072556,
     "https://www.piie.com/blogs/realtime-economics/2026/policy-driven-trade-imbalances-case-sovereign-wealth-funds": 1795701649.4142716,
     "title:Policy driven trade imbalances: The case of sovereign wealth funds": 1795701649.4142716,
     "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal": 1795702837.99355,
@@ -1719,17 +1713,12 @@
     "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1795951241.2236352,
     "https://www.cna.com.tw/news/ait/202611290153.aspx": 1795951242.9185114,
     "CNA/2026-11-29/202611290153": 1795951242.9185114,
-    "title:路透：三星已向董事會展示人形機器人 擬1月CES發表": 1795951242.9185114
+    "title:路透：三星已向董事會展示人形機器人 擬1月CES發表": 1795951242.9185114,
+    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1795952439.0623376,
+    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1795952439.0623376,
+    "title:COP31 failed, but the green transition has not": 1795952439.0623376
   },
   "events": [
-    {
-      "key": "台商赴陸投資驟降",
-      "timestamp": 1795692063.4068568
-    },
-    {
-      "key": "中共對台網路侵擾",
-      "timestamp": 1795692074.558055
-    },
     {
       "key": "英軍艦艇潛艦後勤合約",
       "timestamp": 1795702844.6622648
