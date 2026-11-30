@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts": 1795778439.554158,
-    "https://one.sightlinemg.com/defensenews/?p=88320": 1795778439.554158,
-    "title:France kicks off defense-industry pact to build up counter-drone efforts": 1795778439.554158,
     "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit": 1795779635.166221,
     "title:Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit": 1795779635.166221,
     "https://www.cna.com.tw/news/ait/202611250314.aspx": 1795784467.3041625,
@@ -1765,13 +1762,15 @@
     "title:中國外交部：金正恩訪中將與習近平會談": 1796036464.5871189,
     "https://www.cna.com.tw/news/acn/202611300200.aspx": 1796036473.840998,
     "CNA/2026-11-30/202611300200": 1796036473.840998,
-    "title:傳雙城論壇12月舉行 沈有忠：送件後將評估、籲考量國安": 1796036473.840998
+    "title:傳雙城論壇12月舉行 沈有忠：送件後將評估、籲考量國安": 1796036473.840998,
+    "https://www.youtube.com/shorts/ChT_UoMs3aU": 1796037640.0061543,
+    "yt:video:ChT_UoMs3aU": 1796037640.0061543,
+    "title:Ex-Military Chief: China Tried To Recruit Philippine Officers as Spies | Taiwan Talks #shorts": 1796037640.0061543,
+    "https://www.cna.com.tw/news/acn/202611300184.aspx": 1796037644.3738723,
+    "CNA/2026-11-30/202611300184": 1796037644.3738723,
+    "title:陳吉寧落馬後 胡春華撰文對習近平表忠「擁戴核心」": 1796037644.3738723
   },
   "events": [
-    {
-      "key": "法軍推動反無人機防務",
-      "timestamp": 1795778441.2314744
-    },
     {
       "key": "義大利空軍M346教練機",
       "timestamp": 1795779636.5684357
@@ -1891,6 +1890,10 @@
     {
       "key": "台北上海雙城論壇",
       "timestamp": 1796036476.2491717
+    },
+    {
+      "key": "胡春華撰文表忠習近平",
+      "timestamp": 1796037645.7859807
     }
   ]
 }
