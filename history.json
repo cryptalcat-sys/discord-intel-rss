@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding": 1795801240.7512374,
-    "https://breakingdefense.com/?p=101931": 1795801240.7512374,
-    "title:Israel increases defense budget by $5 billion as concerns continue over future funding": 1795801240.7512374,
     "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000": 1795802448.120892,
     "https://www.twz.com/?p=6610792": 1795802448.120892,
     "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1795802448.120892,
@@ -1816,7 +1813,10 @@
     "title:UAE’s EDGE Group unveils Shaheen drone interceptor": 1796059236.0368528,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796059249.3832796,
     "https://www.atlanticcouncil.org/?p=959232": 1796059249.3832796,
-    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796059249.3832796
+    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796059249.3832796,
+    "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796060440.0673058,
+    "https://news.usni.org/?p=126930": 1796060440.0673058,
+    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796060440.0673058
   },
   "events": [
     {
@@ -1966,6 +1966,10 @@
     {
       "key": "美歐數位對話合作",
       "timestamp": 1796059250.9610875
+    },
+    {
+      "key": "美軍艦隊全球部署動態",
+      "timestamp": 1796060441.7159615
     }
   ]
 }
