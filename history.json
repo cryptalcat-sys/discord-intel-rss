@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/ChT_UoMs3aU": 1795773668.0515335,
-    "yt:video:ChT_UoMs3aU": 1795773668.0515335,
-    "title:Ex-Military Chief: China Tried To Recruit Philippine Officers as Spies | Taiwan Talks #shorts": 1795773668.0515335,
-    "https://www.cna.com.tw/news/acn/202611270159.aspx": 1795773669.0429566,
-    "CNA/2026-11-27/202611270159": 1795773669.0429566,
-    "title:海基會：台商返台投票是國民權利 籲中共勿干預民主": 1795773669.0429566,
     "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts": 1795778439.554158,
     "https://one.sightlinemg.com/defensenews/?p=88320": 1795778439.554158,
     "title:France kicks off defense-industry pact to build up counter-drone efforts": 1795778439.554158,
@@ -1762,13 +1756,18 @@
     "title:Unusual Warship Spotted in Major Chinese Shipyard": 1796031639.8467662,
     "https://www.navalnews.com/naval-news/2026/11/photos-apparent-stern-block-japans-second-asev": 1796032853.100083,
     "https://www.navalnews.com/?p=93987": 1796032853.100083,
-    "title:Photos Show Apparent Stern Block of Japan’s Second ASEV": 1796032853.100083
+    "title:Photos Show Apparent Stern Block of Japan’s Second ASEV": 1796032853.100083,
+    "https://www.cna.com.tw/news/acn/202611300236.aspx": 1796036454.9066818,
+    "CNA/2026-11-30/202611300236": 1796036454.9066818,
+    "title:選後2天張榮恭率團訪陸 宋濤賀陳玉珍當選縣長": 1796036454.9066818,
+    "https://www.cna.com.tw/news/acn/202611300219.aspx": 1796036464.5871189,
+    "CNA/2026-11-30/202611300219": 1796036464.5871189,
+    "title:中國外交部：金正恩訪中將與習近平會談": 1796036464.5871189,
+    "https://www.cna.com.tw/news/acn/202611300200.aspx": 1796036473.840998,
+    "CNA/2026-11-30/202611300200": 1796036473.840998,
+    "title:傳雙城論壇12月舉行 沈有忠：送件後將評估、籲考量國安": 1796036473.840998
   },
   "events": [
-    {
-      "key": "台商返台投票干預",
-      "timestamp": 1795773670.65127
-    },
     {
       "key": "法軍推動反無人機防務",
       "timestamp": 1795778441.2314744
@@ -1880,6 +1879,18 @@
     {
       "key": "江南造船廠新型三體艦",
       "timestamp": 1796031642.7418058
+    },
+    {
+      "key": "國民黨高層訪陸會晤",
+      "timestamp": 1796036456.312053
+    },
+    {
+      "key": "中朝最高領導人會談",
+      "timestamp": 1796036465.8406553
+    },
+    {
+      "key": "台北上海雙城論壇",
+      "timestamp": 1796036476.2491717
     }
   ]
 }
