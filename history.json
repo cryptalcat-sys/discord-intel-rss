@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1795796434.5520241,
-    "https://www.atlanticcouncil.org/?p=962838": 1795796434.5520241,
-    "title:What it will take for nuclear energy to take off across Europe": 1795796434.5520241,
     "https://jamestown.org/local-elections-to-set-stage-for-taiwans-next-president": 1795797631.1514487,
     "https://jamestown.org/?p=887030": 1795797631.1514487,
     "title:Local Elections to set Stage for Taiwan’s Next President": 1795797631.1514487,
@@ -1794,7 +1791,17 @@
     "https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view": 1796054465.462227,
     "title:卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察": 1796054465.462227,
     "https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view": 1796054465.4622626,
-    "title:王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲": 1796054465.4622626
+    "title:王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲": 1796054465.4622626,
+    "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks": 1796055635.1695294,
+    "https://breakingdefense.com/?p=102014": 1796055635.1695294,
+    "title:Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks": 1796055635.1695294,
+    "https://www.defensenews.com/video/2026/11/25/blast-heard-smoke-seen-rising-over-farmland-near-iowa-army-lead-azide-detonation-site": 1796055647.0995953,
+    "https://one.sightlinemg.com/defensenews/news/2026/11/25/blast-heard-smoke-seen-rising-over-farmland-near-iowa-army-lead-azide-detonation-site/": 1796055647.0995953,
+    "title:Blast heard, smoke seen rising over farmland near Iowa Army lead azide detonation site": 1796055647.0995953,
+    "https://www.twreporter.org/a/podcast-2026-11-26": 1796055651.6750998,
+    "title:從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？": 1796055651.6750998,
+    "https://www.twreporter.org/a/opinion-bong-joon-ho": 1796055651.675145,
+    "title:許景雅／回望站在光化門前單人示威的奉俊昊：從抵抗到走進好萊塢，他與韓國電影的30年": 1796055651.675145
   },
   "events": [
     {
@@ -1924,6 +1931,10 @@
     {
       "key": "川普個人化外交限制",
       "timestamp": 1796052051.2807925
+    },
+    {
+      "key": "巴基斯坦派兵沙烏地防禦",
+      "timestamp": 1796055637.1354475
     }
   ]
 }
