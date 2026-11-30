@@ -1777,7 +1777,16 @@
     "title:Hackers breach US Air Force flagship Cloud One computing platform": 1796050857.62623,
     "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan": 1796050863.721549,
     "https://breakingdefense.com/?p=101790": 1796050863.721549,
-    "title:With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan": 1796050863.721549
+    "title:With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan": 1796050863.721549,
+    "https://www.cna.com.tw/news/ait/202611250339.aspx": 1796052037.1534019,
+    "CNA/2026-11-25/202611250339": 1796052037.1534019,
+    "title:過去24小時 中俄美歐罕見都進行太空發射": 1796052037.1534019,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1796052040.1578753,
+    "https://www.atlanticcouncil.org/?p=963189": 1796052040.1578753,
+    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796052040.1578753,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796052049.5646985,
+    "https://www.atlanticcouncil.org/?p=962280": 1796052049.5646985,
+    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796052049.5646985
   },
   "events": [
     {
@@ -1903,6 +1912,14 @@
     {
       "key": "美軍通用戰術卡車採購",
       "timestamp": 1796050865.4259284
+    },
+    {
+      "key": "輝達事件與經濟干預",
+      "timestamp": 1796052041.5642636
+    },
+    {
+      "key": "川普個人化外交限制",
+      "timestamp": 1796052051.2807925
     }
   ]
 }
