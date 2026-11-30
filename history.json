@@ -1,19 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611270038.aspx": 1795749638.0247571,
-    "CNA/2026-11-27/202611270038": 1795749638.0247571,
-    "title:陳吉寧落馬 分析：完全無徵兆應是高層臨時下決定": 1795749638.0247571,
-    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1795751490.7211676,
-    "title:AUKUS: Is there a Dickie Williams in the building?": 1795751490.7211676,
-    "https://www.cna.com.tw/news/acn/202611250134.aspx": 1795759258.3922,
-    "CNA/2026-11-25/202611250134": 1795759258.3922,
-    "title:中國發射神舟24號 首次搭載外籍太空人一同出任務": 1795759258.3922,
-    "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy": 1795762863.2356002,
-    "https://www.navalnews.com/?p=94159": 1795762863.2356002,
-    "title:Fincantieri signs contract to construct the 3rd LSS for the Italian Navy": 1795762863.2356002,
-    "https://ecfr.eu/podcasts/episode/europes-year-of-elections": 1795765238.5362382,
-    "https://ecfr.eu/podcasts/episode/europes-year-of-elections/": 1795765238.5362382,
-    "title:Europe’s year of elections": 1795765238.5362382,
     "https://www.youtube.com/shorts/1LxQ6ujo-OE": 1795766448.173596,
     "yt:video:1LxQ6ujo-OE": 1795766448.173596,
     "title:核電幾近零碳排 專家：但安全遭低估｜ 公共電視 - 尖鋒對話": 1795766448.173596,
@@ -1762,21 +1748,12 @@
     "title:Seoul Scrambles F-15Ks As Russian Warplanes Come Within Seconds Of Crossing Into South Korean Airspace": 1796004056.6517825,
     "https://www.cna.com.tw/news/acn/202611300021.aspx": 1796007655.0654204,
     "CNA/2026-11-30/202611300021": 1796007655.0654204,
-    "title:中共：金正恩將對中國進行國是訪問": 1796007655.0654204
+    "title:中共：金正恩將對中國進行國是訪問": 1796007655.0654204,
+    "https://www.cna.com.tw/news/acn/202611300122.aspx": 1796024445.096746,
+    "CNA/2026-11-30/202611300122": 1796024445.096746,
+    "title:國際刑警大會首度在香港舉行 全港禁飛無人機": 1796024445.096746
   },
   "events": [
-    {
-      "key": "中共高層人事異動",
-      "timestamp": 1795749639.5690358
-    },
-    {
-      "key": "AUKUS防衛政策審視",
-      "timestamp": 1795751495.6941843
-    },
-    {
-      "key": "義國海軍建造第三艘補給艦",
-      "timestamp": 1795762864.5922105
-    },
     {
       "key": "黃岩島主權爭端",
       "timestamp": 1795768853.022839
@@ -1892,6 +1869,10 @@
     {
       "key": "中朝最高層國是訪問",
       "timestamp": 1796007656.589923
+    },
+    {
+      "key": "香港禁飛無人機反恐",
+      "timestamp": 1796024446.976445
     }
   ]
 }
