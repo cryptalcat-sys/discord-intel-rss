@@ -1855,7 +1855,13 @@
     "title:US blows up Iranian drone in struggle against magnetic mines": 1796076064.8073957,
     "https://www.navalnews.com/naval-news/2026/11/philippine-coast-guard-commissions-two-ex-us-patrol-boats-and-research-vessel": 1796076076.3670928,
     "https://www.navalnews.com/?p=94401": 1796076076.3670928,
-    "title:Philippine Coast Guard Commissions Two Ex-US Patrol Boats and Research Vessel": 1796076076.3670928
+    "title:Philippine Coast Guard Commissions Two Ex-US Patrol Boats and Research Vessel": 1796076076.3670928,
+    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1796077240.576333,
+    "https://www.atlanticcouncil.org/?p=963244": 1796077240.576333,
+    "title:What Trump should do next about Iran": 1796077240.576333,
+    "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building": 1796077243.4507742,
+    "https://www.twz.com/?p=6611644": 1796077243.4507742,
+    "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796077243.4507742
   },
   "events": [
     {
@@ -2045,6 +2051,10 @@
     {
       "key": "菲海岸警衛隊編列美製艦艇",
       "timestamp": 1796076077.784548
+    },
+    {
+      "key": "美軍彈藥庫擴建與後勤補給",
+      "timestamp": 1796077245.0744455
     }
   ]
 }
