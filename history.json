@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform": 1795790434.5010357,
-    "https://one.sightlinemg.com/defensenews/news/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/": 1795790434.5010357,
-    "title:Hackers breach US Air Force flagship Cloud One computing platform": 1795790434.5010357,
     "https://www.cna.com.tw/news/ait/202611250339.aspx": 1795791654.5026827,
     "CNA/2026-11-25/202611250339": 1795791654.5026827,
     "title:過去24小時 中俄美歐罕見都進行太空發射": 1795791654.5026827,
@@ -1771,13 +1768,18 @@
     "title:新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸": 1796048445.6703503,
     "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece": 1796048464.3851163,
     "https://www.navalnews.com/?p=94389": 1796048464.3851163,
-    "title:Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece": 1796048464.3851163
+    "title:Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece": 1796048464.3851163,
+    "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26": 1796049646.709642,
+    "https://one.sightlinemg.com/defensenews/?p=88169": 1796049646.709642,
+    "title:A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26": 1796049646.709642,
+    "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796049650.2453976,
+    "https://news.usni.org/?p=126850": 1796049650.2453976,
+    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796049650.2453976,
+    "https://www.cna.com.tw/news/ait/202611250314.aspx": 1796049651.6427748,
+    "CNA/2026-11-25/202611250314": 1796049651.6427748,
+    "title:福衛八號第2顆衛星完成運送前審查 預計12/28起運赴美": 1796049651.6427748
   },
   "events": [
-    {
-      "key": "駭客入侵美空軍雲端",
-      "timestamp": 1795790435.9282436
-    },
     {
       "key": "法軍下一代核動力航艦",
       "timestamp": 1795794041.2668076
