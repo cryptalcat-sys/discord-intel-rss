@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/11/photos-apparent-stern-block-japans-second-asev": 1795772435.2175872,
-    "https://www.navalnews.com/?p=93987": 1795772435.2175872,
-    "title:Photos Show Apparent Stern Block of Japan’s Second ASEV": 1795772435.2175872,
-    "https://www.cna.com.tw/news/acn/202611270168.aspx": 1795772445.450525,
-    "CNA/2026-11-27/202611270168": 1795772445.450525,
-    "title:陳吉寧落馬 海基會：非尋常現象": 1795772445.450525,
     "https://www.cna.com.tw/news/acn/202611270166.aspx": 1795772454.8014028,
     "CNA/2026-11-27/202611270166": 1795772454.8014028,
     "title:陸委會檢討推動「小三通」正常化 海基會：持續關注": 1795772454.8014028,
@@ -1762,17 +1756,18 @@
     "title:中國海警聲稱台灣東部海域執法 陸委會：對區域和平穩定無幫助": 1796029253.4575255,
     "https://www.youtube.com/shorts/av6ixid2bUk": 1796030440.4728787,
     "yt:video:av6ixid2bUk": 1796030440.4728787,
-    "title:Ex-Justice: China Would Lose a Scarborough Sovereignty Case | Taiwan Talks #shorts": 1796030440.4728787
+    "title:Ex-Justice: China Would Lose a Scarborough Sovereignty Case | Taiwan Talks #shorts": 1796030440.4728787,
+    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1796031630.132018,
+    "https://warontherocks.com/?p=48614": 1796031630.132018,
+    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1796031630.132018,
+    "https://www.foreignaffairs.com/china/china-preparing-end-detente-trump-yun-sun": 1796031631.5112138,
+    "1135784": 1796031631.5112138,
+    "title:China Is Preparing for the End of Détente": 1796031631.5112138,
+    "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard": 1796031639.8467662,
+    "https://www.navalnews.com/?p=94372": 1796031639.8467662,
+    "title:Unusual Warship Spotted in Major Chinese Shipyard": 1796031639.8467662
   },
   "events": [
-    {
-      "key": "日本第二艘神盾驅逐艦建造",
-      "timestamp": 1795772436.867023
-    },
-    {
-      "key": "上海市委書記陳吉寧落馬",
-      "timestamp": 1795772446.8010647
-    },
     {
       "key": "兩岸小三通正常化",
       "timestamp": 1795772455.9456568
@@ -1888,6 +1883,10 @@
     {
       "key": "中共海警台東常態化巡查",
       "timestamp": 1796029255.14554
+    },
+    {
+      "key": "江南造船廠新型三體艦",
+      "timestamp": 1796031642.7418058
     }
   ]
 }
