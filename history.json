@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/av6ixid2bUk": 1795768848.6843524,
-    "yt:video:av6ixid2bUk": 1795768848.6843524,
-    "title:Ex-Justice: China Would Lose a Scarborough Sovereignty Case | Taiwan Talks #shorts": 1795768848.6843524,
     "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1795770070.9803822,
     "https://warontherocks.com/?p=48614": 1795770070.9803822,
     "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1795770070.9803822,
@@ -1765,13 +1762,12 @@
     "title:核電幾近零碳排 專家：但安全遭低估｜ 公共電視 - 尖鋒對話": 1796026845.95504,
     "https://www.youtube.com/shorts/2vLpWy9d_yg": 1796026845.9551325,
     "yt:video:2vLpWy9d_yg": 1796026845.9551325,
-    "title:核電具再運轉條件 2028年安檢重啟？｜ 公共電視 - 尖鋒對話": 1796026845.9551325
+    "title:核電具再運轉條件 2028年安檢重啟？｜ 公共電視 - 尖鋒對話": 1796026845.9551325,
+    "https://www.cna.com.tw/news/acn/202611300179.aspx": 1796029253.4575255,
+    "CNA/2026-11-30/202611300179": 1796029253.4575255,
+    "title:中國海警聲稱台灣東部海域執法 陸委會：對區域和平穩定無幫助": 1796029253.4575255
   },
   "events": [
-    {
-      "key": "黃岩島主權爭端",
-      "timestamp": 1795768853.022839
-    },
     {
       "key": "日本第二艘神盾驅逐艦建造",
       "timestamp": 1795772436.867023
@@ -1891,6 +1887,10 @@
     {
       "key": "美對中機器人232調查",
       "timestamp": 1796026834.3906033
+    },
+    {
+      "key": "中共海警台東常態化巡查",
+      "timestamp": 1796029255.14554
     }
   ]
 }
