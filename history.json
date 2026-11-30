@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding": 1795726849.699114,
-    "https://news.usni.org/?p=126860": 1795726849.699114,
-    "title:Ford-class Redesign, Battleship Funds on White House List for CR Anomaly Funding": 1795726849.699114,
-    "https://www.twz.com/air/seoul-scrambles-f-15ks-as-russian-warplanes-come-within-seconds-of-crossing-into-south-korean-airspace": 1795729235.9181778,
-    "https://www.twz.com/?p=6610400": 1795729235.9181778,
-    "title:Seoul Scrambles F-15Ks As Russian Warplanes Come Within Seconds Of Crossing Into South Korean Airspace": 1795729235.9181778,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1795730466.3122187,
-    "https://www.atlanticcouncil.org/?p=963046": 1795730466.3122187,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1795730466.3122187,
-    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1795731631.5918581,
-    "https://www.atlanticcouncil.org/?p=962833": 1795731631.5918581,
-    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1795731631.5918581,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1795735244.917055,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1795735244.917055,
-    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1795735244.917055,
-    "https://www.lowyinstitute.org/the-interpreter/australia-needs-asia-expertise-to-see-how-disasters-become-security-crises": 1795741251.679828,
-    "title:Australia needs Asia expertise to see how disasters become security crises": 1795741251.679828,
     "https://www.cna.com.tw/news/acn/202611270038.aspx": 1795749638.0247571,
     "CNA/2026-11-27/202611270038": 1795749638.0247571,
     "title:陳吉寧落馬 分析：完全無徵兆應是高層臨時下決定": 1795749638.0247571,
@@ -1757,7 +1740,9 @@
     "title:The Rohingya genocide ruling faces a geopolitical test": 1795981239.1312542,
     "https://breakingdefense.com/2026/11/uks-mi5-warns-local-defense-firms-of-russian-sabotage-risk": 1795982454.229919,
     "https://breakingdefense.com/?p=101864": 1795982454.229919,
-    "title:UK’s MI5 warns local defense firms of Russian sabotage risk": 1795982454.229919
+    "title:UK’s MI5 warns local defense firms of Russian sabotage risk": 1795982454.229919,
+    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1796002839.0020173,
+    "title:From joining to becoming NATO: Learning how the alliance works": 1796002839.0020173
   },
   "events": [
     {
@@ -1879,6 +1864,10 @@
     {
       "key": "俄艦地中海撤退與加密裝備遺棄",
       "timestamp": 1795956039.6134472
+    },
+    {
+      "key": "芬蘭加入北約",
+      "timestamp": 1796002840.5896077
     }
   ]
 }
