@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611270166.aspx": 1795772454.8014028,
-    "CNA/2026-11-27/202611270166": 1795772454.8014028,
-    "title:陸委會檢討推動「小三通」正常化 海基會：持續關注": 1795772454.8014028,
-    "https://www.defensenews.com/global/europe/2026/11/25/czech-jet-engine-maker-eyes-growing-role-as-us-supplier-in-drones-missiles": 1795772467.933034,
-    "https://one.sightlinemg.com/defensenews/?p=88245": 1795772467.933034,
-    "title:Czech jet engine maker eyes growing role as US supplier in drones, missiles": 1795772467.933034,
     "https://www.youtube.com/shorts/ChT_UoMs3aU": 1795773668.0515335,
     "yt:video:ChT_UoMs3aU": 1795773668.0515335,
     "title:Ex-Military Chief: China Tried To Recruit Philippine Officers as Spies | Taiwan Talks #shorts": 1795773668.0515335,
@@ -1765,13 +1759,12 @@
     "title:China Is Preparing for the End of Détente": 1796031631.5112138,
     "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard": 1796031639.8467662,
     "https://www.navalnews.com/?p=94372": 1796031639.8467662,
-    "title:Unusual Warship Spotted in Major Chinese Shipyard": 1796031639.8467662
+    "title:Unusual Warship Spotted in Major Chinese Shipyard": 1796031639.8467662,
+    "https://www.navalnews.com/naval-news/2026/11/photos-apparent-stern-block-japans-second-asev": 1796032853.100083,
+    "https://www.navalnews.com/?p=93987": 1796032853.100083,
+    "title:Photos Show Apparent Stern Block of Japan’s Second ASEV": 1796032853.100083
   },
   "events": [
-    {
-      "key": "兩岸小三通正常化",
-      "timestamp": 1795772455.9456568
-    },
     {
       "key": "台商返台投票干預",
       "timestamp": 1795773670.65127
