@@ -1756,7 +1756,16 @@
     "title:AUKUS: Is there a Dickie Williams in the building?": 1796025651.7075925,
     "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy": 1796025653.0268602,
     "https://www.navalnews.com/?p=94159": 1796025653.0268602,
-    "title:Fincantieri signs contract to construct the 3rd LSS for the Italian Navy": 1796025653.0268602
+    "title:Fincantieri signs contract to construct the 3rd LSS for the Italian Navy": 1796025653.0268602,
+    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1796026833.026378,
+    "https://warontherocks.com/?p=48795": 1796026833.026378,
+    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1796026833.026378,
+    "https://www.youtube.com/shorts/1LxQ6ujo-OE": 1796026845.95504,
+    "yt:video:1LxQ6ujo-OE": 1796026845.95504,
+    "title:核電幾近零碳排 專家：但安全遭低估｜ 公共電視 - 尖鋒對話": 1796026845.95504,
+    "https://www.youtube.com/shorts/2vLpWy9d_yg": 1796026845.9551325,
+    "yt:video:2vLpWy9d_yg": 1796026845.9551325,
+    "title:核電具再運轉條件 2028年安檢重啟？｜ 公共電視 - 尖鋒對話": 1796026845.9551325
   },
   "events": [
     {
@@ -1878,6 +1887,10 @@
     {
       "key": "香港禁飛無人機反恐",
       "timestamp": 1796024446.976445
+    },
+    {
+      "key": "美對中機器人232調查",
+      "timestamp": 1796026834.3906033
     }
   ]
 }
