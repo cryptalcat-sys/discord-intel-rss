@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/27/80000-tons-of-liberte": 1795794039.5992815,
-    "https://news.usni.org/?p=126863": 1795794039.5992815,
-    "title:80,000 Tons of Liberté": 1795794039.5992815,
     "https://www.defensenews.com/video/2026/11/25/blast-heard-smoke-seen-rising-over-farmland-near-iowa-army-lead-azide-detonation-site": 1795795249.1466827,
     "https://one.sightlinemg.com/defensenews/news/2026/11/25/blast-heard-smoke-seen-rising-over-farmland-near-iowa-army-lead-azide-detonation-site/": 1795795249.1466827,
     "title:Blast heard, smoke seen rising over farmland near Iowa Army lead azide detonation site": 1795795249.1466827,
@@ -1786,13 +1783,12 @@
     "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796052040.1578753,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796052049.5646985,
     "https://www.atlanticcouncil.org/?p=962280": 1796052049.5646985,
-    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796052049.5646985
+    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796052049.5646985,
+    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1796053240.9799068,
+    "https://www.atlanticcouncil.org/?p=962594": 1796053240.9799068,
+    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1796053240.9799068
   },
   "events": [
-    {
-      "key": "法軍下一代核動力航艦",
-      "timestamp": 1795794041.2668076
-    },
     {
       "key": "歐洲採購CV90裝甲車",
       "timestamp": 1795806063.2220354
