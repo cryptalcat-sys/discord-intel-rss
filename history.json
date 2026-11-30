@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1795816855.615091,
-    "https://www.atlanticcouncil.org/?p=963244": 1795816855.615091,
-    "title:What Trump should do next about Iran": 1795816855.615091,
-    "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news": 1795816860.0336452,
-    "title:Carla Babb Named Head of Content for Military Times and Defense News": 1795816860.0336452,
     "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1795819233.8249996,
     "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1795819233.8249996,
     "https://www.cna.com.tw/news/ait/202611260025.aspx": 1795826446.1979814,
@@ -1851,7 +1846,16 @@
     "title:美批准SpaceX部署100萬顆衛星 建太空資料中心": 1796075095.7545476,
     "https://www.twz.com/news-features/bunker-talk-have-a-magical-turkey-day-edition": 1796075096.2966814,
     "https://www.twz.com/?p=6610974": 1796075096.2966814,
-    "title:Bunker Talk: Have A Magical Turkey Day Edition!": 1796075096.2966814
+    "title:Bunker Talk: Have A Magical Turkey Day Edition!": 1796075096.2966814,
+    "https://jamestown.org/chen-jining-oversaw-shanghais-weak-ai-returns-before-fall": 1796076049.09007,
+    "https://jamestown.org/?p=887124": 1796076049.09007,
+    "title:Chen Jining Oversaw Shanghai’s Weak AI Returns Before Fall": 1796076049.09007,
+    "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines": 1796076064.8073957,
+    "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/": 1796076064.8073957,
+    "title:US blows up Iranian drone in struggle against magnetic mines": 1796076064.8073957,
+    "https://www.navalnews.com/naval-news/2026/11/philippine-coast-guard-commissions-two-ex-us-patrol-boats-and-research-vessel": 1796076076.3670928,
+    "https://www.navalnews.com/?p=94401": 1796076076.3670928,
+    "title:Philippine Coast Guard Commissions Two Ex-US Patrol Boats and Research Vessel": 1796076076.3670928
   },
   "events": [
     {
@@ -2029,6 +2033,18 @@
     {
       "key": "俄軍攻勢與歐洲援烏同盟",
       "timestamp": 1796073653.8744195
+    },
+    {
+      "key": "中共上海市委書記落馬",
+      "timestamp": 1796076050.6350107
+    },
+    {
+      "key": "荷姆茲海峽美伊無人艇交鋒",
+      "timestamp": 1796076066.3930433
+    },
+    {
+      "key": "菲海岸警衛隊編列美製艦艇",
+      "timestamp": 1796076077.784548
     }
   ]
 }
