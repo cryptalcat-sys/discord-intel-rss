@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit": 1795779635.166221,
-    "title:Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit": 1795779635.166221,
     "https://www.cna.com.tw/news/ait/202611250314.aspx": 1795784467.3041625,
     "CNA/2026-11-25/202611250314": 1795784467.3041625,
     "title:福衛八號第2顆衛星完成運送前審查 預計12/28起運赴美": 1795784467.3041625,
@@ -1768,13 +1766,12 @@
     "title:Ex-Military Chief: China Tried To Recruit Philippine Officers as Spies | Taiwan Talks #shorts": 1796037640.0061543,
     "https://www.cna.com.tw/news/acn/202611300184.aspx": 1796037644.3738723,
     "CNA/2026-11-30/202611300184": 1796037644.3738723,
-    "title:陳吉寧落馬後 胡春華撰文對習近平表忠「擁戴核心」": 1796037644.3738723
+    "title:陳吉寧落馬後 胡春華撰文對習近平表忠「擁戴核心」": 1796037644.3738723,
+    "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts": 1796038833.8084617,
+    "https://one.sightlinemg.com/defensenews/?p=88320": 1796038833.8084617,
+    "title:France kicks off defense-industry pact to build up counter-drone efforts": 1796038833.8084617
   },
   "events": [
-    {
-      "key": "義大利空軍M346教練機",
-      "timestamp": 1795779636.5684357
-    },
     {
       "key": "戰場無人機醫療救援",
       "timestamp": 1795788057.7680116
