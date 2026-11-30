@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000": 1795802448.120892,
-    "https://www.twz.com/?p=6610792": 1795802448.120892,
-    "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1795802448.120892,
     "https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army": 1795803636.9549248,
     "https://breakingdefense.com/?p=101880": 1795803636.9549248,
     "title:Delivery of first MV-75 for testing officially delayed amid funding setbacks: Army": 1795803636.9549248,
@@ -1816,7 +1813,13 @@
     "title:Can a US-EU ‘digital dialogue’ succeed?": 1796059249.3832796,
     "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796060440.0673058,
     "https://news.usni.org/?p=126930": 1796060440.0673058,
-    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796060440.0673058
+    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796060440.0673058,
+    "https://jamestown.org/beijing-sees-signals-of-decline-in-u-s-midterm-elections": 1796061668.972464,
+    "https://jamestown.org/?p=887070": 1796061668.972464,
+    "title:Beijing Sees Signals of U.S. Decline in Midterm Elections": 1796061668.972464,
+    "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding": 1796061685.5265338,
+    "https://breakingdefense.com/?p=101931": 1796061685.5265338,
+    "title:Israel increases defense budget by $5 billion as concerns continue over future funding": 1796061685.5265338
   },
   "events": [
     {
@@ -1970,6 +1973,10 @@
     {
       "key": "美軍艦隊全球部署動態",
       "timestamp": 1796060441.7159615
+    },
+    {
+      "key": "美中中期選舉解讀",
+      "timestamp": 1796061671.1620448
     }
   ]
 }
