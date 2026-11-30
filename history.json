@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1795819233.8249996,
-    "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1795819233.8249996,
     "https://www.cna.com.tw/news/ait/202611260025.aspx": 1795826446.1979814,
     "CNA/2026-11-26/202611260025": 1795826446.1979814,
     "title:張中白與穆特侯獲台法科技獎 造山研究拓展至天然氫探勘": 1795826446.1979814,
@@ -1861,7 +1859,10 @@
     "title:What Trump should do next about Iran": 1796077240.576333,
     "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building": 1796077243.4507742,
     "https://www.twz.com/?p=6611644": 1796077243.4507742,
-    "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796077243.4507742
+    "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796077243.4507742,
+    "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it": 1796079647.6498775,
+    "https://www.defensenews.com/news/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/": 1796079647.6498775,
+    "title:‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’": 1796079647.6498775
   },
   "events": [
     {
@@ -2055,6 +2056,10 @@
     {
       "key": "美軍彈藥庫擴建與後勤補給",
       "timestamp": 1796077245.0744455
+    },
+    {
+      "key": "美國國防部與國會互信重建",
+      "timestamp": 1796079649.509069
     }
   ]
 }
