@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202611250339.aspx": 1795791654.5026827,
-    "CNA/2026-11-25/202611250339": 1795791654.5026827,
-    "title:過去24小時 中俄美歐罕見都進行太空發射": 1795791654.5026827,
-    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1795791654.6708922,
-    "https://www.atlanticcouncil.org/?p=962594": 1795791654.6708922,
-    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1795791654.6708922,
     "https://news.usni.org/2026/11/27/80000-tons-of-liberte": 1795794039.5992815,
     "https://news.usni.org/?p=126863": 1795794039.5992815,
     "title:80,000 Tons of Liberté": 1795794039.5992815,
@@ -1777,7 +1771,13 @@
     "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796049650.2453976,
     "https://www.cna.com.tw/news/ait/202611250314.aspx": 1796049651.6427748,
     "CNA/2026-11-25/202611250314": 1796049651.6427748,
-    "title:福衛八號第2顆衛星完成運送前審查 預計12/28起運赴美": 1796049651.6427748
+    "title:福衛八號第2顆衛星完成運送前審查 預計12/28起運赴美": 1796049651.6427748,
+    "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform": 1796050857.62623,
+    "https://one.sightlinemg.com/defensenews/news/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/": 1796050857.62623,
+    "title:Hackers breach US Air Force flagship Cloud One computing platform": 1796050857.62623,
+    "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan": 1796050863.721549,
+    "https://breakingdefense.com/?p=101790": 1796050863.721549,
+    "title:With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan": 1796050863.721549
   },
   "events": [
     {
@@ -1899,6 +1899,10 @@
     {
       "key": "希臘海軍FDI巡防艦抵達",
       "timestamp": 1796048466.0993137
+    },
+    {
+      "key": "美軍通用戰術卡車採購",
+      "timestamp": 1796050865.4259284
     }
   ]
 }
