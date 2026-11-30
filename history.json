@@ -1840,7 +1840,16 @@
     "title:New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery": 1796072454.340101,
     "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces": 1796072465.680364,
     "https://news.usni.org/?p=126956": 1796072465.680364,
-    "title:Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces": 1796072465.680364
+    "title:Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces": 1796072465.680364,
+    "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1796073637.9800408,
+    "https://www.twz.com/?p=6611082": 1796073637.9800408,
+    "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796073637.9800408,
+    "https://jamestown.org/ots-advances-regional-digital-integration-across-eurasia": 1796073642.261829,
+    "https://jamestown.org/?p=887123": 1796073642.261829,
+    "title:OTS Advances Regional Digital Integration Across Eurasia": 1796073642.261829,
+    "https://jamestown.org/russian-attacks-reinforce-europes-ukraine-coalition": 1796073652.2580755,
+    "https://jamestown.org/?p=887122": 1796073652.2580755,
+    "title:Russian Attacks Reinforce Europe’s Ukraine Coalition": 1796073652.2580755
   },
   "events": [
     {
@@ -2010,6 +2019,14 @@
     {
       "key": "黃岩島海空聯合戰巡",
       "timestamp": 1796072467.2012208
+    },
+    {
+      "key": "突厥國家組織數位整合",
+      "timestamp": 1796073644.2576935
+    },
+    {
+      "key": "俄軍攻勢與歐洲援烏同盟",
+      "timestamp": 1796073653.8744195
     }
   ]
 }
