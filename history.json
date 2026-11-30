@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf": 1795808437.5219505,
-    "https://www.twz.com/?p=6610807": 1795808437.5219505,
-    "title:Final KC-46 Tankers Under Original Contract With Boeing Ordered By USAF": 1795808437.5219505,
-    "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations": 1795809649.5317922,
-    "https://breakingdefense.com/?p=102001": 1795809649.5317922,
-    "title:BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations": 1795809649.5317922,
     "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1795812040.8117995,
     "https://www.twz.com/?p=6611082": 1795812040.8117995,
     "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East": 1795812040.8117995,
@@ -1834,13 +1828,12 @@
     "title:What a right-wing coalition would really mean for Spain": 1796066453.37441,
     "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1796066462.7606606,
     "https://www.atlanticcouncil.org/?p=963151": 1796066462.7606606,
-    "title:Why Trump’s newest tariffs could stick": 1796066462.7606606
+    "title:Why Trump’s newest tariffs could stick": 1796066462.7606606,
+    "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany": 1796068852.8244693,
+    "https://one.sightlinemg.com/defensenews/?p=88367": 1796068852.8244693,
+    "title:Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany": 1796068852.8244693
   },
   "events": [
-    {
-      "key": "北約五國聯合採購CV90",
-      "timestamp": 1795809651.1549563
-    },
     {
       "key": "中東美軍F-35掛載隱形響尾蛇",
       "timestamp": 1795812042.3819253
@@ -2000,6 +1993,10 @@
     {
       "key": "西班牙右翼政權變局",
       "timestamp": 1796066454.7584589
+    },
+    {
+      "key": "萊茵金屬量產F35",
+      "timestamp": 1796068854.5208044
     }
   ]
 }
