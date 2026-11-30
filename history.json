@@ -1810,7 +1810,13 @@
     "title:Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes": 1796058081.346533,
     "https://jamestown.org/local-elections-to-set-stage-for-taiwans-next-president": 1796058092.3860164,
     "https://jamestown.org/?p=887030": 1796058092.3860164,
-    "title:Local Elections to set Stage for Taiwan’s Next President": 1796058092.3860164
+    "title:Local Elections to set Stage for Taiwan’s Next President": 1796058092.3860164,
+    "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor": 1796059236.0368528,
+    "https://breakingdefense.com/?p=102024": 1796059236.0368528,
+    "title:UAE’s EDGE Group unveils Shaheen drone interceptor": 1796059236.0368528,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796059249.3832796,
+    "https://www.atlanticcouncil.org/?p=959232": 1796059249.3832796,
+    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796059249.3832796
   },
   "events": [
     {
@@ -1952,6 +1958,14 @@
     {
       "key": "烏軍跨境導彈打擊",
       "timestamp": 1796058083.442227
+    },
+    {
+      "key": "阿聯酋推出沙欣反無人機攔截器",
+      "timestamp": 1796059237.3727157
+    },
+    {
+      "key": "美歐數位對話合作",
+      "timestamp": 1796059250.9610875
     }
   ]
 }
