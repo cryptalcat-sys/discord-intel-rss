@@ -1870,7 +1870,10 @@
     "title:張中白與穆特侯獲台法科技獎 造山研究拓展至天然氫探勘": 1796086853.319845,
     "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay": 1796088046.0166976,
     "https://www.twz.com/?p=6611769": 1796088046.0166976,
-    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796088046.0166976
+    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796088046.0166976,
+    "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796092840.712131,
+    "https://www.twz.com/?p=6611756": 1796092840.712131,
+    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled": 1796092840.712131
   },
   "events": [
     {
@@ -2076,6 +2079,10 @@
     {
       "key": "YFQ-42A無人機彈艙試射",
       "timestamp": 1796088047.6017513
+    },
+    {
+      "key": "美海岸防衛隊新直升機亮相",
+      "timestamp": 1796092842.2393308
     }
   ]
 }
