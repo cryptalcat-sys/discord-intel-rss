@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/A-qYTRC4KKM": 1795874450.372606,
-    "yt:video:A-qYTRC4KKM": 1795874450.372606,
-    "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1795874450.372606,
     "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1795881665.8695064,
     "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1795881665.8695064,
     "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1795891238.3225348,
@@ -1917,13 +1914,12 @@
     "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796132460.7423375,
     "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility": 1796132460.871407,
     "https://one.sightlinemg.com/defensenews/?p=88402": 1796132460.871407,
-    "title:Estonia fully shuts border with Russia after months of increased hostility": 1796132460.871407
+    "title:Estonia fully shuts border with Russia after months of increased hostility": 1796132460.871407,
+    "https://www.defensenews.com/opinion/2026/12/01/blue-homeland-stakes-a-broader-vision-for-turkeys-surrounding-waters": 1796133667.5043657,
+    "https://one.sightlinemg.com/defensenews/?p=88415": 1796133667.5043657,
+    "title:‘Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters": 1796133667.5043657
   },
   "events": [
-    {
-      "key": "台北市長連任選舉",
-      "timestamp": 1795874452.6132698
-    },
     {
       "key": "俄軍搜捕烏軍無人艇母艦",
       "timestamp": 1795891240.4762115
@@ -2171,6 +2167,10 @@
     {
       "key": "愛沙尼亞關閉俄國邊境",
       "timestamp": 1796132462.2283094
+    },
+    {
+      "key": "土耳其藍色祖國海洋戰略",
+      "timestamp": 1796133669.3169923
     }
   ]
 }
