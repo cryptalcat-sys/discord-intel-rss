@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611280160.aspx": 1795873237.549111,
-    "CNA/2026-11-28/202611280160": 1795873237.549111,
-    "title:台灣九合一選舉討論 中國社群微博相關話題內容被限流或屏蔽": 1795873237.549111,
-    "https://www.cna.com.tw/news/acn/202611280159.aspx": 1795873247.0415285,
-    "CNA/2026-11-28/202611280159": 1795873247.0415285,
-    "title:九合一選舉結果陸續出爐 分析：對兩岸關係影響有限": 1795873247.0415285,
     "https://www.youtube.com/shorts/A-qYTRC4KKM": 1795874450.372606,
     "yt:video:A-qYTRC4KKM": 1795874450.372606,
     "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1795874450.372606,
@@ -1908,13 +1902,24 @@
     "title:Why Cutting China Off From AI Chips Is So Hard | Taiwan Talks #shorts": 1796127631.8817165,
     "https://www.cna.com.tw/news/acn/202612010300.aspx": 1796127633.1522942,
     "CNA/2026-12-01/202612010300": 1796127633.1522942,
-    "title:台企聯新任會長韓螢煥就職 稱要促進兩岸交流": 1796127633.1522942
+    "title:台企聯新任會長韓螢煥就職 稱要促進兩岸交流": 1796127633.1522942,
+    "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile": 1796132433.8087835,
+    "https://www.navalnews.com/?p=93602": 1796132433.8087835,
+    "title:ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile": 1796132433.8087835,
+    "https://breakingdefense.com/2026/12/accelerating-modern-air-defense-for-the-armys-light-maneuver-forces": 1796132445.4214308,
+    "https://breakingdefense.com/?p=102116": 1796132445.4214308,
+    "title:Accelerating modern air defense for the Army’s light, maneuver forces": 1796132445.4214308,
+    "https://www.cna.com.tw/news/acn/202612010332.aspx": 1796132448.4239693,
+    "CNA/2026-12-01/202612010332": 1796132448.4239693,
+    "title:台博館接待加拿大媒體團收炸彈恐嚇信 陸委會：嚴厲譴責": 1796132448.4239693,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796132460.7423375,
+    "https://www.atlanticcouncil.org/?p=963330": 1796132460.7423375,
+    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796132460.7423375,
+    "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility": 1796132460.871407,
+    "https://one.sightlinemg.com/defensenews/?p=88402": 1796132460.871407,
+    "title:Estonia fully shuts border with Russia after months of increased hostility": 1796132460.871407
   },
   "events": [
-    {
-      "key": "台灣九合一選舉輿情",
-      "timestamp": 1795873239.0411744
-    },
     {
       "key": "台北市長連任選舉",
       "timestamp": 1795874452.6132698
@@ -2154,6 +2159,18 @@
     {
       "key": "台企聯會長交接與兩岸交流",
       "timestamp": 1796127636.3544533
+    },
+    {
+      "key": "歐企展出反艦彈道飛彈",
+      "timestamp": 1796132435.639686
+    },
+    {
+      "key": "台博館恐嚇事件",
+      "timestamp": 1796132450.096141
+    },
+    {
+      "key": "愛沙尼亞關閉俄國邊境",
+      "timestamp": 1796132462.2283094
     }
   ]
 }
