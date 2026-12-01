@@ -1938,7 +1938,17 @@
     "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796140868.2967334,
     "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay": 1796140869.6962628,
     "https://one.sightlinemg.com/defensenews/news/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/": 1796140869.6962628,
-    "title:Vengeance becomes first CCA to fire munitions from internal weapons bay": 1796140869.6962628
+    "title:Vengeance becomes first CCA to fire munitions from internal weapons bay": 1796140869.6962628,
+    "https://breakingdefense.com/2026/12/previewing-reagan-and-other-conferences-plus-the-future-of-missile-defense": 1796142037.8483138,
+    "https://breakingdefense.com/?p=102150": 1796142037.8483138,
+    "title:Previewing Reagan and other conferences, plus the future of missile defense": 1796142037.8483138,
+    "https://www.defensenews.com/global/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time": 1796142050.168532,
+    "https://one.sightlinemg.com/defensenews/?p=88434": 1796142050.168532,
+    "title:NATO’s new Arctic force drills with Finnish troops for first time": 1796142050.168532,
+    "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china": 1796142062.5242362,
+    "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796142062.5242362,
+    "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1796142072.499585,
+    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1796142072.499585
   },
   "events": [
     {
@@ -2212,6 +2222,18 @@
     {
       "key": "美軍協同戰鬥航空器彈艙試射",
       "timestamp": 1796140871.4460871
+    },
+    {
+      "key": "雷根國防論壇與飛彈防禦未來",
+      "timestamp": 1796142039.3624117
+    },
+    {
+      "key": "北約芬蘭北極聯合軍演",
+      "timestamp": 1796142052.080536
+    },
+    {
+      "key": "中國世貿組織入會反思",
+      "timestamp": 1796142064.0714858
     }
   ]
 }
