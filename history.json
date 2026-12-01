@@ -1917,7 +1917,13 @@
     "title:Estonia fully shuts border with Russia after months of increased hostility": 1796132460.871407,
     "https://www.defensenews.com/opinion/2026/12/01/blue-homeland-stakes-a-broader-vision-for-turkeys-surrounding-waters": 1796133667.5043657,
     "https://one.sightlinemg.com/defensenews/?p=88415": 1796133667.5043657,
-    "title:‘Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters": 1796133667.5043657
+    "title:‘Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters": 1796133667.5043657,
+    "https://www.youtube.com/shorts/A-qYTRC4KKM": 1796134833.9035428,
+    "yt:video:A-qYTRC4KKM": 1796134833.9035428,
+    "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1796134833.9035428,
+    "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense": 1796134837.1291327,
+    "https://breakingdefense.com/?p=102133": 1796134837.1291327,
+    "title:Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense": 1796134837.1291327
   },
   "events": [
     {
@@ -2171,6 +2177,10 @@
     {
       "key": "土耳其藍色祖國海洋戰略",
       "timestamp": 1796133669.3169923
+    },
+    {
+      "key": "埃爾比特鐵鷹無人機攔截器",
+      "timestamp": 1796134838.844286
     }
   ]
 }
