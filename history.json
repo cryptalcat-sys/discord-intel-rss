@@ -1887,7 +1887,19 @@
     "title:公共利益.隱私保護 兩者兼顧難以拿捏｜ 公共電視 - 尖鋒對話": 1796116849.2179356,
     "https://www.youtube.com/shorts/cfwkkqhnNFE": 1796116849.217997,
     "yt:video:cfwkkqhnNFE": 1796116849.217997,
-    "title:性侵跟騷前科參選 恐危及社區安全網｜ 公共電視 - 尖鋒對話": 1796116849.217997
+    "title:性侵跟騷前科參選 恐危及社區安全網｜ 公共電視 - 尖鋒對話": 1796116849.217997,
+    "https://www.navalnews.com/naval-news/2026/12/rheinmetall-unveils-mec-80-arsenal-ship": 1796118039.741349,
+    "https://www.navalnews.com/?p=94398": 1796118039.741349,
+    "title:Rheinmetall Unveils Semi-Autonomous ‘MEC 80’ Arsenal Ship With 32 VLS Cells": 1796118039.741349,
+    "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security": 1796118052.2627919,
+    "https://www.navalnews.com/?p=93794": 1796118052.2627919,
+    "title:Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security": 1796118052.2627919,
+    "https://www.cna.com.tw/news/acn/202612010238.aspx": 1796118052.4616694,
+    "CNA/2026-12-01/202612010238": 1796118052.4616694,
+    "title:中國對部分腿式機器人實施出口管制 宇樹科技股價下挫": 1796118052.4616694,
+    "https://www.cna.com.tw/news/acn/202612010234.aspx": 1796118062.81384,
+    "CNA/2026-12-01/202612010234": 1796118062.81384,
+    "title:蘇嘉全續任海基會董事長 籲中國勿設政治障礙阻礙兩岸交流": 1796118062.81384
   },
   "events": [
     {
@@ -2109,6 +2121,18 @@
     {
       "key": "澳完成維修維吉尼亞級潛艦",
       "timestamp": 1796112049.6978412
+    },
+    {
+      "key": "萊茵金屬MEC80武庫艦發表",
+      "timestamp": 1796118044.2622178
+    },
+    {
+      "key": "中國腿式機器人出口管制",
+      "timestamp": 1796118054.8135216
+    },
+    {
+      "key": "海基會人事與兩岸交流",
+      "timestamp": 1796118064.4334042
     }
   ]
 }
