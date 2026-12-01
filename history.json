@@ -1894,7 +1894,10 @@
     "title:At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk": 1796158856.2635853,
     "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm": 1796158869.58061,
     "https://www.navalnews.com/?p=94457": 1796158869.58061,
-    "title:U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM": 1796158869.58061
+    "title:U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM": 1796158869.58061,
+    "https://jamestown.org/moscow-increasingly-flying-blind-as-kremlin-keeps-key-data-from-its-own-officials": 1796162454.8205419,
+    "https://jamestown.org/?p=887161": 1796162454.8205419,
+    "title:Moscow Increasingly Flying Blind as Kremlin Keeps Key Data From Its Own Officials": 1796162454.8205419
   },
   "events": [
     {
@@ -2216,6 +2219,10 @@
     {
       "key": "美軍遠程匿蹤反艦飛彈量產",
       "timestamp": 1796158871.4113848
+    },
+    {
+      "key": "俄羅斯統計數據遭駭",
+      "timestamp": 1796162456.2677217
     }
   ]
 }
