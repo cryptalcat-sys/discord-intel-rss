@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1795894829.8362007,
-    "https://warontherocks.com/?p=48808": 1795894829.8362007,
-    "title:Britain’s Balancing Act Between Washington and Brussels": 1795894829.8362007,
-    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1795894829.8362854,
-    "https://warontherocks.com/?p=48796": 1795894829.8362854,
-    "title:Does Congress Really Want Its War Powers Back?": 1795894829.8362854,
-    "https://jamestown.org/fall-of-politburos-chen-jining-marks-end-of-tsinghua-clique": 1795894835.4079952,
-    "https://jamestown.org/?p=887023": 1795894835.4079952,
-    "title:Fall of Politburo’s Chen Jining Marks End of Tsinghua Clique": 1795894835.4079952,
-    "https://jamestown.org/hong-kongs-police-training-advances-beijings-global-reach": 1795894835.4080613,
-    "https://jamestown.org/?p=887012": 1795894835.4080613,
-    "title:Hong Kong’s Police Training Advances Beijing’s Global Reach": 1795894835.4080613,
-    "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore": 1795894836.8915505,
-    "https://news.usni.org/?p=126837": 1795894836.8915505,
-    "title:Amphibs USS Makin Island, USS John P. Murtha Depart Singapore": 1795894836.8915505,
     "https://www.youtube.com/watch": 1795896043.8602796,
     "yt:video:THWEdHF9cZg": 1795896043.8602796,
     "title:SLCM-N | US Navy to get Nuclear Armed Sea Launched CruiseMissile !": 1795896043.8602796,
@@ -1939,7 +1924,16 @@
     "title:The Global Antiauthoritarian Wave Is an Illusion": 1796152840.752813,
     "https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri": 1796152840.753018,
     "1135789": 1796152840.753018,
-    "title:The Real Nvidia Scandal": 1796152840.753018
+    "title:The Real Nvidia Scandal": 1796152840.753018,
+    "https://breakingdefense.com/2026/12/keeping-satellites-in-the-fight-why-on-orbit-servicing-matters-for-national-security": 1796154033.450424,
+    "https://breakingdefense.com/?p=102118": 1796154033.450424,
+    "title:Keeping satellites in the fight: Why on-orbit servicing matters for national security": 1796154033.450424,
+    "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile": 1796154037.2382247,
+    "https://one.sightlinemg.com/defensenews/?p=88450": 1796154037.2382247,
+    "title:Turkey sells East Libya two patrol vessels, raising ruler Haftar’s profile": 1796154037.2382247,
+    "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796154048.0386324,
+    "https://news.usni.org/?p=126845": 1796154048.0386324,
+    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796154048.0386324
   },
   "events": [
     {
@@ -2241,6 +2235,10 @@
     {
       "key": "美海軍飛行員流失",
       "timestamp": 1796150458.2186997
+    },
+    {
+      "key": "土國售東利比亞巡邏艇",
+      "timestamp": 1796154038.810835
     }
   ]
 }
