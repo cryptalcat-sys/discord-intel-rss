@@ -1884,7 +1884,10 @@
     "title:輝達：推理模型加速自駕與機器人演進 工廠將見大量人形機器人": 1796108454.6709855,
     "https://www.cna.com.tw/news/acn/202612010159.aspx": 1796110833.5607252,
     "CNA/2026-12-01/202612010159": 1796110833.5607252,
-    "title:中國官媒：金正恩抵達北京": 1796110833.5607252
+    "title:中國官媒：金正恩抵達北京": 1796110833.5607252,
+    "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance": 1796112048.0789135,
+    "https://www.navalnews.com/?p=94414": 1796112048.0789135,
+    "title:AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance": 1796112048.0789135
   },
   "events": [
     {
@@ -2106,6 +2109,10 @@
     {
       "key": "中朝高層國是訪問",
       "timestamp": 1796110834.8837779
+    },
+    {
+      "key": "澳完成維修維吉尼亞級潛艦",
+      "timestamp": 1796112049.6978412
     }
   ]
 }
