@@ -1957,7 +1957,10 @@
     "title:The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?": 1796144456.6668522,
     "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test": 1796148069.9444017,
     "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/": 1796148069.9444017,
-    "title:Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test": 1796148069.9444017
+    "title:Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test": 1796148069.9444017,
+    "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796149243.4399114,
+    "https://news.usni.org/?p=126967": 1796149243.4399114,
+    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796149243.4399114
   },
   "events": [
     {
@@ -2255,6 +2258,10 @@
     {
       "key": "幽靈蝙蝠無人機實彈投擲",
       "timestamp": 1796148071.9508889
+    },
+    {
+      "key": "美核潛艇澳基地維修",
+      "timestamp": 1796149245.2339067
     }
   ]
 }
