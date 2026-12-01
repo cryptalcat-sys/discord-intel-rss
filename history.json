@@ -1954,7 +1954,10 @@
     "title:ASELSAN and Chilean Shipbuilder ASMAR Venture into Unmanned Systems": 1796143240.8048139,
     "https://breakingdefense.com/2026/12/the-navys-shipbuilding-plan-may-cost-a-lot-more-can-congress-deliver": 1796144456.6668522,
     "https://breakingdefense.com/?p=102102": 1796144456.6668522,
-    "title:The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?": 1796144456.6668522
+    "title:The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?": 1796144456.6668522,
+    "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test": 1796148069.9444017,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/": 1796148069.9444017,
+    "title:Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test": 1796148069.9444017
   },
   "events": [
     {
@@ -2248,6 +2251,10 @@
     {
       "key": "美國海軍造艦預算與國會博弈",
       "timestamp": 1796144458.07592
+    },
+    {
+      "key": "幽靈蝙蝠無人機實彈投擲",
+      "timestamp": 1796148071.9508889
     }
   ]
 }
