@@ -1929,7 +1929,10 @@
     "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796137254.9950418,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796138441.3434231,
     "https://www.atlanticcouncil.org/?p=963341": 1796138441.3434231,
-    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796138441.3434231
+    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796138441.3434231,
+    "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike": 1796139648.412915,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/": 1796139648.412915,
+    "title:Boeing’s Ghost Bat combat drone executes its first air-to-ground strike": 1796139648.412915
   },
   "events": [
     {
@@ -2191,6 +2194,10 @@
     {
       "key": "委內瑞拉後馬杜洛政權轉型",
       "timestamp": 1796137256.5423381
+    },
+    {
+      "key": "幽靈蝙蝠無人機對地打擊",
+      "timestamp": 1796139650.0377624
     }
   ]
 }
