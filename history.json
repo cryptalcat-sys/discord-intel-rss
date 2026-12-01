@@ -1873,7 +1873,12 @@
     "https://www.twz.com/?p=6611756": 1796092840.712131,
     "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled": 1796092840.712131,
     "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796095234.6387112,
-    "title:Kim’s great power plays, from Beijing to Washington": 1796095234.6387112
+    "title:Kim’s great power plays, from Beijing to Washington": 1796095234.6387112,
+    "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1796096433.1952758,
+    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796096433.1952758,
+    "https://www.cna.com.tw/news/acn/202612010060.aspx": 1796096436.3570714,
+    "CNA/2026-12-01/202612010060": 1796096436.3570714,
+    "title:習近平：過不了互聯網這一關 就過不了長期執政這一關": 1796096436.3570714
   },
   "events": [
     {
@@ -2087,6 +2092,10 @@
     {
       "key": "北韓大國博弈",
       "timestamp": 1796095273.1680398
+    },
+    {
+      "key": "中共網路治理與長期執政",
+      "timestamp": 1796096437.7851562
     }
   ]
 }
