@@ -1897,7 +1897,13 @@
     "title:U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM": 1796158869.58061,
     "https://jamestown.org/moscow-increasingly-flying-blind-as-kremlin-keeps-key-data-from-its-own-officials": 1796162454.8205419,
     "https://jamestown.org/?p=887161": 1796162454.8205419,
-    "title:Moscow Increasingly Flying Blind as Kremlin Keeps Key Data From Its Own Officials": 1796162454.8205419
+    "title:Moscow Increasingly Flying Blind as Kremlin Keeps Key Data From Its Own Officials": 1796162454.8205419,
+    "https://jamestown.org/hiv-epidemic-threatening-russias-demographic-and-economic-resilience": 1796163633.2994041,
+    "https://jamestown.org/?p=887162": 1796163633.2994041,
+    "title:HIV Epidemic Threatening Russia’s Demographic and Economic Resilience": 1796163633.2994041,
+    "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops": 1796163645.5677636,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/": 1796163645.5677636,
+    "title:New NATO Arctic force launches inaugural drills with Finnish troops": 1796163645.5677636
   },
   "events": [
     {
@@ -2223,6 +2229,10 @@
     {
       "key": "俄羅斯統計數據遭駭",
       "timestamp": 1796162456.2677217
+    },
+    {
+      "key": "俄羅斯人口與安全危機",
+      "timestamp": 1796163634.8379703
     }
   ]
 }
