@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1795881665.8695064,
-    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1795881665.8695064,
     "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1795891238.3225348,
     "https://www.twz.com/?p=6611330": 1795891238.3225348,
     "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1795891238.3225348,
@@ -1932,7 +1930,15 @@
     "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796138441.3434231,
     "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike": 1796139648.412915,
     "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/": 1796139648.412915,
-    "title:Boeing’s Ghost Bat combat drone executes its first air-to-ground strike": 1796139648.412915
+    "title:Boeing’s Ghost Bat combat drone executes its first air-to-ground strike": 1796139648.412915,
+    "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot": 1796140857.6730304,
+    "https://breakingdefense.com/?p=102151": 1796140857.6730304,
+    "title:General Atomics drone wingman marks first live shot": 1796140857.6730304,
+    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1796140868.2967334,
+    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796140868.2967334,
+    "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay": 1796140869.6962628,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/": 1796140869.6962628,
+    "title:Vengeance becomes first CCA to fire munitions from internal weapons bay": 1796140869.6962628
   },
   "events": [
     {
@@ -2198,6 +2204,14 @@
     {
       "key": "幽靈蝙蝠無人機對地打擊",
       "timestamp": 1796139650.0377624
+    },
+    {
+      "key": "通用原子無人僚機實彈射擊",
+      "timestamp": 1796140859.4558208
+    },
+    {
+      "key": "美軍協同戰鬥航空器彈艙試射",
+      "timestamp": 1796140871.4460871
     }
   ]
 }
