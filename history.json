@@ -1948,7 +1948,10 @@
     "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china": 1796142062.5242362,
     "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796142062.5242362,
     "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1796142072.499585,
-    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1796142072.499585
+    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1796142072.499585,
+    "https://www.navalnews.com/naval-news/2026/12/aselsan-and-chilean-shipbuilder-asmar-venture-into-unmanned-systems": 1796143240.8048139,
+    "https://www.navalnews.com/?p=94458": 1796143240.8048139,
+    "title:ASELSAN and Chilean Shipbuilder ASMAR Venture into Unmanned Systems": 1796143240.8048139
   },
   "events": [
     {
@@ -2234,6 +2237,10 @@
     {
       "key": "中國世貿組織入會反思",
       "timestamp": 1796142064.0714858
+    },
+    {
+      "key": "土智無人艦艇產業合作",
+      "timestamp": 1796143242.1821656
     }
   ]
 }
