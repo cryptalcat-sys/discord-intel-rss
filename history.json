@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1795834852.270938,
-    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1795834852.270938,
     "https://www.cna.com.tw/news/acn/202611280071.aspx": 1795849246.999846,
     "CNA/2026-11-28/202611280071": 1795849246.999846,
     "title:九合一選舉海外華人來台觀選 對民主自由及公民素質留深刻印象": 1795849246.999846,
@@ -1873,7 +1871,9 @@
     "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796088046.0166976,
     "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796092840.712131,
     "https://www.twz.com/?p=6611756": 1796092840.712131,
-    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled": 1796092840.712131
+    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled": 1796092840.712131,
+    "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796095234.6387112,
+    "title:Kim’s great power plays, from Beijing to Washington": 1796095234.6387112
   },
   "events": [
     {
@@ -2083,6 +2083,10 @@
     {
       "key": "美海岸防衛隊新直升機亮相",
       "timestamp": 1796092842.2393308
+    },
+    {
+      "key": "北韓大國博弈",
+      "timestamp": 1796095273.1680398
     }
   ]
 }
