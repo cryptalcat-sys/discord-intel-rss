@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1795891238.3225348,
-    "https://www.twz.com/?p=6611330": 1795891238.3225348,
-    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1795891238.3225348,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1795892447.2248244,
     "title:Australia’s conflict prevention choice: build the system, not just the parts": 1795892447.2248244,
     "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1795892447.2248785,
@@ -1960,13 +1957,12 @@
     "title:Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test": 1796148069.9444017,
     "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796149243.4399114,
     "https://news.usni.org/?p=126967": 1796149243.4399114,
-    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796149243.4399114
+    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796149243.4399114,
+    "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says": 1796150450.307386,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/": 1796150450.307386,
+    "title:US Navy faces retention crisis among pilots, flight officers, rear admiral says": 1796150450.307386
   },
   "events": [
-    {
-      "key": "俄軍搜捕烏軍無人艇母艦",
-      "timestamp": 1795891240.4762115
-    },
     {
       "key": "加拿大民主政治與地緣經濟",
       "timestamp": 1795910460.2986023
@@ -2262,6 +2258,10 @@
     {
       "key": "美核潛艇澳基地維修",
       "timestamp": 1796149245.2339067
+    },
+    {
+      "key": "美海軍飛行員流失",
+      "timestamp": 1796150458.2186997
     }
   ]
 }
