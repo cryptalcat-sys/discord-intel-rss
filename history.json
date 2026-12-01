@@ -1923,7 +1923,10 @@
     "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1796134833.9035428,
     "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense": 1796134837.1291327,
     "https://breakingdefense.com/?p=102133": 1796134837.1291327,
-    "title:Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense": 1796134837.1291327
+    "title:Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense": 1796134837.1291327,
+    "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796137254.9950418,
+    "https://news.usni.org/?p=126963": 1796137254.9950418,
+    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796137254.9950418
   },
   "events": [
     {
@@ -2181,6 +2184,10 @@
     {
       "key": "埃爾比特鐵鷹無人機攔截器",
       "timestamp": 1796134838.844286
+    },
+    {
+      "key": "委內瑞拉後馬杜洛政權轉型",
+      "timestamp": 1796137256.5423381
     }
   ]
 }
