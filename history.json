@@ -1867,7 +1867,10 @@
     "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1796085634.6903927,
     "https://www.cna.com.tw/news/ait/202611260025.aspx": 1796086853.319845,
     "CNA/2026-11-26/202611260025": 1796086853.319845,
-    "title:張中白與穆特侯獲台法科技獎 造山研究拓展至天然氫探勘": 1796086853.319845
+    "title:張中白與穆特侯獲台法科技獎 造山研究拓展至天然氫探勘": 1796086853.319845,
+    "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay": 1796088046.0166976,
+    "https://www.twz.com/?p=6611769": 1796088046.0166976,
+    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796088046.0166976
   },
   "events": [
     {
@@ -2069,6 +2072,10 @@
     {
       "key": "印菲布拉莫斯飛彈聯合演訓",
       "timestamp": 1796085638.3766496
+    },
+    {
+      "key": "YFQ-42A無人機彈艙試射",
+      "timestamp": 1796088047.6017513
     }
   ]
 }
