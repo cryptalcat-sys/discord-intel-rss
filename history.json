@@ -1749,7 +1749,10 @@
     "title:Ali al-Amoudi": 1796218838.532012,
     "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih": 1796218838.5320747,
     "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih/": 1796218838.5320747,
-    "title:Nafiz Sobaih": 1796218838.5320747
+    "title:Nafiz Sobaih": 1796218838.5320747,
+    "https://www.cna.com.tw/news/acn/202612020323.aspx": 1796220060.4978144,
+    "CNA/2026-12-02/202612020323": 1796220060.4978144,
+    "title:中國發布軍機東海戰備巡航 聲稱回應日本侵權挑釁": 1796220060.4978144
   },
   "events": [
     {
@@ -2143,6 +2146,10 @@
     {
       "key": "金廈大橋跨境基建爭議",
       "timestamp": 1796217638.8807101
+    },
+    {
+      "key": "東海軍機戰備巡航",
+      "timestamp": 1796220067.8306406
     }
   ]
 }
