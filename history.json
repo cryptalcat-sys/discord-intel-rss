@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611290151.aspx": 1795950045.394132,
-    "CNA/2026-11-29/202611290151": 1795950045.394132,
-    "title:川普住過 深圳飯店成為熱門打卡地": 1795950045.394132,
-    "https://www.youtube.com/shorts/bCmrgG8PmWE": 1795950058.4580052,
-    "yt:video:bCmrgG8PmWE": 1795950058.4580052,
-    "title:Philippine Scholar Debunks China’s ‘Torture’ Claim | Taiwan Talks #shorts": 1795950058.4580052,
     "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks": 1795951241.2236352,
     "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks/": 1795951241.2236352,
     "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1795951241.2236352,
@@ -1782,13 +1776,12 @@
     "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796205661.2818556,
     "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker": 1796208044.6584969,
     "https://www.navalnews.com/?p=94484": 1796208044.6584969,
-    "title:Operation ATALANTA Boards First Russian Shadow Fleet Tanker": 1796208044.6584969
+    "title:Operation ATALANTA Boards First Russian Shadow Fleet Tanker": 1796208044.6584969,
+    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796209251.818188,
+    "1135782": 1796209251.818188,
+    "title:How Europe Comes Apart": 1796209251.818188
   },
   "events": [
-    {
-      "key": "深圳飯店名人效應與商機",
-      "timestamp": 1795950047.0558925
-    },
     {
       "key": "三星人形機器人發表",
       "timestamp": 1795951246.253133
