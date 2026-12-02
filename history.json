@@ -1795,7 +1795,13 @@
     "title:Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions": 1796234473.7461886,
     "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested": 1796234473.7462947,
     "https://www.twz.com/?p=6612364": 1796234473.7462947,
-    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1796234473.7462947
+    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1796234473.7462947,
+    "https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show": 1796235649.730583,
+    "https://www.navalnews.com/?p=94526": 1796235649.730583,
+    "title:Tridentis Unveils Clean-Sheet ‘SUPER FRIGATE’ Concept at WorkBoat Show": 1796235649.730583,
+    "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1796235660.5389462,
+    "https://www.atlanticcouncil.org/?p=964120": 1796235660.5389462,
+    "title:The risks of US dependence on Nvidia—and how to manage them": 1796235660.5389462
   },
   "events": [
     {
@@ -2221,6 +2227,14 @@
     {
       "key": "以色列箭四型防空試驗",
       "timestamp": 1796234475.5443478
+    },
+    {
+      "key": "美企超級巡防艦概念發表",
+      "timestamp": 1796235651.403354
+    },
+    {
+      "key": "美對輝達與台灣依賴",
+      "timestamp": 1796235662.0345798
     }
   ]
 }
