@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt": 1795978858.478421,
-    "https://www.twz.com/?p=6611065": 1795978858.478421,
-    "title:Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt": 1795978858.478421,
-    "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes": 1795980031.1108935,
-    "https://news.usni.org/?p=126909": 1795980031.1108935,
-    "title:Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes": 1795980031.1108935,
-    "https://breakingdefense.com/2026/11/the-army-has-told-us-how-it-fights-we-cant-do-that-in-an-analog-tank": 1795980032.1725023,
-    "https://breakingdefense.com/?p=101688": 1795980032.1725023,
-    "title:The Army has told us how it fights. We can’t do that in an analog tank.": 1795980032.1725023,
-    "https://breakingdefense.com/2026/11/investment-firm-cerberus-to-buy-space-business-of-us-airbus-arm": 1795980032.1725519,
-    "https://breakingdefense.com/?p=101841": 1795980032.1725519,
-    "title:Investment firm Cerberus to buy space business of US Airbus arm": 1795980032.1725519,
-    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/governor-josh-shapiro-on-trump-iran-and-the-future-of-us-foreign-policy": 1795980033.6410615,
-    "https://www.atlanticcouncil.org/?p=962807": 1795980033.6410615,
-    "title:Governor Josh Shapiro on Trump, Iran, and the future of US foreign policy": 1795980033.6410615,
-    "https://jamestown.org/strategic-snapshot-middle-corridor-expansion-reshapes-eurasian-connectivity": 1795980040.7919438,
-    "https://jamestown.org/?p=887015": 1795980040.7919438,
-    "title:Strategic Snapshot: Middle Corridor Expansion Reshapes Eurasian Connectivity": 1795980040.7919438,
     "https://www.atlanticcouncil.org/dispatches/the-rohingya-genocide-ruling-faces-a-geopolitical-test": 1795981239.1312542,
     "https://www.atlanticcouncil.org/?p=962750": 1795981239.1312542,
     "title:The Rohingya genocide ruling faces a geopolitical test": 1795981239.1312542,
@@ -1804,7 +1786,16 @@
     "title:The risks of US dependence on Nvidia—and how to manage them": 1796235660.5389462,
     "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack": 1796236835.9391856,
     "https://warontherocks.com/?p=48867": 1796236835.9391856,
-    "title:What Are the Real Risks of a Dirty Bomb Attack?": 1796236835.9391856
+    "title:What Are the Real Risks of a Dirty Bomb Attack?": 1796236835.9391856,
+    "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys": 1796239236.6921442,
+    "https://warontherocks.com/?p=48830": 1796239236.6921442,
+    "title:Bold Abroad, Guarded at Home: Understanding the Two Zelenskys": 1796239236.6921442,
+    "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time": 1796239240.3211863,
+    "https://www.twz.com/?p=6611423": 1796239240.3211863,
+    "title:Ukraine Shows One Of Its Most Prized Weapons For The First Time": 1796239240.3211863,
+    "https://www.cna.com.tw/news/acn/202612030009.aspx": 1796239240.5290725,
+    "CNA/2026-12-03/202612030009": 1796239240.5290725,
+    "title:路透：美加強晶片管制後 騰訊阿里巴巴字節跳動加買中製品": 1796239240.5290725
   },
   "events": [
     {
@@ -2242,6 +2233,10 @@
     {
       "key": "伊朗涉嫌髒彈威脅",
       "timestamp": 1796236837.6529288
+    },
+    {
+      "key": "美中晶片禁令與中國科技巨擘應對",
+      "timestamp": 1796239242.169887
     }
   ]
 }
