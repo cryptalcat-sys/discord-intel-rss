@@ -1769,7 +1769,15 @@
     "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1796174441.2678237,
     "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796174441.2678237,
     "https://www.lowyinstitute.org/the-interpreter/australia-wants-to-regulate-ai-the-way-it-tamed-social-media": 1796175643.8609521,
-    "title:Australia wants to regulate AI the way it tamed social media": 1796175643.8609521
+    "title:Australia wants to regulate AI the way it tamed social media": 1796175643.8609521,
+    "https://www.lowyinstitute.org/the-interpreter/singapore-and-japan-at-60-ageing-well-together": 1796176846.600173,
+    "title:Singapore and Japan at 60: Ageing well together": 1796176846.600173,
+    "https://www.cna.com.tw/news/ait/202612020031.aspx": 1796176852.5798857,
+    "CNA/2026-12-02/202612020031": 1796176852.5798857,
+    "title:AWS首推開源權重模型Ergo 整合新晶片加速推論": 1796176852.5798857,
+    "https://www.cna.com.tw/news/ait/202612020025.aspx": 1796176862.3766015,
+    "CNA/2026-12-02/202612020025": 1796176862.3766015,
+    "title:AWS自研新晶片效能增10倍 2年內部署200萬顆輝達GPU": 1796176862.3766015
   },
   "events": [
     {
@@ -2115,6 +2123,14 @@
     {
       "key": "美中太空軌道武器測試",
       "timestamp": 1796173259.7308557
+    },
+    {
+      "key": "AWS開源模型與晶片發表",
+      "timestamp": 1796176854.3760026
+    },
+    {
+      "key": "AWS自研AI晶片擴張",
+      "timestamp": 1796176864.381647
     }
   ]
 }
