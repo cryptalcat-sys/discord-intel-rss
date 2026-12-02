@@ -1,35 +1,5 @@
 {
   "ids": {
-    "https://pourquoi.tw/39th-anniversary-of-the-lifting-of-martial-law": 1795912850.2601426,
-    "https://pourquoi.tw/?p=204751": 1795912850.2601426,
-    "title:台灣民主的未竟之業 —— 解嚴39週年的回顧與展望": 1795912850.2601426,
-    "https://pourquoi.tw/the-odyssey": 1795912850.2602081,
-    "https://pourquoi.tw/?p=204652": 1795912850.2602081,
-    "title:【Lizard】《奧德賽》被誤讀的諾蘭還有他的中國夢": 1795912850.2602081,
-    "https://pourquoi.tw/luc-sees-2025-tiff": 1795912850.260249,
-    "https://pourquoi.tw/?p=204404": 1795912850.260249,
-    "title:技術、女性、台灣處境 —— L.U.C的 38 屆東京影展觀察": 1795912850.260249,
-    "https://pourquoi.tw/retrocession-of-taiwan-interpretations-and-disputes": 1795912850.2602878,
-    "https://pourquoi.tw/?p=204325": 1795912850.2602878,
-    "title:在「光復」的美名下 ── 析論國民黨政權長年統治對臺灣文化的摧殘": 1795912850.2602878,
-    "https://pourquoi.tw/20251017-reprot-deutchandnexperia": 1795912850.2603235,
-    "https://pourquoi.tw/?p=204216": 1795912850.2603235,
-    "title:【何澄輝】荷蘭政府干預安世半導體（Nexperia）事件綜合報告與影響評估": 1795912850.2603235,
-    "https://pourquoi.tw/zero-day-attack": 1795912850.2603576,
-    "https://pourquoi.tw/?p=204173": 1795912850.2603576,
-    "title:【Lizard】比帶狀皰疹更致命，《零日攻擊》受到的帶狀攻擊": 1795912850.2603576,
-    "https://pourquoi.tw/taiwan-news-20250922-4": 1795912850.260393,
-    "https://pourquoi.tw/?p=204092": 1795912850.260393,
-    "title:2025國家正常化研討會》陳方隅：斷開一中鎖鏈 強化「台灣不是中國的一部分」": 1795912850.260393,
-    "https://pourquoi.tw/taiwan-news-20250922-3": 1795912850.2604258,
-    "https://pourquoi.tw/?p=204071": 1795912850.2604258,
-    "title:2025國家正常化研討會》林瓊華：台灣威權民主地景並列 錯亂又假的多元史觀": 1795912850.2604258,
-    "https://pourquoi.tw/taiwan-news-20250922-2": 1795912850.260459,
-    "https://pourquoi.tw/?p=204053": 1795912850.260459,
-    "title:2025國家正常化研討會》林佳和：假日不只是假日 慎防歷史記憶被鎖入「一個中國」": 1795912850.260459,
-    "https://pourquoi.tw/taiwan-news-20250922-1": 1795912850.2604918,
-    "https://pourquoi.tw/?p=204051": 1795912850.2604918,
-    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1795912850.2604918,
     "https://www.lowyinstitute.org/the-interpreter/cockroach-janata-party-how-india-tried-to-delete-its-protesters-app": 1795912853.1853588,
     "title:Cockroach Janata Party: how India tried to delete its protesters’ app": 1795912853.1853588,
     "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1795914050.9772024,
@@ -1769,7 +1739,15 @@
     "https://www.atlanticcouncil.org/?p=962173": 1796170836.0702553,
     "title:The US didn’t have a strong plan for the Shenzhen summit. It showed.": 1796170836.0702553,
     "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy": 1796170841.3270388,
-    "title:Chrystia Freeland on power, politics, and the future of democracy": 1796170841.3270388
+    "title:Chrystia Freeland on power, politics, and the future of democracy": 1796170841.3270388,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/what-the-trump-putin-xi-meeting-actually-achieved": 1796172038.4393365,
+    "https://www.atlanticcouncil.org/?p=962135": 1796172038.4393365,
+    "title:What the Trump-Putin-Xi meeting actually achieved": 1796172038.4393365,
+    "https://www.atlanticcouncil.org/blogs/econographics/congress-could-soon-rein-in-trumps-tariffs-on-canada-heres-what-that-could-look-like": 1796172038.4406037,
+    "https://www.atlanticcouncil.org/?p=961080": 1796172038.4406037,
+    "title:Congress could soon rein in Trump’s tariffs on Canada. Here’s what that could look like.": 1796172038.4406037,
+    "https://www.lowyinstitute.org/the-interpreter/why-xi-s-embrace-of-kim-raises-the-price-of-korean-peninsula-diplomacy": 1796172041.5748527,
+    "title:Why Xi’s embrace of Kim raises the price of Korean Peninsula diplomacy": 1796172041.5748527
   },
   "events": [
     {
@@ -2107,6 +2085,10 @@
     {
       "key": "加拿大民主政治與全球化",
       "timestamp": 1796170842.9979415
+    },
+    {
+      "key": "中朝關係深化",
+      "timestamp": 1796172043.2526724
     }
   ]
 }
