@@ -1,53 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611290158.aspx": 1795954833.5370657,
-    "CNA/2026-11-29/202611290158": 1795954833.5370657,
-    "title:共軍南海民主礁海空戰備警巡": 1795954833.5370657,
-    "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back": 1795956038.099995,
-    "https://www.navalnews.com/?p=94349": 1795956038.099995,
-    "title:Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned": 1795956038.099995,
-    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari": 1795956050.2916212,
-    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari/": 1795956050.2916212,
-    "title:Haitham al-Huwajari": 1795956050.2916212,
-    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab": 1795956050.2916567,
-    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab/": 1795956050.2916567,
-    "title:Mohannad Rajab": 1795956050.2916567,
-    "https://ecfr.eu/special/mapping_palestinian_politics/ali-al-amoudi": 1795956050.2916884,
-    "https://ecfr.eu/special/mapping_palestinian_politics/ali-al-amoudi/": 1795956050.2916884,
-    "title:Ali al-Amoudi": 1795956050.2916884,
-    "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih": 1795956050.2917202,
-    "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih/": 1795956050.2917202,
-    "title:Nafiz Sobaih": 1795956050.2917202,
-    "https://www.bruegel.org/node/12486": 1795958442.2328916,
-    "12486 at https://www.bruegel.org": 1795958442.2328916,
-    "title:Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka": 1795958442.2328916,
-    "https://www.bruegel.org/node/12451": 1795958442.232955,
-    "12451 at https://www.bruegel.org": 1795958442.232955,
-    "title:Session 2a: Can the EU's better regulation agenda deliver competitiveness?": 1795958442.232955,
-    "https://www.bruegel.org/node/12382": 1795958442.2329943,
-    "12382 at https://www.bruegel.org": 1795958442.2329943,
-    "title:Lunch": 1795958442.2329943,
-    "https://www.bruegel.org/node/12381": 1795958442.2330315,
-    "12381 at https://www.bruegel.org": 1795958442.2330315,
-    "title:Session 1b: Global monetary issues": 1795958442.2330315,
-    "https://www.bruegel.org/node/12380": 1795958442.2330713,
-    "12380 at https://www.bruegel.org": 1795958442.2330713,
-    "title:Session 2b: What would make the European Economy secure in 2030?": 1795958442.2330713,
-    "https://www.bruegel.org/node/12379": 1795958442.2331092,
-    "12379 at https://www.bruegel.org": 1795958442.2331092,
-    "title:Coffee break": 1795958442.2331092,
-    "https://www.bruegel.org/node/12377": 1795958442.2331452,
-    "12377 at https://www.bruegel.org": 1795958442.2331452,
-    "title:Session 1a: Europe's digital sovereignty: lessons from China's AI quest": 1795958442.2331452,
-    "https://www.bruegel.org/node/12376": 1795958442.233182,
-    "12376 at https://www.bruegel.org": 1795958442.233182,
-    "title:Session 6b: Can Europe become more “Schumpeterian” and how?": 1795958442.233182,
-    "https://www.bruegel.org/node/12375": 1795958442.2332175,
-    "12375 at https://www.bruegel.org": 1795958442.2332175,
-    "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1795958442.2332175,
-    "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace": 1795958447.132364,
-    "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/": 1795958447.132364,
-    "title:Bosnia and Herzegovina: The price of peace": 1795958447.132364,
     "https://www.cna.com.tw/news/acn/202611290180.aspx": 1795966831.0486114,
     "CNA/2026-11-29/202611290180": 1795966831.0486114,
     "title:新手機愈來愈貴 中國年淘汰4億支多賣到新興市場": 1795966831.0486114,
@@ -1779,17 +1731,12 @@
     "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1796211641.4176579,
     "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1796212854.0138886,
     "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1796212854.0138886,
-    "title:COP31 failed, but the green transition has not": 1796212854.0138886
+    "title:COP31 failed, but the green transition has not": 1796212854.0138886,
+    "https://www.cna.com.tw/news/acn/202612020315.aspx": 1796217637.6036248,
+    "CNA/2026-12-02/202612020315": 1796217637.6036248,
+    "title:陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃": 1796217637.6036248
   },
   "events": [
-    {
-      "key": "共軍民主礁海空警巡",
-      "timestamp": 1795954835.0691626
-    },
-    {
-      "key": "俄艦地中海撤退與加密裝備遺棄",
-      "timestamp": 1795956039.6134472
-    },
     {
       "key": "芬蘭加入北約",
       "timestamp": 1796002840.5896077
@@ -2177,6 +2124,10 @@
     {
       "key": "反無人機雷達設計",
       "timestamp": 1796210451.4596736
+    },
+    {
+      "key": "金廈大橋跨境基建爭議",
+      "timestamp": 1796217638.8807101
     }
   ]
 }
