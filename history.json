@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611270203.aspx": 1795946446.9759388,
-    "CNA/2026-11-27/202611270203": 1795946446.9759388,
-    "title:中國整頓央企 國資委：合併精簡產能過剩業務": 1795946446.9759388,
     "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate": 1795947637.2977576,
     "https://www.navalnews.com/?p=93135": 1795947637.2977576,
     "title:Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate": 1795947637.2977576,
@@ -1776,7 +1773,19 @@
     "title:What will missile defense look like in 2046?": 1796204444.5866532,
     "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1796204456.8219402,
     "1135783": 1796204456.8219402,
-    "title:The Paradox of Iranian Power": 1796204456.8219402
+    "title:The Paradox of Iranian Power": 1796204456.8219402,
+    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings": 1796205649.5625632,
+    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings/": 1796205649.5625632,
+    "title:Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings": 1796205649.5625632,
+    "https://www.foreignaffairs.com/united-states/after-american-primacy": 1796205650.1210847,
+    "1135797": 1796205650.1210847,
+    "title:After American Primacy": 1796205650.1210847,
+    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1796205661.281825,
+    "https://warontherocks.com/?p=48709": 1796205661.281825,
+    "title:Battlefield Power Is Running Short": 1796205661.281825,
+    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1796205661.2818556,
+    "https://warontherocks.com/?p=48759": 1796205661.2818556,
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796205661.2818556
   },
   "events": [
     {
@@ -2170,6 +2179,10 @@
     {
       "key": "2046年導彈防禦前瞻",
       "timestamp": 1796204445.9714642
+    },
+    {
+      "key": "美國對外政策轉型",
+      "timestamp": 1796205652.0326471
     }
   ]
 }
