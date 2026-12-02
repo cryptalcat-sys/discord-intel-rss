@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks": 1795951241.2236352,
-    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks/": 1795951241.2236352,
-    "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1795951241.2236352,
-    "https://www.cna.com.tw/news/ait/202611290153.aspx": 1795951242.9185114,
-    "CNA/2026-11-29/202611290153": 1795951242.9185114,
-    "title:路透：三星已向董事會展示人形機器人 擬1月CES發表": 1795951242.9185114,
     "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1795952439.0623376,
     "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1795952439.0623376,
     "title:COP31 failed, but the green transition has not": 1795952439.0623376,
@@ -1779,13 +1773,12 @@
     "title:Operation ATALANTA Boards First Russian Shadow Fleet Tanker": 1796208044.6584969,
     "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796209251.818188,
     "1135782": 1796209251.818188,
-    "title:How Europe Comes Apart": 1796209251.818188
+    "title:How Europe Comes Apart": 1796209251.818188,
+    "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design": 1796210434.2649493,
+    "https://one.sightlinemg.com/defensenews/?p=88468": 1796210434.2649493,
+    "title:How drones and hypersonic missiles are shaping naval radar design": 1796210434.2649493
   },
   "events": [
-    {
-      "key": "三星人形機器人發表",
-      "timestamp": 1795951246.253133
-    },
     {
       "key": "共軍民主礁海空警巡",
       "timestamp": 1795954835.0691626
@@ -2177,6 +2170,10 @@
     {
       "key": "歐盟登臨俄艦影子油輪",
       "timestamp": 1796208046.6684022
+    },
+    {
+      "key": "反無人機雷達設計",
+      "timestamp": 1796210451.4596736
     }
   ]
 }
