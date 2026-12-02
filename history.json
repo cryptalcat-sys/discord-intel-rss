@@ -1755,7 +1755,10 @@
     "title:中國發布軍機東海戰備巡航 聲稱回應日本侵權挑釁": 1796220060.4978144,
     "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel": 1796221236.8581052,
     "https://breakingdefense.com/?p=102320": 1796221236.8581052,
-    "title:Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel": 1796221236.8581052
+    "title:Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel": 1796221236.8581052,
+    "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle": 1796222440.5796041,
+    "https://www.navalnews.com/?p=94492": 1796222440.5796041,
+    "title:Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle": 1796222440.5796041
   },
   "events": [
     {
@@ -2153,6 +2156,10 @@
     {
       "key": "東海軍機戰備巡航",
       "timestamp": 1796220067.8306406
+    },
+    {
+      "key": "英軍無人艇部署",
+      "timestamp": 1796222447.4490714
     }
   ]
 }
