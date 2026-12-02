@@ -1780,7 +1780,13 @@
     "CNA/2026-11-30/202611300077": 1796185228.2366257,
     "title:SpaceX否認伊朗用星鏈攻擊美軍 斥華郵報導不實": 1796185228.2366257,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1796185230.4269423,
-    "title:Australia’s next critical mineral step is metallisation": 1796185230.4269423
+    "title:Australia’s next critical mineral step is metallisation": 1796185230.4269423,
+    "https://www.cna.com.tw/news/acn/202612020126.aspx": 1796187647.3863173,
+    "CNA/2026-12-02/202612020126": 1796187647.3863173,
+    "title:中共中組部：有幹部鬥爭精神不足 黨內思想不純問題未根治": 1796187647.3863173,
+    "https://www.cna.com.tw/news/acn/202612020112.aspx": 1796187656.8306153,
+    "CNA/2026-12-02/202612020112": 1796187656.8306153,
+    "title:九合一藍綠版圖變 國台辦重彈縣市經貿交流需政治基礎舊調": 1796187656.8306153
   },
   "events": [
     {
@@ -2142,6 +2148,14 @@
     {
       "key": "兩岸企業家峰會",
       "timestamp": 1796184055.1170194
+    },
+    {
+      "key": "中共黨內整肅與思想鬥爭",
+      "timestamp": 1796187648.8300514
+    },
+    {
+      "key": "兩岸地方經貿交流",
+      "timestamp": 1796187658.291043
     }
   ]
 }
