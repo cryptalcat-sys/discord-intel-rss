@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1795944066.6039665,
-    "https://warontherocks.com/?p=48709": 1795944066.6039665,
-    "title:Battlefield Power Is Running Short": 1795944066.6039665,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1795944066.6040246,
-    "https://warontherocks.com/?p=48759": 1795944066.6040246,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1795944066.6040246,
-    "https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production": 1795944070.4828587,
-    "https://www.navalnews.com/?p=93337": 1795944070.4828587,
-    "title:Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production": 1795944070.4828587,
-    "https://www.youtube.com/shorts/cNYd_YsfpVM": 1795944074.8580832,
-    "yt:video:cNYd_YsfpVM": 1795944074.8580832,
-    "title:Could China Strike Philippines During a Taiwan Conflict? | Taiwan Talks #shorts": 1795944074.8580832,
-    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings": 1795945232.4474356,
-    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings/": 1795945232.4474356,
-    "title:Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings": 1795945232.4474356,
     "https://www.cna.com.tw/news/acn/202611270203.aspx": 1795946446.9759388,
     "CNA/2026-11-27/202611270203": 1795946446.9759388,
     "title:中國整頓央企 國資委：合併精簡產能過剩業務": 1795946446.9759388,
@@ -1782,7 +1767,16 @@
     "title:Marape reassures Beijing after PNG’s pacts with the West": 1796203231.7069652,
     "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer": 1796203239.0561805,
     "1135786": 1796203239.0561805,
-    "title:The U.S.-China Endgame on AI": 1796203239.0561805
+    "title:The U.S.-China Endgame on AI": 1796203239.0561805,
+    "https://www.navalnews.com/naval-news/2026/12/libyan-national-army-commissions-turkish-built-patrol-vessels": 1796204434.8375955,
+    "https://www.navalnews.com/?p=94441": 1796204434.8375955,
+    "title:Libya National Army commissions Turkish-built patrol vessels at Benghazi": 1796204434.8375955,
+    "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046": 1796204444.5866532,
+    "https://breakingdefense.com/?p=102104": 1796204444.5866532,
+    "title:What will missile defense look like in 2046?": 1796204444.5866532,
+    "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1796204456.8219402,
+    "1135783": 1796204456.8219402,
+    "title:The Paradox of Iranian Power": 1796204456.8219402
   },
   "events": [
     {
@@ -2168,6 +2162,14 @@
     {
       "key": "輝達執行長涉諜風波",
       "timestamp": 1796200844.8636067
+    },
+    {
+      "key": "利比亞國民軍服役土耳其軍艦",
+      "timestamp": 1796204436.1602032
+    },
+    {
+      "key": "2046年導彈防禦前瞻",
+      "timestamp": 1796204445.9714642
     }
   ]
 }
