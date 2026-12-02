@@ -1,18 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/alice-huangs-shady-shanghai-ties-to-business-and-government": 1795909243.2114139,
-    "https://jamestown.org/?p=886968": 1795909243.2114139,
-    "title:Alice Huang’s Shady Shanghai Ties to Business and Government": 1795909243.2114139,
-    "https://www.atlanticcouncil.org/dispatches/why-cop31-climate-talks-collapsed-and-what-to-expect-next": 1795910449.4510348,
-    "https://www.atlanticcouncil.org/?p=962607": 1795910449.4510348,
-    "title:Why COP31 climate talks collapsed and what to expect next": 1795910449.4510348,
-    "https://www.atlanticcouncil.org/dispatches/the-us-didnt-have-a-strong-plan-for-the-shenzhen-summit-it-showed": 1795910449.4514713,
-    "https://www.atlanticcouncil.org/?p=962173": 1795910449.4514713,
-    "title:The US didn’t have a strong plan for the Shenzhen summit. It showed.": 1795910449.4514713,
-    "https://www.lowyinstitute.org/the-interpreter/how-pacific-islands-are-right-sizing-chinese-policing": 1795910458.256482,
-    "title:How Pacific Islands are right-sizing Chinese policing": 1795910458.256482,
-    "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy": 1795910458.6497753,
-    "title:Chrystia Freeland on power, politics, and the future of democracy": 1795910458.6497753,
     "https://www.atlanticcouncil.org/content-series/fastthinking/what-the-trump-putin-xi-meeting-actually-achieved": 1795911642.6067672,
     "https://www.atlanticcouncil.org/?p=962135": 1795911642.6067672,
     "title:What the Trump-Putin-Xi meeting actually achieved": 1795911642.6067672,
@@ -1770,13 +1757,17 @@
     "title:Taiwan’s Drone Industry Takes Centerstage in Defense Spending Debate": 1796168437.4497223,
     "https://thediplomat.com/2026/07/uss-ronald-reagan-drug-case-raises-questions-about-off-base-reach-in-japan": 1796168437.4497514,
     "https://thediplomat.com/2026/07/uss-ronald-reagan-drug-case-raises-questions-about-off-base-reach-in-japan/": 1796168437.4497514,
-    "title:USS Ronald Reagan Drug Case Raises Questions About Off-Base Reach in Japan": 1796168437.4497514
+    "title:USS Ronald Reagan Drug Case Raises Questions About Off-Base Reach in Japan": 1796168437.4497514,
+    "https://www.lowyinstitute.org/the-interpreter/what-does-putin-really-mean-by-dangling-a-compromise-over-ukraine": 1796169653.3085198,
+    "title:What does Putin really mean by dangling a “compromise” over Ukraine?": 1796169653.3085198,
+    "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated": 1796169653.9436946,
+    "https://www.twz.com/?p=6612155": 1796169653.9436946,
+    "title:Hangars On Key Bab al-Mandeb Strait Island Airfield Obliterated": 1796169653.9436946,
+    "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase": 1796169663.758451,
+    "https://www.twz.com/?p=6609886": 1796169663.758451,
+    "title:Ukraine’s Campaign Against Russian Naval Assets Far Beyond The Black Sea Enters A New Phase (Updated)": 1796169663.758451
   },
   "events": [
-    {
-      "key": "加拿大民主政治與地緣經濟",
-      "timestamp": 1795910460.2986023
-    },
     {
       "key": "陸委會回應國台辦選舉",
       "timestamp": 1795922434.477941
@@ -2104,6 +2095,10 @@
     {
       "key": "共軍鷹擊21E/S空射彈道飛彈",
       "timestamp": 1796166058.4275928
+    },
+    {
+      "key": "曼德海峽島嶼機場機庫遭摧毀",
+      "timestamp": 1796169655.754809
     }
   ]
 }
