@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate": 1795947637.2977576,
-    "https://www.navalnews.com/?p=93135": 1795947637.2977576,
-    "title:Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate": 1795947637.2977576,
-    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1795948829.6260147,
-    "1135782": 1795948829.6260147,
-    "title:How Europe Comes Apart": 1795948829.6260147,
     "https://www.cna.com.tw/news/acn/202611290151.aspx": 1795950045.394132,
     "CNA/2026-11-29/202611290151": 1795950045.394132,
     "title:川普住過 深圳飯店成為熱門打卡地": 1795950045.394132,
@@ -1785,7 +1779,10 @@
     "title:Battlefield Power Is Running Short": 1796205661.281825,
     "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1796205661.2818556,
     "https://warontherocks.com/?p=48759": 1796205661.2818556,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796205661.2818556
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796205661.2818556,
+    "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker": 1796208044.6584969,
+    "https://www.navalnews.com/?p=94484": 1796208044.6584969,
+    "title:Operation ATALANTA Boards First Russian Shadow Fleet Tanker": 1796208044.6584969
   },
   "events": [
     {
@@ -2183,6 +2180,10 @@
     {
       "key": "美國對外政策轉型",
       "timestamp": 1796205652.0326471
+    },
+    {
+      "key": "歐盟登臨俄艦影子油輪",
+      "timestamp": 1796208046.6684022
     }
   ]
 }
