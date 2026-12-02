@@ -1758,7 +1758,22 @@
     "title:Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel": 1796221236.8581052,
     "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle": 1796222440.5796041,
     "https://www.navalnews.com/?p=94492": 1796222440.5796041,
-    "title:Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle": 1796222440.5796041
+    "title:Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle": 1796222440.5796041,
+    "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026": 1796223650.0565834,
+    "https://www.navalnews.com/?p=94509": 1796223650.0565834,
+    "title:Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026": 1796223650.0565834,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/cbdc-tracker-cited-in-imf-policy-paper-on-which-countries-are-developing-digital-currencies": 1796223672.6860104,
+    "https://www.atlanticcouncil.org/?p=962259": 1796223672.6860104,
+    "title:CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies": 1796223672.6860104,
+    "https://www.cna.com.tw/news/acn/202612020337.aspx": 1796223675.9731157,
+    "CNA/2026-12-02/202612020337": 1796223675.9731157,
+    "title:中國10天5涉貪省級高官 重判死緩或無期徒刑": 1796223675.9731157,
+    "https://www.cna.com.tw/news/acn/202612020330.aspx": 1796223685.7785997,
+    "CNA/2026-12-02/202612020330": 1796223685.7785997,
+    "title:中國反腐再打虎 現任中共中央委員沈曉明被查": 1796223685.7785997,
+    "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon": 1796223696.456205,
+    "https://news.usni.org/?p=126989": 1796223696.456205,
+    "title:Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon": 1796223696.456205
   },
   "events": [
     {
@@ -2160,6 +2175,22 @@
     {
       "key": "英軍無人艇部署",
       "timestamp": 1796222447.4490714
+    },
+    {
+      "key": "韓製潛艦巡防艦展示",
+      "timestamp": 1796223663.5525174
+    },
+    {
+      "key": "中國省級高官貪腐重判",
+      "timestamp": 1796223677.7782419
+    },
+    {
+      "key": "中共高層反腐落馬",
+      "timestamp": 1796223687.7794728
+    },
+    {
+      "key": "美軍暗鷹高超音速武器",
+      "timestamp": 1796223698.364918
     }
   ]
 }
