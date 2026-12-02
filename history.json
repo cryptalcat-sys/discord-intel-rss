@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611270128.aspx": 1795935648.1276746,
-    "CNA/2026-11-27/202611270128": 1795935648.1276746,
-    "title:中國國常會：強化「國家隊」穩市作用 午後A股反彈": 1795935648.1276746,
-    "https://www.lowyinstitute.org/the-interpreter/bluey-is-a-triumph-but-not-a-soft-power-strategy": 1795936832.662392,
-    "title:Bluey is a triumph, but not a soft-power strategy": 1795936832.662392,
-    "https://www.lowyinstitute.org/the-interpreter/coalition-s-climate-backsliding-sells-the-young-short": 1795936832.6628578,
-    "title:Coalition’s climate backsliding sells the young short": 1795936832.6628578,
-    "https://www.lowyinstitute.org/the-interpreter/press-play-russia-s-push-to-recruit-through-gaming": 1795936832.6630929,
-    "title:Press play: Russia’s push to recruit through gaming": 1795936832.6630929,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say": 1795936833.6130211,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say/": 1795936833.6130211,
-    "title:‘Squad’ Nations to Establish Coordination Hub in the Philippines, Defense Chiefs Say": 1795936833.6130211,
-    "https://www.youtube.com/shorts/7lcbXE_s-iU": 1795936833.7606053,
-    "yt:video:7lcbXE_s-iU": 1795936833.7606053,
-    "title:Corporate Cyber Security": 1795936833.7606053,
-    "https://www.cna.com.tw/news/ait/202611260095.aspx": 1795936834.11086,
-    "CNA/2026-11-26/202611260095": 1795936834.11086,
-    "title:歐洲探測器揭露小行星遭撞後樣貌 巨大撞擊坑覆蓋表面": 1795936834.11086,
-    "https://www.cna.com.tw/news/ait/202611210071.aspx": 1795936834.111656,
-    "CNA/2026-11-21/202611210071": 1795936834.111656,
-    "title:NGINX釋重大安全更新 資安署籲儘速升級防範入侵": 1795936834.111656,
-    "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1795936838.102978,
-    "https://www.atlanticcouncil.org/?p=962202": 1795936838.102978,
-    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1795936838.102978,
     "https://www.cna.com.tw/news/acn/202611290096.aspx": 1795939244.0911367,
     "CNA/2026-11-29/202611290096": 1795939244.0911367,
     "title:海外華人觀選團讚台灣正面選戰 憂中共滲透與跨境鎮壓": 1795939244.0911367,
@@ -1789,7 +1765,16 @@
     "title:九合一藍綠版圖變 國台辦重彈縣市經貿交流需政治基礎舊調": 1796187656.8306153,
     "https://www.cna.com.tw/news/acn/202612020138.aspx": 1796191257.5009,
     "CNA/2026-12-02/202612020138": 1796191257.5009,
-    "title:兩岸航班航線減少 國台辦稱做好2027春節加班機準備": 1796191257.5009
+    "title:兩岸航班航線減少 國台辦稱做好2027春節加班機準備": 1796191257.5009,
+    "https://www.cna.com.tw/news/acn/202612020155.aspx": 1796196032.3306856,
+    "CNA/2026-12-02/202612020155": 1796196032.3306856,
+    "title:中國籍男子無視國際刑警大會期間禁飛令 被港警逮捕": 1796196032.3306856,
+    "https://www.cna.com.tw/news/acn/202612020183.aspx": 1796196046.7000341,
+    "CNA/2026-12-02/202612020183": 1796196046.7000341,
+    "title:巴西延長對中國公民免簽政策": 1796196046.7000341,
+    "https://www.cna.com.tw/news/acn/202612020153.aspx": 1796196055.8604674,
+    "CNA/2026-12-02/202612020153": 1796196055.8604674,
+    "title:國台辦記者會聚焦九合一選舉 陸方稱國共交流仍重要": 1796196055.8604674
   },
   "events": [
     {
@@ -2163,6 +2148,18 @@
     {
       "key": "兩岸航班與春節加班",
       "timestamp": 1796191259.1849477
+    },
+    {
+      "key": "港島無人機禁飛遭捕",
+      "timestamp": 1796196033.8635678
+    },
+    {
+      "key": "中巴免簽政策延長",
+      "timestamp": 1796196047.8597171
+    },
+    {
+      "key": "國台辦回應台灣九合一",
+      "timestamp": 1796196057.0507555
     }
   ]
 }
