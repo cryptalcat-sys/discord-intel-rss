@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it": 1796079647.6498775,
-    "https://www.defensenews.com/news/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/": 1796079647.6498775,
-    "title:‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’": 1796079647.6498775,
     "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1796080831.1240492,
     "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1796080831.1240492,
     "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1796085634.6903927,
@@ -1899,13 +1896,14 @@
     "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1796337642.6911507,
     "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1796337653.7156217,
     "https://www.atlanticcouncil.org/?p=963244": 1796337653.7156217,
-    "title:What Trump should do next about Iran": 1796337653.7156217
+    "title:What Trump should do next about Iran": 1796337653.7156217,
+    "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building": 1796338853.5960941,
+    "https://www.twz.com/?p=6611644": 1796338853.5960941,
+    "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796338853.5960941,
+    "https://www.lowyinstitute.org/the-interpreter/when-violence-is-the-objective-rethinking-prevention": 1796338861.04745,
+    "title:When violence is the objective: rethinking prevention": 1796338861.04745
   },
   "events": [
-    {
-      "key": "美國國防部與國會互信重建",
-      "timestamp": 1796079649.509069
-    },
     {
       "key": "印菲布拉莫斯飛彈聯合演訓",
       "timestamp": 1796085638.3766496
