@@ -1852,7 +1852,18 @@
     "title:黃仁勳的「華府拆彈手」輝達法務長陷國會審查風暴": 1796286048.8101852,
     "https://www.youtube.com/shorts/jbkW_URRaVY": 1796286062.3520935,
     "yt:video:jbkW_URRaVY": 1796286062.3520935,
-    "title:藍綠黏著度下降 如何重塑2028選舉?!｜ 公共電視 - 尖鋒對話": 1796286062.3520935
+    "title:藍綠黏著度下降 如何重塑2028選舉?!｜ 公共電視 - 尖鋒對話": 1796286062.3520935,
+    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1796287229.8797095,
+    "https://warontherocks.com/?p=48795": 1796287229.8797095,
+    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1796287229.8797095,
+    "https://ecfr.eu/podcasts/episode/europes-year-of-elections": 1796287231.1647847,
+    "https://ecfr.eu/podcasts/episode/europes-year-of-elections/": 1796287231.1647847,
+    "title:Europe’s year of elections": 1796287231.1647847,
+    "https://www.cna.com.tw/news/acn/202612030202.aspx": 1796287233.5124397,
+    "CNA/2026-12-03/202612030202": 1796287233.5124397,
+    "title:小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意": 1796287233.5124397,
+    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1796287243.4536498,
+    "title:AUKUS: Is there a Dickie Williams in the building?": 1796287243.4536498
   },
   "events": [
     {
@@ -2326,6 +2337,10 @@
     {
       "key": "輝達華府遊說風暴",
       "timestamp": 1796286050.6176581
+    },
+    {
+      "key": "金馬小三通客運量",
+      "timestamp": 1796287235.0985143
     }
   ]
 }
