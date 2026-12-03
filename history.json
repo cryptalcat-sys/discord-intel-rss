@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26": 1796049646.709642,
-    "https://one.sightlinemg.com/defensenews/?p=88169": 1796049646.709642,
-    "title:A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26": 1796049646.709642,
-    "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796049650.2453976,
-    "https://news.usni.org/?p=126850": 1796049650.2453976,
-    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796049650.2453976,
-    "https://www.cna.com.tw/news/ait/202611250314.aspx": 1796049651.6427748,
-    "CNA/2026-11-25/202611250314": 1796049651.6427748,
-    "title:福衛八號第2顆衛星完成運送前審查 預計12/28起運赴美": 1796049651.6427748,
     "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform": 1796050857.62623,
     "https://one.sightlinemg.com/defensenews/news/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/": 1796050857.62623,
     "title:Hackers breach US Air Force flagship Cloud One computing platform": 1796050857.62623,
@@ -1885,7 +1876,10 @@
     "title:輝達公布Nemotron 4 持續力挺開放權重模型": 1796307665.3600063,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796307666.553568,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796307666.553568,
-    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796307666.553568
+    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796307666.553568,
+    "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile": 1796308842.6052673,
+    "https://breakingdefense.com/?p=102475": 1796308842.6052673,
+    "title:Anduril picks Ursa Major as second solid rocket motor source for mystery missile": 1796308842.6052673
   },
   "events": [
     {
@@ -2371,6 +2365,10 @@
     {
       "key": "法艦愛斯達實彈射擊",
       "timestamp": 1796307656.5626183
+    },
+    {
+      "key": "Anduril固體火箭",
+      "timestamp": 1796308866.3939898
     }
   ]
 }
