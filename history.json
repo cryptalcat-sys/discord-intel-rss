@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations": 1796070045.6853275,
-    "https://breakingdefense.com/?p=102001": 1796070045.6853275,
-    "title:BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations": 1796070045.6853275,
-    "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf": 1796070052.8862293,
-    "https://www.twz.com/?p=6610807": 1796070052.8862293,
-    "title:Final KC-46 Tankers Under Original Contract With Boeing Ordered By USAF": 1796070052.8862293,
     "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery": 1796072454.340101,
     "https://www.twz.com/?p=6611417": 1796072454.340101,
     "title:New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery": 1796072454.340101,
@@ -1888,7 +1882,13 @@
     "title:Why Trump’s newest tariffs could stick": 1796328060.3595638,
     "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6": 1796328063.80649,
     "https://news.usni.org/?p=126974": 1796328063.80649,
-    "title:First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6": 1796328063.80649
+    "title:First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6": 1796328063.80649,
+    "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine": 1796329241.8099744,
+    "https://www.atlanticcouncil.org/?p=964313": 1796329241.8099744,
+    "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1796329241.8099744,
+    "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796329253.8594143,
+    "https://news.usni.org/?p=127018": 1796329253.8594143,
+    "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796329253.8594143
   },
   "events": [
     {
@@ -2366,6 +2366,14 @@
     {
       "key": "法智海軍簽署無人系統備忘錄",
       "timestamp": 1796323251.7191973
+    },
+    {
+      "key": "俄烏戰爭與歐洲國防轉型",
+      "timestamp": 1796329245.1415207
+    },
+    {
+      "key": "法軍無人機掃雷",
+      "timestamp": 1796329265.4050362
     }
   ]
 }
