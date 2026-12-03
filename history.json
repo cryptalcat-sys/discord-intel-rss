@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611300021.aspx": 1796007655.0654204,
-    "CNA/2026-11-30/202611300021": 1796007655.0654204,
-    "title:中共：金正恩將對中國進行國是訪問": 1796007655.0654204,
     "https://www.cna.com.tw/news/acn/202611300122.aspx": 1796024445.096746,
     "CNA/2026-11-30/202611300122": 1796024445.096746,
     "title:國際刑警大會首度在香港舉行 全港禁飛無人機": 1796024445.096746,
@@ -1840,13 +1837,14 @@
     "title:Seoul Scrambles F-15Ks As Russian Warplanes Come Within Seconds Of Crossing Into South Korean Airspace": 1796264450.298974,
     "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1796264450.6143892,
     "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1796264450.6143892,
-    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796264450.6143892
+    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796264450.6143892,
+    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1796266858.4883633,
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1796266858.4883633,
+    "https://www.cna.com.tw/news/aopl/202612010049.aspx": 1796266869.278574,
+    "CNA/2026-12-01/202612010049": 1796266869.278574,
+    "title:AI公司200億元售超微 芬蘭企業家薩林轉攻國防強調戰略自主": 1796266869.278574
   },
   "events": [
-    {
-      "key": "中朝最高層國是訪問",
-      "timestamp": 1796007656.589923
-    },
     {
       "key": "香港禁飛無人機反恐",
       "timestamp": 1796024446.976445
@@ -2298,6 +2296,10 @@
     {
       "key": "澳洲外交戰略轉型",
       "timestamp": 1796259666.5682378
+    },
+    {
+      "key": "新加坡經濟安全戰略",
+      "timestamp": 1796266860.0645235
     }
   ]
 }
