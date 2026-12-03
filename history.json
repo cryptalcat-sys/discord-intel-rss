@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611300302.aspx": 1796048445.6703503,
-    "CNA/2026-11-30/202611300302": 1796048445.6703503,
-    "title:新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸": 1796048445.6703503,
-    "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece": 1796048464.3851163,
-    "https://www.navalnews.com/?p=94389": 1796048464.3851163,
-    "title:Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece": 1796048464.3851163,
     "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26": 1796049646.709642,
     "https://one.sightlinemg.com/defensenews/?p=88169": 1796049646.709642,
     "title:A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26": 1796049646.709642,
@@ -1879,17 +1873,21 @@
     "title:中國公布南海民主礁主權爭議海域生態環境調查報告": 1796304060.071852,
     "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test": 1796306450.868923,
     "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test/": 1796306450.868923,
-    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796306450.868923
+    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796306450.868923,
+    "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet": 1796307633.2682824,
+    "https://news.usni.org/?p=127004": 1796307633.2682824,
+    "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796307633.2682824,
+    "https://www.navalnews.com/naval-news/2026/12/french-navy-fremm-languedoc-aster-15-firing": 1796307644.8901892,
+    "https://www.navalnews.com/?p=94582": 1796307644.8901892,
+    "title:French Navy FREMM Frigate Languedoc Conducts Live Aster 15 Firing": 1796307644.8901892,
+    "https://www.cna.com.tw/news/ait/202612010346.aspx": 1796307665.3600063,
+    "CNA/2026-12-01/202612010346": 1796307665.3600063,
+    "title:輝達公布Nemotron 4 持續力挺開放權重模型": 1796307665.3600063,
+    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796307666.553568,
+    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796307666.553568,
+    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796307666.553568
   },
   "events": [
-    {
-      "key": "金門縣長會見宋濤",
-      "timestamp": 1796048447.3715894
-    },
-    {
-      "key": "希臘海軍FDI巡防艦抵達",
-      "timestamp": 1796048466.0993137
-    },
     {
       "key": "美軍通用戰術卡車採購",
       "timestamp": 1796050865.4259284
@@ -2365,6 +2363,14 @@
     {
       "key": "中菲黃岩島主權爭端",
       "timestamp": 1796304069.3633103
+    },
+    {
+      "key": "美海軍參謀長威懾戰略",
+      "timestamp": 1796307635.4121003
+    },
+    {
+      "key": "法艦愛斯達實彈射擊",
+      "timestamp": 1796307656.5626183
     }
   ]
 }
