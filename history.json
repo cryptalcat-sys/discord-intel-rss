@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796058064.6082149,
-    "https://news.usni.org/?p=126936": 1796058064.6082149,
-    "title:George Washington Carrier Strike Group Now in the South China Sea": 1796058064.6082149,
-    "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes": 1796058081.346533,
-    "https://one.sightlinemg.com/defensenews/?p=88342": 1796058081.346533,
-    "title:Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes": 1796058081.346533,
     "https://jamestown.org/local-elections-to-set-stage-for-taiwans-next-president": 1796058092.3860164,
     "https://jamestown.org/?p=887030": 1796058092.3860164,
     "title:Local Elections to set Stage for Taiwan’s Next President": 1796058092.3860164,
@@ -1888,17 +1882,18 @@
     "https://www.twreporter.org/a/podcast-2026-11-26": 1796316068.2244484,
     "title:從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？": 1796316068.2244484,
     "https://www.twreporter.org/a/opinion-bong-joon-ho": 1796316068.2244928,
-    "title:許景雅／回望站在光化門前單人示威的奉俊昊：從抵抗到走進好萊塢，他與韓國電影的30年": 1796316068.2244928
+    "title:許景雅／回望站在光化門前單人示威的奉俊昊：從抵抗到走進好萊塢，他與韓國電影的30年": 1796316068.2244928,
+    "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s": 1796317255.595569,
+    "https://www.twz.com/?p=6612863": 1796317255.595569,
+    "title:Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s": 1796317255.595569,
+    "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-expands-regional-leadership-with-mecca-defense-pact": 1796317276.598988,
+    "https://www.atlanticcouncil.org/?p=963486": 1796317276.598988,
+    "title:How Turkey can leverage the Mecca defense pact to expand its regional leadership": 1796317276.598988,
+    "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1796317276.5995746,
+    "https://www.atlanticcouncil.org/?p=962838": 1796317276.5995746,
+    "title:What it will take for nuclear energy to take off across Europe": 1796317276.5995746
   },
   "events": [
-    {
-      "key": "華盛頓號航母南海部署",
-      "timestamp": 1796058073.2103984
-    },
-    {
-      "key": "烏軍跨境導彈打擊",
-      "timestamp": 1796058083.442227
-    },
     {
       "key": "阿聯酋推出沙欣反無人機攔截器",
       "timestamp": 1796059237.3727157
@@ -2382,6 +2377,10 @@
     {
       "key": "美空軍雲平台洩密",
       "timestamp": 1796316059.9549563
+    },
+    {
+      "key": "土耳其重返F35與S400",
+      "timestamp": 1796317268.385857
     }
   ]
 }
