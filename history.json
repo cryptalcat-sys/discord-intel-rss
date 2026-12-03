@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/local-elections-to-set-stage-for-taiwans-next-president": 1796058092.3860164,
-    "https://jamestown.org/?p=887030": 1796058092.3860164,
-    "title:Local Elections to set Stage for Taiwan’s Next President": 1796058092.3860164,
-    "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor": 1796059236.0368528,
-    "https://breakingdefense.com/?p=102024": 1796059236.0368528,
-    "title:UAE’s EDGE Group unveils Shaheen drone interceptor": 1796059236.0368528,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796059249.3832796,
-    "https://www.atlanticcouncil.org/?p=959232": 1796059249.3832796,
-    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796059249.3832796,
     "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796060440.0673058,
     "https://news.usni.org/?p=126930": 1796060440.0673058,
     "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796060440.0673058,
@@ -1891,17 +1882,18 @@
     "title:How Turkey can leverage the Mecca defense pact to expand its regional leadership": 1796317276.598988,
     "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1796317276.5995746,
     "https://www.atlanticcouncil.org/?p=962838": 1796317276.5995746,
-    "title:What it will take for nuclear energy to take off across Europe": 1796317276.5995746
+    "title:What it will take for nuclear energy to take off across Europe": 1796317276.5995746,
+    "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze": 1796318446.2367423,
+    "https://news.usni.org/?p=127012": 1796318446.2367423,
+    "title:Polar Star Heads to Antarctica for Annual Operation Deep Freeze": 1796318446.2367423,
+    "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796318455.8657825,
+    "https://news.usni.org/?p=126936": 1796318455.8657825,
+    "title:George Washington Carrier Strike Group Now in the South China Sea": 1796318455.8657825,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military": 1796318456.5044606,
+    "https://www.defensenews.com/news/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/": 1796318456.5044606,
+    "title:How deepening ties between Russian-Chinese submarines could impact the US military": 1796318456.5044606
   },
   "events": [
-    {
-      "key": "阿聯酋推出沙欣反無人機攔截器",
-      "timestamp": 1796059237.3727157
-    },
-    {
-      "key": "美歐數位對話合作",
-      "timestamp": 1796059250.9610875
-    },
     {
       "key": "美軍艦隊全球部署動態",
       "timestamp": 1796060441.7159615
@@ -2381,6 +2373,14 @@
     {
       "key": "土耳其重返F35與S400",
       "timestamp": 1796317268.385857
+    },
+    {
+      "key": "美極地破冰船南極遠征",
+      "timestamp": 1796318447.8637638
+    },
+    {
+      "key": "中俄潛艦協同作戰",
+      "timestamp": 1796318462.9655762
     }
   ]
 }
