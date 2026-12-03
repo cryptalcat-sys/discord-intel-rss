@@ -1,24 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1796002839.0020173,
-    "title:From joining to becoming NATO: Learning how the alliance works": 1796002839.0020173,
-    "https://www.lowyinstitute.org/the-interpreter/australia-needs-asia-expertise-to-see-how-disasters-become-security-crises": 1796004047.1392062,
-    "title:Australia needs Asia expertise to see how disasters become security crises": 1796004047.1392062,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1796004050.4847844,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1796004050.4847844,
-    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796004050.4847844,
-    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1796004052.8362293,
-    "https://www.atlanticcouncil.org/?p=962833": 1796004052.8362293,
-    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1796004052.8362293,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1796004052.836273,
-    "https://www.atlanticcouncil.org/?p=963046": 1796004052.836273,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796004052.836273,
-    "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding": 1796004056.328555,
-    "https://news.usni.org/?p=126860": 1796004056.328555,
-    "title:Ford-class Redesign, Battleship Funds on White House List for CR Anomaly Funding": 1796004056.328555,
-    "https://www.twz.com/air/seoul-scrambles-f-15ks-as-russian-warplanes-come-within-seconds-of-crossing-into-south-korean-airspace": 1796004056.6517825,
-    "https://www.twz.com/?p=6610400": 1796004056.6517825,
-    "title:Seoul Scrambles F-15Ks As Russian Warplanes Come Within Seconds Of Crossing Into South Korean Airspace": 1796004056.6517825,
     "https://www.cna.com.tw/news/acn/202611300021.aspx": 1796007655.0654204,
     "CNA/2026-11-30/202611300021": 1796007655.0654204,
     "title:中共：金正恩將對中國進行國是訪問": 1796007655.0654204,
@@ -1834,13 +1815,12 @@
     "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1796259664.5785587,
     "title:Challenging the Blob, Down Under": 1796259664.5785587,
     "https://www.lowyinstitute.org/the-interpreter/climate-finance-is-failing-to-fund-what-s-unbankable": 1796259674.569531,
-    "title:Climate finance is failing to fund what’s unbankable": 1796259674.569531
+    "title:Climate finance is failing to fund what’s unbankable": 1796259674.569531,
+    "https://www.cna.com.tw/news/ait/202612010029.aspx": 1796263258.8746483,
+    "CNA/2026-12-01/202612010029": 1796263258.8746483,
+    "title:網攻嚴重 香港推預防措施": 1796263258.8746483
   },
   "events": [
-    {
-      "key": "芬蘭加入北約",
-      "timestamp": 1796002840.5896077
-    },
     {
       "key": "中朝最高層國是訪問",
       "timestamp": 1796007656.589923
