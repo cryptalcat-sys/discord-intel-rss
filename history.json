@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/europe/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi": 1796066442.4059587,
-    "https://www.defensenews.com/news/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi/": 1796066442.4059587,
-    "title:Estimates of Russians killed in Ukraine surpass all combined US war deaths since WWI": 1796066442.4059587,
-    "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle": 1796066451.3575892,
-    "https://www.twz.com/?p=6611085": 1796066451.3575892,
-    "title:Europe Bets Big On CV90 Armored Fighting Vehicle": 1796066451.3575892,
-    "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain": 1796066453.37441,
-    "https://www.atlanticcouncil.org/?p=963487": 1796066453.37441,
-    "title:What a right-wing coalition would really mean for Spain": 1796066453.37441,
     "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1796066462.7606606,
     "https://www.atlanticcouncil.org/?p=963151": 1796066462.7606606,
     "title:Why Trump’s newest tariffs could stick": 1796066462.7606606,
@@ -1888,13 +1879,12 @@
     "title:Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems": 1796323248.168828,
     "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000": 1796324469.3792546,
     "https://www.twz.com/?p=6610792": 1796324469.3792546,
-    "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1796324469.3792546
+    "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1796324469.3792546,
+    "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu": 1796325644.1290915,
+    "https://news.usni.org/?p=126921": 1796325644.1290915,
+    "title:Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU": 1796325644.1290915
   },
   "events": [
-    {
-      "key": "西班牙右翼政權變局",
-      "timestamp": 1796066454.7584589
-    },
     {
       "key": "萊茵金屬量產F35",
       "timestamp": 1796068854.5208044
