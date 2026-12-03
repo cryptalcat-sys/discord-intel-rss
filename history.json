@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1796056840.1215925,
-    "https://www.atlanticcouncil.org/?p=962838": 1796056840.1215925,
-    "title:What it will take for nuclear energy to take off across Europe": 1796056840.1215925,
     "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796058064.6082149,
     "https://news.usni.org/?p=126936": 1796058064.6082149,
     "title:George Washington Carrier Strike Group Now in the South China Sea": 1796058064.6082149,
@@ -1884,7 +1881,14 @@
     "https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view": 1796314857.3944085,
     "title:小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題": 1796314857.3944085,
     "https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view": 1796314857.3944442,
-    "title:卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察": 1796314857.3944442
+    "title:卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察": 1796314857.3944442,
+    "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline": 1796316035.7632008,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/": 1796316035.7632008,
+    "title:US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline": 1796316035.7632008,
+    "https://www.twreporter.org/a/podcast-2026-11-26": 1796316068.2244484,
+    "title:從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？": 1796316068.2244484,
+    "https://www.twreporter.org/a/opinion-bong-joon-ho": 1796316068.2244928,
+    "title:許景雅／回望站在光化門前單人示威的奉俊昊：從抵抗到走進好萊塢，他與韓國電影的30年": 1796316068.2244928
   },
   "events": [
     {
@@ -2374,6 +2378,10 @@
     {
       "key": "北約多域作戰應對俄軍",
       "timestamp": 1796314844.5547152
+    },
+    {
+      "key": "美空軍雲平台洩密",
+      "timestamp": 1796316059.9549563
     }
   ]
 }
