@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1796073637.9800408,
-    "https://www.twz.com/?p=6611082": 1796073637.9800408,
-    "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796073637.9800408,
-    "https://jamestown.org/ots-advances-regional-digital-integration-across-eurasia": 1796073642.261829,
-    "https://jamestown.org/?p=887123": 1796073642.261829,
-    "title:OTS Advances Regional Digital Integration Across Eurasia": 1796073642.261829,
-    "https://jamestown.org/russian-attacks-reinforce-europes-ukraine-coalition": 1796073652.2580755,
-    "https://jamestown.org/?p=887122": 1796073652.2580755,
-    "title:Russian Attacks Reinforce Europe’s Ukraine Coalition": 1796073652.2580755,
     "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders": 1796074838.9779615,
     "title:Nervous Lenders Are Safe Lenders": 1796074838.9779615,
     "https://www.cna.com.tw/news/ait/202611260012.aspx": 1796075095.7545476,
@@ -1891,17 +1882,26 @@
     "title:Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch": 1796331652.0965054,
     "https://jamestown.org/failure-of-putin-and-pashinyan-to-discuss-closing-gyumri-not-the-last-word": 1796331680.0028648,
     "https://jamestown.org/?p=887187": 1796331680.0028648,
-    "title:Failure of Putin and Pashinyan to Discuss Closing Gyumri Not the Last Word": 1796331680.0028648
+    "title:Failure of Putin and Pashinyan to Discuss Closing Gyumri Not the Last Word": 1796331680.0028648,
+    "https://www.piie.com/newsroom/short-videos/2026/martin-chorzempa-whats-next-us-chip-export-controls": 1796332839.3498874,
+    "title:Martin Chorzempa on what's next for US chip export controls": 1796332839.3498874,
+    "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast": 1796332843.877949,
+    "https://www.twz.com/?p=6613144": 1796332843.877949,
+    "title:Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast": 1796332843.877949,
+    "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery": 1796332850.5163171,
+    "https://www.twz.com/?p=6611417": 1796332850.5163171,
+    "title:New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery": 1796332850.5163171,
+    "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces": 1796332850.7073975,
+    "https://news.usni.org/?p=126956": 1796332850.7073975,
+    "title:Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces": 1796332850.7073975,
+    "https://jamestown.org/prc-influence-in-tajikistans-green-minerals-sector-growing": 1796332851.5497377,
+    "https://jamestown.org/?p=887194": 1796332851.5497377,
+    "title:PRC Influence in Tajikistan’s ‘Green Minerals’ Sector Growing": 1796332851.5497377,
+    "https://jamestown.org/u-s-russian-ties-warm-through-intelligence-sharing-not-summits": 1796332864.4711757,
+    "https://jamestown.org/?p=887191": 1796332864.4711757,
+    "title:U.S.-Russian Ties Warm Through Intelligence Sharing, Not Summits": 1796332864.4711757
   },
   "events": [
-    {
-      "key": "突厥國家組織數位整合",
-      "timestamp": 1796073644.2576935
-    },
-    {
-      "key": "俄軍攻勢與歐洲援烏同盟",
-      "timestamp": 1796073653.8744195
-    },
     {
       "key": "中共上海市委書記落馬",
       "timestamp": 1796076050.6350107
@@ -2377,6 +2377,14 @@
     {
       "key": "亞美尼亞俄軍撤駐",
       "timestamp": 1796331688.0505903
+    },
+    {
+      "key": "中國塔吉克綠能礦產合作",
+      "timestamp": 1796332856.4707797
+    },
+    {
+      "key": "美俄情報分享回暖",
+      "timestamp": 1796332870.39062
     }
   ]
 }
