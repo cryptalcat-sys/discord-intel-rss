@@ -1824,7 +1824,17 @@
     "https://www.atlanticcouncil.org/?p=963549": 1796248850.98736,
     "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1796248850.98736,
     "https://www.lowyinstitute.org/the-interpreter/defining-terrorism-but-what-about-the-politics": 1796252470.1657507,
-    "title:Defining terrorism, but what about the politics?": 1796252470.1657507
+    "title:Defining terrorism, but what about the politics?": 1796252470.1657507,
+    "https://www.cna.com.tw/news/ait/202612010017.aspx": 1796259663.1449664,
+    "CNA/2026-12-01/202612010017": 1796259663.1449664,
+    "title:傳輝達擬調整董事會強化治理 平息黃仁勳回鍋爭議": 1796259663.1449664,
+    "https://www.cna.com.tw/news/ait/202612010016.aspx": 1796259663.1450028,
+    "CNA/2026-12-01/202612010016": 1796259663.1450028,
+    "title:南非克魯格國家公園無人機結合AI 打造生態數位孿生": 1796259663.1450028,
+    "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1796259664.5785587,
+    "title:Challenging the Blob, Down Under": 1796259664.5785587,
+    "https://www.lowyinstitute.org/the-interpreter/climate-finance-is-failing-to-fund-what-s-unbankable": 1796259674.569531,
+    "title:Climate finance is failing to fund what’s unbankable": 1796259674.569531
   },
   "events": [
     {
@@ -2282,6 +2292,10 @@
     {
       "key": "FH-97A忠誠僚機實機現身",
       "timestamp": 1796246482.7828164
+    },
+    {
+      "key": "澳洲外交戰略轉型",
+      "timestamp": 1796259666.5682378
     }
   ]
 }
