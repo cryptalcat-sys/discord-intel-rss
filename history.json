@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/beijing-sees-signals-of-decline-in-u-s-midterm-elections": 1796061668.972464,
-    "https://jamestown.org/?p=887070": 1796061668.972464,
-    "title:Beijing Sees Signals of U.S. Decline in Midterm Elections": 1796061668.972464,
     "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding": 1796061685.5265338,
     "https://breakingdefense.com/?p=101931": 1796061685.5265338,
     "title:Israel increases defense budget by $5 billion as concerns continue over future funding": 1796061685.5265338,
@@ -1894,13 +1891,15 @@
     "title:Pentagon turns cybersecurity focus to weapons systems, operational technology": 1796319630.3734672,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796319645.3222926,
     "https://www.atlanticcouncil.org/?p=959232": 1796319645.3222926,
-    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796319645.3222926
+    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796319645.3222926,
+    "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796320862.0074608,
+    "https://news.usni.org/?p=126930": 1796320862.0074608,
+    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796320862.0074608,
+    "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall": 1796320862.884161,
+    "https://www.twz.com/?p=6612658": 1796320862.884161,
+    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796320862.884161
   },
   "events": [
-    {
-      "key": "美中中期選舉解讀",
-      "timestamp": 1796061671.1620448
-    },
     {
       "key": "義大利評估M-346F防空",
       "timestamp": 1796065253.9665792
@@ -2384,6 +2383,10 @@
     {
       "key": "五角大廈武器系統網安轉型",
       "timestamp": 1796319633.1456718
+    },
+    {
+      "key": "美前部長評中隱形",
+      "timestamp": 1796320875.9487288
     }
   ]
 }
