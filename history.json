@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders": 1796074838.9779615,
-    "title:Nervous Lenders Are Safe Lenders": 1796074838.9779615,
     "https://www.cna.com.tw/news/ait/202611260012.aspx": 1796075095.7545476,
     "CNA/2026-11-26/202611260012": 1796075095.7545476,
     "title:美批准SpaceX部署100萬顆衛星 建太空資料中心": 1796075095.7545476,
@@ -1899,7 +1897,13 @@
     "title:PRC Influence in Tajikistan’s ‘Green Minerals’ Sector Growing": 1796332851.5497377,
     "https://jamestown.org/u-s-russian-ties-warm-through-intelligence-sharing-not-summits": 1796332864.4711757,
     "https://jamestown.org/?p=887191": 1796332864.4711757,
-    "title:U.S.-Russian Ties Warm Through Intelligence Sharing, Not Summits": 1796332864.4711757
+    "title:U.S.-Russian Ties Warm Through Intelligence Sharing, Not Summits": 1796332864.4711757,
+    "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine": 1796334038.2569978,
+    "https://www.navalnews.com/?p=94539": 1796334038.2569978,
+    "title:Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine": 1796334038.2569978,
+    "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1796334058.822259,
+    "https://www.twz.com/?p=6611082": 1796334058.822259,
+    "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796334058.822259
   },
   "events": [
     {
@@ -2385,6 +2389,10 @@
     {
       "key": "美俄情報分享回暖",
       "timestamp": 1796332870.39062
+    },
+    {
+      "key": "印尼潛艦實彈魚雷測試",
+      "timestamp": 1796334045.4083972
     }
   ]
 }
