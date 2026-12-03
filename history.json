@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202611250339.aspx": 1796052037.1534019,
-    "CNA/2026-11-25/202611250339": 1796052037.1534019,
-    "title:過去24小時 中俄美歐罕見都進行太空發射": 1796052037.1534019,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1796052040.1578753,
-    "https://www.atlanticcouncil.org/?p=963189": 1796052040.1578753,
-    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796052040.1578753,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796052049.5646985,
-    "https://www.atlanticcouncil.org/?p=962280": 1796052049.5646985,
-    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796052049.5646985,
     "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1796053240.9799068,
     "https://www.atlanticcouncil.org/?p=962594": 1796053240.9799068,
     "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1796053240.9799068,
@@ -1876,17 +1867,15 @@
     "title:Anduril picks Ursa Major as second solid rocket motor source for mystery missile": 1796308842.6052673,
     "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796310057.5319986,
     "https://news.usni.org/?p=126850": 1796310057.5319986,
-    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796310057.5319986
+    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796310057.5319986,
+    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1796311231.6420155,
+    "https://warontherocks.com/?p=48893": 1796311231.6420155,
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1796311231.6420155,
+    "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs": 1796311249.462492,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/": 1796311249.462492,
+    "title:US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs": 1796311249.462492
   },
   "events": [
-    {
-      "key": "輝達事件與經濟干預",
-      "timestamp": 1796052041.5642636
-    },
-    {
-      "key": "川普個人化外交限制",
-      "timestamp": 1796052051.2807925
-    },
     {
       "key": "巴基斯坦派兵沙烏地防禦",
       "timestamp": 1796055637.1354475
@@ -2362,6 +2351,10 @@
     {
       "key": "Anduril固體火箭",
       "timestamp": 1796308866.3939898
+    },
+    {
+      "key": "美陸軍精準募兵",
+      "timestamp": 1796311273.8498282
     }
   ]
 }
