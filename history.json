@@ -1,28 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611300236.aspx": 1796036454.9066818,
-    "CNA/2026-11-30/202611300236": 1796036454.9066818,
-    "title:選後2天張榮恭率團訪陸 宋濤賀陳玉珍當選縣長": 1796036454.9066818,
-    "https://www.cna.com.tw/news/acn/202611300219.aspx": 1796036464.5871189,
-    "CNA/2026-11-30/202611300219": 1796036464.5871189,
-    "title:中國外交部：金正恩訪中將與習近平會談": 1796036464.5871189,
-    "https://www.cna.com.tw/news/acn/202611300200.aspx": 1796036473.840998,
-    "CNA/2026-11-30/202611300200": 1796036473.840998,
-    "title:傳雙城論壇12月舉行 沈有忠：送件後將評估、籲考量國安": 1796036473.840998,
-    "https://www.youtube.com/shorts/ChT_UoMs3aU": 1796037640.0061543,
-    "yt:video:ChT_UoMs3aU": 1796037640.0061543,
-    "title:Ex-Military Chief: China Tried To Recruit Philippine Officers as Spies | Taiwan Talks #shorts": 1796037640.0061543,
-    "https://www.cna.com.tw/news/acn/202611300184.aspx": 1796037644.3738723,
-    "CNA/2026-11-30/202611300184": 1796037644.3738723,
-    "title:陳吉寧落馬後 胡春華撰文對習近平表忠「擁戴核心」": 1796037644.3738723,
-    "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts": 1796038833.8084617,
-    "https://one.sightlinemg.com/defensenews/?p=88320": 1796038833.8084617,
-    "title:France kicks off defense-industry pact to build up counter-drone efforts": 1796038833.8084617,
-    "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit": 1796040060.0165162,
-    "title:Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit": 1796040060.0165162,
-    "https://www.cna.com.tw/news/acn/202611300258.aspx": 1796040063.0960712,
-    "CNA/2026-11-30/202611300258": 1796040063.0960712,
-    "title:沈有忠：九合一結果未影響兩岸格局 中共將持續「兩促兩反」": 1796040063.0960712,
     "https://www.cna.com.tw/news/acn/202611300302.aspx": 1796048445.6703503,
     "CNA/2026-11-30/202611300302": 1796048445.6703503,
     "title:新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸": 1796048445.6703503,
@@ -1887,29 +1864,12 @@
     "title:華為5G前車之鑑 封鎖反養出對手?!｜ 公共電視 - 尖鋒對話": 1796294440.6447327,
     "https://www.defensenews.com/global/europe/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank": 1796294454.9589562,
     "https://one.sightlinemg.com/defensenews/?p=88491": 1796294454.9589562,
-    "title:US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank": 1796294454.9589562
+    "title:US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank": 1796294454.9589562,
+    "https://www.cna.com.tw/news/acn/202612030271.aspx": 1796299257.0360878,
+    "CNA/2026-12-03/202612030271": 1796299257.0360878,
+    "title:中國校園反腐 北京交大前校長余祖俊主動投案": 1796299257.0360878
   },
   "events": [
-    {
-      "key": "國民黨高層訪陸會晤",
-      "timestamp": 1796036456.312053
-    },
-    {
-      "key": "中朝最高領導人會談",
-      "timestamp": 1796036465.8406553
-    },
-    {
-      "key": "台北上海雙城論壇",
-      "timestamp": 1796036476.2491717
-    },
-    {
-      "key": "胡春華撰文表忠習近平",
-      "timestamp": 1796037645.7859807
-    },
-    {
-      "key": "兩岸關係與中共對台政策",
-      "timestamp": 1796040064.9546292
-    },
     {
       "key": "金門縣長會見宋濤",
       "timestamp": 1796048447.3715894
@@ -2381,6 +2341,10 @@
     {
       "key": "北約東翼跨國殺戮網",
       "timestamp": 1796294461.617007
+    },
+    {
+      "key": "中國校園反腐風暴",
+      "timestamp": 1796299262.3129168
     }
   ]
 }
