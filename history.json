@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building": 1796077243.4507742,
-    "https://www.twz.com/?p=6611644": 1796077243.4507742,
-    "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796077243.4507742,
     "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it": 1796079647.6498775,
     "https://www.defensenews.com/news/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/": 1796079647.6498775,
     "title:‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’": 1796079647.6498775,
@@ -1896,13 +1893,15 @@
     "title:Chen Jining Oversaw Shanghai’s Weak AI Returns Before Fall": 1796336439.0480838,
     "https://www.twz.com/news-features/bunker-talk-have-a-magical-turkey-day-edition": 1796336439.7238524,
     "https://www.twz.com/?p=6610974": 1796336439.7238524,
-    "title:Bunker Talk: Have A Magical Turkey Day Edition!": 1796336439.7238524
+    "title:Bunker Talk: Have A Magical Turkey Day Edition!": 1796336439.7238524,
+    "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program": 1796337642.6911507,
+    "https://news.usni.org/?p=127024": 1796337642.6911507,
+    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1796337642.6911507,
+    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1796337653.7156217,
+    "https://www.atlanticcouncil.org/?p=963244": 1796337653.7156217,
+    "title:What Trump should do next about Iran": 1796337653.7156217
   },
   "events": [
-    {
-      "key": "美軍彈藥庫擴建與後勤補給",
-      "timestamp": 1796077245.0744455
-    },
     {
       "key": "美國國防部與國會互信重建",
       "timestamp": 1796079649.509069
@@ -2374,6 +2373,10 @@
     {
       "key": "印尼潛艦實彈魚雷測試",
       "timestamp": 1796334045.4083972
+    },
+    {
+      "key": "美德競標新型超級巡防艦",
+      "timestamp": 1796337645.4010923
     }
   ]
 }
