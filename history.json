@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding": 1796061685.5265338,
-    "https://breakingdefense.com/?p=101931": 1796061685.5265338,
-    "title:Israel increases defense budget by $5 billion as concerns continue over future funding": 1796061685.5265338,
-    "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000": 1796062839.0531704,
-    "https://www.twz.com/?p=6610792": 1796062839.0531704,
-    "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1796062839.0531704,
-    "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone": 1796064034.2803574,
-    "https://breakingdefense.com/?p=102053": 1796064034.2803574,
-    "title:Navies shouldn’t watch the sea with their warships alone": 1796064034.2803574,
-    "https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army": 1796064034.2815719,
-    "https://breakingdefense.com/?p=101880": 1796064034.2815719,
-    "title:Delivery of first MV-75 for testing officially delayed amid funding setbacks: Army": 1796064034.2815719,
     "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare": 1796065252.1835303,
     "https://breakingdefense.com/?p=102051": 1796065252.1835303,
     "title:Italy assessing the M-346F light fighter for drone warfare": 1796065252.1835303,
@@ -1897,7 +1885,13 @@
     "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796320862.0074608,
     "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall": 1796320862.884161,
     "https://www.twz.com/?p=6612658": 1796320862.884161,
-    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796320862.884161
+    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796320862.884161,
+    "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon": 1796323243.115141,
+    "https://www.twz.com/?p=6611931": 1796323243.115141,
+    "title:Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon": 1796323243.115141,
+    "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems": 1796323248.168828,
+    "https://www.navalnews.com/?p=94587": 1796323248.168828,
+    "title:Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems": 1796323248.168828
   },
   "events": [
     {
@@ -2387,6 +2381,10 @@
     {
       "key": "美前部長評中隱形",
       "timestamp": 1796320875.9487288
+    },
+    {
+      "key": "法智海軍簽署無人系統備忘錄",
+      "timestamp": 1796323251.7191973
     }
   ]
 }
