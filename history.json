@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1796053240.9799068,
-    "https://www.atlanticcouncil.org/?p=962594": 1796053240.9799068,
-    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1796053240.9799068,
     "https://news.usni.org/2026/11/27/80000-tons-of-liberte": 1796054461.1548562,
     "https://news.usni.org/?p=126863": 1796054461.1548562,
     "title:80,000 Tons of Liberté": 1796054461.1548562,
@@ -1873,7 +1870,18 @@
     "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1796311231.6420155,
     "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs": 1796311249.462492,
     "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/": 1796311249.462492,
-    "title:US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs": 1796311249.462492
+    "title:US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs": 1796311249.462492,
+    "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test": 1796312439.595888,
+    "https://one.sightlinemg.com/defensenews/?p=88508": 1796312439.595888,
+    "title:EU project to link battlefield sensors advances after 8-nation live test": 1796312439.595888,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1796312451.026431,
+    "https://www.atlanticcouncil.org/?p=963189": 1796312451.026431,
+    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796312451.026431,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796312451.0264673,
+    "https://www.atlanticcouncil.org/?p=962280": 1796312451.0264673,
+    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796312451.0264673,
+    "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed": 1796312453.265336,
+    "title:Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund": 1796312453.265336
   },
   "events": [
     {
@@ -2355,6 +2363,14 @@
     {
       "key": "美陸軍精準募兵",
       "timestamp": 1796311273.8498282
+    },
+    {
+      "key": "歐盟戰場感測聯網測試",
+      "timestamp": 1796312441.67326
+    },
+    {
+      "key": "美政府產業持股",
+      "timestamp": 1796312469.9743464
     }
   ]
 }
