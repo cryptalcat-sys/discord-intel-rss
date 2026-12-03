@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202611260012.aspx": 1796075095.7545476,
-    "CNA/2026-11-26/202611260012": 1796075095.7545476,
-    "title:美批准SpaceX部署100萬顆衛星 建太空資料中心": 1796075095.7545476,
-    "https://www.twz.com/news-features/bunker-talk-have-a-magical-turkey-day-edition": 1796075096.2966814,
-    "https://www.twz.com/?p=6610974": 1796075096.2966814,
-    "title:Bunker Talk: Have A Magical Turkey Day Edition!": 1796075096.2966814,
-    "https://jamestown.org/chen-jining-oversaw-shanghais-weak-ai-returns-before-fall": 1796076049.09007,
-    "https://jamestown.org/?p=887124": 1796076049.09007,
-    "title:Chen Jining Oversaw Shanghai’s Weak AI Returns Before Fall": 1796076049.09007,
     "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines": 1796076064.8073957,
     "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/": 1796076064.8073957,
     "title:US blows up Iranian drone in struggle against magnetic mines": 1796076064.8073957,
@@ -1903,13 +1894,14 @@
     "title:Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine": 1796334038.2569978,
     "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1796334058.822259,
     "https://www.twz.com/?p=6611082": 1796334058.822259,
-    "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796334058.822259
+    "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796334058.822259,
+    "https://jamestown.org/prc-signals-readiness-to-push-western-interests-out-of-georgia": 1796335249.5026863,
+    "https://jamestown.org/?p=887159": 1796335249.5026863,
+    "title:PRC Signals Readiness to Push Western Interests Out of Georgia": 1796335249.5026863,
+    "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders": 1796335250.6267958,
+    "title:Nervous Lenders Are Safe Lenders": 1796335250.6267958
   },
   "events": [
-    {
-      "key": "中共上海市委書記落馬",
-      "timestamp": 1796076050.6350107
-    },
     {
       "key": "荷姆茲海峽美伊無人艇交鋒",
       "timestamp": 1796076066.3930433
