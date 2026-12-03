@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare": 1796065252.1835303,
-    "https://breakingdefense.com/?p=102051": 1796065252.1835303,
-    "title:Italy assessing the M-346F light fighter for drone warfare": 1796065252.1835303,
-    "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu": 1796065263.3145502,
-    "https://news.usni.org/?p=126921": 1796065263.3145502,
-    "title:Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU": 1796065263.3145502,
     "https://www.defensenews.com/global/europe/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi": 1796066442.4059587,
     "https://www.defensenews.com/news/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi/": 1796066442.4059587,
     "title:Estimates of Russians killed in Ukraine surpass all combined US war deaths since WWI": 1796066442.4059587,
@@ -1891,17 +1885,12 @@
     "title:Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon": 1796323243.115141,
     "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems": 1796323248.168828,
     "https://www.navalnews.com/?p=94587": 1796323248.168828,
-    "title:Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems": 1796323248.168828
+    "title:Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems": 1796323248.168828,
+    "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000": 1796324469.3792546,
+    "https://www.twz.com/?p=6610792": 1796324469.3792546,
+    "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1796324469.3792546
   },
   "events": [
-    {
-      "key": "義大利評估M-346F防空",
-      "timestamp": 1796065253.9665792
-    },
-    {
-      "key": "美軍兩棲特遣部隊戰備訓練",
-      "timestamp": 1796065264.8034604
-    },
     {
       "key": "西班牙右翼政權變局",
       "timestamp": 1796066454.7584589
