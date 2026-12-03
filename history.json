@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611300179.aspx": 1796029253.4575255,
-    "CNA/2026-11-30/202611300179": 1796029253.4575255,
-    "title:中國海警聲稱台灣東部海域執法 陸委會：對區域和平穩定無幫助": 1796029253.4575255,
     "https://www.youtube.com/shorts/av6ixid2bUk": 1796030440.4728787,
     "yt:video:av6ixid2bUk": 1796030440.4728787,
     "title:Ex-Justice: China Would Lose a Scarborough Sovereignty Case | Taiwan Talks #shorts": 1796030440.4728787,
@@ -1863,13 +1860,27 @@
     "CNA/2026-12-03/202612030202": 1796287233.5124397,
     "title:小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意": 1796287233.5124397,
     "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1796287243.4536498,
-    "title:AUKUS: Is there a Dickie Williams in the building?": 1796287243.4536498
+    "title:AUKUS: Is there a Dickie Williams in the building?": 1796287243.4536498,
+    "https://www.navalnews.com/naval-news/2026/12/elt-group-adrian-c-uas-italian-navy-fremm-evo": 1796288451.6169634,
+    "https://www.navalnews.com/?p=93751": 1796288451.6169634,
+    "title:ELT Group’s ADRIAN C-UAS Selected for Italian Navy FREMM EVO": 1796288451.6169634,
+    "https://www.foreignaffairs.com/iran/irans-dispensable-leaders": 1796288469.327641,
+    "1135795": 1796288469.327641,
+    "title:Iran’s Dispensable Leaders": 1796288469.327641,
+    "https://www.foreignaffairs.com/united-states/spheres-influence-delusion": 1796288469.3277037,
+    "1135796": 1796288469.3277037,
+    "title:The Spheres-of-Influence Delusion": 1796288469.3277037,
+    "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power": 1796288469.3277717,
+    "1135794": 1796288469.3277717,
+    "title:How AI Innovation Becomes Geopolitical Power": 1796288469.3277717,
+    "https://www.youtube.com/shorts/CY8lJBOtYhg": 1796288473.7465029,
+    "yt:video:CY8lJBOtYhg": 1796288473.7465029,
+    "title:Chinese Vloggers Accused of Passing Off Dhaka as New Delhi | Taiwan Talks #shorts": 1796288473.7465029,
+    "https://www.youtube.com/shorts/yuf-Um9A-7I": 1796288474.9996028,
+    "yt:video:yuf-Um9A-7I": 1796288474.9996028,
+    "title:丟失台中陷大逆風 藍營2028布局生變｜ 公共電視 - 尖鋒對話": 1796288474.9996028
   },
   "events": [
-    {
-      "key": "中共海警台東常態化巡查",
-      "timestamp": 1796029255.14554
-    },
     {
       "key": "江南造船廠新型三體艦",
       "timestamp": 1796031642.7418058
@@ -2341,6 +2352,10 @@
     {
       "key": "金馬小三通客運量",
       "timestamp": 1796287235.0985143
+    },
+    {
+      "key": "意海軍反無人機",
+      "timestamp": 1796288459.9523807
     }
   ]
 }
