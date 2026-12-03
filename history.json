@@ -1,28 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202611300122.aspx": 1796024445.096746,
-    "CNA/2026-11-30/202611300122": 1796024445.096746,
-    "title:國際刑警大會首度在香港舉行 全港禁飛無人機": 1796024445.096746,
-    "https://www.cna.com.tw/news/acn/202611250134.aspx": 1796025646.111885,
-    "CNA/2026-11-25/202611250134": 1796025646.111885,
-    "title:中國發射神舟24號 首次搭載外籍太空人一同出任務": 1796025646.111885,
-    "https://ecfr.eu/podcasts/episode/europes-year-of-elections": 1796025648.111336,
-    "https://ecfr.eu/podcasts/episode/europes-year-of-elections/": 1796025648.111336,
-    "title:Europe’s year of elections": 1796025648.111336,
-    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1796025651.7075925,
-    "title:AUKUS: Is there a Dickie Williams in the building?": 1796025651.7075925,
-    "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy": 1796025653.0268602,
-    "https://www.navalnews.com/?p=94159": 1796025653.0268602,
-    "title:Fincantieri signs contract to construct the 3rd LSS for the Italian Navy": 1796025653.0268602,
-    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1796026833.026378,
-    "https://warontherocks.com/?p=48795": 1796026833.026378,
-    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1796026833.026378,
-    "https://www.youtube.com/shorts/1LxQ6ujo-OE": 1796026845.95504,
-    "yt:video:1LxQ6ujo-OE": 1796026845.95504,
-    "title:核電幾近零碳排 專家：但安全遭低估｜ 公共電視 - 尖鋒對話": 1796026845.95504,
-    "https://www.youtube.com/shorts/2vLpWy9d_yg": 1796026845.9551325,
-    "yt:video:2vLpWy9d_yg": 1796026845.9551325,
-    "title:核電具再運轉條件 2028年安檢重啟？｜ 公共電視 - 尖鋒對話": 1796026845.9551325,
     "https://www.cna.com.tw/news/acn/202611300179.aspx": 1796029253.4575255,
     "CNA/2026-11-30/202611300179": 1796029253.4575255,
     "title:中國海警聲稱台灣東部海域執法 陸委會：對區域和平穩定無幫助": 1796029253.4575255,
@@ -1869,17 +1846,15 @@
     "title:AWS推3大開發新工具 強化AI代理協作與除錯": 1796280038.1725037,
     "https://www.cna.com.tw/news/acn/202612030160.aspx": 1796282441.2213385,
     "CNA/2026-12-03/202612030160": 1796282441.2213385,
-    "title:選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙": 1796282441.2213385
+    "title:選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙": 1796282441.2213385,
+    "https://www.cna.com.tw/news/ait/202612030179.aspx": 1796286048.8101852,
+    "CNA/2026-12-03/202612030179": 1796286048.8101852,
+    "title:黃仁勳的「華府拆彈手」輝達法務長陷國會審查風暴": 1796286048.8101852,
+    "https://www.youtube.com/shorts/jbkW_URRaVY": 1796286062.3520935,
+    "yt:video:jbkW_URRaVY": 1796286062.3520935,
+    "title:藍綠黏著度下降 如何重塑2028選舉?!｜ 公共電視 - 尖鋒對話": 1796286062.3520935
   },
   "events": [
-    {
-      "key": "香港禁飛無人機反恐",
-      "timestamp": 1796024446.976445
-    },
-    {
-      "key": "美對中機器人232調查",
-      "timestamp": 1796026834.3906033
-    },
     {
       "key": "中共海警台東常態化巡查",
       "timestamp": 1796029255.14554
@@ -2347,6 +2322,10 @@
     {
       "key": "台東釋迦輸中解禁",
       "timestamp": 1796282442.8857803
+    },
+    {
+      "key": "輝達華府遊說風暴",
+      "timestamp": 1796286050.6176581
     }
   ]
 }
