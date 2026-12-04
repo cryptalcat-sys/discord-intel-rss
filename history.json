@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile": 1796132433.8087835,
-    "https://www.navalnews.com/?p=93602": 1796132433.8087835,
-    "title:ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile": 1796132433.8087835,
     "https://breakingdefense.com/2026/12/accelerating-modern-air-defense-for-the-armys-light-maneuver-forces": 1796132445.4214308,
     "https://breakingdefense.com/?p=102116": 1796132445.4214308,
     "title:Accelerating modern air defense for the Army’s light, maneuver forces": 1796132445.4214308,
@@ -1949,13 +1946,12 @@
     "title:Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch": 1796389256.209808,
     "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans": 1796389285.0833156,
     "https://www.navalnews.com/?p=94610": 1796389285.0833156,
-    "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796389285.0833156
+    "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796389285.0833156,
+    "https://www.cna.com.tw/news/ait/202612020324.aspx": 1796391630.4294,
+    "CNA/2026-12-02/202612020324": 1796391630.4294,
+    "title:英「最難」資安測試花5個月打造 OpenAI模型6小時內破解": 1796391630.4294
   },
   "events": [
-    {
-      "key": "歐企展出反艦彈道飛彈",
-      "timestamp": 1796132435.639686
-    },
     {
       "key": "台博館恐嚇事件",
       "timestamp": 1796132450.096141
