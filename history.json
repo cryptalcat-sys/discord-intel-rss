@@ -1942,7 +1942,25 @@
     "title:Advancing electricity abundance for US AI leadership": 1796400057.5708814,
     "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems": 1796403657.614485,
     "https://breakingdefense.com/?p=102586": 1796403657.614485,
-    "title:DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems": 1796403657.614485
+    "title:DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems": 1796403657.614485,
+    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1796404847.977349,
+    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796404847.977349,
+    "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1796404848.1325793,
+    "https://www.atlanticcouncil.org/?p=964223": 1796404848.1325793,
+    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796404848.1325793,
+    "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns": 1796404897.5629942,
+    "https://breakingdefense.com/?p=102260": 1796404897.5629942,
+    "title:China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns": 1796404897.5629942,
+    "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1796404897.8625855,
+    "https://news.usni.org/?p=127038": 1796404897.8625855,
+    "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over in Acting Capacity": 1796404897.8625855,
+    "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1796404917.7123966,
+    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1796404917.7123966,
+    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut": 1796404918.3450582,
+    "https://www.twz.com/?p=6613428": 1796404918.3450582,
+    "title:China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut": 1796404918.3450582,
+    "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1796404956.0531356,
+    "title:What's next for the EU-UK relationship?": 1796404956.0531356
   },
   "events": [
     {
@@ -2392,6 +2410,22 @@
     {
       "key": "美軍天基系統整合",
       "timestamp": 1796403683.251762
+    },
+    {
+      "key": "北約印太夥伴戰略",
+      "timestamp": 1796404887.7456071
+    },
+    {
+      "key": "美海軍副部長退役與代理交接",
+      "timestamp": 1796404907.1801083
+    },
+    {
+      "key": "J-20A珠海首秀",
+      "timestamp": 1796404945.2595916
+    },
+    {
+      "key": "英歐關係重啟與脫歐反思",
+      "timestamp": 1796404970.5262516
     }
   ]
 }
