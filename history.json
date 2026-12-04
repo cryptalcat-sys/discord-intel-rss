@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm": 1796158869.58061,
-    "https://www.navalnews.com/?p=94457": 1796158869.58061,
-    "title:U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM": 1796158869.58061,
     "https://jamestown.org/moscow-increasingly-flying-blind-as-kremlin-keeps-key-data-from-its-own-officials": 1796162454.8205419,
     "https://jamestown.org/?p=887161": 1796162454.8205419,
     "title:Moscow Increasingly Flying Blind as Kremlin Keeps Key Data From Its Own Officials": 1796162454.8205419,
@@ -1873,13 +1870,48 @@
     "title:Schieffer Series: A Discussion on Terrorism": 1796418058.8165429,
     "https://www.csis.org/events/defense-outlook-csis-series-strategy-budget-forces-and-acquisition": 1796418058.8165736,
     "34773 at https://www.csis.org": 1796418058.8165736,
-    "title:Defense Outlook: A CSIS Series on Strategy, Budget, Forces, and Acquisition": 1796418058.8165736
+    "title:Defense Outlook: A CSIS Series on Strategy, Budget, Forces, and Acquisition": 1796418058.8165736,
+    "https://www.lowyinstitute.org/the-interpreter/us-aid-cuts-are-hitting-southeast-asia-especially-hard": 1796419228.6588516,
+    "title:US aid cuts are hitting Southeast Asia especially hard": 1796419228.6588516,
+    "https://www.lowyinstitute.org/the-interpreter/washington-s-double-standard-in-the-philippines": 1796419228.6591358,
+    "title:Washington’s double standard in the Philippines": 1796419228.6591358,
+    "https://www.lowyinstitute.org/the-interpreter/making-middle-power-moment-matter": 1796419228.6591964,
+    "title:Making the “middle power moment” matter": 1796419228.6591964,
+    "https://www.lowyinstitute.org/the-interpreter/us-military-supremacy-in-asia-is-over": 1796419228.6593227,
+    "title:US military supremacy in Asia is over": 1796419228.6593227,
+    "https://www.lowyinstitute.org/the-interpreter/who-commands-who-answers-the-legal-accountability-of-foreign-police-in-the-pacific": 1796419228.6594932,
+    "title:Who commands, who answers? The legal accountability of foreign police in the Pacific": 1796419228.6594932,
+    "https://www.lowyinstitute.org/the-interpreter/the-yttrium-squeeze-how-a-little-known-rare-earth-became-china-s-latest-geopolitical-lever": 1796419228.659561,
+    "title:The yttrium squeeze: How a little-known rare earth became China’s latest geopolitical lever": 1796419228.659561,
+    "https://www.lowyinstitute.org/the-interpreter/businesses-have-responsibility-to-stop-modern-slavery-so-do-police": 1796419228.6596267,
+    "title:Businesses have responsibility to stop modern slavery. So do police": 1796419228.6596267,
+    "https://www.lowyinstitute.org/the-interpreter/for-the-pacific-cop31-must-make-adaptation-last": 1796419228.6597788,
+    "title:For the Pacific, COP31 must make adaptation last": 1796419228.6597788,
+    "https://www.lowyinstitute.org/the-interpreter/washington-built-the-hub-and-spokes-australia-and-japan-are-rewiring-it": 1796419228.6598465,
+    "title:Washington built the hub-and-spokes – Australia and Japan are rewiring it": 1796419228.6598465,
+    "https://www.lowyinstitute.org/the-interpreter/hallyu-can-open-the-door-stocking-the-shelf-is-harder": 1796419228.6599073,
+    "title:Hallyu can open the door – stocking the shelf is harder": 1796419228.6599073,
+    "https://www.lowyinstitute.org/the-interpreter/fighting-fires-sparking-curiosity": 1796419228.6599646,
+    "title:Fighting fires, sparking curiosity": 1796419228.6599646,
+    "https://www.lowyinstitute.org/the-interpreter/the-quad-s-work-does-not-stop-between-summits": 1796419228.6600716,
+    "title:The Quad’s work does not stop between summits": 1796419228.6600716,
+    "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk": 1796419231.2837868,
+    "https://news.usni.org/?p=126980": 1796419231.2837868,
+    "title:At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk": 1796419231.2837868,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-war-has-transformed-ukraine-into-europes-newest-middle-power": 1796419244.1854084,
+    "https://www.atlanticcouncil.org/?p=964767": 1796419244.1854084,
+    "title:Russia’s war has transformed Ukraine into Europe’s newest middle power": 1796419244.1854084,
+    "https://www.foreignaffairs.com/ukraine/its-time-settle-russia": 1796419260.1870606,
+    "1135778": 1796419260.1870606,
+    "title:It’s Time to Settle With Russia": 1796419260.1870606,
+    "https://www.foreignaffairs.com/united-states/congress-and-coming-crises": 1796419260.187122,
+    "1135776": 1796419260.187122,
+    "title:Congress and the Coming Crises": 1796419260.187122,
+    "https://www.foreignaffairs.com/venezuela/americas-bad-bargain-venezuela": 1796419260.187181,
+    "1135753": 1796419260.187181,
+    "title:America’s Bad Bargain in Venezuela": 1796419260.187181
   },
   "events": [
-    {
-      "key": "美軍遠程匿蹤反艦飛彈量產",
-      "timestamp": 1796158871.4113848
-    },
     {
       "key": "俄羅斯統計數據遭駭",
       "timestamp": 1796162456.2677217
@@ -2347,6 +2379,10 @@
     {
       "key": "朝鮮首艘核潛艦建造",
       "timestamp": 1796416904.0626712
+    },
+    {
+      "key": "俄烏戰爭與烏克蘭崛起",
+      "timestamp": 1796419250.3056707
     }
   ]
 }
