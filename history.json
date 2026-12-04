@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike": 1796139648.412915,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/": 1796139648.412915,
-    "title:Boeing’s Ghost Bat combat drone executes its first air-to-ground strike": 1796139648.412915,
     "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot": 1796140857.6730304,
     "https://breakingdefense.com/?p=102151": 1796140857.6730304,
     "title:General Atomics drone wingman marks first live shot": 1796140857.6730304,
@@ -1955,13 +1952,15 @@
     "title:Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec": 1796397631.528496,
     "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796397654.508157,
     "https://news.usni.org/?p=126963": 1796397654.508157,
-    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796397654.508157
+    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796397654.508157,
+    "https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats": 1796398845.0844746,
+    "https://breakingdefense.com/?p=102192": 1796398845.0844746,
+    "title:Another Pete Hegseth impeachment attempt seems likely under Democrats": 1796398845.0844746,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796398849.9350066,
+    "https://www.atlanticcouncil.org/?p=963341": 1796398849.9350066,
+    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796398849.9350066
   },
   "events": [
-    {
-      "key": "幽靈蝙蝠無人機對地打擊",
-      "timestamp": 1796139650.0377624
-    },
     {
       "key": "通用原子無人僚機實彈射擊",
       "timestamp": 1796140859.4558208
