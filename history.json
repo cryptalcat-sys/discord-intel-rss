@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612010216.aspx": 1796119253.580297,
-    "CNA/2026-12-01/202612010216": 1796119253.580297,
-    "title:中國對49國單方面免簽延長2年": 1796119253.580297,
     "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says": 1796126451.4206316,
     "https://www.defensenews.com/news/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/": 1796126451.4206316,
     "title:Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says": 1796126451.4206316,
@@ -1946,13 +1943,15 @@
     "title:7 Minutes Early: China Held Reporter for 3 Years Over Text | Taiwan Talks #shorts": 1796376031.1281939,
     "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest": 1796377234.9827392,
     "https://www.navalnews.com/?p=94615": 1796377234.9827392,
-    "title:French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest": 1796377234.9827392
+    "title:French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest": 1796377234.9827392,
+    "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1796378453.6272612,
+    "1135857": 1796378453.6272612,
+    "title:It’s Time to Recognize Palestine": 1796378453.6272612,
+    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796378509.4026392,
+    "https://warontherocks.com/?p=48764": 1796378509.4026392,
+    "title:Where Soldiers Enjoyed Thanksgiving": 1796378509.4026392
   },
   "events": [
-    {
-      "key": "中國單方面免簽延長",
-      "timestamp": 1796119255.424468
-    },
     {
       "key": "愛國者防空飛彈援烏",
       "timestamp": 1796126453.0058951
@@ -2424,6 +2423,10 @@
     {
       "key": "金門水域海警侵擾",
       "timestamp": 1796372449.3325727
+    },
+    {
+      "key": "美國承認巴勒斯坦",
+      "timestamp": 1796378493.9942138
     }
   ]
 }
