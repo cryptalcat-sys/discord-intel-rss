@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796137254.9950418,
-    "https://news.usni.org/?p=126963": 1796137254.9950418,
-    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796137254.9950418,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796138441.3434231,
     "https://www.atlanticcouncil.org/?p=963341": 1796138441.3434231,
     "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796138441.3434231,
@@ -1943,13 +1940,21 @@
     "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1796395235.6610851,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796395237.6798518,
     "https://www.atlanticcouncil.org/?p=963330": 1796395237.6798518,
-    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796395237.6798518
+    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796395237.6798518,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court": 1796396453.3196354,
+    "https://www.atlanticcouncil.org/?p=964413": 1796396453.3196354,
+    "title:De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court": 1796396453.3196354,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/unlocking-the-economic-benefits-of-health-investment-in-latin-america-and-the-caribbean": 1796396453.3264182,
+    "https://www.atlanticcouncil.org/?p=963503": 1796396453.3264182,
+    "title:Unlocking the economic benefits of health investment in Latin America and the Caribbean": 1796396453.3264182,
+    "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet": 1796396455.411404,
+    "https://www.navalnews.com/?p=94654": 1796396455.411404,
+    "title:France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet": 1796396455.411404,
+    "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission": 1796396487.6708546,
+    "https://breakingdefense.com/?p=102630": 1796396487.6708546,
+    "title:Inside the changing submarine hunt and the MH-60R’s expanding mission": 1796396487.6708546
   },
   "events": [
-    {
-      "key": "委內瑞拉後馬杜洛政權轉型",
-      "timestamp": 1796137256.5423381
-    },
     {
       "key": "幽靈蝙蝠無人機對地打擊",
       "timestamp": 1796139650.0377624
@@ -2417,6 +2422,10 @@
     {
       "key": "土軍SIPER-1D試射",
       "timestamp": 1796394104.4731865
+    },
+    {
+      "key": "俄影子艦隊查緝",
+      "timestamp": 1796396479.2375536
     }
   ]
 }
