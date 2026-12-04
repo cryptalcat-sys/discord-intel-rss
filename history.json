@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1796096433.1952758,
-    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796096433.1952758,
-    "https://www.cna.com.tw/news/acn/202612010060.aspx": 1796096436.3570714,
-    "CNA/2026-12-01/202612010060": 1796096436.3570714,
-    "title:習近平：過不了互聯網這一關 就過不了長期執政這一關": 1796096436.3570714,
     "https://www.cna.com.tw/news/acn/202612010131.aspx": 1796107236.8872204,
     "CNA/2026-12-01/202612010131": 1796107236.8872204,
     "title:亞洲體育律師協會總部設香港": 1796107236.8872204,
@@ -1917,17 +1912,14 @@
     "title:Asking “who will be the next UN Secretary-General” is the wrong question": 1796353270.1983252,
     "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796354440.3032658,
     "https://www.twz.com/?p=6611756": 1796354440.3032658,
-    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled (Updated)": 1796354440.3032658
+    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled (Updated)": 1796354440.3032658,
+    "https://www.cna.com.tw/news/ait/202612020085.aspx": 1796355642.9156432,
+    "CNA/2026-12-02/202612020085": 1796355642.9156432,
+    "title:韓國12/15將推政府AI服務 強化國家資料保護": 1796355642.9156432,
+    "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796355646.5502083,
+    "title:Kim’s great power plays, from Beijing to Washington": 1796355646.5502083
   },
   "events": [
-    {
-      "key": "北韓大國博弈",
-      "timestamp": 1796095273.1680398
-    },
-    {
-      "key": "中共網路治理與長期執政",
-      "timestamp": 1796096437.7851562
-    },
     {
       "key": "輝達AI與機器人演進",
       "timestamp": 1796108456.0345972
