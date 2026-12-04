@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/watch": 1796156429.4252026,
-    "yt:video:1Yf4GH47PU8": 1796156429.4252026,
-    "title:The Future of Technology and Human Rights": 1796156429.4252026,
-    "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers": 1796156430.2553165,
-    "https://www.twz.com/?p=6610175": 1796156430.2553165,
-    "title:Ship-Killing ARRW Hypersonic Missile Variant Struggling To Get Full Support From Lawmakers": 1796156430.2553165,
-    "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters": 1796156433.8825192,
-    "https://breakingdefense.com/?p=102212": 1796156433.8825192,
-    "title:Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters": 1796156433.8825192,
-    "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath": 1796156450.468755,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/": 1796156450.468755,
-    "title:US forces respond to unauthorized drone activity at RAF Lakenheath": 1796156450.468755,
     "https://www.csis.org/events/bio-pharma-industry-and-society": 1796157648.8835812,
     "35175 at https://www.csis.org": 1796157648.8835812,
     "title:The Bio-Pharma Industry and Society": 1796157648.8835812,
@@ -1959,17 +1947,24 @@
     "title:The Real Nvidia Scandal": 1796413260.0437093,
     "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796414456.5835009,
     "https://news.usni.org/?p=126845": 1796414456.5835009,
-    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796414456.5835009
+    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796414456.5835009,
+    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1796415640.1346104,
+    "https://warontherocks.com/?p=48915": 1796415640.1346104,
+    "title:Bridges, Blockades, and (Political) Banishment": 1796415640.1346104,
+    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1796415654.5383573,
+    "https://warontherocks.com/?p=48808": 1796415654.5383573,
+    "title:Britain’s Balancing Act Between Washington and Brussels": 1796415654.5383573,
+    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1796415654.538478,
+    "https://warontherocks.com/?p=48796": 1796415654.538478,
+    "title:Does Congress Really Want Its War Powers Back?": 1796415654.538478,
+    "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore": 1796415654.7401764,
+    "https://news.usni.org/?p=126837": 1796415654.7401764,
+    "title:Amphibs USS Makin Island, USS John P. Murtha Depart Singapore": 1796415654.7401764,
+    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report": 1796415656.8139105,
+    "https://breakingdefense.com/?p=102748": 1796415656.8139105,
+    "title:China tested a space-based interceptor: Report": 1796415656.8139105
   },
   "events": [
-    {
-      "key": "美海岸防衛隊採購MH-60R",
-      "timestamp": 1796156435.9595952
-    },
-    {
-      "key": "美軍基地無人機處置",
-      "timestamp": 1796156452.0219984
-    },
     {
       "key": "甘迺迪號核動力供電諾福克",
       "timestamp": 1796158858.2908144
@@ -2425,6 +2420,14 @@
     {
       "key": "美航母編隊南海巡弋",
       "timestamp": 1796413248.087542
+    },
+    {
+      "key": "美伊荷姆茲對峙",
+      "timestamp": 1796415646.5344965
+    },
+    {
+      "key": "中國太空攔截器測試",
+      "timestamp": 1796415658.7401557
     }
   ]
 }
