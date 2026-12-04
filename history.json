@@ -1928,7 +1928,13 @@
     "title:AWS蓋機房像寫軟體 資料中心建置期縮至12個月": 1796359247.135535,
     "https://www.cna.com.tw/news/acn/202612040091.aspx": 1796361641.8759096,
     "CNA/2026-12-04/202612040091": 1796361641.8759096,
-    "title:中國2027年首要經濟工作 機構：推估仍為擴大內需": 1796361641.8759096
+    "title:中國2027年首要經濟工作 機構：推估仍為擴大內需": 1796361641.8759096,
+    "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform": 1796365234.1704738,
+    "https://www.navalnews.com/?p=94567": 1796365234.1704738,
+    "title:Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform": 1796365234.1704738,
+    "https://www.cna.com.tw/news/ait/202612040097.aspx": 1796365253.44071,
+    "CNA/2026-12-04/202612040097": 1796365253.44071,
+    "title:科技巨頭促升級加密技術 AWS：自研晶片早已就緒": 1796365253.44071
   },
   "events": [
     {
@@ -2406,6 +2412,14 @@
     {
       "key": "中國經濟工作定調",
       "timestamp": 1796361644.0508437
+    },
+    {
+      "key": "馬海多用途指揮艦",
+      "timestamp": 1796365244.0680625
+    },
+    {
+      "key": "科技巨頭後量子加密",
+      "timestamp": 1796365255.931751
     }
   ]
 }
