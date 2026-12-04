@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance": 1796112048.0789135,
-    "https://www.navalnews.com/?p=94414": 1796112048.0789135,
-    "title:AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance": 1796112048.0789135,
     "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg": 1796115662.766232,
     "https://www.navalnews.com/?p=94419": 1796115662.766232,
     "title:Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG": 1796115662.766232,
@@ -1940,13 +1937,12 @@
     "title:輝達晶片走私風波 中國取得管道及國產技術進展受關注": 1796370053.2283182,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1796370068.5585117,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1796370068.5585117,
-    "title:The future of the EU": 1796370068.5585117
+    "title:The future of the EU": 1796370068.5585117,
+    "https://www.youtube.com/shorts/iPYTsrHN1ck": 1796371253.9755127,
+    "yt:video:iPYTsrHN1ck": 1796371253.9755127,
+    "title:美朝峰會在中舉行? 專家:為彌補金遭冷落｜ 公共電視 - 尖鋒對話": 1796371253.9755127
   },
   "events": [
-    {
-      "key": "澳完成維修維吉尼亞級潛艦",
-      "timestamp": 1796112049.6978412
-    },
     {
       "key": "萊茵金屬MEC80武庫艦發表",
       "timestamp": 1796118044.2622178
