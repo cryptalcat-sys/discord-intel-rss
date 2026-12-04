@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay": 1796088046.0166976,
-    "https://www.twz.com/?p=6611769": 1796088046.0166976,
-    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796088046.0166976,
     "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796092840.712131,
     "https://www.twz.com/?p=6611756": 1796092840.712131,
     "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled": 1796092840.712131,
@@ -1909,13 +1906,12 @@
     "title:Sea Lion: Falklands sea court deals Argentina a legal defeat": 1796346084.4216635,
     "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1796346085.0143585,
     "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1796346085.0143585,
-    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1796346085.0143585
+    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1796346085.0143585,
+    "https://www.cna.com.tw/news/ait/202612020038.aspx": 1796347270.28548,
+    "CNA/2026-12-02/202612020038": 1796347270.28548,
+    "title:破除AI裁員迷思 PolyAI揭客服離職率破200%真相": 1796347270.28548
   },
   "events": [
-    {
-      "key": "YFQ-42A無人機彈艙試射",
-      "timestamp": 1796088047.6017513
-    },
     {
       "key": "美海岸防衛隊新直升機亮相",
       "timestamp": 1796092842.2393308
