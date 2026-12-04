@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1796085634.6903927,
-    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1796085634.6903927,
-    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1796085634.6903927,
     "https://www.cna.com.tw/news/ait/202611260025.aspx": 1796086853.319845,
     "CNA/2026-11-26/202611260025": 1796086853.319845,
     "title:張中白與穆特侯獲台法科技獎 造山研究拓展至天然氫探勘": 1796086853.319845,
@@ -1902,13 +1899,14 @@
     "title:When violence is the objective: rethinking prevention": 1796338861.04745,
     "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr": 1796343632.8411126,
     "https://breakingdefense.com/?p=102306": 1796343632.8411126,
-    "title:Senate Democrats propose adding Iran War funding restrictions to CR": 1796343632.8411126
+    "title:Senate Democrats propose adding Iran War funding restrictions to CR": 1796343632.8411126,
+    "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled": 1796344833.3668997,
+    "https://www.twz.com/?p=6613203": 1796344833.3668997,
+    "title:Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled": 1796344833.3668997,
+    "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1796344852.236186,
+    "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1796344852.236186
   },
   "events": [
-    {
-      "key": "印菲布拉莫斯飛彈聯合演訓",
-      "timestamp": 1796085638.3766496
-    },
     {
       "key": "YFQ-42A無人機彈艙試射",
       "timestamp": 1796088047.6017513
@@ -2376,6 +2374,10 @@
     {
       "key": "美德競標新型超級巡防艦",
       "timestamp": 1796337645.4010923
+    },
+    {
+      "key": "新型低成本巡弋飛彈",
+      "timestamp": 1796344839.1879587
     }
   ]
 }
