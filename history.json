@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/accelerating-modern-air-defense-for-the-armys-light-maneuver-forces": 1796132445.4214308,
-    "https://breakingdefense.com/?p=102116": 1796132445.4214308,
-    "title:Accelerating modern air defense for the Army’s light, maneuver forces": 1796132445.4214308,
-    "https://www.cna.com.tw/news/acn/202612010332.aspx": 1796132448.4239693,
-    "CNA/2026-12-01/202612010332": 1796132448.4239693,
-    "title:台博館接待加拿大媒體團收炸彈恐嚇信 陸委會：嚴厲譴責": 1796132448.4239693,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796132460.7423375,
-    "https://www.atlanticcouncil.org/?p=963330": 1796132460.7423375,
-    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796132460.7423375,
-    "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility": 1796132460.871407,
-    "https://one.sightlinemg.com/defensenews/?p=88402": 1796132460.871407,
-    "title:Estonia fully shuts border with Russia after months of increased hostility": 1796132460.871407,
-    "https://www.defensenews.com/opinion/2026/12/01/blue-homeland-stakes-a-broader-vision-for-turkeys-surrounding-waters": 1796133667.5043657,
-    "https://one.sightlinemg.com/defensenews/?p=88415": 1796133667.5043657,
-    "title:‘Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters": 1796133667.5043657,
-    "https://www.youtube.com/shorts/A-qYTRC4KKM": 1796134833.9035428,
-    "yt:video:A-qYTRC4KKM": 1796134833.9035428,
-    "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1796134833.9035428,
-    "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense": 1796134837.1291327,
-    "https://breakingdefense.com/?p=102133": 1796134837.1291327,
-    "title:Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense": 1796134837.1291327,
     "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796137254.9950418,
     "https://news.usni.org/?p=126963": 1796137254.9950418,
     "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796137254.9950418,
@@ -1949,25 +1928,18 @@
     "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796389285.0833156,
     "https://www.cna.com.tw/news/ait/202612020324.aspx": 1796391630.4294,
     "CNA/2026-12-02/202612020324": 1796391630.4294,
-    "title:英「最難」資安測試花5個月打造 OpenAI模型6小時內破解": 1796391630.4294
+    "title:英「最難」資安測試花5個月打造 OpenAI模型6小時內破解": 1796391630.4294,
+    "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program": 1796394031.427097,
+    "https://breakingdefense.com/?p=102527": 1796394031.427097,
+    "title:Going CAMPing: Air Force shares timeline for ‘low cost’ containerized missile program": 1796394031.427097,
+    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe": 1796394058.0306635,
+    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/": 1796394058.0306635,
+    "title:After the aftermath: What China’s response to the Shenzhen meeting tells Europe": 1796394058.0306635,
+    "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul": 1796394064.3029385,
+    "https://www.navalnews.com/?p=94628": 1796394064.3029385,
+    "title:Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul": 1796394064.3029385
   },
   "events": [
-    {
-      "key": "台博館恐嚇事件",
-      "timestamp": 1796132450.096141
-    },
-    {
-      "key": "愛沙尼亞關閉俄國邊境",
-      "timestamp": 1796132462.2283094
-    },
-    {
-      "key": "土耳其藍色祖國海洋戰略",
-      "timestamp": 1796133669.3169923
-    },
-    {
-      "key": "埃爾比特鐵鷹無人機攔截器",
-      "timestamp": 1796134838.844286
-    },
     {
       "key": "委內瑞拉後馬杜洛政權轉型",
       "timestamp": 1796137256.5423381
@@ -2431,6 +2403,14 @@
     {
       "key": "英挪26型反潛艦隊",
       "timestamp": 1796389343.239094
+    },
+    {
+      "key": "美軍貨櫃化飛彈研發",
+      "timestamp": 1796394045.8236685
+    },
+    {
+      "key": "土軍SIPER-1D試射",
+      "timestamp": 1796394104.4731865
     }
   ]
 }
