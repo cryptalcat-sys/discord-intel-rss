@@ -1949,7 +1949,13 @@
     "title:It’s Time to Recognize Palestine": 1796378453.6272612,
     "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796378509.4026392,
     "https://warontherocks.com/?p=48764": 1796378509.4026392,
-    "title:Where Soldiers Enjoyed Thanksgiving": 1796378509.4026392
+    "title:Where Soldiers Enjoyed Thanksgiving": 1796378509.4026392,
+    "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year": 1796380831.8238044,
+    "https://one.sightlinemg.com/defensenews/?p=88540": 1796380831.8238044,
+    "title:NATO to launch counter-drone eastern flank deterrence initiative next year": 1796380831.8238044,
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel": 1796380848.666996,
+    "https://www.navalnews.com/?p=94609": 1796380848.666996,
+    "title:Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel": 1796380848.666996
   },
   "events": [
     {
@@ -2427,6 +2433,14 @@
     {
       "key": "美國承認巴勒斯坦",
       "timestamp": 1796378493.9942138
+    },
+    {
+      "key": "北約東翼反無人機防衛",
+      "timestamp": 1796380837.8319926
+    },
+    {
+      "key": "阿爾巴尼亞購艦",
+      "timestamp": 1796380890.5058823
     }
   ]
 }
