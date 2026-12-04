@@ -1919,7 +1919,13 @@
     "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796355646.5502083,
     "title:Kim’s great power plays, from Beijing to Washington": 1796355646.5502083,
     "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1796356866.085735,
-    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796356866.085735
+    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796356866.085735,
+    "https://www.cna.com.tw/news/afe/202612040086.aspx": 1796359234.8128765,
+    "CNA/2026-12-04/202612040086": 1796359234.8128765,
+    "title:擬出席台積電美廠擴建典禮 AWS副總裁：沒有魏哲家活不下去": 1796359234.8128765,
+    "https://www.cna.com.tw/news/ait/202612040059.aspx": 1796359247.135535,
+    "CNA/2026-12-04/202612040059": 1796359247.135535,
+    "title:AWS蓋機房像寫軟體 資料中心建置期縮至12個月": 1796359247.135535
   },
   "events": [
     {
@@ -2385,6 +2391,14 @@
     {
       "key": "東京月台命案中日交鋒",
       "timestamp": 1796353255.1733983
+    },
+    {
+      "key": "台積電美廠與供應鏈",
+      "timestamp": 1796359239.1351337
+    },
+    {
+      "key": "AWS模組化資料中心",
+      "timestamp": 1796359252.9572544
     }
   ]
 }
