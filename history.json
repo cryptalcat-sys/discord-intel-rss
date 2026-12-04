@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says": 1796126451.4206316,
-    "https://www.defensenews.com/news/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/": 1796126451.4206316,
-    "title:Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says": 1796126451.4206316,
-    "https://www.youtube.com/shorts/lsIBs_k1VkE": 1796127631.8816683,
-    "yt:video:lsIBs_k1VkE": 1796127631.8816683,
-    "title:Why China Can’t Develop Advanced Chips Alone | Taiwan Talks #shorts": 1796127631.8816683,
-    "https://www.youtube.com/shorts/vfrhK64hLcc": 1796127631.8817165,
-    "yt:video:vfrhK64hLcc": 1796127631.8817165,
-    "title:Why Cutting China Off From AI Chips Is So Hard | Taiwan Talks #shorts": 1796127631.8817165,
-    "https://www.cna.com.tw/news/acn/202612010300.aspx": 1796127633.1522942,
-    "CNA/2026-12-01/202612010300": 1796127633.1522942,
-    "title:台企聯新任會長韓螢煥就職 稱要促進兩岸交流": 1796127633.1522942,
     "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile": 1796132433.8087835,
     "https://www.navalnews.com/?p=93602": 1796132433.8087835,
     "title:ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile": 1796132433.8087835,
@@ -1955,17 +1943,15 @@
     "title:NATO to launch counter-drone eastern flank deterrence initiative next year": 1796380831.8238044,
     "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel": 1796380848.666996,
     "https://www.navalnews.com/?p=94609": 1796380848.666996,
-    "title:Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel": 1796380848.666996
+    "title:Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel": 1796380848.666996,
+    "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch": 1796389256.209808,
+    "https://one.sightlinemg.com/defensenews/?p=88553": 1796389256.209808,
+    "title:Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch": 1796389256.209808,
+    "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans": 1796389285.0833156,
+    "https://www.navalnews.com/?p=94610": 1796389285.0833156,
+    "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796389285.0833156
   },
   "events": [
-    {
-      "key": "愛國者防空飛彈援烏",
-      "timestamp": 1796126453.0058951
-    },
-    {
-      "key": "台企聯會長交接與兩岸交流",
-      "timestamp": 1796127636.3544533
-    },
     {
       "key": "歐企展出反艦彈道飛彈",
       "timestamp": 1796132435.639686
@@ -2441,6 +2427,14 @@
     {
       "key": "阿爾巴尼亞購艦",
       "timestamp": 1796380890.5058823
+    },
+    {
+      "key": "德軍接收波塞冬",
+      "timestamp": 1796389276.2981136
+    },
+    {
+      "key": "英挪26型反潛艦隊",
+      "timestamp": 1796389343.239094
     }
   ]
 }
