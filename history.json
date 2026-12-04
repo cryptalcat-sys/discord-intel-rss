@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1796140868.2967334,
-    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796140868.2967334,
-    "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay": 1796140869.6962628,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/": 1796140869.6962628,
-    "title:Vengeance becomes first CCA to fire munitions from internal weapons bay": 1796140869.6962628,
-    "https://breakingdefense.com/2026/12/previewing-reagan-and-other-conferences-plus-the-future-of-missile-defense": 1796142037.8483138,
-    "https://breakingdefense.com/?p=102150": 1796142037.8483138,
-    "title:Previewing Reagan and other conferences, plus the future of missile defense": 1796142037.8483138,
-    "https://www.defensenews.com/global/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time": 1796142050.168532,
-    "https://one.sightlinemg.com/defensenews/?p=88434": 1796142050.168532,
-    "title:NATO’s new Arctic force drills with Finnish troops for first time": 1796142050.168532,
-    "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china": 1796142062.5242362,
-    "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796142062.5242362,
-    "https://www.twreporter.org/a/opinion-iwp-cate-dicharry": 1796142072.499585,
-    "title:連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身": 1796142072.499585,
-    "https://www.navalnews.com/naval-news/2026/12/aselsan-and-chilean-shipbuilder-asmar-venture-into-unmanned-systems": 1796143240.8048139,
-    "https://www.navalnews.com/?p=94458": 1796143240.8048139,
-    "title:ASELSAN and Chilean Shipbuilder ASMAR Venture into Unmanned Systems": 1796143240.8048139,
-    "https://breakingdefense.com/2026/12/the-navys-shipbuilding-plan-may-cost-a-lot-more-can-congress-deliver": 1796144456.6668522,
-    "https://breakingdefense.com/?p=102102": 1796144456.6668522,
-    "title:The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?": 1796144456.6668522,
     "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test": 1796148069.9444017,
     "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/": 1796148069.9444017,
     "title:Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test": 1796148069.9444017,
@@ -1960,37 +1939,12 @@
     "title:Moscow’s scorched-orbit option": 1796400057.0816936,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership": 1796400057.5708814,
     "https://www.atlanticcouncil.org/?p=963362": 1796400057.5708814,
-    "title:Advancing electricity abundance for US AI leadership": 1796400057.5708814
+    "title:Advancing electricity abundance for US AI leadership": 1796400057.5708814,
+    "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems": 1796403657.614485,
+    "https://breakingdefense.com/?p=102586": 1796403657.614485,
+    "title:DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems": 1796403657.614485
   },
   "events": [
-    {
-      "key": "通用原子無人僚機實彈射擊",
-      "timestamp": 1796140859.4558208
-    },
-    {
-      "key": "美軍協同戰鬥航空器彈艙試射",
-      "timestamp": 1796140871.4460871
-    },
-    {
-      "key": "雷根國防論壇與飛彈防禦未來",
-      "timestamp": 1796142039.3624117
-    },
-    {
-      "key": "北約芬蘭北極聯合軍演",
-      "timestamp": 1796142052.080536
-    },
-    {
-      "key": "中國世貿組織入會反思",
-      "timestamp": 1796142064.0714858
-    },
-    {
-      "key": "土智無人艦艇產業合作",
-      "timestamp": 1796143242.1821656
-    },
-    {
-      "key": "美國海軍造艦預算與國會博弈",
-      "timestamp": 1796144458.07592
-    },
     {
       "key": "幽靈蝙蝠無人機實彈投擲",
       "timestamp": 1796148071.9508889
@@ -2434,6 +2388,10 @@
     {
       "key": "洛克希德尋求歐洲合作地面JASSM",
       "timestamp": 1796397645.004192
+    },
+    {
+      "key": "美軍天基系統整合",
+      "timestamp": 1796403683.251762
     }
   ]
 }
