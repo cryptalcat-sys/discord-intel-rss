@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612010159.aspx": 1796110833.5607252,
-    "CNA/2026-12-01/202612010159": 1796110833.5607252,
-    "title:中國官媒：金正恩抵達北京": 1796110833.5607252,
     "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance": 1796112048.0789135,
     "https://www.navalnews.com/?p=94414": 1796112048.0789135,
     "title:AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance": 1796112048.0789135,
@@ -1937,13 +1934,15 @@
     "title:憂美中俄峰會遭出賣 北韓向中討說法｜ 公共電視 - 尖鋒對話": 1796368199.2859366,
     "https://www.cna.com.tw/news/ait/202612020189.aspx": 1796368201.0664775,
     "CNA/2026-12-02/202612020189": 1796368201.0664775,
-    "title:告別盲目快轉 NBA推AI戰報幫跨時區球迷挑重播": 1796368201.0664775
+    "title:告別盲目快轉 NBA推AI戰報幫跨時區球迷挑重播": 1796368201.0664775,
+    "https://www.cna.com.tw/news/ait/202612040141.aspx": 1796370053.2283182,
+    "CNA/2026-12-04/202612040141": 1796370053.2283182,
+    "title:輝達晶片走私風波 中國取得管道及國產技術進展受關注": 1796370053.2283182,
+    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1796370068.5585117,
+    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1796370068.5585117,
+    "title:The future of the EU": 1796370068.5585117
   },
   "events": [
-    {
-      "key": "中朝高層國是訪問",
-      "timestamp": 1796110834.8837779
-    },
     {
       "key": "澳完成維修維吉尼亞級潛艦",
       "timestamp": 1796112049.6978412
@@ -2423,6 +2422,10 @@
     {
       "key": "中共經濟會議與輿論引導",
       "timestamp": 1796366433.0731106
+    },
+    {
+      "key": "輝達晶片走私風波",
+      "timestamp": 1796370057.4400444
     }
   ]
 }
