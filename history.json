@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796092840.712131,
-    "https://www.twz.com/?p=6611756": 1796092840.712131,
-    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled": 1796092840.712131,
     "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796095234.6387112,
     "title:Kim’s great power plays, from Beijing to Washington": 1796095234.6387112,
     "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1796096433.1952758,
@@ -1914,13 +1911,14 @@
     "https://www.twz.com/?p=6611769": 1796348435.9869235,
     "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796348435.9869235,
     "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1796349654.3660684,
-    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796349654.3660684
+    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796349654.3660684,
+    "https://www.cna.com.tw/news/acn/202612040048.aspx": 1796353249.5061176,
+    "CNA/2026-12-04/202612040048": 1796353249.5061176,
+    "title:東京月台命案激起日本民憤 中國官方迄無回應": 1796353249.5061176,
+    "https://www.lowyinstitute.org/the-interpreter/asking-who-will-be-the-next-un-secretary-general-is-the-wrong-question": 1796353270.1983252,
+    "title:Asking “who will be the next UN Secretary-General” is the wrong question": 1796353270.1983252
   },
   "events": [
-    {
-      "key": "美海岸防衛隊新直升機亮相",
-      "timestamp": 1796092842.2393308
-    },
     {
       "key": "北韓大國博弈",
       "timestamp": 1796095273.1680398
@@ -2388,6 +2386,10 @@
     {
       "key": "巴拉圭維繫對台邦交",
       "timestamp": 1796349657.789007
+    },
+    {
+      "key": "東京月台命案中日交鋒",
+      "timestamp": 1796353255.1733983
     }
   ]
 }
