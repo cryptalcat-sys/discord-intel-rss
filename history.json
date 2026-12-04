@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796138441.3434231,
-    "https://www.atlanticcouncil.org/?p=963341": 1796138441.3434231,
-    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796138441.3434231,
     "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike": 1796139648.412915,
     "https://one.sightlinemg.com/defensenews/news/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/": 1796139648.412915,
     "title:Boeing’s Ghost Bat combat drone executes its first air-to-ground strike": 1796139648.412915,
@@ -1952,7 +1949,13 @@
     "title:France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet": 1796396455.411404,
     "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission": 1796396487.6708546,
     "https://breakingdefense.com/?p=102630": 1796396487.6708546,
-    "title:Inside the changing submarine hunt and the MH-60R’s expanding mission": 1796396487.6708546
+    "title:Inside the changing submarine hunt and the MH-60R’s expanding mission": 1796396487.6708546,
+    "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec": 1796397631.528496,
+    "https://breakingdefense.com/?p=102627": 1796397631.528496,
+    "title:Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec": 1796397631.528496,
+    "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796397654.508157,
+    "https://news.usni.org/?p=126963": 1796397654.508157,
+    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796397654.508157
   },
   "events": [
     {
@@ -2426,6 +2429,10 @@
     {
       "key": "俄影子艦隊查緝",
       "timestamp": 1796396479.2375536
+    },
+    {
+      "key": "洛克希德尋求歐洲合作地面JASSM",
+      "timestamp": 1796397645.004192
     }
   ]
 }
