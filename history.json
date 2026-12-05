@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1796204456.8219402,
-    "1135783": 1796204456.8219402,
-    "title:The Paradox of Iranian Power": 1796204456.8219402,
-    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings": 1796205649.5625632,
-    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings/": 1796205649.5625632,
-    "title:Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings": 1796205649.5625632,
-    "https://www.foreignaffairs.com/united-states/after-american-primacy": 1796205650.1210847,
-    "1135797": 1796205650.1210847,
-    "title:After American Primacy": 1796205650.1210847,
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1796205661.281825,
-    "https://warontherocks.com/?p=48709": 1796205661.281825,
-    "title:Battlefield Power Is Running Short": 1796205661.281825,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1796205661.2818556,
-    "https://warontherocks.com/?p=48759": 1796205661.2818556,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796205661.2818556,
     "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker": 1796208044.6584969,
     "https://www.navalnews.com/?p=94484": 1796208044.6584969,
     "title:Operation ATALANTA Boards First Russian Shadow Fleet Tanker": 1796208044.6584969,
@@ -1776,13 +1761,15 @@
     "title:陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」": 1796463634.5612366,
     "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier": 1796463638.9492922,
     "https://www.navalnews.com/?p=94638": 1796463638.9492922,
-    "title:Video: Kership Unveils SV70 DC Drone Carrier": 1796463638.9492922
+    "title:Video: Kership Unveils SV70 DC Drone Carrier": 1796463638.9492922,
+    "https://www.youtube.com/shorts/A0mtst3Fjc4": 1796466038.6825697,
+    "yt:video:A0mtst3Fjc4": 1796466038.6825697,
+    "title:Ex-US Admiral: Philippines’ BrahMos Complicates China’s Plans | Taiwan Talks #shorts": 1796466038.6825697,
+    "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending": 1796466039.0163178,
+    "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/": 1796466039.0163178,
+    "title:Plot twist: How Europeans can rewrite the Lukoil saga’s ending": 1796466039.0163178
   },
   "events": [
-    {
-      "key": "美國對外政策轉型",
-      "timestamp": 1796205652.0326471
-    },
     {
       "key": "歐盟登臨俄艦影子油輪",
       "timestamp": 1796208046.6684022
