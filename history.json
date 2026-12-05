@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796209251.818188,
-    "1135782": 1796209251.818188,
-    "title:How Europe Comes Apart": 1796209251.818188,
-    "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design": 1796210434.2649493,
-    "https://one.sightlinemg.com/defensenews/?p=88468": 1796210434.2649493,
-    "title:How drones and hypersonic missiles are shaping naval radar design": 1796210434.2649493,
-    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks": 1796211641.4176579,
-    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks/": 1796211641.4176579,
-    "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1796211641.4176579,
-    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1796212854.0138886,
-    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1796212854.0138886,
-    "title:COP31 failed, but the green transition has not": 1796212854.0138886,
     "https://www.cna.com.tw/news/acn/202612020315.aspx": 1796217637.6036248,
     "CNA/2026-12-02/202612020315": 1796217637.6036248,
     "title:陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃": 1796217637.6036248,
@@ -1788,13 +1776,12 @@
     "title:Battlefield Power Is Running Short": 1796467249.5320532,
     "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1796467249.532101,
     "https://warontherocks.com/?p=48759": 1796467249.532101,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796467249.532101
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796467249.532101,
+    "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference": 1796475650.3401613,
+    "https://breakingdefense.com/?p=102364": 1796475650.3401613,
+    "title:Trump heads to Reagan: What to expect from the president, and the conference": 1796475650.3401613
   },
   "events": [
-    {
-      "key": "反無人機雷達設計",
-      "timestamp": 1796210451.4596736
-    },
     {
       "key": "金廈大橋跨境基建爭議",
       "timestamp": 1796217638.8807101
