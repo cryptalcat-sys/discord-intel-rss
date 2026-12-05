@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions": 1796234473.7461886,
-    "https://www.twz.com/?p=6612349": 1796234473.7461886,
-    "title:Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions": 1796234473.7461886,
-    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested": 1796234473.7462947,
-    "https://www.twz.com/?p=6612364": 1796234473.7462947,
-    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1796234473.7462947,
     "https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show": 1796235649.730583,
     "https://www.navalnews.com/?p=94526": 1796235649.730583,
     "title:Tridentis Unveils Clean-Sheet ‘SUPER FRIGATE’ Concept at WorkBoat Show": 1796235649.730583,
@@ -1783,17 +1777,12 @@
     "title:Networked nationalism: The global ambitions of Spain’s Vox party": 1796491246.0093846,
     "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults": 1796493649.2184508,
     "https://breakingdefense.com/?p=102510": 1796493649.2184508,
-    "title:Could Congress derail Trump’s plans for steam-powered catapults?": 1796493649.2184508
+    "title:Could Congress derail Trump’s plans for steam-powered catapults?": 1796493649.2184508,
+    "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea": 1796494830.295137,
+    "https://news.usni.org/?p=126991": 1796494830.295137,
+    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1796494830.295137
   },
   "events": [
-    {
-      "key": "阿拉伯海攔查油輪",
-      "timestamp": 1796234464.3542523
-    },
-    {
-      "key": "以色列箭四型防空試驗",
-      "timestamp": 1796234475.5443478
-    },
     {
       "key": "美企超級巡防艦概念發表",
       "timestamp": 1796235651.403354
