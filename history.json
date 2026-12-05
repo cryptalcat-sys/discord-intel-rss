@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal": 1796200843.0161054,
-    "https://warontherocks.com/?p=48857": 1796200843.0161054,
-    "title:Mapping the Nvidia Scandal": 1796200843.0161054,
-    "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security": 1796200852.8653738,
-    "https://warontherocks.com/?p=48780": 1796200852.8653738,
-    "title:The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security": 1796200852.8653738,
-    "https://www.foreignaffairs.com/russia/putins-new-hostage-bank": 1796202049.149812,
-    "1135793": 1796202049.149812,
-    "title:Putin’s New Hostage Bank": 1796202049.149812,
-    "https://www.foreignaffairs.com/united-states/why-saudi-arabia-cant-defend-itself": 1796202049.149856,
-    "1135792": 1796202049.149856,
-    "title:Why Saudi Arabia Can’t Defend Itself": 1796202049.149856,
-    "https://www.youtube.com/shorts/Q_VTuiRCxvs": 1796202050.3583875,
-    "yt:video:Q_VTuiRCxvs": 1796202050.3583875,
-    "title:選前之夜陸戰催票 沈靠空戰不受影響｜ 公共電視 - 尖鋒對話": 1796202050.3583875,
-    "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1796202050.8833625,
-    "https://warontherocks.com/?p=48724": 1796202050.8833625,
-    "title:George Washington’s Thanksgiving Proclamation": 1796202050.8833625,
-    "https://www.youtube.com/shorts/ZEHA2KD7WIY": 1796202057.3538072,
-    "yt:video:ZEHA2KD7WIY": 1796202057.3538072,
-    "title:Why China Wants a Base at Scarborough Shoal | Taiwan Talks #shorts": 1796202057.3538072,
     "https://www.youtube.com/shorts/T7BbxE1MiXk": 1796203230.5581274,
     "yt:video:T7BbxE1MiXk": 1796203230.5581274,
     "title:洋流造勢全台風潮 催出藍綠對決基本盤｜ 公共電視 - 尖鋒對話": 1796203230.5581274,
@@ -1774,13 +1753,18 @@
     "title:紐時：輝達、蘋果仍仰賴台製晶片 台積電亞利桑那廠難改變現況": 1796458835.8752363,
     "https://www.youtube.com/shorts/yUJM4ONhKz4": 1796460041.0042007,
     "yt:video:yUJM4ONhKz4": 1796460041.0042007,
-    "title:許信良看台灣民主 稱洋流成＂歷史洪流＂｜ 公共電視 - 尖鋒對話": 1796460041.0042007
+    "title:許信良看台灣民主 稱洋流成＂歷史洪流＂｜ 公共電視 - 尖鋒對話": 1796460041.0042007,
+    "https://www.cna.com.tw/news/acn/202612050138.aspx": 1796461244.2634325,
+    "CNA/2026-12-05/202612050138": 1796461244.2634325,
+    "title:專家：美中科技競爭預期持續升高 台商面臨雙重法遵風險": 1796461244.2634325,
+    "https://www.youtube.com/shorts/P5D8LJ9H3WU": 1796461256.0625536,
+    "yt:video:P5D8LJ9H3WU": 1796461256.0625536,
+    "title:韓流.洋流政壇新秀 政壇狂潮屢見不鮮｜ 公共電視 - 尖鋒對話": 1796461256.0625536,
+    "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously": 1796461256.9948199,
+    "https://warontherocks.com/?p=48848": 1796461256.9948199,
+    "title:Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.": 1796461256.9948199
   },
   "events": [
-    {
-      "key": "輝達執行長涉諜風波",
-      "timestamp": 1796200844.8636067
-    },
     {
       "key": "利比亞國民軍服役土耳其軍艦",
       "timestamp": 1796204436.1602032
@@ -2204,6 +2188,10 @@
     {
       "key": "台積電美廠與晶片依賴",
       "timestamp": 1796458837.6018746
+    },
+    {
+      "key": "美中科技競爭與法遵",
+      "timestamp": 1796461246.395176
     }
   ]
 }
