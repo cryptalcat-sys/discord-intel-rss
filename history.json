@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612020315.aspx": 1796217637.6036248,
-    "CNA/2026-12-02/202612020315": 1796217637.6036248,
-    "title:陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃": 1796217637.6036248,
     "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace": 1796218838.5318131,
     "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/": 1796218838.5318131,
     "title:Bosnia and Herzegovina: The price of peace": 1796218838.5318131,
@@ -1779,13 +1776,18 @@
     "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796467249.532101,
     "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference": 1796475650.3401613,
     "https://breakingdefense.com/?p=102364": 1796475650.3401613,
-    "title:Trump heads to Reagan: What to expect from the president, and the conference": 1796475650.3401613
+    "title:Trump heads to Reagan: What to expect from the president, and the conference": 1796475650.3401613,
+    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796476831.4993398,
+    "1135782": 1796476831.4993398,
+    "title:How Europe Comes Apart": 1796476831.4993398,
+    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks": 1796476838.8801672,
+    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks/": 1796476838.8801672,
+    "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1796476838.8801672,
+    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1796476838.880497,
+    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1796476838.880497,
+    "title:COP31 failed, but the green transition has not": 1796476838.880497
   },
   "events": [
-    {
-      "key": "金廈大橋跨境基建爭議",
-      "timestamp": 1796217638.8807101
-    },
     {
       "key": "東海軍機戰備巡航",
       "timestamp": 1796220067.8306406
