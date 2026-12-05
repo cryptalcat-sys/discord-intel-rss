@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show": 1796235649.730583,
-    "https://www.navalnews.com/?p=94526": 1796235649.730583,
-    "title:Tridentis Unveils Clean-Sheet ‘SUPER FRIGATE’ Concept at WorkBoat Show": 1796235649.730583,
-    "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1796235660.5389462,
-    "https://www.atlanticcouncil.org/?p=964120": 1796235660.5389462,
-    "title:The risks of US dependence on Nvidia—and how to manage them": 1796235660.5389462,
-    "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack": 1796236835.9391856,
-    "https://warontherocks.com/?p=48867": 1796236835.9391856,
-    "title:What Are the Real Risks of a Dirty Bomb Attack?": 1796236835.9391856,
     "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys": 1796239236.6921442,
     "https://warontherocks.com/?p=48830": 1796239236.6921442,
     "title:Bold Abroad, Guarded at Home: Understanding the Two Zelenskys": 1796239236.6921442,
@@ -1780,21 +1771,15 @@
     "title:Could Congress derail Trump’s plans for steam-powered catapults?": 1796493649.2184508,
     "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea": 1796494830.295137,
     "https://news.usni.org/?p=126991": 1796494830.295137,
-    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1796494830.295137
+    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1796494830.295137,
+    "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions": 1796496050.3087819,
+    "https://www.twz.com/?p=6612349": 1796496050.3087819,
+    "title:Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions": 1796496050.3087819,
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested": 1796496050.308819,
+    "https://www.twz.com/?p=6612364": 1796496050.308819,
+    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1796496050.308819
   },
   "events": [
-    {
-      "key": "美企超級巡防艦概念發表",
-      "timestamp": 1796235651.403354
-    },
-    {
-      "key": "美對輝達與台灣依賴",
-      "timestamp": 1796235662.0345798
-    },
-    {
-      "key": "伊朗涉嫌髒彈威脅",
-      "timestamp": 1796236837.6529288
-    },
     {
       "key": "美中晶片禁令與中國科技巨擘應對",
       "timestamp": 1796239242.169887
