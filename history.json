@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker": 1796208044.6584969,
-    "https://www.navalnews.com/?p=94484": 1796208044.6584969,
-    "title:Operation ATALANTA Boards First Russian Shadow Fleet Tanker": 1796208044.6584969,
     "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796209251.818188,
     "1135782": 1796209251.818188,
     "title:How Europe Comes Apart": 1796209251.818188,
@@ -1767,13 +1764,33 @@
     "title:Ex-US Admiral: Philippines’ BrahMos Complicates China’s Plans | Taiwan Talks #shorts": 1796466038.6825697,
     "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending": 1796466039.0163178,
     "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/": 1796466039.0163178,
-    "title:Plot twist: How Europeans can rewrite the Lukoil saga’s ending": 1796466039.0163178
+    "title:Plot twist: How Europeans can rewrite the Lukoil saga’s ending": 1796466039.0163178,
+    "https://www.foreignaffairs.com/united-states/after-american-primacy": 1796467229.6109874,
+    "1135797": 1796467229.6109874,
+    "title:After American Primacy": 1796467229.6109874,
+    "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1796467229.6116621,
+    "1135783": 1796467229.6116621,
+    "title:The Paradox of Iranian Power": 1796467229.6116621,
+    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings": 1796467230.4787855,
+    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings/": 1796467230.4787855,
+    "title:Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings": 1796467230.4787855,
+    "https://www.cna.com.tw/news/ait/202612030260.aspx": 1796467230.84271,
+    "CNA/2026-12-03/202612030260": 1796467230.84271,
+    "title:科技巨頭聯名疾呼升級加密技術 美國安局示警AI新發現構成威脅": 1796467230.84271,
+    "https://www.youtube.com/shorts/d8oabzUCQIQ": 1796467232.047417,
+    "yt:video:d8oabzUCQIQ": 1796467232.047417,
+    "title:Why Basco Matters to US-Philippine Defense | Taiwan Talks #shorts": 1796467232.047417,
+    "https://www.cna.com.tw/news/acn/202612050187.aspx": 1796467233.4716306,
+    "CNA/2026-12-05/202612050187": 1796467233.4716306,
+    "title:專家：2027年中共首要重建軍隊幹部 台海軍事衝突風險低": 1796467233.4716306,
+    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1796467249.5320532,
+    "https://warontherocks.com/?p=48709": 1796467249.5320532,
+    "title:Battlefield Power Is Running Short": 1796467249.5320532,
+    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1796467249.532101,
+    "https://warontherocks.com/?p=48759": 1796467249.532101,
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796467249.532101
   },
   "events": [
-    {
-      "key": "歐盟登臨俄艦影子油輪",
-      "timestamp": 1796208046.6684022
-    },
     {
       "key": "反無人機雷達設計",
       "timestamp": 1796210451.4596736
@@ -2189,6 +2206,10 @@
     {
       "key": "法企發表SV70無人母艦",
       "timestamp": 1796463640.4995995
+    },
+    {
+      "key": "2027台海軍事衝突風險",
+      "timestamp": 1796467237.0645158
     }
   ]
 }
