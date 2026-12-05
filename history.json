@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/uzbekistan-seeks-foreign-investment-as-water-crisis-deepens": 1796247634.5152986,
-    "https://jamestown.org/?p=887132": 1796247634.5152986,
-    "title:Uzbekistan Seeks Foreign Investment as Water Crisis Deepens": 1796247634.5152986,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1796248850.98736,
     "https://www.atlanticcouncil.org/?p=963549": 1796248850.98736,
     "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1796248850.98736,
@@ -1792,7 +1789,19 @@
     "title:Laser focused: Caudle urges Pentagon-wide directed energy strategy": 1796505635.1614995,
     "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products": 1796506039.2384992,
     "https://breakingdefense.com/?p=102590": 1796506039.2384992,
-    "title:Army CTO urges industry teamwork to increase interoperability for modeling and simulation products": 1796506039.2384992
+    "title:Army CTO urges industry teamwork to increase interoperability for modeling and simulation products": 1796506039.2384992,
+    "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons": 1796506831.0363712,
+    "https://www.twz.com/?p=6613760": 1796506831.0363712,
+    "title:Mystery Chinese Trimaran Is A Stealthy Drone Arsenal Ship Built Around Containerized Weapons": 1796506831.0363712,
+    "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft": 1796506841.3510711,
+    "https://www.twz.com/?p=6612560": 1796506841.3510711,
+    "title:China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft": 1796506841.3510711,
+    "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover": 1796506841.3517191,
+    "https://www.twz.com/?p=6611474": 1796506841.3517191,
+    "title:High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover": 1796506841.3517191,
+    "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81": 1796506847.3513265,
+    "https://www.navalnews.com/?p=94668": 1796506847.3513265,
+    "title:HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)": 1796506847.3513265
   },
   "events": [
     {
@@ -2158,6 +2167,14 @@
     {
       "key": "五角大廈導能武器戰略",
       "timestamp": 1796505636.9128277
+    },
+    {
+      "key": "上海造船廠隱形三體無人母艦",
+      "timestamp": 1796506833.3487568
+    },
+    {
+      "key": "美軍建造多莉米勒號航母",
+      "timestamp": 1796506849.241002
     }
   ]
 }
