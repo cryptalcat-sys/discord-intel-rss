@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612020155.aspx": 1796196032.3306856,
-    "CNA/2026-12-02/202612020155": 1796196032.3306856,
-    "title:中國籍男子無視國際刑警大會期間禁飛令 被港警逮捕": 1796196032.3306856,
-    "https://www.cna.com.tw/news/acn/202612020183.aspx": 1796196046.7000341,
-    "CNA/2026-12-02/202612020183": 1796196046.7000341,
-    "title:巴西延長對中國公民免簽政策": 1796196046.7000341,
-    "https://www.cna.com.tw/news/acn/202612020153.aspx": 1796196055.8604674,
-    "CNA/2026-12-02/202612020153": 1796196055.8604674,
-    "title:國台辦記者會聚焦九合一選舉 陸方稱國共交流仍重要": 1796196055.8604674,
     "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1796197234.06119,
     "https://www.atlanticcouncil.org/?p=962202": 1796197234.06119,
     "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1796197234.06119,
@@ -1779,21 +1770,12 @@
     "title:矽谷人形機器人峰會 美國製造崛起、中企受衝擊浮現": 1796452837.0687659,
     "https://www.cna.com.tw/news/acn/202612050107.aspx": 1796452839.068614,
     "CNA/2026-12-05/202612050107": 1796452839.068614,
-    "title:福建高速公路隧道火燒車26死 陸委會表達慰問": 1796452839.068614
+    "title:福建高速公路隧道火燒車26死 陸委會表達慰問": 1796452839.068614,
+    "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz": 1796455241.485847,
+    "https://www.twz.com/?p=6613741": 1796455241.485847,
+    "title:F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz": 1796455241.485847
   },
   "events": [
-    {
-      "key": "港島無人機禁飛遭捕",
-      "timestamp": 1796196033.8635678
-    },
-    {
-      "key": "中巴免簽政策延長",
-      "timestamp": 1796196047.8597171
-    },
-    {
-      "key": "國台辦回應台灣九合一",
-      "timestamp": 1796196057.0507555
-    },
     {
       "key": "輝達執行長涉諜風波",
       "timestamp": 1796200844.8636067
@@ -2209,6 +2191,10 @@
     {
       "key": "福建隧道火燒車事件",
       "timestamp": 1796452844.8652952
+    },
+    {
+      "key": "霍爾木茲無人艇救援",
+      "timestamp": 1796455243.5732367
     }
   ]
 }
