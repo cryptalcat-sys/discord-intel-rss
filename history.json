@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612020323.aspx": 1796220060.4978144,
-    "CNA/2026-12-02/202612020323": 1796220060.4978144,
-    "title:中國發布軍機東海戰備巡航 聲稱回應日本侵權挑釁": 1796220060.4978144,
-    "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel": 1796221236.8581052,
-    "https://breakingdefense.com/?p=102320": 1796221236.8581052,
-    "title:Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel": 1796221236.8581052,
     "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle": 1796222440.5796041,
     "https://www.navalnews.com/?p=94492": 1796222440.5796041,
     "title:Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle": 1796222440.5796041,
@@ -1791,13 +1785,12 @@
     "title:Ali al-Amoudi": 1796479253.4705036,
     "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih": 1796479253.47054,
     "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih/": 1796479253.47054,
-    "title:Nafiz Sobaih": 1796479253.47054
+    "title:Nafiz Sobaih": 1796479253.47054,
+    "https://www.cna.com.tw/news/acn/202612050214.aspx": 1796480437.384904,
+    "CNA/2026-12-05/202612050214": 1796480437.384904,
+    "title:邱垂正出席移民節活動：陸委會是大家最堅實後盾": 1796480437.384904
   },
   "events": [
-    {
-      "key": "東海軍機戰備巡航",
-      "timestamp": 1796220067.8306406
-    },
     {
       "key": "英軍無人艇部署",
       "timestamp": 1796222447.4490714
@@ -2205,6 +2198,10 @@
     {
       "key": "2027台海軍事衝突風險",
       "timestamp": 1796467237.0645158
+    },
+    {
+      "key": "陸委會移民節表態",
+      "timestamp": 1796480477.163654
     }
   ]
 }
