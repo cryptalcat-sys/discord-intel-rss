@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/russias-merchant-of-death-facilitates-moscows-interests-in-africa": 1796246446.6339257,
-    "https://jamestown.org/?p=887178": 1796246446.6339257,
-    "title:Russia’s Merchant of Death Facilitates Moscow’s Interests in Africa": 1796246446.6339257,
     "https://jamestown.org/georgia-and-azerbaijan-agree-to-accelerate-border-talks-despite-church-dispute": 1796246456.0819917,
     "https://jamestown.org/?p=887174": 1796246456.0819917,
     "title:Georgia and Azerbaijan Agree to Accelerate Border Talks Despite Church Dispute": 1796246456.0819917,
@@ -1795,13 +1792,15 @@
     "title:The Rohingya genocide ruling faces a geopolitical test": 1796503232.2905273,
     "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general": 1796504456.336579,
     "https://www.twz.com/?p=6613767": 1796504456.336579,
-    "title:New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific": 1796504456.336579
+    "title:New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific": 1796504456.336579,
+    "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza": 1796505629.2727685,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/": 1796505629.2727685,
+    "title:US general discusses peacekeeping force in southern Gaza": 1796505629.2727685,
+    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy": 1796505635.1614995,
+    "https://breakingdefense.com/?p=102842": 1796505635.1614995,
+    "title:Laser focused: Caudle urges Pentagon-wide directed energy strategy": 1796505635.1614995
   },
   "events": [
-    {
-      "key": "俄羅斯拓展非洲影響力",
-      "timestamp": 1796246448.0816042
-    },
     {
       "key": "格阿邊界談判",
       "timestamp": 1796246467.9565418
@@ -2169,6 +2168,10 @@
     {
       "key": "美軍司令揭露中國軌道飛彈測試",
       "timestamp": 1796504458.1301012
+    },
+    {
+      "key": "五角大廈導能武器戰略",
+      "timestamp": 1796505636.9128277
     }
   ]
 }
