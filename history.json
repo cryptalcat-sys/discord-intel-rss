@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys": 1796239236.6921442,
-    "https://warontherocks.com/?p=48830": 1796239236.6921442,
-    "title:Bold Abroad, Guarded at Home: Understanding the Two Zelenskys": 1796239236.6921442,
-    "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time": 1796239240.3211863,
-    "https://www.twz.com/?p=6611423": 1796239240.3211863,
-    "title:Ukraine Shows One Of Its Most Prized Weapons For The First Time": 1796239240.3211863,
-    "https://www.cna.com.tw/news/acn/202612030009.aspx": 1796239240.5290725,
-    "CNA/2026-12-03/202612030009": 1796239240.5290725,
-    "title:路透：美加強晶片管制後 騰訊阿里巴巴字節跳動加買中製品": 1796239240.5290725,
-    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/governor-josh-shapiro-on-trump-iran-and-the-future-of-us-foreign-policy": 1796240432.6341147,
-    "https://www.atlanticcouncil.org/?p=962807": 1796240432.6341147,
-    "title:Governor Josh Shapiro on Trump, Iran, and the future of US foreign policy": 1796240432.6341147,
-    "https://www.twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt": 1796240433.1079087,
-    "https://www.twz.com/?p=6611065": 1796240433.1079087,
-    "title:Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt": 1796240433.1079087,
     "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes": 1796240444.2636013,
     "https://news.usni.org/?p=126909": 1796240444.2636013,
     "title:Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes": 1796240444.2636013,
@@ -1786,13 +1771,15 @@
     "title:The risks of US dependence on Nvidia—and how to manage them": 1796497252.7349303,
     "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise": 1796497255.7744534,
     "https://www.twz.com/?p=6612864": 1796497255.7744534,
-    "title:USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise": 1796497255.7744534
+    "title:USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise": 1796497255.7744534,
+    "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market": 1796499627.6715212,
+    "https://www.twz.com/?p=6612909": 1796499627.6715212,
+    "title:China’s New Lightweight Stealth Fighter Aimed At The Export Market (Updated)": 1796499627.6715212,
+    "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges": 1796499631.254202,
+    "https://breakingdefense.com/?p=102537": 1796499631.254202,
+    "title:Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges": 1796499631.254202
   },
   "events": [
-    {
-      "key": "美中晶片禁令與中國科技巨擘應對",
-      "timestamp": 1796239242.169887
-    },
     {
       "key": "美參院推進海軍高層人事",
       "timestamp": 1796242848.3831403
