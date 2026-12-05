@@ -1,27 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/australia-wants-to-regulate-ai-the-way-it-tamed-social-media": 1796175643.8609521,
-    "title:Australia wants to regulate AI the way it tamed social media": 1796175643.8609521,
-    "https://www.lowyinstitute.org/the-interpreter/singapore-and-japan-at-60-ageing-well-together": 1796176846.600173,
-    "title:Singapore and Japan at 60: Ageing well together": 1796176846.600173,
-    "https://www.cna.com.tw/news/ait/202612020031.aspx": 1796176852.5798857,
-    "CNA/2026-12-02/202612020031": 1796176852.5798857,
-    "title:AWS首推開源權重模型Ergo 整合新晶片加速推論": 1796176852.5798857,
-    "https://www.cna.com.tw/news/ait/202612020025.aspx": 1796176862.3766015,
-    "CNA/2026-12-02/202612020025": 1796176862.3766015,
-    "title:AWS自研新晶片效能增10倍 2年內部署200萬顆輝達GPU": 1796176862.3766015,
-    "https://www.cna.com.tw/news/acn/202612020040.aspx": 1796179236.0808089,
-    "CNA/2026-12-02/202612020040": 1796179236.0808089,
-    "title:分析：中共上海市委書記新人選可能即將拍板": 1796179236.0808089,
-    "https://www.cna.com.tw/news/acn/202612020055.aspx": 1796181630.6047125,
-    "CNA/2026-12-02/202612020055": 1796181630.6047125,
-    "title:中國整治微短劇低俗同質內容 將減少「霸總」、「穿越」等題材": 1796181630.6047125,
-    "https://www.cna.com.tw/news/ait/202612020065.aspx": 1796181647.3221,
-    "CNA/2026-12-02/202612020065": 1796181647.3221,
-    "title:黃仁勳結束馬拉松式約談 輝達：將與新國會充分合作": 1796181647.3221,
-    "https://www.cna.com.tw/news/acn/202612020088.aspx": 1796184053.8553977,
-    "CNA/2026-12-02/202612020088": 1796184053.8553977,
-    "title:2026兩岸企業家峰會8日廈門登場": 1796184053.8553977,
     "https://www.cna.com.tw/news/aopl/202611300077.aspx": 1796185228.2366257,
     "CNA/2026-11-30/202611300077": 1796185228.2366257,
     "title:SpaceX否認伊朗用星鏈攻擊美軍 斥華郵報導不實": 1796185228.2366257,
@@ -1758,33 +1736,15 @@
     "title:Cockroach Janata Party: how India tried to delete its protesters’ app": 1796434840.1455555,
     "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1796434840.7570295,
     "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1796434840.7570295,
-    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796434840.7570295
+    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796434840.7570295,
+    "https://www.cna.com.tw/news/ait/202612030093.aspx": 1796443251.109115,
+    "CNA/2026-12-03/202612030093": 1796443251.109115,
+    "title:AI耗電有解？AWS攜新創向腦細胞取經、AI生成快10倍": 1796443251.109115,
+    "https://www.cna.com.tw/news/acn/202612050043.aspx": 1796443259.9801092,
+    "CNA/2026-12-05/202612050043": 1796443259.9801092,
+    "title:傳中國利用在軌衛星發射武器 攔截地面發射飛彈": 1796443259.9801092
   },
   "events": [
-    {
-      "key": "AWS開源模型與晶片發表",
-      "timestamp": 1796176854.3760026
-    },
-    {
-      "key": "AWS自研AI晶片擴張",
-      "timestamp": 1796176864.381647
-    },
-    {
-      "key": "上海市委書記人事更迭",
-      "timestamp": 1796179237.5388038
-    },
-    {
-      "key": "中國微短劇內容整治",
-      "timestamp": 1796181632.4382167
-    },
-    {
-      "key": "輝達黃仁勳國安約談",
-      "timestamp": 1796181648.575754
-    },
-    {
-      "key": "兩岸企業家峰會",
-      "timestamp": 1796184055.1170194
-    },
     {
       "key": "中共黨內整肅與思想鬥爭",
       "timestamp": 1796187648.8300514
