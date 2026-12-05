@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612020112.aspx": 1796187656.8306153,
-    "CNA/2026-12-02/202612020112": 1796187656.8306153,
-    "title:九合一藍綠版圖變 國台辦重彈縣市經貿交流需政治基礎舊調": 1796187656.8306153,
     "https://www.cna.com.tw/news/acn/202612020138.aspx": 1796191257.5009,
     "CNA/2026-12-02/202612020138": 1796191257.5009,
     "title:兩岸航班航線減少 國台辦稱做好2027春節加班機準備": 1796191257.5009,
@@ -1744,13 +1741,44 @@
     "title:Australia wants to regulate AI the way it tamed social media": 1796443404.5502753,
     "https://www.cna.com.tw/news/ait/202612030118.aspx": 1796446847.7053022,
     "CNA/2026-12-03/202612030118": 1796446847.7053022,
-    "title:AI代理加速資安攻防 駭客鎖定漏洞最快僅87秒": 1796446847.7053022
+    "title:AI代理加速資安攻防 駭客鎖定漏洞最快僅87秒": 1796446847.7053022,
+    "https://www.cna.com.tw/news/ait/202612030129.aspx": 1796448044.5853047,
+    "CNA/2026-12-03/202612030129": 1796448044.5853047,
+    "title:AWS：亞洲缺工與製造實力推動AI走進真實世界": 1796448044.5853047,
+    "https://pourquoi.tw/39th-anniversary-of-the-lifting-of-martial-law": 1796448046.0609467,
+    "https://pourquoi.tw/?p=204751": 1796448046.0609467,
+    "title:台灣民主的未竟之業 —— 解嚴39週年的回顧與展望": 1796448046.0609467,
+    "https://pourquoi.tw/the-odyssey": 1796448046.0610123,
+    "https://pourquoi.tw/?p=204652": 1796448046.0610123,
+    "title:【Lizard】《奧德賽》被誤讀的諾蘭還有他的中國夢": 1796448046.0610123,
+    "https://pourquoi.tw/luc-sees-2025-tiff": 1796448046.0610545,
+    "https://pourquoi.tw/?p=204404": 1796448046.0610545,
+    "title:技術、女性、台灣處境 —— L.U.C的 38 屆東京影展觀察": 1796448046.0610545,
+    "https://pourquoi.tw/retrocession-of-taiwan-interpretations-and-disputes": 1796448046.0610938,
+    "https://pourquoi.tw/?p=204325": 1796448046.0610938,
+    "title:在「光復」的美名下 ── 析論國民黨政權長年統治對臺灣文化的摧殘": 1796448046.0610938,
+    "https://pourquoi.tw/20251017-reprot-deutchandnexperia": 1796448046.06113,
+    "https://pourquoi.tw/?p=204216": 1796448046.06113,
+    "title:【何澄輝】荷蘭政府干預安世半導體（Nexperia）事件綜合報告與影響評估": 1796448046.06113,
+    "https://pourquoi.tw/zero-day-attack": 1796448046.0611665,
+    "https://pourquoi.tw/?p=204173": 1796448046.0611665,
+    "title:【Lizard】比帶狀皰疹更致命，《零日攻擊》受到的帶狀攻擊": 1796448046.0611665,
+    "https://pourquoi.tw/taiwan-news-20250922-4": 1796448046.0612032,
+    "https://pourquoi.tw/?p=204092": 1796448046.0612032,
+    "title:2025國家正常化研討會》陳方隅：斷開一中鎖鏈 強化「台灣不是中國的一部分」": 1796448046.0612032,
+    "https://pourquoi.tw/taiwan-news-20250922-3": 1796448046.0612378,
+    "https://pourquoi.tw/?p=204071": 1796448046.0612378,
+    "title:2025國家正常化研討會》林瓊華：台灣威權民主地景並列 錯亂又假的多元史觀": 1796448046.0612378,
+    "https://pourquoi.tw/taiwan-news-20250922-2": 1796448046.0612726,
+    "https://pourquoi.tw/?p=204053": 1796448046.0612726,
+    "title:2025國家正常化研討會》林佳和：假日不只是假日 慎防歷史記憶被鎖入「一個中國」": 1796448046.0612726,
+    "https://pourquoi.tw/taiwan-news-20250922-1": 1796448046.0613067,
+    "https://pourquoi.tw/?p=204051": 1796448046.0613067,
+    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1796448046.0613067,
+    "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1796448049.0698986,
+    "title:Australia’s next critical mineral step is metallisation": 1796448049.0698986
   },
   "events": [
-    {
-      "key": "兩岸地方經貿交流",
-      "timestamp": 1796187658.291043
-    },
     {
       "key": "兩岸航班與春節加班",
       "timestamp": 1796191259.1849477
