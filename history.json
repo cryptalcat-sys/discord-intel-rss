@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612020138.aspx": 1796191257.5009,
-    "CNA/2026-12-02/202612020138": 1796191257.5009,
-    "title:兩岸航班航線減少 國台辦稱做好2027春節加班機準備": 1796191257.5009,
     "https://www.cna.com.tw/news/acn/202612020155.aspx": 1796196032.3306856,
     "CNA/2026-12-02/202612020155": 1796196032.3306856,
     "title:中國籍男子無視國際刑警大會期間禁飛令 被港警逮捕": 1796196032.3306856,
@@ -1776,13 +1773,15 @@
     "https://pourquoi.tw/?p=204051": 1796448046.0613067,
     "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1796448046.0613067,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1796448049.0698986,
-    "title:Australia’s next critical mineral step is metallisation": 1796448049.0698986
+    "title:Australia’s next critical mineral step is metallisation": 1796448049.0698986,
+    "https://www.cna.com.tw/news/ait/202612030152.aspx": 1796452837.0687659,
+    "CNA/2026-12-03/202612030152": 1796452837.0687659,
+    "title:矽谷人形機器人峰會 美國製造崛起、中企受衝擊浮現": 1796452837.0687659,
+    "https://www.cna.com.tw/news/acn/202612050107.aspx": 1796452839.068614,
+    "CNA/2026-12-05/202612050107": 1796452839.068614,
+    "title:福建高速公路隧道火燒車26死 陸委會表達慰問": 1796452839.068614
   },
   "events": [
-    {
-      "key": "兩岸航班與春節加班",
-      "timestamp": 1796191259.1849477
-    },
     {
       "key": "港島無人機禁飛遭捕",
       "timestamp": 1796196033.8635678
@@ -2206,6 +2205,10 @@
     {
       "key": "加拿大民主政治與全球化",
       "timestamp": 1796431241.4328158
+    },
+    {
+      "key": "福建隧道火燒車事件",
+      "timestamp": 1796452844.8652952
     }
   ]
 }
