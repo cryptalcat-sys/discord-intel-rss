@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/aopl/202611300077.aspx": 1796185228.2366257,
-    "CNA/2026-11-30/202611300077": 1796185228.2366257,
-    "title:SpaceX否認伊朗用星鏈攻擊美軍 斥華郵報導不實": 1796185228.2366257,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1796185230.4269423,
-    "title:Australia’s next critical mineral step is metallisation": 1796185230.4269423,
-    "https://www.cna.com.tw/news/acn/202612020126.aspx": 1796187647.3863173,
-    "CNA/2026-12-02/202612020126": 1796187647.3863173,
-    "title:中共中組部：有幹部鬥爭精神不足 黨內思想不純問題未根治": 1796187647.3863173,
     "https://www.cna.com.tw/news/acn/202612020112.aspx": 1796187656.8306153,
     "CNA/2026-12-02/202612020112": 1796187656.8306153,
     "title:九合一藍綠版圖變 國台辦重彈縣市經貿交流需政治基礎舊調": 1796187656.8306153,
@@ -1749,13 +1741,12 @@
     "https://www.lowyinstitute.org/the-interpreter/singapore-and-japan-at-60-ageing-well-together": 1796443404.549938,
     "title:Singapore and Japan at 60: Ageing well together": 1796443404.549938,
     "https://www.lowyinstitute.org/the-interpreter/australia-wants-to-regulate-ai-the-way-it-tamed-social-media": 1796443404.5502753,
-    "title:Australia wants to regulate AI the way it tamed social media": 1796443404.5502753
+    "title:Australia wants to regulate AI the way it tamed social media": 1796443404.5502753,
+    "https://www.cna.com.tw/news/ait/202612030118.aspx": 1796446847.7053022,
+    "CNA/2026-12-03/202612030118": 1796446847.7053022,
+    "title:AI代理加速資安攻防 駭客鎖定漏洞最快僅87秒": 1796446847.7053022
   },
   "events": [
-    {
-      "key": "中共黨內整肅與思想鬥爭",
-      "timestamp": 1796187648.8300514
-    },
     {
       "key": "兩岸地方經貿交流",
       "timestamp": 1796187658.291043
