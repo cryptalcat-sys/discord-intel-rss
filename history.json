@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1796197234.06119,
-    "https://www.atlanticcouncil.org/?p=962202": 1796197234.06119,
-    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1796197234.06119,
-    "https://www.lowyinstitute.org/the-interpreter/bluey-is-a-triumph-but-not-a-soft-power-strategy": 1796197242.3624556,
-    "title:Bluey is a triumph, but not a soft-power strategy": 1796197242.3624556,
-    "https://www.lowyinstitute.org/the-interpreter/coalition-s-climate-backsliding-sells-the-young-short": 1796197242.3626807,
-    "title:Coalition’s climate backsliding sells the young short": 1796197242.3626807,
-    "https://www.lowyinstitute.org/the-interpreter/press-play-russia-s-push-to-recruit-through-gaming": 1796197242.3627973,
-    "title:Press play: Russia’s push to recruit through gaming": 1796197242.3627973,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say": 1796197242.5374434,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say/": 1796197242.5374434,
-    "title:‘Squad’ Nations to Establish Coordination Hub in the Philippines, Defense Chiefs Say": 1796197242.5374434,
-    "https://www.youtube.com/shorts/7lcbXE_s-iU": 1796197243.6930532,
-    "yt:video:7lcbXE_s-iU": 1796197243.6930532,
-    "title:Corporate Cyber Security": 1796197243.6930532,
     "https://www.youtube.com/shorts/yUJM4ONhKz4": 1796199642.0209808,
     "yt:video:yUJM4ONhKz4": 1796199642.0209808,
     "title:許信良看台灣民主 稱洋流成＂歷史洪流＂｜ 公共電視 - 尖鋒對話": 1796199642.0209808,
@@ -1773,7 +1758,13 @@
     "title:福建高速公路隧道火燒車26死 陸委會表達慰問": 1796452839.068614,
     "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz": 1796455241.485847,
     "https://www.twz.com/?p=6613741": 1796455241.485847,
-    "title:F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz": 1796455241.485847
+    "title:F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz": 1796455241.485847,
+    "https://www.cna.com.tw/news/acn/202612050119.aspx": 1796456433.0022888,
+    "CNA/2026-12-05/202612050119": 1796456433.0022888,
+    "title:黃仁勳面對美國國會聽證 中國官方低調切割": 1796456433.0022888,
+    "https://www.youtube.com/shorts/z7241ENl7ss": 1796456448.9313958,
+    "yt:video:z7241ENl7ss": 1796456448.9313958,
+    "title:東南亞算力遭波及 美國霸權能再獨攬?｜ 公共電視 - 尖鋒對話": 1796456448.9313958
   },
   "events": [
     {
@@ -2195,6 +2186,10 @@
     {
       "key": "霍爾木茲無人艇救援",
       "timestamp": 1796455243.5732367
+    },
+    {
+      "key": "輝達晶片聽證與中方冷處理",
+      "timestamp": 1796456436.6228948
     }
   ]
 }
