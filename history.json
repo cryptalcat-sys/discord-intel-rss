@@ -1,15 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/how-pacific-islands-are-right-sizing-chinese-policing": 1796170835.530797,
-    "title:How Pacific Islands are right-sizing Chinese policing": 1796170835.530797,
-    "https://www.atlanticcouncil.org/dispatches/why-cop31-climate-talks-collapsed-and-what-to-expect-next": 1796170836.0697508,
-    "https://www.atlanticcouncil.org/?p=962607": 1796170836.0697508,
-    "title:Why COP31 climate talks collapsed and what to expect next": 1796170836.0697508,
-    "https://www.atlanticcouncil.org/dispatches/the-us-didnt-have-a-strong-plan-for-the-shenzhen-summit-it-showed": 1796170836.0702553,
-    "https://www.atlanticcouncil.org/?p=962173": 1796170836.0702553,
-    "title:The US didn’t have a strong plan for the Shenzhen summit. It showed.": 1796170836.0702553,
-    "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy": 1796170841.3270388,
-    "title:Chrystia Freeland on power, politics, and the future of democracy": 1796170841.3270388,
     "https://www.atlanticcouncil.org/content-series/fastthinking/what-the-trump-putin-xi-meeting-actually-achieved": 1796172038.4393365,
     "https://www.atlanticcouncil.org/?p=962135": 1796172038.4393365,
     "title:What the Trump-Putin-Xi meeting actually achieved": 1796172038.4393365,
@@ -1777,13 +1767,17 @@
     "title:Handshakes Without Headway": 1796428894.8099062,
     "https://warontherocks.com/taiwans-political-and-security-future": 1796428894.810118,
     "https://warontherocks.com/?p=48633": 1796428894.810118,
-    "title:Taiwan’s Political and Security Future": 1796428894.810118
+    "title:Taiwan’s Political and Security Future": 1796428894.810118,
+    "https://www.lowyinstitute.org/the-interpreter/what-does-putin-really-mean-by-dangling-a-compromise-over-ukraine": 1796430045.153685,
+    "title:What does Putin really mean by dangling a “compromise” over Ukraine?": 1796430045.153685,
+    "https://www.cna.com.tw/news/ait/202612030023.aspx": 1796430047.1273575,
+    "CNA/2026-12-03/202612030023": 1796430047.1273575,
+    "title:台灣學者代表團訪盧森堡 聚焦氫能與水處理科研": 1796430047.1273575,
+    "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated": 1796430047.3067276,
+    "https://www.twz.com/?p=6612155": 1796430047.3067276,
+    "title:Hangars On Highly Strategic Red Sea Island Airfield Obliterated": 1796430047.3067276
   },
   "events": [
-    {
-      "key": "加拿大民主政治與全球化",
-      "timestamp": 1796170842.9979415
-    },
     {
       "key": "中朝關係深化",
       "timestamp": 1796172043.2526724
