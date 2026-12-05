@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/content-series/fastthinking/what-the-trump-putin-xi-meeting-actually-achieved": 1796172038.4393365,
-    "https://www.atlanticcouncil.org/?p=962135": 1796172038.4393365,
-    "title:What the Trump-Putin-Xi meeting actually achieved": 1796172038.4393365,
-    "https://www.atlanticcouncil.org/blogs/econographics/congress-could-soon-rein-in-trumps-tariffs-on-canada-heres-what-that-could-look-like": 1796172038.4406037,
-    "https://www.atlanticcouncil.org/?p=961080": 1796172038.4406037,
-    "title:Congress could soon rein in Trump’s tariffs on Canada. Here’s what that could look like.": 1796172038.4406037,
-    "https://www.lowyinstitute.org/the-interpreter/why-xi-s-embrace-of-kim-raises-the-price-of-korean-peninsula-diplomacy": 1796172041.5748527,
-    "title:Why Xi’s embrace of Kim raises the price of Korean Peninsula diplomacy": 1796172041.5748527,
     "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test": 1796173257.9795845,
     "https://www.twz.com/?p=6612131": 1796173257.9795845,
     "title:Pentagon “Aware” Of Chinese Space-Based Weapon Test": 1796173257.9795845,
@@ -1775,13 +1767,22 @@
     "title:台灣學者代表團訪盧森堡 聚焦氫能與水處理科研": 1796430047.1273575,
     "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated": 1796430047.3067276,
     "https://www.twz.com/?p=6612155": 1796430047.3067276,
-    "title:Hangars On Highly Strategic Red Sea Island Airfield Obliterated": 1796430047.3067276
+    "title:Hangars On Highly Strategic Red Sea Island Airfield Obliterated": 1796430047.3067276,
+    "https://www.atlanticcouncil.org/dispatches/why-cop31-climate-talks-collapsed-and-what-to-expect-next": 1796431233.2914915,
+    "https://www.atlanticcouncil.org/?p=962607": 1796431233.2914915,
+    "title:Why COP31 climate talks collapsed and what to expect next": 1796431233.2914915,
+    "https://www.atlanticcouncil.org/dispatches/the-us-didnt-have-a-strong-plan-for-the-shenzhen-summit-it-showed": 1796431233.292231,
+    "https://www.atlanticcouncil.org/?p=962173": 1796431233.292231,
+    "title:The US didn’t have a strong plan for the Shenzhen summit. It showed.": 1796431233.292231,
+    "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy": 1796431236.1285892,
+    "title:Chrystia Freeland on power, politics, and the future of democracy": 1796431236.1285892,
+    "https://www.lowyinstitute.org/the-interpreter/how-pacific-islands-are-right-sizing-chinese-policing": 1796431255.3352642,
+    "title:How Pacific Islands are right-sizing Chinese policing": 1796431255.3352642,
+    "https://www.cna.com.tw/news/ait/202612030027.aspx": 1796431257.0945687,
+    "CNA/2026-12-03/202612030027": 1796431257.0945687,
+    "title:企業推AI代理卡關 AWS副總裁：關鍵是缺語意而非資料": 1796431257.0945687
   },
   "events": [
-    {
-      "key": "中朝關係深化",
-      "timestamp": 1796172043.2526724
-    },
     {
       "key": "美中太空軌道武器測試",
       "timestamp": 1796173259.7308557
@@ -2241,6 +2242,10 @@
     {
       "key": "美F-16伊朗墜毀",
       "timestamp": 1796428882.3942585
+    },
+    {
+      "key": "加拿大民主政治與全球化",
+      "timestamp": 1796431241.4328158
     }
   ]
 }
