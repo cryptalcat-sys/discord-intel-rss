@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/libyan-national-army-commissions-turkish-built-patrol-vessels": 1796204434.8375955,
-    "https://www.navalnews.com/?p=94441": 1796204434.8375955,
-    "title:Libya National Army commissions Turkish-built patrol vessels at Benghazi": 1796204434.8375955,
-    "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046": 1796204444.5866532,
-    "https://breakingdefense.com/?p=102104": 1796204444.5866532,
-    "title:What will missile defense look like in 2046?": 1796204444.5866532,
     "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1796204456.8219402,
     "1135783": 1796204456.8219402,
     "title:The Paradox of Iranian Power": 1796204456.8219402,
@@ -1772,17 +1766,19 @@
     "title:The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security": 1796462441.9742937,
     "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1796462441.974374,
     "https://warontherocks.com/?p=48724": 1796462441.974374,
-    "title:George Washington’s Thanksgiving Proclamation": 1796462441.974374
+    "title:George Washington’s Thanksgiving Proclamation": 1796462441.974374,
+    "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer": 1796463629.8430324,
+    "1135786": 1796463629.8430324,
+    "title:The U.S.-China Endgame on AI": 1796463629.8430324,
+    "https://www.lowyinstitute.org/the-interpreter/marape-reassures-beijing-after-png-s-pacts-with-the-west": 1796463634.3733618,
+    "title:Marape reassures Beijing after PNG’s pacts with the West": 1796463634.3733618,
+    "https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture": 1796463634.5612366,
+    "title:陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」": 1796463634.5612366,
+    "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier": 1796463638.9492922,
+    "https://www.navalnews.com/?p=94638": 1796463638.9492922,
+    "title:Video: Kership Unveils SV70 DC Drone Carrier": 1796463638.9492922
   },
   "events": [
-    {
-      "key": "利比亞國民軍服役土耳其軍艦",
-      "timestamp": 1796204436.1602032
-    },
-    {
-      "key": "2046年導彈防禦前瞻",
-      "timestamp": 1796204445.9714642
-    },
     {
       "key": "美國對外政策轉型",
       "timestamp": 1796205652.0326471
@@ -2202,6 +2198,10 @@
     {
       "key": "美中科技競爭與法遵",
       "timestamp": 1796461246.395176
+    },
+    {
+      "key": "法企發表SV70無人母艦",
+      "timestamp": 1796463640.4995995
     }
   ]
 }
