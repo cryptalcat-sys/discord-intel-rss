@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps": 1796313655.4371428,
-    "title:徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪": 1796313655.4371428,
     "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says": 1796313664.6526587,
     "https://breakingdefense.com/?p=102446": 1796313664.6526587,
     "title:NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says": 1796313664.6526587,
@@ -1786,13 +1784,23 @@
     "title:The gun or the olive branch: The power struggles remaking Hamas": 1796569255.9343796,
     "https://www.cna.com.tw/news/acn/202612060186.aspx": 1796571630.0434787,
     "CNA/2026-12-06/202612060186": 1796571630.0434787,
-    "title:曾負責中國獵狐行動 公安部退休副部長孟慶豐被調查": 1796571630.0434787
+    "title:曾負責中國獵狐行動 公安部退休副部長孟慶豐被調查": 1796571630.0434787,
+    "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796572849.0615983,
+    "https://news.usni.org/?p=126850": 1796572849.0615983,
+    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796572849.0615983,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1796572854.6178975,
+    "https://www.atlanticcouncil.org/?p=963189": 1796572854.6178975,
+    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796572854.6178975,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796572854.6179597,
+    "https://www.atlanticcouncil.org/?p=962280": 1796572854.6179597,
+    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796572854.6179597,
+    "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed": 1796572855.3051002,
+    "title:Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund": 1796572855.3051002,
+    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1796572855.6226912,
+    "https://warontherocks.com/?p=48893": 1796572855.6226912,
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1796572855.6226912
   },
   "events": [
-    {
-      "key": "美政府產業持股",
-      "timestamp": 1796312469.9743464
-    },
     {
       "key": "北約多域作戰應對俄軍",
       "timestamp": 1796314844.5547152
