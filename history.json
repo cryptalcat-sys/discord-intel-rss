@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon": 1796323243.115141,
-    "https://www.twz.com/?p=6611931": 1796323243.115141,
-    "title:Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon": 1796323243.115141,
-    "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems": 1796323248.168828,
-    "https://www.navalnews.com/?p=94587": 1796323248.168828,
-    "title:Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems": 1796323248.168828,
-    "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000": 1796324469.3792546,
-    "https://www.twz.com/?p=6610792": 1796324469.3792546,
-    "title:China’s Cargo Drones Keep Getting Bigger With New W8000": 1796324469.3792546,
     "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu": 1796325644.1290915,
     "https://news.usni.org/?p=126921": 1796325644.1290915,
     "title:Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU": 1796325644.1290915,
@@ -1790,13 +1781,15 @@
     "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796582429.2420008,
     "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall": 1796582434.9504886,
     "https://www.twz.com/?p=6612658": 1796582434.9504886,
-    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796582434.9504886
+    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796582434.9504886,
+    "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected": 1796584629.7323472,
+    "https://www.atlanticcouncil.org/?p=964491": 1796584629.7323472,
+    "title:Six charts that show how the US and Mexican auto industries are interconnected": 1796584629.7323472,
+    "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount": 1796584630.2315881,
+    "https://one.sightlinemg.com/defensenews/?p=88590": 1796584630.2315881,
+    "title:Russia expands military sites near Finland as tensions with Europe mount": 1796584630.2315881
   },
   "events": [
-    {
-      "key": "法智海軍簽署無人系統備忘錄",
-      "timestamp": 1796323251.7191973
-    },
     {
       "key": "俄烏戰爭與歐洲國防轉型",
       "timestamp": 1796329245.1415207
