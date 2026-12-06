@@ -1,25 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796310057.5319986,
-    "https://news.usni.org/?p=126850": 1796310057.5319986,
-    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796310057.5319986,
-    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1796311231.6420155,
-    "https://warontherocks.com/?p=48893": 1796311231.6420155,
-    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1796311231.6420155,
-    "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs": 1796311249.462492,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/": 1796311249.462492,
-    "title:US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs": 1796311249.462492,
-    "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test": 1796312439.595888,
-    "https://one.sightlinemg.com/defensenews/?p=88508": 1796312439.595888,
-    "title:EU project to link battlefield sensors advances after 8-nation live test": 1796312439.595888,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1796312451.026431,
-    "https://www.atlanticcouncil.org/?p=963189": 1796312451.026431,
-    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796312451.026431,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796312451.0264673,
-    "https://www.atlanticcouncil.org/?p=962280": 1796312451.0264673,
-    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796312451.0264673,
-    "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed": 1796312453.265336,
-    "title:Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund": 1796312453.265336,
     "https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps": 1796313655.4371428,
     "title:徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪": 1796313655.4371428,
     "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says": 1796313664.6526587,
@@ -1803,17 +1783,12 @@
     "title:Chalecki quoted in Al Jazeera on potential US tariffs on Mexico": 1796569252.7707705,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796569255.9343796,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796569255.9343796,
-    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796569255.9343796
+    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796569255.9343796,
+    "https://www.cna.com.tw/news/acn/202612060186.aspx": 1796571630.0434787,
+    "CNA/2026-12-06/202612060186": 1796571630.0434787,
+    "title:曾負責中國獵狐行動 公安部退休副部長孟慶豐被調查": 1796571630.0434787
   },
   "events": [
-    {
-      "key": "美陸軍精準募兵",
-      "timestamp": 1796311273.8498282
-    },
-    {
-      "key": "歐盟戰場感測聯網測試",
-      "timestamp": 1796312441.67326
-    },
     {
       "key": "美政府產業持股",
       "timestamp": 1796312469.9743464
@@ -2117,6 +2092,10 @@
     {
       "key": "台灣強化後備教召",
       "timestamp": 1796563236.6558177
+    },
+    {
+      "key": "中共公安高官落馬",
+      "timestamp": 1796571634.6114268
     }
   ]
 }
