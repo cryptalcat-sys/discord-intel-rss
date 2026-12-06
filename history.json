@@ -1,50 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612010029.aspx": 1796263258.8746483,
-    "CNA/2026-12-01/202612010029": 1796263258.8746483,
-    "title:網攻嚴重 香港推預防措施": 1796263258.8746483,
-    "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding": 1796264440.6494093,
-    "https://news.usni.org/?p=126860": 1796264440.6494093,
-    "title:Ford-class Redesign, Battleship Funds on White House List for CR Anomaly Funding": 1796264440.6494093,
-    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1796264440.808228,
-    "https://www.atlanticcouncil.org/?p=962833": 1796264440.808228,
-    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1796264440.808228,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1796264440.8082635,
-    "https://www.atlanticcouncil.org/?p=963046": 1796264440.8082635,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796264440.8082635,
-    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1796264443.729569,
-    "title:From joining to becoming NATO: Learning how the alliance works": 1796264443.729569,
-    "https://www.lowyinstitute.org/the-interpreter/australia-needs-asia-expertise-to-see-how-disasters-become-security-crises": 1796264443.7299945,
-    "title:Australia needs Asia expertise to see how disasters become security crises": 1796264443.7299945,
-    "https://www.cna.com.tw/news/ait/202612010032.aspx": 1796264444.2650228,
-    "CNA/2026-12-01/202612010032": 1796264444.2650228,
-    "title:AWS年度大會秀實體AI機器人 雙手翻轉包裹堪比物流員": 1796264444.2650228,
-    "https://www.twz.com/air/seoul-scrambles-f-15ks-as-russian-warplanes-come-within-seconds-of-crossing-into-south-korean-airspace": 1796264450.298974,
-    "https://www.twz.com/?p=6610400": 1796264450.298974,
-    "title:Seoul Scrambles F-15Ks As Russian Warplanes Come Within Seconds Of Crossing Into South Korean Airspace": 1796264450.298974,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1796264450.6143892,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1796264450.6143892,
-    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796264450.6143892,
-    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1796266858.4883633,
-    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1796266858.4883633,
-    "https://www.cna.com.tw/news/aopl/202612010049.aspx": 1796266869.278574,
-    "CNA/2026-12-01/202612010049": 1796266869.278574,
-    "title:AI公司200億元售超微 芬蘭企業家薩林轉攻國防強調戰略自主": 1796266869.278574,
-    "https://www.cna.com.tw/news/ait/202612010058.aspx": 1796268044.1867208,
-    "CNA/2026-12-01/202612010058": 1796268044.1867208,
-    "title:F1策略師現身AWS大會 揭AI每秒處理百萬數據預判超車": 1796268044.1867208,
-    "https://www.cna.com.tw/news/ait/202612010063.aspx": 1796269237.477685,
-    "CNA/2026-12-01/202612010063": 1796269237.477685,
-    "title:Anthropic研究引發疑慮 後量子加密長期安全性受關注": 1796269237.477685,
-    "https://www.cna.com.tw/news/aopl/202612010062.aspx": 1796269237.4777305,
-    "CNA/2026-12-01/202612010062": 1796269237.4777305,
-    "title:AI破解RSA傳聞引發資安疑慮 專家：目前尚未出現破口": 1796269237.4777305,
-    "https://www.cna.com.tw/news/acn/202612030114.aspx": 1796272831.569871,
-    "CNA/2026-12-03/202612030114": 1796272831.569871,
-    "title:雙城論壇誰來台？陸委會：名單尚不完整 預計下週審查": 1796272831.569871,
-    "https://www.cna.com.tw/news/acn/202612030106.aspx": 1796272840.9120362,
-    "CNA/2026-12-03/202612030106": 1796272840.9120362,
-    "title:官方出手整治 傳紅果恐下架15萬部微短劇引中國民眾熱議": 1796272840.9120362,
     "https://www.cna.com.tw/news/acn/202612030133.aspx": 1796278843.1511512,
     "CNA/2026-12-03/202612030133": 1796278843.1511512,
     "title:國台辦批沈伯洋是外部勢力棋子 梁文傑：典型說法勿隨中共起舞": 1796278843.1511512,
@@ -1806,21 +1761,12 @@
     "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1796521232.2152169,
     "title:Challenging the Blob, Down Under": 1796521232.2152169,
     "https://www.lowyinstitute.org/the-interpreter/climate-finance-is-failing-to-fund-what-s-unbankable": 1796521232.2156606,
-    "title:Climate finance is failing to fund what’s unbankable": 1796521232.2156606
+    "title:Climate finance is failing to fund what’s unbankable": 1796521232.2156606,
+    "https://www.cna.com.tw/news/ait/202612040111.aspx": 1796535637.9838295,
+    "CNA/2026-12-04/202612040111": 1796535637.9838295,
+    "title:富比世AI新星孫凡耘深耕機器人訓練 看好台灣引領實體浪潮【專訪】": 1796535637.9838295
   },
   "events": [
-    {
-      "key": "新加坡經濟安全戰略",
-      "timestamp": 1796266860.0645235
-    },
-    {
-      "key": "雙城論壇訪台審查",
-      "timestamp": 1796272832.9114237
-    },
-    {
-      "key": "中國微短劇整肅",
-      "timestamp": 1796272842.373367
-    },
     {
       "key": "國台辦批沈伯洋",
       "timestamp": 1796278844.7385046
