@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796320862.0074608,
-    "https://news.usni.org/?p=126930": 1796320862.0074608,
-    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796320862.0074608,
-    "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall": 1796320862.884161,
-    "https://www.twz.com/?p=6612658": 1796320862.884161,
-    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796320862.884161,
     "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon": 1796323243.115141,
     "https://www.twz.com/?p=6611931": 1796323243.115141,
     "title:Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon": 1796323243.115141,
@@ -1787,13 +1781,12 @@
     "title:What it will take for nuclear energy to take off across Europe": 1796578835.5115254,
     "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796580057.6539824,
     "https://news.usni.org/?p=126936": 1796580057.6539824,
-    "title:George Washington Carrier Strike Group Now in the South China Sea": 1796580057.6539824
+    "title:George Washington Carrier Strike Group Now in the South China Sea": 1796580057.6539824,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796581241.1290777,
+    "https://www.atlanticcouncil.org/?p=959232": 1796581241.1290777,
+    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796581241.1290777
   },
   "events": [
-    {
-      "key": "美前部長評中隱形",
-      "timestamp": 1796320875.9487288
-    },
     {
       "key": "法智海軍簽署無人系統備忘錄",
       "timestamp": 1796323251.7191973
