@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile": 1796308842.6052673,
-    "https://breakingdefense.com/?p=102475": 1796308842.6052673,
-    "title:Anduril picks Ursa Major as second solid rocket motor source for mystery missile": 1796308842.6052673,
     "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796310057.5319986,
     "https://news.usni.org/?p=126850": 1796310057.5319986,
     "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796310057.5319986,
@@ -1785,13 +1782,30 @@
     "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796568036.5764365,
     "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show": 1796568042.1111674,
     "https://one.sightlinemg.com/defensenews/news/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/": 1796568042.1111674,
-    "title:China to display wide array of weapons at air show": 1796568042.1111674
+    "title:China to display wide array of weapons at air show": 1796568042.1111674,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro": 1796569252.7706306,
+    "https://www.atlanticcouncil.org/?p=964416": 1796569252.7706306,
+    "title:Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro": 1796569252.7706306,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-and-de-kruijf-quoted-in-el-economista-on-legal-loopholes-in-the-us-russia-diesel-deal": 1796569252.7706606,
+    "https://www.atlanticcouncil.org/?p=964355": 1796569252.7706606,
+    "title:Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal": 1796569252.7706606,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips": 1796569252.7706892,
+    "https://www.atlanticcouncil.org/?p=964352": 1796569252.7706892,
+    "title:Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips": 1796569252.7706892,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-hegemony-on-how-china-is-bolstering-its-economic-presence-in-africa": 1796569252.7707167,
+    "https://www.atlanticcouncil.org/?p=964350": 1796569252.7707167,
+    "title:De Kruijf cited in Hegemony on how China is bolstering its economic presence in Africa": 1796569252.7707167,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement": 1796569252.7707443,
+    "https://www.atlanticcouncil.org/?p=964348": 1796569252.7707443,
+    "title:De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement": 1796569252.7707443,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-al-jazeera-on-potential-us-tariffs-on-mexico": 1796569252.7707705,
+    "https://www.atlanticcouncil.org/?p=964344": 1796569252.7707705,
+    "title:Chalecki quoted in Al Jazeera on potential US tariffs on Mexico": 1796569252.7707705,
+    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796569255.9343796,
+    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796569255.9343796,
+    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796569255.9343796
   },
   "events": [
-    {
-      "key": "Anduril固體火箭",
-      "timestamp": 1796308866.3939898
-    },
     {
       "key": "美陸軍精準募兵",
       "timestamp": 1796311273.8498282
