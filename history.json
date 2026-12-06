@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612030133.aspx": 1796278843.1511512,
-    "CNA/2026-12-03/202612030133": 1796278843.1511512,
-    "title:國台辦批沈伯洋是外部勢力棋子 梁文傑：典型說法勿隨中共起舞": 1796278843.1511512,
-    "https://www.cna.com.tw/news/ait/202612030146.aspx": 1796280028.699237,
-    "CNA/2026-12-03/202612030146": 1796280028.699237,
-    "title:AI資金押注少數贏家 王威廉：實體AI將引爆ASIC熱潮": 1796280028.699237,
-    "https://www.cna.com.tw/news/ait/202612010156.aspx": 1796280038.1725037,
-    "CNA/2026-12-01/202612010156": 1796280038.1725037,
-    "title:AWS推3大開發新工具 強化AI代理協作與除錯": 1796280038.1725037,
     "https://www.cna.com.tw/news/acn/202612030160.aspx": 1796282441.2213385,
     "CNA/2026-12-03/202612030160": 1796282441.2213385,
     "title:選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙": 1796282441.2213385,
@@ -1785,17 +1776,12 @@
     "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1796536853.439105,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1796536853.4391394,
     "https://www.atlanticcouncil.org/?p=963046": 1796536853.4391394,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796536853.4391394
+    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796536853.4391394,
+    "https://www.cna.com.tw/news/ait/202612040134.aspx": 1796539240.4134545,
+    "CNA/2026-12-04/202612040134": 1796539240.4134545,
+    "title:駁AI泡沫化 AWS高層：AI代理推升算力需求、趨勢加速": 1796539240.4134545
   },
   "events": [
-    {
-      "key": "國台辦批沈伯洋",
-      "timestamp": 1796278844.7385046
-    },
-    {
-      "key": "AI晶片ASIC熱潮",
-      "timestamp": 1796280030.170169
-    },
     {
       "key": "台東釋迦輸中解禁",
       "timestamp": 1796282442.8857803
