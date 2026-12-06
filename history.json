@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612010346.aspx": 1796307665.3600063,
-    "CNA/2026-12-01/202612010346": 1796307665.3600063,
-    "title:輝達公布Nemotron 4 持續力挺開放權重模型": 1796307665.3600063,
-    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796307666.553568,
-    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796307666.553568,
-    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796307666.553568,
     "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile": 1796308842.6052673,
     "https://breakingdefense.com/?p=102475": 1796308842.6052673,
     "title:Anduril picks Ursa Major as second solid rocket motor source for mystery missile": 1796308842.6052673,
@@ -1785,13 +1779,15 @@
     "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796566841.6912065,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-israel-the-opportunity-to-regain-the-political-initiative": 1796566843.2344713,
     "https://www.atlanticcouncil.org/?p=964625": 1796566843.2344713,
-    "title:Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative": 1796566843.2344713
+    "title:Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative": 1796566843.2344713,
+    "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet": 1796568036.5764365,
+    "https://news.usni.org/?p=127004": 1796568036.5764365,
+    "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796568036.5764365,
+    "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show": 1796568042.1111674,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/": 1796568042.1111674,
+    "title:China to display wide array of weapons at air show": 1796568042.1111674
   },
   "events": [
-    {
-      "key": "法艦愛斯達實彈射擊",
-      "timestamp": 1796307656.5626183
-    },
     {
       "key": "Anduril固體火箭",
       "timestamp": 1796308866.3939898
