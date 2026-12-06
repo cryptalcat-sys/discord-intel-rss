@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet": 1796307633.2682824,
-    "https://news.usni.org/?p=127004": 1796307633.2682824,
-    "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796307633.2682824,
-    "https://www.navalnews.com/naval-news/2026/12/french-navy-fremm-languedoc-aster-15-firing": 1796307644.8901892,
-    "https://www.navalnews.com/?p=94582": 1796307644.8901892,
-    "title:French Navy FREMM Frigate Languedoc Conducts Live Aster 15 Firing": 1796307644.8901892,
     "https://www.cna.com.tw/news/ait/202612010346.aspx": 1796307665.3600063,
     "CNA/2026-12-01/202612010346": 1796307665.3600063,
     "title:輝達公布Nemotron 4 持續力挺開放權重模型": 1796307665.3600063,
@@ -1785,13 +1779,15 @@
     "title:教召擴大 軍事專家余宗基：未必針對戴維森窗口": 1796563234.8979805,
     "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says": 1796565656.9805007,
     "https://one.sightlinemg.com/defensenews/?p=88564": 1796565656.9805007,
-    "title:Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says": 1796565656.9805007
+    "title:Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says": 1796565656.9805007,
+    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test": 1796566841.6912065,
+    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test/": 1796566841.6912065,
+    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796566841.6912065,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-israel-the-opportunity-to-regain-the-political-initiative": 1796566843.2344713,
+    "https://www.atlanticcouncil.org/?p=964625": 1796566843.2344713,
+    "title:Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative": 1796566843.2344713
   },
   "events": [
-    {
-      "key": "美海軍參謀長威懾戰略",
-      "timestamp": 1796307635.4121003
-    },
     {
       "key": "法艦愛斯達實彈射擊",
       "timestamp": 1796307656.5626183
