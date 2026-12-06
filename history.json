@@ -1,15 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612010017.aspx": 1796259663.1449664,
-    "CNA/2026-12-01/202612010017": 1796259663.1449664,
-    "title:傳輝達擬調整董事會強化治理 平息黃仁勳回鍋爭議": 1796259663.1449664,
-    "https://www.cna.com.tw/news/ait/202612010016.aspx": 1796259663.1450028,
-    "CNA/2026-12-01/202612010016": 1796259663.1450028,
-    "title:南非克魯格國家公園無人機結合AI 打造生態數位孿生": 1796259663.1450028,
-    "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1796259664.5785587,
-    "title:Challenging the Blob, Down Under": 1796259664.5785587,
-    "https://www.lowyinstitute.org/the-interpreter/climate-finance-is-failing-to-fund-what-s-unbankable": 1796259674.569531,
-    "title:Climate finance is failing to fund what’s unbankable": 1796259674.569531,
     "https://www.cna.com.tw/news/ait/202612010029.aspx": 1796263258.8746483,
     "CNA/2026-12-01/202612010029": 1796263258.8746483,
     "title:網攻嚴重 香港推預防措施": 1796263258.8746483,
@@ -1810,13 +1800,11 @@
     "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1796511655.96297,
     "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east": 1796518857.3238738,
     "https://www.twz.com/?p=6612916": 1796518857.3238738,
-    "title:USS George Washington Heading Home After Combat Deployment To The Middle East": 1796518857.3238738
+    "title:USS George Washington Heading Home After Combat Deployment To The Middle East": 1796518857.3238738,
+    "https://www.lowyinstitute.org/the-interpreter/defining-terrorism-but-what-about-the-politics": 1796520031.2297666,
+    "title:Defining terrorism, but what about the politics?": 1796520031.2297666
   },
   "events": [
-    {
-      "key": "澳洲外交戰略轉型",
-      "timestamp": 1796259666.5682378
-    },
     {
       "key": "新加坡經濟安全戰略",
       "timestamp": 1796266860.0645235
