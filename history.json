@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-expands-regional-leadership-with-mecca-defense-pact": 1796317276.598988,
-    "https://www.atlanticcouncil.org/?p=963486": 1796317276.598988,
-    "title:How Turkey can leverage the Mecca defense pact to expand its regional leadership": 1796317276.598988,
-    "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1796317276.5995746,
-    "https://www.atlanticcouncil.org/?p=962838": 1796317276.5995746,
-    "title:What it will take for nuclear energy to take off across Europe": 1796317276.5995746,
-    "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze": 1796318446.2367423,
-    "https://news.usni.org/?p=127012": 1796318446.2367423,
-    "title:Polar Star Heads to Antarctica for Annual Operation Deep Freeze": 1796318446.2367423,
     "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796318455.8657825,
     "https://news.usni.org/?p=126936": 1796318455.8657825,
     "title:George Washington Carrier Strike Group Now in the South China Sea": 1796318455.8657825,
@@ -1790,17 +1781,15 @@
     "https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view": 1796576455.4646268,
     "title:卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察": 1796576455.4646268,
     "https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view": 1796576455.4647987,
-    "title:小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題": 1796576455.4647987
+    "title:小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題": 1796576455.4647987,
+    "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months": 1796577649.9253666,
+    "https://one.sightlinemg.com/defensenews/?p=88587": 1796577649.9253666,
+    "title:Austria to extend compulsory military service to 9 months": 1796577649.9253666,
+    "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s": 1796577654.5309741,
+    "https://www.twz.com/?p=6612863": 1796577654.5309741,
+    "title:Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s": 1796577654.5309741
   },
   "events": [
-    {
-      "key": "土耳其重返F35與S400",
-      "timestamp": 1796317268.385857
-    },
-    {
-      "key": "美極地破冰船南極遠征",
-      "timestamp": 1796318447.8637638
-    },
     {
       "key": "中俄潛艦協同作戰",
       "timestamp": 1796318462.9655762
