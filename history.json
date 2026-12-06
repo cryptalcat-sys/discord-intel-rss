@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612030291.aspx": 1796304060.071852,
-    "CNA/2026-12-03/202612030291": 1796304060.071852,
-    "title:中國公布南海民主礁主權爭議海域生態環境調查報告": 1796304060.071852,
-    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test": 1796306450.868923,
-    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test/": 1796306450.868923,
-    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796306450.868923,
     "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet": 1796307633.2682824,
     "https://news.usni.org/?p=127004": 1796307633.2682824,
     "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796307633.2682824,
@@ -1788,17 +1782,12 @@
     "title:丟失台中陷大逆風 藍營2028布局生變｜ 公共電視 - 尖鋒對話": 1796558453.1703947,
     "https://www.cna.com.tw/news/acn/202612060164.aspx": 1796563234.8979805,
     "CNA/2026-12-06/202612060164": 1796563234.8979805,
-    "title:教召擴大 軍事專家余宗基：未必針對戴維森窗口": 1796563234.8979805
+    "title:教召擴大 軍事專家余宗基：未必針對戴維森窗口": 1796563234.8979805,
+    "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says": 1796565656.9805007,
+    "https://one.sightlinemg.com/defensenews/?p=88564": 1796565656.9805007,
+    "title:Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says": 1796565656.9805007
   },
   "events": [
-    {
-      "key": "中國境外企業安全指南",
-      "timestamp": 1796304052.071479
-    },
-    {
-      "key": "中菲黃岩島主權爭端",
-      "timestamp": 1796304069.3633103
-    },
     {
       "key": "美海軍參謀長威懾戰略",
       "timestamp": 1796307635.4121003
