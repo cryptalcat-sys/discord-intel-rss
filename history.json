@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796329253.8594143,
-    "https://news.usni.org/?p=127018": 1796329253.8594143,
-    "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796329253.8594143,
-    "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf": 1796330435.3558471,
-    "https://www.twz.com/?p=6610807": 1796330435.3558471,
-    "title:Final KC-46 Tankers Under Original Contract With Boeing Ordered By USAF": 1796330435.3558471,
     "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch": 1796331652.0965054,
     "https://www.navalnews.com/?p=94566": 1796331652.0965054,
     "title:Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch": 1796331652.0965054,
@@ -1787,17 +1781,18 @@
     "title:Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU": 1796588443.1701603,
     "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain": 1796588444.7546768,
     "https://www.atlanticcouncil.org/?p=963487": 1796588444.7546768,
-    "title:What a right-wing coalition would really mean for Spain": 1796588444.7546768
+    "title:What a right-wing coalition would really mean for Spain": 1796588444.7546768,
+    "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6": 1796589633.9003103,
+    "https://news.usni.org/?p=126974": 1796589633.9003103,
+    "title:First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6": 1796589633.9003103,
+    "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine": 1796589640.2587497,
+    "https://www.atlanticcouncil.org/?p=964313": 1796589640.2587497,
+    "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1796589640.2587497,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1796589640.2592502,
+    "https://www.atlanticcouncil.org/?p=963151": 1796589640.2592502,
+    "title:Why Trump’s newest tariffs could stick": 1796589640.2592502
   },
   "events": [
-    {
-      "key": "俄烏戰爭與歐洲國防轉型",
-      "timestamp": 1796329245.1415207
-    },
-    {
-      "key": "法軍無人機掃雷",
-      "timestamp": 1796329265.4050362
-    },
     {
       "key": "巴西反艦導彈試射",
       "timestamp": 1796331659.7150025
