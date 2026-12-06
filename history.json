@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch": 1796331652.0965054,
-    "https://www.navalnews.com/?p=94566": 1796331652.0965054,
-    "title:Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch": 1796331652.0965054,
     "https://jamestown.org/failure-of-putin-and-pashinyan-to-discuss-closing-gyumri-not-the-last-word": 1796331680.0028648,
     "https://jamestown.org/?p=887187": 1796331680.0028648,
     "title:Failure of Putin and Pashinyan to Discuss Closing Gyumri Not the Last Word": 1796331680.0028648,
@@ -1790,13 +1787,15 @@
     "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1796589640.2587497,
     "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1796589640.2592502,
     "https://www.atlanticcouncil.org/?p=963151": 1796589640.2592502,
-    "title:Why Trump’s newest tariffs could stick": 1796589640.2592502
+    "title:Why Trump’s newest tariffs could stick": 1796589640.2592502,
+    "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796590849.780097,
+    "https://news.usni.org/?p=127018": 1796590849.780097,
+    "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796590849.780097,
+    "https://jamestown.org/new-skills-form-basis-of-plas-revised-pre-service-training": 1796590861.4862545,
+    "https://jamestown.org/?p=887243": 1796590861.4862545,
+    "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1796590861.4862545
   },
   "events": [
-    {
-      "key": "巴西反艦導彈試射",
-      "timestamp": 1796331659.7150025
-    },
     {
       "key": "亞美尼亞俄軍撤駐",
       "timestamp": 1796331688.0505903
