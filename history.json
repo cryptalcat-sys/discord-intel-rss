@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/failure-of-putin-and-pashinyan-to-discuss-closing-gyumri-not-the-last-word": 1796331680.0028648,
-    "https://jamestown.org/?p=887187": 1796331680.0028648,
-    "title:Failure of Putin and Pashinyan to Discuss Closing Gyumri Not the Last Word": 1796331680.0028648,
     "https://www.piie.com/newsroom/short-videos/2026/martin-chorzempa-whats-next-us-chip-export-controls": 1796332839.3498874,
     "title:Martin Chorzempa on what's next for US chip export controls": 1796332839.3498874,
     "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast": 1796332843.877949,
@@ -1793,13 +1790,15 @@
     "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796590849.780097,
     "https://jamestown.org/new-skills-form-basis-of-plas-revised-pre-service-training": 1796590861.4862545,
     "https://jamestown.org/?p=887243": 1796590861.4862545,
-    "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1796590861.4862545
+    "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1796590861.4862545,
+    "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch": 1796592038.1971793,
+    "https://www.navalnews.com/?p=94566": 1796592038.1971793,
+    "title:Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch": 1796592038.1971793,
+    "https://jamestown.org/houthis-seize-mocha-and-expand-war-toward-bab-al-mandab-strait": 1796592038.7045822,
+    "https://jamestown.org/?p=887252": 1796592038.7045822,
+    "title:Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait": 1796592038.7045822
   },
   "events": [
-    {
-      "key": "亞美尼亞俄軍撤駐",
-      "timestamp": 1796331688.0505903
-    },
     {
       "key": "中國塔吉克綠能礦產合作",
       "timestamp": 1796332856.4707797
