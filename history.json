@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems": 1796403657.614485,
-    "https://breakingdefense.com/?p=102586": 1796403657.614485,
-    "title:DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems": 1796403657.614485,
-    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1796404847.977349,
-    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796404847.977349,
-    "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1796404848.1325793,
-    "https://www.atlanticcouncil.org/?p=964223": 1796404848.1325793,
-    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796404848.1325793,
     "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns": 1796404897.5629942,
     "https://breakingdefense.com/?p=102260": 1796404897.5629942,
     "title:China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns": 1796404897.5629942,
@@ -1854,17 +1846,15 @@
     "title:Refining layered drone defense: commanders discuss how to ‘stop the swarm’": 1796660465.3953428,
     "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany": 1796661639.2314658,
     "https://www.navalnews.com/?p=94713": 1796661639.2314658,
-    "title:German Navy’s Fifth P-8A Poseidon has arrived in Germany": 1796661639.2314658
+    "title:German Navy’s Fifth P-8A Poseidon has arrived in Germany": 1796661639.2314658,
+    "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1796664045.9792223,
+    "https://www.twz.com/?p=6609945": 1796664045.9792223,
+    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1796664045.9792223,
+    "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier": 1796664075.0403585,
+    "https://one.sightlinemg.com/defensenews/?p=88673": 1796664075.0403585,
+    "title:British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier": 1796664075.0403585
   },
   "events": [
-    {
-      "key": "美軍天基系統整合",
-      "timestamp": 1796403683.251762
-    },
-    {
-      "key": "北約印太夥伴戰略",
-      "timestamp": 1796404887.7456071
-    },
     {
       "key": "美海軍副部長退役與代理交接",
       "timestamp": 1796404907.1801083
@@ -2128,6 +2118,14 @@
     {
       "key": "德軍P-8A海巡機交付",
       "timestamp": 1796661646.2938604
+    },
+    {
+      "key": "戰機自動機炮打無人機",
+      "timestamp": 1796664060.1624908
+    },
+    {
+      "key": "英航母試飛獵鷹無人機",
+      "timestamp": 1796664082.5738046
     }
   ]
 }
