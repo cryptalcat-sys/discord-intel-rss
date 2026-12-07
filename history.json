@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries": 1796408439.6929579,
-    "https://breakingdefense.com/?p=102344": 1796408439.6929579,
-    "title:Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries": 1796408439.6929579,
     "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing": 1796409646.6408958,
     "https://breakingdefense.com/?p=102715": 1796409646.6408958,
     "title:Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing": 1796409646.6408958,
@@ -1855,7 +1852,18 @@
     "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1796666461.020898,
     "title:What's next for the EU-UK relationship?": 1796666461.020898,
     "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china": 1796666475.6225007,
-    "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796666475.6225007
+    "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796666475.6225007,
+    "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them": 1796667634.7483437,
+    "title:AI Will Help Budgets, Unlikely to Save Them": 1796667634.7483437,
+    "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1796667648.1629326,
+    "https://news.usni.org/?p=127072": 1796667648.1629326,
+    "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1796667648.1629326,
+    "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official": 1796667660.3440135,
+    "https://breakingdefense.com/?p=102908": 1796667660.3440135,
+    "title:New Swedish cabinet sticking to Ukraine support, own military expansion: Official": 1796667660.3440135,
+    "https://jamestown.org/beijing-to-host-telecoms-conference-taiwan-fears-sidelining": 1796667672.5668373,
+    "https://jamestown.org/?p=887227": 1796667672.5668373,
+    "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796667672.5668373
   },
   "events": [
     {
@@ -2117,6 +2125,18 @@
     {
       "key": "英歐重啟合作",
       "timestamp": 1796666467.6195767
+    },
+    {
+      "key": "全球AI生產力預測",
+      "timestamp": 1796667639.5797825
+    },
+    {
+      "key": "美軍航艦遠征部署動態",
+      "timestamp": 1796667649.9070072
+    },
+    {
+      "key": "瑞典新內閣深化北約防務",
+      "timestamp": 1796667664.0769067
     }
   ]
 }
