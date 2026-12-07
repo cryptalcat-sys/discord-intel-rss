@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch": 1796389256.209808,
-    "https://one.sightlinemg.com/defensenews/?p=88553": 1796389256.209808,
-    "title:Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch": 1796389256.209808,
-    "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans": 1796389285.0833156,
-    "https://www.navalnews.com/?p=94610": 1796389285.0833156,
-    "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796389285.0833156,
     "https://www.cna.com.tw/news/ait/202612020324.aspx": 1796391630.4294,
     "CNA/2026-12-02/202612020324": 1796391630.4294,
     "title:英「最難」資安測試花5個月打造 OpenAI模型6小時內破解": 1796391630.4294,
@@ -1821,13 +1815,12 @@
     "title:陳吉寧落馬 中國副總理張國清兼任上海市委書記": 1796646052.563933,
     "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained": 1796647241.5349212,
     "https://one.sightlinemg.com/defensenews/?p=88475": 1796647241.5349212,
-    "title:The long reach of the US Army’s Multi-Domain Task Forces, explained": 1796647241.5349212
+    "title:The long reach of the US Army’s Multi-Domain Task Forces, explained": 1796647241.5349212,
+    "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order": 1796648451.672615,
+    "https://www.navalnews.com/?p=94699": 1796648451.672615,
+    "title:Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order": 1796648451.672615
   },
   "events": [
-    {
-      "key": "德軍接收波塞冬",
-      "timestamp": 1796389276.2981136
-    },
     {
       "key": "英挪26型反潛艦隊",
       "timestamp": 1796389343.239094
@@ -2067,6 +2060,10 @@
     {
       "key": "美軍多域特遣隊部署",
       "timestamp": 1796647243.3264418
+    },
+    {
+      "key": "澳洲NSM驗收",
+      "timestamp": 1796648475.9630325
     }
   ]
 }
