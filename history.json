@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges": 1796426433.1116498,
-    "https://www.twz.com/?p=6611968": 1796426433.1116498,
-    "title:Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges": 1796426433.1116498,
     "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks": 1796427634.98524,
     "https://www.atlanticcouncil.org/?p=964813": 1796427634.98524,
     "title:NATO shouldn’t wait for consensus to counter Russian attacks": 1796427634.98524,
@@ -1845,7 +1842,14 @@
     "title:Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran": 1796684469.933816,
     "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report": 1796684472.2181337,
     "https://www.twz.com/?p=6613561": 1796684472.2181337,
-    "title:This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report": 1796684472.2181337
+    "title:This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report": 1796684472.2181337,
+    "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy": 1796685639.492537,
+    "https://www.atlanticcouncil.org/?p=964212": 1796685639.492537,
+    "title:Experts react: How the just-passed BAAJA permitting bill will change US energy": 1796685639.492537,
+    "https://www.piie.com/commentary/speeches-papers/2026/us-china-trade-and-economic-relations": 1796685639.811051,
+    "title:US-China trade and economic relations": 1796685639.811051,
+    "https://www.lowyinstitute.org/the-interpreter/violence-against-women-is-more-than-a-women-s-issue": 1796685659.3068738,
+    "title:Violence against women is more than a women’s issue": 1796685659.3068738
   },
   "events": [
     {
@@ -2103,6 +2107,10 @@
     {
       "key": "東協應對美中經貿夾擊",
       "timestamp": 1796684459.9971955
+    },
+    {
+      "key": "美中經貿與科技角力",
+      "timestamp": 1796685644.8684955
     }
   ]
 }
