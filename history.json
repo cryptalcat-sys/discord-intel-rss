@@ -1,42 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing": 1796409646.6408958,
-    "https://breakingdefense.com/?p=102715": 1796409646.6408958,
-    "title:Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing": 1796409646.6408958,
-    "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796409647.7914126,
-    "https://news.usni.org/?p=126967": 1796409647.7914126,
-    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796409647.7914126,
-    "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons": 1796412038.851407,
-    "https://one.sightlinemg.com/defensenews/?p=88602": 1796412038.851407,
-    "title:US Army to prioritize plug-and-play features in spending on new weapons": 1796412038.851407,
-    "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general": 1796412055.2734246,
-    "https://www.twz.com/?p=6612393": 1796412055.2734246,
-    "title:Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General": 1796412055.2734246,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1796413237.1505039,
-    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1796413237.1505039,
-    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1796413237.1505392,
-    "title:Power, influence and the Australia–Solomon Islands treaty": 1796413237.1505392,
-    "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate": 1796413238.600206,
-    "https://breakingdefense.com/?p=102751": 1796413238.600206,
-    "title:VCNO Kilby retires amid pending Skillman nomination in the Senate": 1796413238.600206,
-    "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026": 1796413241.2177346,
-    "https://news.usni.org/?p=127044": 1796413241.2177346,
-    "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1796413241.2177346,
-    "https://news.usni.org/2026/11/25/marine-corps-trials-portable-5g-network-for-deployments": 1796413256.0886822,
-    "https://news.usni.org/?p=126889": 1796413256.0886822,
-    "title:Marine Corps Trials Portable 5G Network for Deployments": 1796413256.0886822,
-    "https://news.usni.org/2026/11/25/opening-remarks-from-richard-breckenridge-to-be-the-navys-chief-acquisition-official": 1796413256.0887442,
-    "https://news.usni.org/?p=126810": 1796413256.0887442,
-    "title:Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official": 1796413256.0887442,
-    "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1796413259.5235105,
-    "https://www.twz.com/?p=6611330": 1796413259.5235105,
-    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1796413259.5235105,
-    "https://www.foreignaffairs.com/united-states/democracy-global-anti-authoritarian-wave-illusion": 1796413260.043608,
-    "1135780": 1796413260.043608,
-    "title:The Global Antiauthoritarian Wave Is an Illusion": 1796413260.043608,
-    "https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri": 1796413260.0437093,
-    "1135789": 1796413260.0437093,
-    "title:The Real Nvidia Scandal": 1796413260.0437093,
     "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796414456.5835009,
     "https://news.usni.org/?p=126845": 1796414456.5835009,
     "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796414456.5835009,
@@ -1863,17 +1826,12 @@
     "title:New Swedish cabinet sticking to Ukraine support, own military expansion: Official": 1796667660.3440135,
     "https://jamestown.org/beijing-to-host-telecoms-conference-taiwan-fears-sidelining": 1796667672.5668373,
     "https://jamestown.org/?p=887227": 1796667672.5668373,
-    "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796667672.5668373
+    "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796667672.5668373,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1796672447.7130704,
+    "https://www.atlanticcouncil.org/?p=957097": 1796672447.7130704,
+    "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1796672447.7130704
   },
   "events": [
-    {
-      "key": "美軍採購即插即用裝備",
-      "timestamp": 1796412044.6809952
-    },
-    {
-      "key": "美航母編隊南海巡弋",
-      "timestamp": 1796413248.087542
-    },
     {
       "key": "美伊荷姆茲對峙",
       "timestamp": 1796415646.5344965
@@ -2137,6 +2095,10 @@
     {
       "key": "瑞典新內閣深化北約防務",
       "timestamp": 1796667664.0769067
+    },
+    {
+      "key": "美國造船與海事重振",
+      "timestamp": 1796672455.4577167
     }
   ]
 }
