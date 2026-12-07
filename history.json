@@ -1792,7 +1792,13 @@
     "https://www.twz.com/?p=6611769": 1796608854.303478,
     "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796608854.303478,
     "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1796610032.9075658,
-    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796610032.9075658
+    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796610032.9075658,
+    "https://www.cna.com.tw/news/acn/202612070034.aspx": 1796611246.9465387,
+    "CNA/2026-12-07/202612070034": 1796611246.9465387,
+    "title:立委赴中納管 陸委會盼兩岸條例修法盡速付委審查": 1796611246.9465387,
+    "https://www.cna.com.tw/news/acn/202612070031.aspx": 1796611258.3404257,
+    "CNA/2026-12-07/202612070031": 1796611258.3404257,
+    "title:港媒：毛誕前夕 韶山嚴禁攻擊資本主義激烈行為": 1796611258.3404257
   },
   "events": [
     {
@@ -2034,6 +2040,14 @@
     {
       "key": "艾森科特將任以色列總理",
       "timestamp": 1796604035.5798943
+    },
+    {
+      "key": "立委赴中納管修法爭議",
+      "timestamp": 1796611248.7866192
+    },
+    {
+      "key": "韶山毛誕維穩管制",
+      "timestamp": 1796611260.1022756
     }
   ]
 }
