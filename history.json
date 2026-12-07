@@ -1829,7 +1829,10 @@
     "title:Brazil's public debt challenges are not what you think": 1796650832.6810055,
     "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense": 1796650832.8527718,
     "https://one.sightlinemg.com/defensenews/?p=88647": 1796650832.8527718,
-    "title:US Army officials want unique ‘data backbone’ to power NATO eastern defense": 1796650832.8527718
+    "title:US Army officials want unique ‘data backbone’ to power NATO eastern defense": 1796650832.8527718,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power": 1796652055.865206,
+    "https://www.atlanticcouncil.org/?p=964446": 1796652055.865206,
+    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1796652055.865206
   },
   "events": [
     {
@@ -2083,6 +2086,10 @@
     {
       "key": "美軍建構北約東翼數據骨幹",
       "timestamp": 1796650834.3120818
+    },
+    {
+      "key": "中國全球資訊戰略",
+      "timestamp": 1796652058.4514432
     }
   ]
 }
