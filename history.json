@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled": 1796344833.3668997,
-    "https://www.twz.com/?p=6613203": 1796344833.3668997,
-    "title:Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled": 1796344833.3668997,
     "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1796344852.236186,
     "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1796344852.236186,
     "https://www.cna.com.tw/news/ait/202612020030.aspx": 1796346082.4940293,
@@ -1792,13 +1789,12 @@
     "title:When violence is the objective: rethinking prevention": 1796602840.9264698,
     "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1796602841.2722137,
     "https://www.atlanticcouncil.org/?p=963244": 1796602841.2722137,
-    "title:What Trump should do next about Iran": 1796602841.2722137
+    "title:What Trump should do next about Iran": 1796602841.2722137,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/eisenkot-is-on-the-verge-of-becoming-israels-next-prime-minister-now-what": 1796604034.0106566,
+    "https://www.atlanticcouncil.org/?p=964872": 1796604034.0106566,
+    "title:Eisenkot is on the verge of becoming Israel’s next prime minister. Now what?": 1796604034.0106566
   },
   "events": [
-    {
-      "key": "新型低成本巡弋飛彈",
-      "timestamp": 1796344839.1879587
-    },
     {
       "key": "巴拉圭維繫對台邦交",
       "timestamp": 1796349657.789007
@@ -2038,6 +2034,10 @@
     {
       "key": "澳洲嚇阻戰略與衝突預防",
       "timestamp": 1796601664.9914615
+    },
+    {
+      "key": "艾森科特將任以色列總理",
+      "timestamp": 1796604035.5798943
     }
   ]
 }
