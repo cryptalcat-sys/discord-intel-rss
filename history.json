@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1796356866.085735,
-    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796356866.085735,
     "https://www.cna.com.tw/news/afe/202612040086.aspx": 1796359234.8128765,
     "CNA/2026-12-04/202612040086": 1796359234.8128765,
     "title:擬出席台積電美廠擴建典禮 AWS副總裁：沒有魏哲家活不下去": 1796359234.8128765,
@@ -1787,7 +1785,17 @@
     "CNA/2026-12-07/202612070031": 1796611258.3404257,
     "title:港媒：毛誕前夕 韶山嚴禁攻擊資本主義激烈行為": 1796611258.3404257,
     "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1796614837.4217513,
-    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1796614837.4217513
+    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1796614837.4217513,
+    "https://www.cna.com.tw/news/acn/202612070063.aspx": 1796616049.8984597,
+    "CNA/2026-12-07/202612070063": 1796616049.8984597,
+    "title:中國人如何看待黃仁勳遭嚴厲質詢 紐時：同情與關切": 1796616049.8984597,
+    "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796616059.987703,
+    "https://www.twz.com/?p=6611756": 1796616059.987703,
+    "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled (Updated)": 1796616059.987703,
+    "https://www.lowyinstitute.org/the-interpreter/asking-who-will-be-the-next-un-secretary-general-is-the-wrong-question": 1796616064.8495076,
+    "title:Asking “who will be the next UN Secretary-General” is the wrong question": 1796616064.8495076,
+    "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796616064.8496203,
+    "title:Kim’s great power plays, from Beijing to Washington": 1796616064.8496203
   },
   "events": [
     {
@@ -2037,6 +2045,10 @@
     {
       "key": "巴基斯坦礦區安全危機",
       "timestamp": 1796614838.8875663
+    },
+    {
+      "key": "黃仁勳遭美議員質詢",
+      "timestamp": 1796616051.5780926
     }
   ]
 }
