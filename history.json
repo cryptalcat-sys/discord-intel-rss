@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1796378453.6272612,
-    "1135857": 1796378453.6272612,
-    "title:It’s Time to Recognize Palestine": 1796378453.6272612,
-    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796378509.4026392,
-    "https://warontherocks.com/?p=48764": 1796378509.4026392,
-    "title:Where Soldiers Enjoyed Thanksgiving": 1796378509.4026392,
-    "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year": 1796380831.8238044,
-    "https://one.sightlinemg.com/defensenews/?p=88540": 1796380831.8238044,
-    "title:NATO to launch counter-drone eastern flank deterrence initiative next year": 1796380831.8238044,
-    "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel": 1796380848.666996,
-    "https://www.navalnews.com/?p=94609": 1796380848.666996,
-    "title:Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel": 1796380848.666996,
     "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch": 1796389256.209808,
     "https://one.sightlinemg.com/defensenews/?p=88553": 1796389256.209808,
     "title:Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch": 1796389256.209808,
@@ -1809,21 +1797,12 @@
     "title:The bear’s new claws: Russia’s military after Ukraine": 1796636449.310689,
     "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest": 1796637098.0497394,
     "https://www.navalnews.com/?p=94615": 1796637098.0497394,
-    "title:French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest": 1796637098.0497394
+    "title:French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest": 1796637098.0497394,
+    "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile": 1796641267.539325,
+    "https://www.navalnews.com/?p=94674": 1796641267.539325,
+    "title:U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile": 1796641267.539325
   },
   "events": [
-    {
-      "key": "美國承認巴勒斯坦",
-      "timestamp": 1796378493.9942138
-    },
-    {
-      "key": "北約東翼反無人機防衛",
-      "timestamp": 1796380837.8319926
-    },
-    {
-      "key": "阿爾巴尼亞購艦",
-      "timestamp": 1796380890.5058823
-    },
     {
       "key": "德軍接收波塞冬",
       "timestamp": 1796389276.2981136
@@ -2051,6 +2030,10 @@
     {
       "key": "法軍推動CUES納入無人載具",
       "timestamp": 1796636435.5604954
+    },
+    {
+      "key": "美軍黑鬍子極音速飛彈",
+      "timestamp": 1796641269.6995707
     }
   ]
 }
