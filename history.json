@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/beijing-to-host-telecoms-conference-taiwan-fears-sidelining": 1796407249.831873,
-    "https://jamestown.org/?p=887227": 1796407249.831873,
-    "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796407249.831873,
     "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries": 1796408439.6929579,
     "https://breakingdefense.com/?p=102344": 1796408439.6929579,
     "title:Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries": 1796408439.6929579,
@@ -1845,13 +1842,22 @@
     "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796665264.560412,
     "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1796665269.6364813,
     "https://www.atlanticcouncil.org/?p=964223": 1796665269.6364813,
-    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796665269.6364813
+    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796665269.6364813,
+    "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1796666456.12355,
+    "https://news.usni.org/?p=127038": 1796666456.12355,
+    "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1796666456.12355,
+    "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery": 1796666460.7982802,
+    "https://www.twz.com/?p=6613403": 1796666460.7982802,
+    "title:Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery": 1796666460.7982802,
+    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut": 1796666460.7983644,
+    "https://www.twz.com/?p=6613428": 1796666460.7983644,
+    "title:China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut": 1796666460.7983644,
+    "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1796666461.020898,
+    "title:What's next for the EU-UK relationship?": 1796666461.020898,
+    "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china": 1796666475.6225007,
+    "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796666475.6225007
   },
   "events": [
-    {
-      "key": "北京主辦電信會議與台灣衛星防衛",
-      "timestamp": 1796407265.7098434
-    },
     {
       "key": "美軍採購即插即用裝備",
       "timestamp": 1796412044.6809952
@@ -2107,6 +2113,10 @@
     {
       "key": "中國軍用機器人採購",
       "timestamp": 1796665255.083983
+    },
+    {
+      "key": "英歐重啟合作",
+      "timestamp": 1796666467.6195767
     }
   ]
 }
