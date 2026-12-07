@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/chen-jining-oversaw-shanghais-weak-ai-returns-before-fall": 1796336439.0480838,
-    "https://jamestown.org/?p=887124": 1796336439.0480838,
-    "title:Chen Jining Oversaw Shanghai’s Weak AI Returns Before Fall": 1796336439.0480838,
-    "https://www.twz.com/news-features/bunker-talk-have-a-magical-turkey-day-edition": 1796336439.7238524,
-    "https://www.twz.com/?p=6610974": 1796336439.7238524,
-    "title:Bunker Talk: Have A Magical Turkey Day Edition!": 1796336439.7238524,
-    "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program": 1796337642.6911507,
-    "https://news.usni.org/?p=127024": 1796337642.6911507,
-    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1796337642.6911507,
-    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1796337653.7156217,
-    "https://www.atlanticcouncil.org/?p=963244": 1796337653.7156217,
-    "title:What Trump should do next about Iran": 1796337653.7156217,
-    "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building": 1796338853.5960941,
-    "https://www.twz.com/?p=6611644": 1796338853.5960941,
-    "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796338853.5960941,
-    "https://www.lowyinstitute.org/the-interpreter/when-violence-is-the-objective-rethinking-prevention": 1796338861.04745,
-    "title:When violence is the objective: rethinking prevention": 1796338861.04745,
     "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr": 1796343632.8411126,
     "https://breakingdefense.com/?p=102306": 1796343632.8411126,
     "title:Senate Democrats propose adding Iran War funding restrictions to CR": 1796343632.8411126,
@@ -1799,13 +1782,11 @@
     "https://www.twz.com/?p=6611082": 1796595632.7926354,
     "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796595632.7926354,
     "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders": 1796595635.0024378,
-    "title:Nervous Lenders Are Safe Lenders": 1796595635.0024378
+    "title:Nervous Lenders Are Safe Lenders": 1796595635.0024378,
+    "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1796601662.5316455,
+    "title:As billions flow to deterrence, conflict prevention waits its turn": 1796601662.5316455
   },
   "events": [
-    {
-      "key": "美德競標新型超級巡防艦",
-      "timestamp": 1796337645.4010923
-    },
     {
       "key": "新型低成本巡弋飛彈",
       "timestamp": 1796344839.1879587
@@ -2045,6 +2026,10 @@
     {
       "key": "中共公安高官落馬",
       "timestamp": 1796571634.6114268
+    },
+    {
+      "key": "澳洲嚇阻戰略與衝突預防",
+      "timestamp": 1796601664.9914615
     }
   ]
 }
