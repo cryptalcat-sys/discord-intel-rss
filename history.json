@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/FCLJW0DZTik": 1796374854.3751137,
-    "yt:video:FCLJW0DZTik": 1796374854.3751137,
-    "title:Ex-CGTN Anchor: I Cut Xi’s Name From My Scripts | Taiwan Talks #shorts": 1796374854.3751137,
-    "https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa": 1796374857.1165879,
-    "1135832": 1796374857.1165879,
-    "title:How the Cartels Are Infiltrating Africa": 1796374857.1165879,
-    "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro": 1796374857.1166265,
-    "1135831": 1796374857.1166265,
-    "title:Europe’s Path to Peace With Russia": 1796374857.1166265,
-    "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai": 1796374860.57742,
-    "https://warontherocks.com/?p=48839": 1796374860.57742,
-    "title:How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI": 1796374860.57742,
     "https://www.youtube.com/shorts/UDdAl-sU5io": 1796376031.1281939,
     "yt:video:UDdAl-sU5io": 1796376031.1281939,
     "title:7 Minutes Early: China Held Reporter for 3 Years Over Text | Taiwan Talks #shorts": 1796376031.1281939,
@@ -1782,7 +1770,25 @@
     "title:邱垂正：國人可委託合法旅行社出團赴陸": 1796632839.146314,
     "https://www.cna.com.tw/news/acn/202612070165.aspx": 1796632848.571585,
     "CNA/2026-12-07/202612070165": 1796632848.571585,
-    "title:習近平談中國經濟：2027年國際國內環境仍複雜嚴峻": 1796632848.571585
+    "title:習近平談中國經濟：2027年國際國內環境仍複雜嚴峻": 1796632848.571585,
+    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1796634051.313025,
+    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1796634051.313025,
+    "title:The new right’s vision for Europe": 1796634051.313025,
+    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1796634052.6217988,
+    "https://warontherocks.com/?p=48924": 1796634052.6217988,
+    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1796634052.6217988,
+    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1796634062.3849466,
+    "https://warontherocks.com/?p=48860": 1796634062.3849466,
+    "title:The Cyber Conflict We See and the One We Miss": 1796634062.3849466,
+    "https://www.youtube.com/shorts/BtW7fHtmmdo": 1796634066.332266,
+    "yt:video:BtW7fHtmmdo": 1796634066.332266,
+    "title:俄烏戰火外溢風險升 盧比歐籲北約應對｜ 公共電視 - 尖鋒對話": 1796634066.332266,
+    "https://www.youtube.com/shorts/iPYTsrHN1ck": 1796634066.3324625,
+    "yt:video:iPYTsrHN1ck": 1796634066.3324625,
+    "title:美朝峰會在中舉行? 專家:為彌補金遭冷落｜ 公共電視 - 尖鋒對話": 1796634066.3324625,
+    "https://www.cna.com.tw/news/ait/202612040141.aspx": 1796634068.260436,
+    "CNA/2026-12-04/202612040141": 1796634068.260436,
+    "title:輝達晶片走私風波 中國取得管道及國產技術進展受關注": 1796634068.260436
   },
   "events": [
     {
@@ -2016,6 +2022,10 @@
     {
       "key": "中國經濟發展情勢",
       "timestamp": 1796632849.9903085
+    },
+    {
+      "key": "伊拉克壓制伊朗親伊民兵",
+      "timestamp": 1796634054.384289
     }
   ]
 }
