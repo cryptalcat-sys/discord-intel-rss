@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1796415654.5383573,
-    "https://warontherocks.com/?p=48808": 1796415654.5383573,
-    "title:Britain’s Balancing Act Between Washington and Brussels": 1796415654.5383573,
-    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1796415654.538478,
-    "https://warontherocks.com/?p=48796": 1796415654.538478,
-    "title:Does Congress Really Want Its War Powers Back?": 1796415654.538478,
-    "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore": 1796415654.7401764,
-    "https://news.usni.org/?p=126837": 1796415654.7401764,
-    "title:Amphibs USS Makin Island, USS John P. Murtha Depart Singapore": 1796415654.7401764,
-    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report": 1796415656.8139105,
-    "https://breakingdefense.com/?p=102748": 1796415656.8139105,
-    "title:China tested a space-based interceptor: Report": 1796415656.8139105,
-    "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow": 1796416831.154432,
-    "https://breakingdefense.com/?p=102746": 1796416831.154432,
-    "title:Machina plans new AI-powered robotics factory in Huntsville, with two more to follow": 1796416831.154432,
     "https://www.youtube.com/watch": 1796416846.7755406,
     "yt:video:SCz6YFSIS3A": 1796416846.7755406,
     "title:Philippines: Is Chinese Research Ship Spying on US Subs as Analysts Cry 'Secret Base' at Subic? e983": 1796416846.7755406,
@@ -1860,21 +1845,15 @@
     "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1796673656.125899,
     "https://www.cna.com.tw/news/ait/202612060006.aspx": 1796674839.6629243,
     "CNA/2026-12-06/202612060006": 1796674839.6629243,
-    "title:密碼安全受威脅 Anthropic、OpenAI加速升級防護": 1796674839.6629243
+    "title:密碼安全受威脅 Anthropic、OpenAI加速升級防護": 1796674839.6629243,
+    "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796676040.1021335,
+    "https://news.usni.org/?p=126845": 1796676040.1021335,
+    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796676040.1021335,
+    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1796676040.5706494,
+    "https://warontherocks.com/?p=48915": 1796676040.5706494,
+    "title:Bridges, Blockades, and (Political) Banishment": 1796676040.5706494
   },
   "events": [
-    {
-      "key": "美伊荷姆茲對峙",
-      "timestamp": 1796415646.5344965
-    },
-    {
-      "key": "中國太空攔截器測試",
-      "timestamp": 1796415658.7401557
-    },
-    {
-      "key": "杭茲ville國防AI工廠",
-      "timestamp": 1796416837.7392888
-    },
     {
       "key": "菲中南海對峙",
       "timestamp": 1796416885.555588
