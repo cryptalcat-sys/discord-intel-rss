@@ -1818,7 +1818,10 @@
     "title:中國海警釣魚台海域驅離日船後 再赴周邊巡航": 1796646036.654468,
     "https://www.cna.com.tw/news/acn/202612070246.aspx": 1796646052.563933,
     "CNA/2026-12-07/202612070246": 1796646052.563933,
-    "title:陳吉寧落馬 中國副總理張國清兼任上海市委書記": 1796646052.563933
+    "title:陳吉寧落馬 中國副總理張國清兼任上海市委書記": 1796646052.563933,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained": 1796647241.5349212,
+    "https://one.sightlinemg.com/defensenews/?p=88475": 1796647241.5349212,
+    "title:The long reach of the US Army’s Multi-Domain Task Forces, explained": 1796647241.5349212
   },
   "events": [
     {
@@ -2060,6 +2063,10 @@
     {
       "key": "上海市委書記人事調動",
       "timestamp": 1796646056.5898023
+    },
+    {
+      "key": "美軍多域特遣隊部署",
+      "timestamp": 1796647243.3264418
     }
   ]
 }
