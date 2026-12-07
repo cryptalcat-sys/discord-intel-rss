@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1796349654.3660684,
-    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796349654.3660684,
     "https://www.cna.com.tw/news/acn/202612040048.aspx": 1796353249.5061176,
     "CNA/2026-12-04/202612040048": 1796353249.5061176,
     "title:東京月台命案激起日本民憤 中國官方迄無回應": 1796353249.5061176,
@@ -1789,13 +1787,12 @@
     "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1796606434.5727654,
     "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record": 1796607636.6939788,
     "https://breakingdefense.com/?p=102809": 1796607636.6939788,
-    "title:Trump uses Reagan forum speech to defend foreign policy record": 1796607636.6939788
+    "title:Trump uses Reagan forum speech to defend foreign policy record": 1796607636.6939788,
+    "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay": 1796608854.303478,
+    "https://www.twz.com/?p=6611769": 1796608854.303478,
+    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796608854.303478
   },
   "events": [
-    {
-      "key": "巴拉圭維繫對台邦交",
-      "timestamp": 1796349657.789007
-    },
     {
       "key": "東京月台命案中日交鋒",
       "timestamp": 1796353255.1733983
