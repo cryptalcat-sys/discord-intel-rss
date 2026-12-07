@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796414456.5835009,
-    "https://news.usni.org/?p=126845": 1796414456.5835009,
-    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796414456.5835009,
-    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1796415640.1346104,
-    "https://warontherocks.com/?p=48915": 1796415640.1346104,
-    "title:Bridges, Blockades, and (Political) Banishment": 1796415640.1346104,
     "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1796415654.5383573,
     "https://warontherocks.com/?p=48808": 1796415654.5383573,
     "title:Britain’s Balancing Act Between Washington and Brussels": 1796415654.5383573,
@@ -1863,7 +1857,10 @@
     "title:Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General": 1796673656.1252313,
     "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1796673656.125899,
     "https://www.twz.com/?p=6611330": 1796673656.125899,
-    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1796673656.125899
+    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1796673656.125899,
+    "https://www.cna.com.tw/news/ait/202612060006.aspx": 1796674839.6629243,
+    "CNA/2026-12-06/202612060006": 1796674839.6629243,
+    "title:密碼安全受威脅 Anthropic、OpenAI加速升級防護": 1796674839.6629243
   },
   "events": [
     {
