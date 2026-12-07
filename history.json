@@ -1851,7 +1851,10 @@
     "title:Moscow’s scorched-orbit option": 1796660461.9233787,
     "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm": 1796660465.3953428,
     "https://one.sightlinemg.com/defensenews/?p=88580": 1796660465.3953428,
-    "title:Refining layered drone defense: commanders discuss how to ‘stop the swarm’": 1796660465.3953428
+    "title:Refining layered drone defense: commanders discuss how to ‘stop the swarm’": 1796660465.3953428,
+    "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany": 1796661639.2314658,
+    "https://www.navalnews.com/?p=94713": 1796661639.2314658,
+    "title:German Navy’s Fifth P-8A Poseidon has arrived in Germany": 1796661639.2314658
   },
   "events": [
     {
@@ -2121,6 +2124,10 @@
     {
       "key": "AUSA無人機蜂群防禦",
       "timestamp": 1796660475.9638205
+    },
+    {
+      "key": "德軍P-8A海巡機交付",
+      "timestamp": 1796661646.2938604
     }
   ]
 }
