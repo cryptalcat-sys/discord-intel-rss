@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest": 1796377234.9827392,
-    "https://www.navalnews.com/?p=94615": 1796377234.9827392,
-    "title:French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest": 1796377234.9827392,
     "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1796378453.6272612,
     "1135857": 1796378453.6272612,
     "title:It’s Time to Recognize Palestine": 1796378453.6272612,
@@ -1800,7 +1797,16 @@
     "title:Europe’s Path to Peace With Russia": 1796635234.200095,
     "https://www.youtube.com/shorts/FCLJW0DZTik": 1796635238.0931056,
     "yt:video:FCLJW0DZTik": 1796635238.0931056,
-    "title:Ex-CGTN Anchor: I Cut Xi’s Name From My Scripts | Taiwan Talks #shorts": 1796635238.0931056
+    "title:Ex-CGTN Anchor: I Cut Xi’s Name From My Scripts | Taiwan Talks #shorts": 1796635238.0931056,
+    "https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete": 1796636433.9759943,
+    "https://www.navalnews.com/?p=94662": 1796636433.9759943,
+    "title:French Navy Pushes CUES Update at Pacific Naval Summit in Papeete": 1796636433.9759943,
+    "https://www.youtube.com/shorts/UDdAl-sU5io": 1796636445.516951,
+    "yt:video:UDdAl-sU5io": 1796636445.516951,
+    "title:7 Minutes Early: China Held Reporter for 3 Years Over Text | Taiwan Talks #shorts": 1796636445.516951,
+    "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine": 1796636449.310689,
+    "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/": 1796636449.310689,
+    "title:The bear’s new claws: Russia’s military after Ukraine": 1796636449.310689
   },
   "events": [
     {
@@ -2038,6 +2044,10 @@
     {
       "key": "伊拉克壓制伊朗親伊民兵",
       "timestamp": 1796634054.384289
+    },
+    {
+      "key": "法軍推動CUES納入無人載具",
+      "timestamp": 1796636435.5604954
     }
   ]
 }
