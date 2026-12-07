@@ -1840,7 +1840,18 @@
     "title:Drones give Australia a stronger hand in AUKUS": 1796659309.976276,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796659344.8890495,
     "https://www.atlanticcouncil.org/?p=963341": 1796659344.8890495,
-    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796659344.8890495
+    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796659344.8890495,
+    "https://www.twz.com/air/why-boeing-won-f-a-xx-according-to-the-chief-of-naval-operations": 1796660437.6016657,
+    "https://www.twz.com/?p=6613815": 1796660437.6016657,
+    "title:Why Boeing Won F/A-XX According To The Chief Of Naval Operations": 1796660437.6016657,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership": 1796660461.727291,
+    "https://www.atlanticcouncil.org/?p=963362": 1796660461.727291,
+    "title:Advancing electricity abundance for US AI leadership": 1796660461.727291,
+    "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option": 1796660461.9233787,
+    "title:Moscow’s scorched-orbit option": 1796660461.9233787,
+    "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm": 1796660465.3953428,
+    "https://one.sightlinemg.com/defensenews/?p=88580": 1796660465.3953428,
+    "title:Refining layered drone defense: commanders discuss how to ‘stop the swarm’": 1796660465.3953428
   },
   "events": [
     {
@@ -2102,6 +2113,14 @@
     {
       "key": "澳無人機強化AUKUS",
       "timestamp": 1796659336.462643
+    },
+    {
+      "key": "美軍F-A-XX下一代戰機",
+      "timestamp": 1796660451.6208751
+    },
+    {
+      "key": "AUSA無人機蜂群防禦",
+      "timestamp": 1796660475.9638205
     }
   ]
 }
