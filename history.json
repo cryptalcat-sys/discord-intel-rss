@@ -1818,13 +1818,15 @@
     "title:The long reach of the US Army’s Multi-Domain Task Forces, explained": 1796647241.5349212,
     "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order": 1796648451.672615,
     "https://www.navalnews.com/?p=94699": 1796648451.672615,
-    "title:Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order": 1796648451.672615
+    "title:Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order": 1796648451.672615,
+    "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies": 1796649631.255199,
+    "https://breakingdefense.com/?p=102753": 1796649631.255199,
+    "title:EUCOM commander: Hybrid attacks require ‘unified response’ from NATO allies": 1796649631.255199,
+    "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027": 1796649648.5510325,
+    "https://www.navalnews.com/?p=94705": 1796649648.5510325,
+    "title:Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027": 1796649648.5510325
   },
   "events": [
-    {
-      "key": "英挪26型反潛艦隊",
-      "timestamp": 1796389343.239094
-    },
     {
       "key": "美軍貨櫃化飛彈研發",
       "timestamp": 1796394045.8236685
@@ -2064,6 +2066,14 @@
     {
       "key": "澳洲NSM驗收",
       "timestamp": 1796648475.9630325
+    },
+    {
+      "key": "北約應對混合作戰威脅",
+      "timestamp": 1796649637.8101158
+    },
+    {
+      "key": "英軍艦載無人機試驗",
+      "timestamp": 1796649653.0285156
     }
   ]
 }
