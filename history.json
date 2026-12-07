@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program": 1796394031.427097,
-    "https://breakingdefense.com/?p=102527": 1796394031.427097,
-    "title:Going CAMPing: Air Force shares timeline for ‘low cost’ containerized missile program": 1796394031.427097,
-    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe": 1796394058.0306635,
-    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/": 1796394058.0306635,
-    "title:After the aftermath: What China’s response to the Shenzhen meeting tells Europe": 1796394058.0306635,
-    "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul": 1796394064.3029385,
-    "https://www.navalnews.com/?p=94628": 1796394064.3029385,
-    "title:Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul": 1796394064.3029385,
-    "https://www.youtube.com/shorts/A-qYTRC4KKM": 1796395235.6610851,
-    "yt:video:A-qYTRC4KKM": 1796395235.6610851,
-    "title:Taipei Mayor Chiang Wan-an Wins Second Term | Taiwan Talks #shorts": 1796395235.6610851,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796395237.6798518,
-    "https://www.atlanticcouncil.org/?p=963330": 1796395237.6798518,
-    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796395237.6798518,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court": 1796396453.3196354,
     "https://www.atlanticcouncil.org/?p=964413": 1796396453.3196354,
     "title:De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court": 1796396453.3196354,
@@ -1832,17 +1817,12 @@
     "title:US Army officials want unique ‘data backbone’ to power NATO eastern defense": 1796650832.8527718,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power": 1796652055.865206,
     "https://www.atlanticcouncil.org/?p=964446": 1796652055.865206,
-    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1796652055.865206
+    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1796652055.865206,
+    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1796654435.681021,
+    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1796654435.681021,
+    "title:Lost in ratification: How to build support for EU enlargement in France": 1796654435.681021
   },
   "events": [
-    {
-      "key": "美軍貨櫃化飛彈研發",
-      "timestamp": 1796394045.8236685
-    },
-    {
-      "key": "土軍SIPER-1D試射",
-      "timestamp": 1796394104.4731865
-    },
     {
       "key": "俄影子艦隊查緝",
       "timestamp": 1796396479.2375536
@@ -2090,6 +2070,10 @@
     {
       "key": "中國全球資訊戰略",
       "timestamp": 1796652058.4514432
+    },
+    {
+      "key": "法國歐盟擴員",
+      "timestamp": 1796654442.383001
     }
   ]
 }
