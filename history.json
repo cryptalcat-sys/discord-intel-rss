@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission": 1796396487.6708546,
-    "https://breakingdefense.com/?p=102630": 1796396487.6708546,
-    "title:Inside the changing submarine hunt and the MH-60R’s expanding mission": 1796396487.6708546,
-    "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec": 1796397631.528496,
-    "https://breakingdefense.com/?p=102627": 1796397631.528496,
-    "title:Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec": 1796397631.528496,
-    "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796397654.508157,
-    "https://news.usni.org/?p=126963": 1796397654.508157,
-    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796397654.508157,
     "https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats": 1796398845.0844746,
     "https://breakingdefense.com/?p=102192": 1796398845.0844746,
     "title:Another Pete Hegseth impeachment attempt seems likely under Democrats": 1796398845.0844746,
@@ -1820,17 +1811,24 @@
     "title:After the aftermath: What China’s response to the Shenzhen meeting tells Europe": 1796655652.6974328,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796655656.935105,
     "https://www.atlanticcouncil.org/?p=963330": 1796655656.935105,
-    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796655656.935105
+    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796655656.935105,
+    "https://www.cna.com.tw/news/acn/202612070286.aspx": 1796656831.473946,
+    "CNA/2026-12-07/202612070286": 1796656831.473946,
+    "title:張國清兼上海市委書記首次會議 向習近平表忠心": 1796656831.473946,
+    "https://www.cna.com.tw/news/acn/202612070275.aspx": 1796656837.3645196,
+    "CNA/2026-12-07/202612070275": 1796656837.3645196,
+    "title:張國清兼任上海市委書記 分析：「入常」機率升": 1796656837.3645196,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court": 1796656849.5326095,
+    "https://www.atlanticcouncil.org/?p=964413": 1796656849.5326095,
+    "title:De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court": 1796656849.5326095,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/unlocking-the-economic-benefits-of-health-investment-in-latin-america-and-the-caribbean": 1796656849.5333397,
+    "https://www.atlanticcouncil.org/?p=963503": 1796656849.5333397,
+    "title:Unlocking the economic benefits of health investment in Latin America and the Caribbean": 1796656849.5333397,
+    "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet": 1796656854.3829567,
+    "https://www.navalnews.com/?p=94654": 1796656854.3829567,
+    "title:France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet": 1796656854.3829567
   },
   "events": [
-    {
-      "key": "俄影子艦隊查緝",
-      "timestamp": 1796396479.2375536
-    },
-    {
-      "key": "洛克希德尋求歐洲合作地面JASSM",
-      "timestamp": 1796397645.004192
-    },
     {
       "key": "美軍天基系統整合",
       "timestamp": 1796403683.251762
@@ -2074,6 +2072,10 @@
     {
       "key": "法國歐盟擴員",
       "timestamp": 1796654442.383001
+    },
+    {
+      "key": "中國高層人事調整",
+      "timestamp": 1796656840.599488
     }
   ]
 }
