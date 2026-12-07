@@ -1849,7 +1849,13 @@
     "https://www.piie.com/commentary/speeches-papers/2026/us-china-trade-and-economic-relations": 1796685639.811051,
     "title:US-China trade and economic relations": 1796685639.811051,
     "https://www.lowyinstitute.org/the-interpreter/violence-against-women-is-more-than-a-women-s-issue": 1796685659.3068738,
-    "title:Violence against women is more than a women’s issue": 1796685659.3068738
+    "title:Violence against women is more than a women’s issue": 1796685659.3068738,
+    "https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean": 1796686014.4256692,
+    "https://news.usni.org/?p=127112": 1796686014.4256692,
+    "title:USS Zumwalt Back to Navy After 3 Year Modernization, Now Underway in the Caribbean": 1796686014.4256692,
+    "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges": 1796686029.966396,
+    "https://www.twz.com/?p=6611968": 1796686029.966396,
+    "title:Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges": 1796686029.966396
   },
   "events": [
     {
@@ -2111,6 +2117,10 @@
     {
       "key": "美中經貿與科技角力",
       "timestamp": 1796685644.8684955
+    },
+    {
+      "key": "朱瓦特號現代化升級重返海上",
+      "timestamp": 1796686019.9383326
     }
   ]
 }
