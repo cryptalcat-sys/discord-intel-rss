@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/indonesia-s-fiscal-credibility-can-t-afford-to-hinge-on-one-minister": 1796511655.96297,
-    "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1796511655.96297,
     "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east": 1796518857.3238738,
     "https://www.twz.com/?p=6612916": 1796518857.3238738,
     "title:USS George Washington Heading Home After Combat Deployment To The Middle East": 1796518857.3238738,
@@ -1883,7 +1881,10 @@
     "title:US Air Force confirms space weapons testing amid China’s own acceleration": 1796769633.97671,
     "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats": 1796769650.396928,
     "https://news.usni.org/?p=127143": 1796769650.396928,
-    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1796769650.396928
+    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1796769650.396928,
+    "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess": 1796772033.9744673,
+    "https://breakingdefense.com/?p=103140": 1796772033.9744673,
+    "title:Space Force working to speed shift to maneuverable sats: CSO Schiess": 1796772033.9744673
   },
   "events": [
     {
@@ -2261,6 +2262,10 @@
     {
       "key": "美軍航母打擊群官兵心理危機",
       "timestamp": 1796769657.4113681
+    },
+    {
+      "key": "美軍太空軍推進可機動衛星",
+      "timestamp": 1796772036.062885
     }
   ]
 }
