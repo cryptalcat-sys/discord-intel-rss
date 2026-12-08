@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults": 1796493649.2184508,
-    "https://breakingdefense.com/?p=102510": 1796493649.2184508,
-    "title:Could Congress derail Trump’s plans for steam-powered catapults?": 1796493649.2184508,
-    "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea": 1796494830.295137,
-    "https://news.usni.org/?p=126991": 1796494830.295137,
-    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1796494830.295137,
-    "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions": 1796496050.3087819,
-    "https://www.twz.com/?p=6612349": 1796496050.3087819,
-    "title:Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions": 1796496050.3087819,
-    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested": 1796496050.308819,
-    "https://www.twz.com/?p=6612364": 1796496050.308819,
-    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1796496050.308819,
     "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack": 1796497244.1748621,
     "https://warontherocks.com/?p=48867": 1796497244.1748621,
     "title:What Are the Real Risks of a Dirty Bomb Attack?": 1796497244.1748621,
@@ -1859,7 +1847,10 @@
     "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1796751637.4036272,
     "https://www.atlanticcouncil.org/content-series/inflection-points/a-divided-america-confronts-a-dangerous-world": 1796751639.38693,
     "https://www.atlanticcouncil.org/?p=963292": 1796751639.38693,
-    "title:A divided America confronts a dangerous world": 1796751639.38693
+    "title:A divided America confronts a dangerous world": 1796751639.38693,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1796755243.7879949,
+    "https://www.atlanticcouncil.org/?p=964354": 1796755243.7879949,
+    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1796755243.7879949
   },
   "events": [
     {
@@ -2213,6 +2204,10 @@
     {
       "key": "珠海航展反潛直升機",
       "timestamp": 1796750448.3590252
+    },
+    {
+      "key": "美台拉美科技夥伴關係",
+      "timestamp": 1796755249.1042001
     }
   ]
 }
