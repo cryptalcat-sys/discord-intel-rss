@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program": 1796502027.7034132,
-    "https://breakingdefense.com/?p=102822": 1796502027.7034132,
-    "title:Air Force, DIU pick seven contenders to replace Reaper in MMA program": 1796502027.7034132,
     "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes": 1796502047.1561358,
     "https://news.usni.org/?p=126909": 1796502047.1561358,
     "title:Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes": 1796502047.1561358,
@@ -1868,13 +1865,18 @@
     "title:Carrier USS George Washington Drills Near Japan Following Middle East Deployment": 1796760053.8786871,
     "https://www.cna.com.tw/news/aopl/202612070006.aspx": 1796760075.396059,
     "CNA/2026-12-07/202612070006": 1796760075.396059,
-    "title:諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現": 1796760075.396059
+    "title:諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現": 1796760075.396059,
+    "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time": 1796761232.5792563,
+    "https://www.twz.com/?p=6611423": 1796761232.5792563,
+    "title:Ukraine Shows One Of Its Most Prized Weapons For The First Time": 1796761232.5792563,
+    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/governor-josh-shapiro-on-trump-iran-and-the-future-of-us-foreign-policy": 1796761232.9036152,
+    "https://www.atlanticcouncil.org/?p=962807": 1796761232.9036152,
+    "title:Governor Josh Shapiro on Trump, Iran, and the future of US foreign policy": 1796761232.9036152,
+    "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys": 1796761235.435932,
+    "https://warontherocks.com/?p=48830": 1796761235.435932,
+    "title:Bold Abroad, Guarded at Home: Understanding the Two Zelenskys": 1796761235.435932
   },
   "events": [
-    {
-      "key": "美軍MMA無人機計畫",
-      "timestamp": 1796502030.1288114
-    },
     {
       "key": "美軍司令揭露中國軌道飛彈測試",
       "timestamp": 1796504458.1301012
