@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack": 1796497244.1748621,
-    "https://warontherocks.com/?p=48867": 1796497244.1748621,
-    "title:What Are the Real Risks of a Dirty Bomb Attack?": 1796497244.1748621,
-    "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1796497252.7349303,
-    "https://www.atlanticcouncil.org/?p=964120": 1796497252.7349303,
-    "title:The risks of US dependence on Nvidia—and how to manage them": 1796497252.7349303,
-    "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise": 1796497255.7744534,
-    "https://www.twz.com/?p=6612864": 1796497255.7744534,
-    "title:USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise": 1796497255.7744534,
     "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market": 1796499627.6715212,
     "https://www.twz.com/?p=6612909": 1796499627.6715212,
     "title:China’s New Lightweight Stealth Fighter Aimed At The Export Market (Updated)": 1796499627.6715212,
@@ -1850,7 +1841,13 @@
     "title:A divided America confronts a dangerous world": 1796751639.38693,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1796755243.7879949,
     "https://www.atlanticcouncil.org/?p=964354": 1796755243.7879949,
-    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1796755243.7879949
+    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1796755243.7879949,
+    "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed": 1796756452.2143364,
+    "https://breakingdefense.com/?p=103018": 1796756452.2143364,
+    "title:Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’": 1796756452.2143364,
+    "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts": 1796756467.1458712,
+    "https://www.twz.com/?p=6614275": 1796756467.1458712,
+    "title:Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts": 1796756467.1458712
   },
   "events": [
     {
@@ -2208,6 +2205,14 @@
     {
       "key": "美台拉美科技夥伴關係",
       "timestamp": 1796755249.1042001
+    },
+    {
+      "key": "五角大廈AI自主預算",
+      "timestamp": 1796756458.1789584
+    },
+    {
+      "key": "澳美高超音速試射",
+      "timestamp": 1796756514.8506072
     }
   ]
 }
