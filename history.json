@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement": 1796510429.5983832,
-    "https://breakingdefense.com/?p=102849": 1796510429.5983832,
-    "title:Hegseth calls $1.5T ask an ‘absolute requirement’": 1796510429.5983832,
     "https://www.lowyinstitute.org/the-interpreter/indonesia-s-fiscal-credibility-can-t-afford-to-hinge-on-one-minister": 1796511655.96297,
     "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1796511655.96297,
     "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east": 1796518857.3238738,
@@ -1877,13 +1874,18 @@
     "title:High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover": 1796767258.5776985,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield": 1796768430.853096,
     "https://www.atlanticcouncil.org/?p=964544": 1796768430.853096,
-    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1796768430.853096
+    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1796768430.853096,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1796769633.8552563,
+    "https://www.atlanticcouncil.org/?p=963549": 1796769633.8552563,
+    "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1796769633.8552563,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration": 1796769633.97671,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/": 1796769633.97671,
+    "title:US Air Force confirms space weapons testing amid China’s own acceleration": 1796769633.97671,
+    "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats": 1796769650.396928,
+    "https://news.usni.org/?p=127143": 1796769650.396928,
+    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1796769650.396928
   },
   "events": [
-    {
-      "key": "美防長1.5兆國防預算需求",
-      "timestamp": 1796510431.4575176
-    },
     {
       "key": "陸配居留嚴格審查",
       "timestamp": 1796541633.4297583
@@ -2251,6 +2253,14 @@
     {
       "key": "美軍無人艦艇跨洋部署瓶頸",
       "timestamp": 1796766040.9042919
+    },
+    {
+      "key": "美軍太空武器測試",
+      "timestamp": 1796769640.7310321
+    },
+    {
+      "key": "美軍航母打擊群官兵心理危機",
+      "timestamp": 1796769657.4113681
     }
   ]
 }
