@@ -1818,7 +1818,13 @@
     "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796695253.9444892,
     "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert": 1796696432.7419593,
     "https://breakingdefense.com/?p=102857": 1796696432.7419593,
-    "title:GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert": 1796696432.7419593
+    "title:GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert": 1796696432.7419593,
+    "https://www.cna.com.tw/news/aopl/202612080029.aspx": 1796697635.8731675,
+    "CNA/2026-12-08/202612080029": 1796697635.8731675,
+    "title:輝達醜聞延燒 美國會擬推3法案加嚴對中晶片管制": 1796697635.8731675,
+    "https://www.cna.com.tw/news/afe/202612060025.aspx": 1796697645.118098,
+    "CNA/2026-12-06/202612060025": 1796697645.118098,
+    "title:AI量測步態免穿戴 助攻精準醫療掌握復健進度": 1796697645.118098
   },
   "events": [
     {
@@ -2080,6 +2086,10 @@
     {
       "key": "加拿大民主政治演變",
       "timestamp": 1796691663.0062776
+    },
+    {
+      "key": "美中晶片管制",
+      "timestamp": 1796697637.11705
     }
   ]
 }
