@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time": 1796500851.2099562,
-    "https://www.twz.com/?p=6611423": 1796500851.2099562,
-    "title:Ukraine Shows One Of Its Most Prized Weapons For The First Time": 1796500851.2099562,
-    "https://www.twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt": 1796500851.2100973,
-    "https://www.twz.com/?p=6611065": 1796500851.2100973,
-    "title:Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt": 1796500851.2100973,
-    "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys": 1796500855.7377717,
-    "https://warontherocks.com/?p=48830": 1796500855.7377717,
-    "title:Bold Abroad, Guarded at Home: Understanding the Two Zelenskys": 1796500855.7377717,
-    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/governor-josh-shapiro-on-trump-iran-and-the-future-of-us-foreign-policy": 1796500858.803816,
-    "https://www.atlanticcouncil.org/?p=962807": 1796500858.803816,
-    "title:Governor Josh Shapiro on Trump, Iran, and the future of US foreign policy": 1796500858.803816,
     "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program": 1796502027.7034132,
     "https://breakingdefense.com/?p=102822": 1796502027.7034132,
     "title:Air Force, DIU pick seven contenders to replace Reaper in MMA program": 1796502027.7034132,
@@ -1871,7 +1859,16 @@
     "title:NATO’s DIANA to begin first on-orbit space technology demos in 2027": 1796758837.2887468,
     "https://breakingdefense.com/2026/12/sovereign-ai-building-the-foundations-for-greater-defense-capability": 1796758847.472546,
     "https://breakingdefense.com/?p=102980": 1796758847.472546,
-    "title:Sovereign AI: Building the foundations for greater defense capability": 1796758847.472546
+    "title:Sovereign AI: Building the foundations for greater defense capability": 1796758847.472546,
+    "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market": 1796760050.4054034,
+    "https://www.twz.com/?p=6612909": 1796760050.4054034,
+    "title:China’s New Lightweight Stealth Fighter Aimed At The Export Market (Updated)": 1796760050.4054034,
+    "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment": 1796760053.8786871,
+    "https://news.usni.org/?p=127129": 1796760053.8786871,
+    "title:Carrier USS George Washington Drills Near Japan Following Middle East Deployment": 1796760053.8786871,
+    "https://www.cna.com.tw/news/aopl/202612070006.aspx": 1796760075.396059,
+    "CNA/2026-12-07/202612070006": 1796760075.396059,
+    "title:諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現": 1796760075.396059
   },
   "events": [
     {
@@ -2249,6 +2246,10 @@
     {
       "key": "北約軌道太空科技驗證",
       "timestamp": 1796758839.4721992
+    },
+    {
+      "key": "美航艦沖繩海域演訓",
+      "timestamp": 1796760062.9183664
     }
   ]
 }
