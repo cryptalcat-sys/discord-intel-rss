@@ -1,33 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612030152.aspx": 1796452837.0687659,
-    "CNA/2026-12-03/202612030152": 1796452837.0687659,
-    "title:矽谷人形機器人峰會 美國製造崛起、中企受衝擊浮現": 1796452837.0687659,
-    "https://www.cna.com.tw/news/acn/202612050107.aspx": 1796452839.068614,
-    "CNA/2026-12-05/202612050107": 1796452839.068614,
-    "title:福建高速公路隧道火燒車26死 陸委會表達慰問": 1796452839.068614,
-    "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz": 1796455241.485847,
-    "https://www.twz.com/?p=6613741": 1796455241.485847,
-    "title:F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz": 1796455241.485847,
-    "https://www.cna.com.tw/news/acn/202612050119.aspx": 1796456433.0022888,
-    "CNA/2026-12-05/202612050119": 1796456433.0022888,
-    "title:黃仁勳面對美國國會聽證 中國官方低調切割": 1796456433.0022888,
-    "https://www.youtube.com/shorts/z7241ENl7ss": 1796456448.9313958,
-    "yt:video:z7241ENl7ss": 1796456448.9313958,
-    "title:東南亞算力遭波及 美國霸權能再獨攬?｜ 公共電視 - 尖鋒對話": 1796456448.9313958,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say": 1796457652.1551037,
-    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say/": 1796457652.1551037,
-    "title:‘Squad’ Nations to Establish Coordination Hub in the Philippines, Defense Chiefs Say": 1796457652.1551037,
-    "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1796457653.54368,
-    "https://www.atlanticcouncil.org/?p=962202": 1796457653.54368,
-    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1796457653.54368,
-    "https://www.lowyinstitute.org/the-interpreter/bluey-is-a-triumph-but-not-a-soft-power-strategy": 1796457656.3363385,
-    "title:Bluey is a triumph, but not a soft-power strategy": 1796457656.3363385,
-    "https://www.lowyinstitute.org/the-interpreter/coalition-s-climate-backsliding-sells-the-young-short": 1796457656.3365867,
-    "title:Coalition’s climate backsliding sells the young short": 1796457656.3365867,
-    "https://www.cna.com.tw/news/aopl/202612050141.aspx": 1796458835.8752363,
-    "CNA/2026-12-05/202612050141": 1796458835.8752363,
-    "title:紐時：輝達、蘋果仍仰賴台製晶片 台積電亞利桑那廠難改變現況": 1796458835.8752363,
     "https://www.youtube.com/shorts/yUJM4ONhKz4": 1796460041.0042007,
     "yt:video:yUJM4ONhKz4": 1796460041.0042007,
     "title:許信良看台灣民主 稱洋流成＂歷史洪流＂｜ 公共電視 - 尖鋒對話": 1796460041.0042007,
@@ -1832,25 +1804,15 @@
     "title:2025國家正常化研討會》林佳和：假日不只是假日 慎防歷史記憶被鎖入「一個中國」": 1796710840.4001584,
     "https://pourquoi.tw/taiwan-news-20250922-1": 1796710840.4001925,
     "https://pourquoi.tw/?p=204051": 1796710840.4001925,
-    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1796710840.4001925
+    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1796710840.4001925,
+    "https://www.youtube.com/shorts/hm0m41JckOU": 1796718033.4017217,
+    "yt:video:hm0m41JckOU": 1796718033.4017217,
+    "title:Scholar: China Pushing Manila Closer to US | Taiwan Talks #shorts": 1796718033.4017217,
+    "https://www.cna.com.tw/news/acn/202612080151.aspx": 1796718044.5551465,
+    "CNA/2026-12-08/202612080151": 1796718044.5551465,
+    "title:委託旅行社組團赴陸需登錄 陸委會：仍在宣導階段": 1796718044.5551465
   },
   "events": [
-    {
-      "key": "福建隧道火燒車事件",
-      "timestamp": 1796452844.8652952
-    },
-    {
-      "key": "霍爾木茲無人艇救援",
-      "timestamp": 1796455243.5732367
-    },
-    {
-      "key": "輝達晶片聽證與中方冷處理",
-      "timestamp": 1796456436.6228948
-    },
-    {
-      "key": "台積電美廠與晶片依賴",
-      "timestamp": 1796458837.6018746
-    },
     {
       "key": "美中科技競爭與法遵",
       "timestamp": 1796461246.395176
@@ -2122,6 +2084,10 @@
     {
       "key": "中德外長會面與貿易",
       "timestamp": 1796708444.8754048
+    },
+    {
+      "key": "美菲同盟南海博弈",
+      "timestamp": 1796718034.9390602
     }
   ]
 }
