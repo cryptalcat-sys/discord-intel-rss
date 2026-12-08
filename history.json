@@ -1,35 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/A0mtst3Fjc4": 1796466038.6825697,
-    "yt:video:A0mtst3Fjc4": 1796466038.6825697,
-    "title:Ex-US Admiral: Philippines’ BrahMos Complicates China’s Plans | Taiwan Talks #shorts": 1796466038.6825697,
-    "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending": 1796466039.0163178,
-    "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/": 1796466039.0163178,
-    "title:Plot twist: How Europeans can rewrite the Lukoil saga’s ending": 1796466039.0163178,
-    "https://www.foreignaffairs.com/united-states/after-american-primacy": 1796467229.6109874,
-    "1135797": 1796467229.6109874,
-    "title:After American Primacy": 1796467229.6109874,
-    "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": 1796467229.6116621,
-    "1135783": 1796467229.6116621,
-    "title:The Paradox of Iranian Power": 1796467229.6116621,
-    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings": 1796467230.4787855,
-    "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings/": 1796467230.4787855,
-    "title:Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings": 1796467230.4787855,
-    "https://www.cna.com.tw/news/ait/202612030260.aspx": 1796467230.84271,
-    "CNA/2026-12-03/202612030260": 1796467230.84271,
-    "title:科技巨頭聯名疾呼升級加密技術 美國安局示警AI新發現構成威脅": 1796467230.84271,
-    "https://www.youtube.com/shorts/d8oabzUCQIQ": 1796467232.047417,
-    "yt:video:d8oabzUCQIQ": 1796467232.047417,
-    "title:Why Basco Matters to US-Philippine Defense | Taiwan Talks #shorts": 1796467232.047417,
-    "https://www.cna.com.tw/news/acn/202612050187.aspx": 1796467233.4716306,
-    "CNA/2026-12-05/202612050187": 1796467233.4716306,
-    "title:專家：2027年中共首要重建軍隊幹部 台海軍事衝突風險低": 1796467233.4716306,
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1796467249.5320532,
-    "https://warontherocks.com/?p=48709": 1796467249.5320532,
-    "title:Battlefield Power Is Running Short": 1796467249.5320532,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1796467249.532101,
-    "https://warontherocks.com/?p=48759": 1796467249.532101,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1796467249.532101,
     "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference": 1796475650.3401613,
     "https://breakingdefense.com/?p=102364": 1796475650.3401613,
     "title:Trump heads to Reagan: What to expect from the president, and the conference": 1796475650.3401613,
@@ -1823,13 +1793,18 @@
     "https://www.navalnews.com/?p=94638": 1796724073.5226307,
     "title:Video: Kership Unveils SV70 DC Drone Carrier": 1796724073.5226307,
     "https://www.lowyinstitute.org/the-interpreter/marape-reassures-beijing-after-png-s-pacts-with-the-west": 1796724074.7781012,
-    "title:Marape reassures Beijing after PNG’s pacts with the West": 1796724074.7781012
+    "title:Marape reassures Beijing after PNG’s pacts with the West": 1796724074.7781012,
+    "https://www.cna.com.tw/news/acn/202612080258.aspx": 1796726435.3382213,
+    "CNA/2026-12-08/202612080258": 1796726435.3382213,
+    "title:路透：中國批准2023年以來首批鎵出口美國": 1796726435.3382213,
+    "https://www.cna.com.tw/news/acn/202612080211.aspx": 1796726481.8859375,
+    "CNA/2026-12-08/202612080211": 1796726481.8859375,
+    "title:「港覺濠臺」頒獎典禮登場 邱垂正：作品紀錄港澳朋友在台點滴": 1796726481.8859375,
+    "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake": 1796726492.3574572,
+    "https://www.navalnews.com/?p=94727": 1796726492.3574572,
+    "title:U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake": 1796726492.3574572
   },
   "events": [
-    {
-      "key": "2027台海軍事衝突風險",
-      "timestamp": 1796467237.0645158
-    },
     {
       "key": "陸委會移民節表態",
       "timestamp": 1796480477.163654
@@ -2105,6 +2080,18 @@
     {
       "key": "比國布魯日號首航",
       "timestamp": 1796724065.5218995
+    },
+    {
+      "key": "中鎵出口解禁",
+      "timestamp": 1796726473.8855956
+    },
+    {
+      "key": "港覺濠臺頒獎典禮",
+      "timestamp": 1796726483.2113204
+    },
+    {
+      "key": "美軍ESSM發射器測試",
+      "timestamp": 1796726532.0255294
     }
   ]
 }
