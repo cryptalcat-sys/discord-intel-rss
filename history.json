@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference": 1796475650.3401613,
-    "https://breakingdefense.com/?p=102364": 1796475650.3401613,
-    "title:Trump heads to Reagan: What to expect from the president, and the conference": 1796475650.3401613,
-    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796476831.4993398,
-    "1135782": 1796476831.4993398,
-    "title:How Europe Comes Apart": 1796476831.4993398,
-    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks": 1796476838.8801672,
-    "https://ecfr.eu/article/from-declaration-to-feasibility-america-china-russia-and-the-future-of-nuclear-talks/": 1796476838.8801672,
-    "title:From declaration to feasibility: America, China, Russia and the future of nuclear talks": 1796476838.8801672,
-    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not": 1796476838.880497,
-    "https://ecfr.eu/article/cop31-failed-but-the-green-transition-has-not/": 1796476838.880497,
-    "title:COP31 failed, but the green transition has not": 1796476838.880497,
-    "https://www.twz.com/news-features/chinas-largest-publicly-disclosed-stealth-flying-wing-showcased-at-zhuhai-airshow": 1796478031.43225,
-    "https://www.twz.com/?p=6612640": 1796478031.43225,
-    "title:China’s Largest Publicly Disclosed Stealth Flying Wing Showcased At Zhuhai Airshow": 1796478031.43225,
-    "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold": 1796478031.6949666,
-    "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/": 1796478031.6949666,
-    "title:Two years on: How Europeans can help Syria’s transition hold": 1796478031.6949666,
     "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace": 1796479253.4703624,
     "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/": 1796479253.4703624,
     "title:Bosnia and Herzegovina: The price of peace": 1796479253.4703624,
@@ -1841,7 +1823,19 @@
     "title:Ex-US Admiral: Philippines’ BrahMos Complicates China’s Plans | Taiwan Talks #shorts": 1796730049.9320168,
     "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch": 1796733636.877575,
     "https://one.sightlinemg.com/defensenews/?p=88683": 1796733636.877575,
-    "title:Germany restores Army air defense unit 14 years after disbanding the branch": 1796733636.877575
+    "title:Germany restores Army air defense unit 14 years after disbanding the branch": 1796733636.877575,
+    "https://breakingdefense.com/2026/12/building-space-power-together": 1796737241.929291,
+    "https://breakingdefense.com/?p=102900": 1796737241.929291,
+    "title:Building space power together": 1796737241.929291,
+    "https://www.cna.com.tw/news/acn/202612080266.aspx": 1796737242.533736,
+    "CNA/2026-12-08/202612080266": 1796737242.533736,
+    "title:4中國海警船侵擾金門水域 海巡艇併航監控要求航離": 1796737242.533736,
+    "https://www.cna.com.tw/news/acn/202612080292.aspx": 1796737257.2021916,
+    "CNA/2026-12-08/202612080292": 1796737257.2021916,
+    "title:習近平對文藝工作者喊話：守護好意識形態、管好網路陣地": 1796737257.2021916,
+    "https://www.cna.com.tw/news/acn/202612080290.aspx": 1796737272.2773268,
+    "CNA/2026-12-08/202612080290": 1796737272.2773268,
+    "title:中俄戰略安全磋商 點名日本「不允許軍國主義復燃」": 1796737272.2773268
   },
   "events": [
     {
@@ -2155,6 +2149,18 @@
     {
       "key": "德軍重建陸軍防空",
       "timestamp": 1796733661.1738484
+    },
+    {
+      "key": "中國海警侵擾金門水域",
+      "timestamp": 1796737248.0534713
+    },
+    {
+      "key": "中共意識形態管控",
+      "timestamp": 1796737264.2768295
+    },
+    {
+      "key": "中俄聯手制日",
+      "timestamp": 1796737279.2927237
     }
   ]
 }
