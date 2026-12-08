@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market": 1796499627.6715212,
-    "https://www.twz.com/?p=6612909": 1796499627.6715212,
-    "title:China’s New Lightweight Stealth Fighter Aimed At The Export Market (Updated)": 1796499627.6715212,
-    "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges": 1796499631.254202,
-    "https://breakingdefense.com/?p=102537": 1796499631.254202,
-    "title:Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges": 1796499631.254202,
     "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time": 1796500851.2099562,
     "https://www.twz.com/?p=6611423": 1796500851.2099562,
     "title:Ukraine Shows One Of Its Most Prized Weapons For The First Time": 1796500851.2099562,
@@ -1871,7 +1865,13 @@
     "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1796757670.2678816,
     "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1796757674.6671164,
     "https://www.atlanticcouncil.org/?p=964120": 1796757674.6671164,
-    "title:The risks of US dependence on Nvidia—and how to manage them": 1796757674.6671164
+    "title:The risks of US dependence on Nvidia—and how to manage them": 1796757674.6671164,
+    "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027": 1796758837.2887468,
+    "https://breakingdefense.com/?p=103058": 1796758837.2887468,
+    "title:NATO’s DIANA to begin first on-orbit space technology demos in 2027": 1796758837.2887468,
+    "https://breakingdefense.com/2026/12/sovereign-ai-building-the-foundations-for-greater-defense-capability": 1796758847.472546,
+    "https://breakingdefense.com/?p=102980": 1796758847.472546,
+    "title:Sovereign AI: Building the foundations for greater defense capability": 1796758847.472546
   },
   "events": [
     {
@@ -2245,6 +2245,10 @@
     {
       "key": "史詩之怒彈藥庫存防務",
       "timestamp": 1796757661.094834
+    },
+    {
+      "key": "北約軌道太空科技驗證",
+      "timestamp": 1796758839.4721992
     }
   ]
 }
