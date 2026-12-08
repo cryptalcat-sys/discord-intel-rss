@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general": 1796504456.336579,
-    "https://www.twz.com/?p=6613767": 1796504456.336579,
-    "title:New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific": 1796504456.336579,
-    "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza": 1796505629.2727685,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/": 1796505629.2727685,
-    "title:US general discusses peacekeeping force in southern Gaza": 1796505629.2727685,
-    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy": 1796505635.1614995,
-    "https://breakingdefense.com/?p=102842": 1796505635.1614995,
-    "title:Laser focused: Caudle urges Pentagon-wide directed energy strategy": 1796505635.1614995,
-    "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products": 1796506039.2384992,
-    "https://breakingdefense.com/?p=102590": 1796506039.2384992,
-    "title:Army CTO urges industry teamwork to increase interoperability for modeling and simulation products": 1796506039.2384992,
-    "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons": 1796506831.0363712,
-    "https://www.twz.com/?p=6613760": 1796506831.0363712,
-    "title:Mystery Chinese Trimaran Is A Stealthy Drone Arsenal Ship Built Around Containerized Weapons": 1796506831.0363712,
-    "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft": 1796506841.3510711,
-    "https://www.twz.com/?p=6612560": 1796506841.3510711,
-    "title:China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft": 1796506841.3510711,
-    "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover": 1796506841.3517191,
-    "https://www.twz.com/?p=6611474": 1796506841.3517191,
-    "title:High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover": 1796506841.3517191,
-    "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81": 1796506847.3513265,
-    "https://www.navalnews.com/?p=94668": 1796506847.3513265,
-    "title:HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)": 1796506847.3513265,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield": 1796508048.5410292,
     "https://www.atlanticcouncil.org/?p=964544": 1796508048.5410292,
     "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1796508048.5410292,
@@ -1883,25 +1859,15 @@
     "title:Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes": 1796762882.0646544,
     "https://www.atlanticcouncil.org/dispatches/the-rohingya-genocide-ruling-faces-a-geopolitical-test": 1796762886.0738468,
     "https://www.atlanticcouncil.org/?p=962750": 1796762886.0738468,
-    "title:The Rohingya genocide ruling faces a geopolitical test": 1796762886.0738468
+    "title:The Rohingya genocide ruling faces a geopolitical test": 1796762886.0738468,
+    "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part": 1796766038.766901,
+    "https://www.twz.com/?p=6614334": 1796766038.766901,
+    "title:Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part": 1796766038.766901,
+    "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-launches-bipartisan-task-force-to-develop-a-new-framework-for-global-security-and-prosperity": 1796766051.9632428,
+    "https://www.atlanticcouncil.org/?p=965230": 1796766051.9632428,
+    "title:Atlantic Council launches bipartisan task force to develop a new framework for global security and prosperity": 1796766051.9632428
   },
   "events": [
-    {
-      "key": "美軍司令揭露中國軌道飛彈測試",
-      "timestamp": 1796504458.1301012
-    },
-    {
-      "key": "五角大廈導能武器戰略",
-      "timestamp": 1796505636.9128277
-    },
-    {
-      "key": "上海造船廠隱形三體無人母艦",
-      "timestamp": 1796506833.3487568
-    },
-    {
-      "key": "美軍建造多莉米勒號航母",
-      "timestamp": 1796506849.241002
-    },
     {
       "key": "美防長1.5兆國防預算需求",
       "timestamp": 1796510431.4575176
@@ -2269,6 +2235,10 @@
     {
       "key": "德極右翼美歐裂痕",
       "timestamp": 1796762459.5519578
+    },
+    {
+      "key": "美軍無人艦艇跨洋部署瓶頸",
+      "timestamp": 1796766040.9042919
     }
   ]
 }
