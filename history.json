@@ -1,25 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts": 1796491231.4620996,
-    "title:What Pushes Back If AI Busts": 1796491231.4620996,
-    "https://www.piie.com/blogs/realtime-economics/2026/policy-driven-trade-imbalances-case-sovereign-wealth-funds": 1796491231.4622605,
-    "title:Policy driven trade imbalances: The case of sovereign wealth funds": 1796491231.4622605,
-    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan": 1796491232.8110528,
-    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan/": 1796491232.8110528,
-    "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1796491232.8110528,
-    "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages": 1796491235.8664143,
-    "https://news.usni.org/?p=126801": 1796491235.8664143,
-    "title:GAO on How the Defense Department can Address Munitions Shortages": 1796491235.8664143,
-    "https://www.lowyinstitute.org/the-interpreter/china-and-the-iran-war-peacemaker-or-profiteer": 1796491237.1143856,
-    "title:China and the Iran War: Peacemaker or Profiteer?": 1796491237.1143856,
-    "https://www.lowyinstitute.org/the-interpreter/india-s-voter-rolls-microsoft-s-outage-why-software-should-bug-you": 1796491237.114627,
-    "title:India’s voter rolls, Microsoft’s outage: why software should bug you": 1796491237.114627,
-    "https://www.atlanticcouncil.org/content-series/inflection-points/a-divided-america-confronts-a-dangerous-world": 1796491244.9843655,
-    "https://www.atlanticcouncil.org/?p=963292": 1796491244.9843655,
-    "title:A divided America confronts a dangerous world": 1796491244.9843655,
-    "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party": 1796491246.0093846,
-    "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party/": 1796491246.0093846,
-    "title:Networked nationalism: The global ambitions of Spain’s Vox party": 1796491246.0093846,
     "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults": 1796493649.2184508,
     "https://breakingdefense.com/?p=102510": 1796493649.2184508,
     "title:Could Congress derail Trump’s plans for steam-powered catapults?": 1796493649.2184508,
@@ -1858,7 +1838,12 @@
     "https://www.atlanticcouncil.org/?p=962259": 1796749307.623444,
     "title:CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies": 1796749307.623444,
     "https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes": 1796749308.3421924,
-    "title:陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？": 1796749308.3421924
+    "title:陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？": 1796749308.3421924,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers": 1796750433.613751,
+    "https://one.sightlinemg.com/defensenews/?p=88694": 1796750433.613751,
+    "title:China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers": 1796750433.613751,
+    "https://www.lowyinstitute.org/the-interpreter/nuclear-ambitions-unresolved-waste": 1796750461.2346795,
+    "title:Nuclear ambitions, unresolved waste": 1796750461.2346795
   },
   "events": [
     {
@@ -2208,6 +2193,10 @@
     {
       "key": "美軍SSN(X)潛艇加速",
       "timestamp": 1796749299.1478963
+    },
+    {
+      "key": "珠海航展反潛直升機",
+      "timestamp": 1796750448.3590252
     }
   ]
 }
