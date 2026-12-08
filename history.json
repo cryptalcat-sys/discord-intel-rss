@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/yUJM4ONhKz4": 1796460041.0042007,
-    "yt:video:yUJM4ONhKz4": 1796460041.0042007,
-    "title:許信良看台灣民主 稱洋流成＂歷史洪流＂｜ 公共電視 - 尖鋒對話": 1796460041.0042007,
-    "https://www.cna.com.tw/news/acn/202612050138.aspx": 1796461244.2634325,
-    "CNA/2026-12-05/202612050138": 1796461244.2634325,
-    "title:專家：美中科技競爭預期持續升高 台商面臨雙重法遵風險": 1796461244.2634325,
-    "https://www.youtube.com/shorts/P5D8LJ9H3WU": 1796461256.0625536,
-    "yt:video:P5D8LJ9H3WU": 1796461256.0625536,
-    "title:韓流.洋流政壇新秀 政壇狂潮屢見不鮮｜ 公共電視 - 尖鋒對話": 1796461256.0625536,
-    "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously": 1796461256.9948199,
-    "https://warontherocks.com/?p=48848": 1796461256.9948199,
-    "title:Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.": 1796461256.9948199,
     "https://www.youtube.com/shorts/nIo2FIB6hOg": 1796462433.99667,
     "yt:video:nIo2FIB6hOg": 1796462433.99667,
     "title:Why China Wants a Base at Scarborough Shoal | Taiwan Talks #shorts": 1796462433.99667,
@@ -1827,13 +1815,11 @@
     "title:東南亞算力遭波及 美國霸權能再獨攬?｜ 公共電視 - 尖鋒對話": 1796718686.6897306,
     "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1796718686.818722,
     "https://www.atlanticcouncil.org/?p=962202": 1796718686.818722,
-    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1796718686.818722
+    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1796718686.818722,
+    "https://www.twreporter.org/a/interview-barbara-demick": 1796720456.5772445,
+    "title:從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌": 1796720456.5772445
   },
   "events": [
-    {
-      "key": "美中科技競爭與法遵",
-      "timestamp": 1796461246.395176
-    },
     {
       "key": "法企發表SV70無人母艦",
       "timestamp": 1796463640.4995995
@@ -2105,6 +2091,10 @@
     {
       "key": "美菲同盟南海博弈",
       "timestamp": 1796718034.9390602
+    },
+    {
+      "key": "德米克非虛構寫作專訪",
+      "timestamp": 1796720458.1802216
     }
   ]
 }
