@@ -1824,7 +1824,9 @@
     "title:輝達醜聞延燒 美國會擬推3法案加嚴對中晶片管制": 1796697635.8731675,
     "https://www.cna.com.tw/news/afe/202612060025.aspx": 1796697645.118098,
     "CNA/2026-12-06/202612060025": 1796697645.118098,
-    "title:AI量測步態免穿戴 助攻精準醫療掌握復健進度": 1796697645.118098
+    "title:AI量測步態免穿戴 助攻精準醫療掌握復健進度": 1796697645.118098,
+    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1796698848.382013,
+    "title:A narrow G20 agenda needs its own Plaza Accord": 1796698848.382013
   },
   "events": [
     {
@@ -2090,6 +2092,10 @@
     {
       "key": "美中晶片管制",
       "timestamp": 1796697637.11705
+    },
+    {
+      "key": "G20貿易失衡調控",
+      "timestamp": 1796698857.3228807
     }
   ]
 }
