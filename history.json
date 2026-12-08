@@ -1847,7 +1847,31 @@
     "title:Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’": 1796756452.2143364,
     "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts": 1796756467.1458712,
     "https://www.twz.com/?p=6614275": 1796756467.1458712,
-    "title:Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts": 1796756467.1458712
+    "title:Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts": 1796756467.1458712,
+    "https://www.cna.com.tw/news/acn/202612080332.aspx": 1796757631.6976075,
+    "CNA/2026-12-08/202612080332": 1796757631.6976075,
+    "title:張國清空降上海 分析：獲高層信任「入常」機率大": 1796757631.6976075,
+    "https://www.twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says": 1796757657.2502854,
+    "https://www.twz.com/?p=6614104": 1796757657.2502854,
+    "title:Navy Munitions Inventories Never Dipped Below Warning Thresholds During Epic Fury, CNO says": 1796757657.2502854,
+    "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise": 1796757669.0971577,
+    "https://www.twz.com/?p=6612864": 1796757669.0971577,
+    "title:USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise": 1796757669.0971577,
+    "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions": 1796757669.0973494,
+    "https://www.twz.com/?p=6612349": 1796757669.0973494,
+    "title:Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions": 1796757669.0973494,
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested": 1796757669.097403,
+    "https://www.twz.com/?p=6612364": 1796757669.097403,
+    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1796757669.097403,
+    "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack": 1796757669.9518104,
+    "https://warontherocks.com/?p=48867": 1796757669.9518104,
+    "title:What Are the Real Risks of a Dirty Bomb Attack?": 1796757669.9518104,
+    "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea": 1796757670.2678816,
+    "https://news.usni.org/?p=126991": 1796757670.2678816,
+    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1796757670.2678816,
+    "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1796757674.6671164,
+    "https://www.atlanticcouncil.org/?p=964120": 1796757674.6671164,
+    "title:The risks of US dependence on Nvidia—and how to manage them": 1796757674.6671164
   },
   "events": [
     {
@@ -2213,6 +2237,14 @@
     {
       "key": "澳美高超音速試射",
       "timestamp": 1796756514.8506072
+    },
+    {
+      "key": "中國高層人事布局",
+      "timestamp": 1796757648.8345542
+    },
+    {
+      "key": "史詩之怒彈藥庫存防務",
+      "timestamp": 1796757661.094834
     }
   ]
 }
