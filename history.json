@@ -1802,7 +1802,16 @@
     "title:「港覺濠臺」頒獎典禮登場 邱垂正：作品紀錄港澳朋友在台點滴": 1796726481.8859375,
     "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake": 1796726492.3574572,
     "https://www.navalnews.com/?p=94727": 1796726492.3574572,
-    "title:U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake": 1796726492.3574572
+    "title:U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake": 1796726492.3574572,
+    "https://www.cna.com.tw/news/acn/202612080202.aspx": 1796727648.4292023,
+    "CNA/2026-12-08/202612080202": 1796727648.4292023,
+    "title:國人委託旅行社組團赴陸 邱垂正：目前僅領隊需做登錄": 1796727648.4292023,
+    "https://www.cna.com.tw/news/acn/202612080186.aspx": 1796727658.019103,
+    "CNA/2026-12-08/202612080186": 1796727658.019103,
+    "title:2026年兩岸企業家峰會年會 福建廈門開幕": 1796727658.019103,
+    "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm": 1796727671.7850354,
+    "https://www.navalnews.com/?p=94723": 1796727671.7850354,
+    "title:UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment": 1796727671.7850354
   },
   "events": [
     {
@@ -2092,6 +2101,18 @@
     {
       "key": "美軍ESSM發射器測試",
       "timestamp": 1796726532.0255294
+    },
+    {
+      "key": "台海旅遊政策放寬",
+      "timestamp": 1796727650.0187182
+    },
+    {
+      "key": "兩岸企業家峰會",
+      "timestamp": 1796727660.3968272
+    },
+    {
+      "key": "英軍Mako無人掃雷系統部署",
+      "timestamp": 1796727673.8483148
     }
   ]
 }
