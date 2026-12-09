@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612060186.aspx": 1796571630.0434787,
-    "CNA/2026-12-06/202612060186": 1796571630.0434787,
-    "title:曾負責中國獵狐行動 公安部退休副部長孟慶豐被調查": 1796571630.0434787,
-    "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026": 1796572849.0615983,
-    "https://news.usni.org/?p=126850": 1796572849.0615983,
-    "title:USNI News Western Pacific Pulse: Nov. 27, 2026": 1796572849.0615983,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1796572854.6178975,
-    "https://www.atlanticcouncil.org/?p=963189": 1796572854.6178975,
-    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1796572854.6178975,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1796572854.6179597,
-    "https://www.atlanticcouncil.org/?p=962280": 1796572854.6179597,
-    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1796572854.6179597,
-    "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed": 1796572855.3051002,
-    "title:Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund": 1796572855.3051002,
-    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1796572855.6226912,
-    "https://warontherocks.com/?p=48893": 1796572855.6226912,
-    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1796572855.6226912,
     "https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps": 1796574036.271019,
     "title:徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪": 1796574036.271019,
     "https://jamestown.org/estonia-closes-russian-border-as-baltic-finnish-frontier-hardens": 1796574039.9768107,
@@ -2014,13 +1997,14 @@
     "title:Kongsberg Partners with VARD for Norway’s Standardized Vessels and Fincantieri for Vanguard Exports": 1796829656.317596,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796829673.5011942,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796829673.5011942,
-    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796829673.5011942
+    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796829673.5011942,
+    "https://www.lowyinstitute.org/the-interpreter/australia-will-need-new-aukus-champions-in-a-reshuffled-us-congress": 1796832059.9199722,
+    "title:Australia will need new AUKUS champions in a reshuffled US Congress": 1796832059.9199722,
+    "https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet": 1796832071.4570482,
+    "https://news.usni.org/?p=127137": 1796832071.4570482,
+    "title:30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet": 1796832071.4570482
   },
   "events": [
-    {
-      "key": "中共公安高官落馬",
-      "timestamp": 1796571634.6114268
-    },
     {
       "key": "澳洲嚇阻戰略與衝突預防",
       "timestamp": 1796601664.9914615
@@ -2500,6 +2484,14 @@
     {
       "key": "挪威標準艦隊採購",
       "timestamp": 1796829664.4074278
+    },
+    {
+      "key": "澳洲AUKUS外交布局",
+      "timestamp": 1796832063.1664963
+    },
+    {
+      "key": "俄影子船隊聯合查緝",
+      "timestamp": 1796832113.2186956
     }
   ]
 }
