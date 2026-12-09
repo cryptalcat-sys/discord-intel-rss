@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6": 1796589633.9003103,
-    "https://news.usni.org/?p=126974": 1796589633.9003103,
-    "title:First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6": 1796589633.9003103,
-    "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine": 1796589640.2587497,
-    "https://www.atlanticcouncil.org/?p=964313": 1796589640.2587497,
-    "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1796589640.2587497,
-    "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1796589640.2592502,
-    "https://www.atlanticcouncil.org/?p=963151": 1796589640.2592502,
-    "title:Why Trump’s newest tariffs could stick": 1796589640.2592502,
     "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796590849.780097,
     "https://news.usni.org/?p=127018": 1796590849.780097,
     "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796590849.780097,
@@ -2040,7 +2031,22 @@
     "title:Six charts that show how the US and Mexican auto industries are interconnected": 1796846463.0293822,
     "https://www.youtube.com/shorts/-KOQ8LQ94kU": 1796847638.8392053,
     "yt:video:-KOQ8LQ94kU": 1796847638.8392053,
-    "title:CDC Mission": 1796847638.8392053
+    "title:CDC Mission": 1796847638.8392053,
+    "https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs": 1796848839.7533612,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/": 1796848839.7533612,
+    "title:US Navy to eliminate ‘most’ post-shakedown availability for Virginia-class subs": 1796848839.7533612,
+    "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says": 1796848849.5353758,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/": 1796848849.5353758,
+    "title:US Air Force needs multiple large combat drone designs for different missions, general says": 1796848849.5353758,
+    "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu": 1796848891.6797235,
+    "https://news.usni.org/?p=126921": 1796848891.6797235,
+    "title:Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU": 1796848891.6797235,
+    "https://jamestown.org/strict-governance-the-party-dreams-of-electric-sheep": 1796848897.6754298,
+    "https://jamestown.org/?p=887232": 1796848897.6754298,
+    "title:Strict Governance: The Party Dreams of Electric Sheep": 1796848897.6754298,
+    "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain": 1796848898.5506516,
+    "https://www.atlanticcouncil.org/?p=963487": 1796848898.5506516,
+    "title:What a right-wing coalition would really mean for Spain": 1796848898.5506516
   },
   "events": [
     {
@@ -2574,6 +2580,10 @@
     {
       "key": "法國常規中程彈道飛彈",
       "timestamp": 1796845282.3976996
+    },
+    {
+      "key": "美軍取消維吉尼亞級首航後造船廠期",
+      "timestamp": 1796848841.5350833
     }
   ]
 }
