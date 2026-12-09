@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine": 1796594448.94246,
-    "https://www.navalnews.com/?p=94539": 1796594448.94246,
-    "title:Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine": 1796594448.94246,
-    "https://jamestown.org/special-report-from-southern-jordan-the-church-massacre-in-al-karak": 1796594452.7428136,
-    "https://jamestown.org/?p=887264": 1796594452.7428136,
-    "title:Special Report from Southern Jordan: The Church Massacre in Al-Karak": 1796594452.7428136,
-    "https://www.piie.com/newsroom/short-videos/2026/martin-chorzempa-whats-next-us-chip-export-controls": 1796594454.018129,
-    "title:Martin Chorzempa on what's next for US chip export controls": 1796594454.018129,
-    "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast": 1796594468.131997,
-    "https://www.twz.com/?p=6613144": 1796594468.131997,
-    "title:Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast": 1796594468.131997,
-    "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery": 1796594468.1327136,
-    "https://www.twz.com/?p=6611417": 1796594468.1327136,
-    "title:New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery": 1796594468.1327136,
-    "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces": 1796594469.3147304,
-    "https://news.usni.org/?p=126956": 1796594469.3147304,
-    "title:Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces": 1796594469.3147304,
     "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1796595632.7926354,
     "https://www.twz.com/?p=6611082": 1796595632.7926354,
     "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796595632.7926354,
@@ -2055,7 +2038,22 @@
     "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1796852450.5103009,
     "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns": 1796852457.0544713,
     "https://www.twz.com/?p=6613959": 1796852457.0544713,
-    "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1796852457.0544713
+    "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1796852457.0544713,
+    "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down": 1796853659.1175706,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/": 1796853659.1175706,
+    "title:Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down": 1796853659.1175706,
+    "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns": 1796853677.4376287,
+    "https://breakingdefense.com/?p=103304": 1796853677.4376287,
+    "title:House, Senate lawmakers propose restricting T-7 training over pressing concerns": 1796853677.4376287,
+    "https://jamestown.org/thailands-deep-south-insurgency-flares-up-again": 1796853692.874377,
+    "https://jamestown.org/?p=887261": 1796853692.874377,
+    "title:Thailand’s Deep South Insurgency Flares Up Again": 1796853692.874377,
+    "https://jamestown.org/sabotage-against-critical-infrastructure-signs-of-threshold-terrorism-in-germany": 1796853692.8744545,
+    "https://jamestown.org/?p=887258": 1796853692.8744545,
+    "title:Sabotage Against Critical Infrastructure: Signs of “Threshold Terrorism” in Germany": 1796853692.8744545,
+    "https://jamestown.org/blas-naval-wing-potential-turning-point-in-the-balochistan-insurgency": 1796853692.8744893,
+    "https://jamestown.org/?p=887255": 1796853692.8744893,
+    "title:BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency": 1796853692.8744893
   },
   "events": [
     {
@@ -2605,6 +2603,14 @@
     {
       "key": "北約接管援烏任務",
       "timestamp": 1796852441.318097
+    },
+    {
+      "key": "美軍F16誤擊事件",
+      "timestamp": 1796853666.472962
+    },
+    {
+      "key": "美軍T-7教練機採購與訓練限制",
+      "timestamp": 1796853684.7492886
     }
   ]
 }
