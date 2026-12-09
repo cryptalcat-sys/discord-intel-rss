@@ -1889,7 +1889,10 @@
     "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1796773230.9698727,
     "https://www.cna.com.tw/news/ait/202612070012.aspx": 1796774451.6009073,
     "CNA/2026-12-07/202612070012": 1796774451.6009073,
-    "title:防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究": 1796774451.6009073
+    "title:防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究": 1796774451.6009073,
+    "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods": 1796775631.3703294,
+    "https://www.twz.com/?p=6614472": 1796775631.3703294,
+    "title:New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods": 1796775631.3703294
   },
   "events": [
     {
@@ -2271,6 +2274,10 @@
     {
       "key": "美軍太空軍推進可機動衛星",
       "timestamp": 1796772036.062885
+    },
+    {
+      "key": "新型射頻導引防空攔截彈",
+      "timestamp": 1796775633.4528835
     }
   ]
 }
