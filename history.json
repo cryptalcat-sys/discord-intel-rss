@@ -1938,7 +1938,13 @@
     "title:Edge AI Keeps USV Operators Informed Under Degraded SATCOM": 1796808051.8718638,
     "https://ecfr.eu/podcasts/episode/europes-year-of-elections": 1796808061.9330773,
     "https://ecfr.eu/podcasts/episode/europes-year-of-elections/": 1796808061.9330773,
-    "title:Europe’s year of elections": 1796808061.9330773
+    "title:Europe’s year of elections": 1796808061.9330773,
+    "https://www.navalnews.com/naval-news/2026/12/japan-launches-combat-support-multipurpose-usv-prototype": 1796809235.4657187,
+    "https://www.navalnews.com/?p=94763": 1796809235.4657187,
+    "title:Japan Launches Combat Support Multipurpose USV Prototype": 1796809235.4657187,
+    "https://www.cna.com.tw/news/ait/202612070203.aspx": 1796809253.7484896,
+    "CNA/2026-12-07/202612070203": 1796809253.7484896,
+    "title:泰國力拚太空自主 研議太空港發展、盼與台灣探索合作【專訪】": 1796809253.7484896
   },
   "events": [
     {
@@ -2364,6 +2370,10 @@
     {
       "key": "邊緣AI與無人載具通訊",
       "timestamp": 1796808053.4367008
+    },
+    {
+      "key": "日本多用途無人艇下水",
+      "timestamp": 1796809244.6598196
     }
   ]
 }
