@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/thailands-deep-south-insurgency-flares-up-again": 1796593233.7438512,
-    "https://jamestown.org/?p=887261": 1796593233.7438512,
-    "title:Thailand’s Deep South Insurgency Flares Up Again": 1796593233.7438512,
-    "https://jamestown.org/sabotage-against-critical-infrastructure-signs-of-threshold-terrorism-in-germany": 1796593233.7439334,
-    "https://jamestown.org/?p=887258": 1796593233.7439334,
-    "title:Sabotage Against Critical Infrastructure: Signs of “Threshold Terrorism” in Germany": 1796593233.7439334,
-    "https://jamestown.org/blas-naval-wing-potential-turning-point-in-the-balochistan-insurgency": 1796593233.7439969,
-    "https://jamestown.org/?p=887255": 1796593233.7439969,
-    "title:BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency": 1796593233.7439969,
     "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine": 1796594448.94246,
     "https://www.navalnews.com/?p=94539": 1796594448.94246,
     "title:Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine": 1796594448.94246,
@@ -2052,7 +2043,19 @@
     "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796851249.5927603,
     "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal": 1796851250.4131606,
     "https://www.twz.com/?p=6614732": 1796851250.4131606,
-    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1796851250.4131606
+    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1796851250.4131606,
+    "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official": 1796852434.1399355,
+    "https://breakingdefense.com/?p=103216": 1796852434.1399355,
+    "title:As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official": 1796852434.1399355,
+    "https://jamestown.org/houthis-seize-mocha-and-expand-war-toward-bab-al-mandab-strait": 1796852450.510217,
+    "https://jamestown.org/?p=887252": 1796852450.510217,
+    "title:Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait": 1796852450.510217,
+    "https://jamestown.org/new-skills-form-basis-of-plas-revised-pre-service-training": 1796852450.5103009,
+    "https://jamestown.org/?p=887243": 1796852450.5103009,
+    "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1796852450.5103009,
+    "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns": 1796852457.0544713,
+    "https://www.twz.com/?p=6613959": 1796852457.0544713,
+    "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1796852457.0544713
   },
   "events": [
     {
@@ -2598,6 +2601,10 @@
     {
       "key": "美軍協同戰鬥無人機長程飛行",
       "timestamp": 1796851252.1709201
+    },
+    {
+      "key": "北約接管援烏任務",
+      "timestamp": 1796852441.318097
     }
   ]
 }
