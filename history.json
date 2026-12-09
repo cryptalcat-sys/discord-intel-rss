@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612060084.aspx": 1796542838.201515,
-    "CNA/2026-12-06/202612060084": 1796542838.201515,
-    "title:雙城論壇將舉行 邱垂正：參考過去兩岸情勢作為審查依據": 1796542838.201515,
-    "https://www.cna.com.tw/news/aopl/202612040168.aspx": 1796544042.7863493,
-    "CNA/2026-12-04/202612040168": 1796544042.7863493,
-    "title:馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題": 1796544042.7863493,
     "https://www.youtube.com/shorts/eT9AyfP4bt0": 1796545233.0843422,
     "yt:video:eT9AyfP4bt0": 1796545233.0843422,
     "title:Japan Seeks ‘Strategic Depth’ With India and Australia | Taiwan Talks #shorts": 1796545233.0843422,
@@ -1911,13 +1905,18 @@
     "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796799659.3554127,
     "https://www.cna.com.tw/news/acn/202612090145.aspx": 1796800830.653535,
     "CNA/2026-12-09/202612090145": 1796800830.653535,
-    "title:國台辦批沈伯洋 陸委會：惡意操作謠言": 1796800830.653535
+    "title:國台辦批沈伯洋 陸委會：惡意操作謠言": 1796800830.653535,
+    "https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title": 1796803250.0070055,
+    "https://www.navalnews.com/?p=94756": 1796803250.0070055,
+    "title:Denmark Acquires ORCA USVs as First Step Toward a Hybrid Naval Fleet": 1796803250.0070055,
+    "https://www.youtube.com/shorts/AY8EpEyMn3Y": 1796803261.8220563,
+    "yt:video:AY8EpEyMn3Y": 1796803261.8220563,
+    "title:慢箋調劑利潤微薄 難撐藥局日漸高昂成本｜ 公共電視 - 尖鋒對話": 1796803261.8220563,
+    "https://www.youtube.com/shorts/ghzkplt5J7E": 1796803261.822231,
+    "yt:video:ghzkplt5J7E": 1796803261.822231,
+    "title:煙硝味飄全球各地 多國呼籲存糧備水｜ 公共電視 - 尖鋒對話": 1796803261.822231
   },
   "events": [
-    {
-      "key": "雙城論壇兩岸審查",
-      "timestamp": 1796542839.987787
-    },
     {
       "key": "習近平第四任期對台未統先治",
       "timestamp": 1796546432.9233055
@@ -2329,6 +2328,10 @@
     {
       "key": "國台辦批沈伯洋",
       "timestamp": 1796800836.7343519
+    },
+    {
+      "key": "丹麥採購奧卡無人艇",
+      "timestamp": 1796803252.2892919
     }
   ]
 }
