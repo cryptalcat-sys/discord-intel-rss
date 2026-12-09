@@ -1967,7 +1967,28 @@
     "title:陸批上海台辦正副主任不能赴台 陸委會：沒有卡關問題": 1796817655.9122894,
     "https://www.cna.com.tw/news/acn/202612090239.aspx": 1796817670.6972826,
     "CNA/2026-12-09/202612090239": 1796817670.6972826,
-    "title:歐盟祭貿易防禦措施 中國：堅決維護自身權益": 1796817670.6972826
+    "title:歐盟祭貿易防禦措施 中國：堅決維護自身權益": 1796817670.6972826,
+    "https://www.foreignaffairs.com/united-states/how-slow-ai-race": 1796818842.5925848,
+    "1135858": 1796818842.5925848,
+    "title:How to Slow the AI Race": 1796818842.5925848,
+    "https://www.foreignaffairs.com/iran/irans-dispensable-leaders": 1796818842.5927699,
+    "1135795": 1796818842.5927699,
+    "title:Iran’s Dispensable Leaders": 1796818842.5927699,
+    "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power": 1796818842.5928319,
+    "1135794": 1796818842.5928319,
+    "title:How AI Innovation Becomes Geopolitical Power": 1796818842.5928319,
+    "https://www.foreignaffairs.com/united-states/spheres-influence-delusion": 1796818842.592879,
+    "1135796": 1796818842.592879,
+    "title:The Spheres-of-Influence Delusion": 1796818842.592879,
+    "https://www.youtube.com/shorts/cYztQLtJdhI": 1796818845.6657023,
+    "yt:video:cYztQLtJdhI": 1796818845.6657023,
+    "title:華為5G前車之鑑 封鎖反養出對手?!｜ 公共電視 - 尖鋒對話": 1796818845.6657023,
+    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1796818846.0652966,
+    "https://warontherocks.com/?p=48614": 1796818846.0652966,
+    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1796818846.0652966,
+    "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations": 1796818846.905904,
+    "https://one.sightlinemg.com/defensenews/?p=88714": 1796818846.905904,
+    "title:Romania joins Germany in buying air-defense tech for Black Sea operations": 1796818846.905904
   },
   "events": [
     {
@@ -2421,6 +2442,10 @@
     {
       "key": "歐中貿易防禦措施",
       "timestamp": 1796817672.6748352
+    },
+    {
+      "key": "羅馬尼亞採購防空系統",
+      "timestamp": 1796818848.438153
     }
   ]
 }
