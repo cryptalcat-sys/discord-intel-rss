@@ -1915,7 +1915,30 @@
     "title:The Myth of the New Nuclear Age": 1796806853.6819913,
     "https://www.youtube.com/shorts/Ulnvqa4TgZI": 1796806856.0366483,
     "yt:video:Ulnvqa4TgZI": 1796806856.0366483,
-    "title:Philippine Scholar: We Are Not China’s ‘Tributary Kingdom’ | Taiwan Talks #shorts": 1796806856.0366483
+    "title:Philippine Scholar: We Are Not China’s ‘Tributary Kingdom’ | Taiwan Talks #shorts": 1796806856.0366483,
+    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1796808032.3138902,
+    "1135942": 1796808032.3138902,
+    "title:China’s Hidden Cyber Risk": 1796808032.3138902,
+    "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2": 1796808041.8087087,
+    "1135881": 1796808041.8087087,
+    "title:Southeast Asia Is Stuck in the G-2": 1796808041.8087087,
+    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1796808044.7294395,
+    "https://warontherocks.com/?p=48795": 1796808044.7294395,
+    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1796808044.7294395,
+    "https://www.youtube.com/shorts/tuifv629wRg": 1796808046.4356472,
+    "yt:video:tuifv629wRg": 1796808046.4356472,
+    "title:Expert: China May Be Mapping Philippine Waters for Submarines | Taiwan Talks #shorts": 1796808046.4356472,
+    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1796808047.1442394,
+    "title:AUKUS: Is there a Dickie Williams in the building?": 1796808047.1442394,
+    "https://www.cna.com.tw/news/ait/202612070190.aspx": 1796808050.1104639,
+    "CNA/2026-12-07/202612070190": 1796808050.1104639,
+    "title:NASA將公布羅曼太空望遠鏡首批影像 揭探索宇宙全新視野": 1796808050.1104639,
+    "https://www.navalnews.com/naval-news/2026/12/edge-ai-keeps-usv-operators-informed-under-degraded-satcom": 1796808051.8718638,
+    "https://www.navalnews.com/?p=94470": 1796808051.8718638,
+    "title:Edge AI Keeps USV Operators Informed Under Degraded SATCOM": 1796808051.8718638,
+    "https://ecfr.eu/podcasts/episode/europes-year-of-elections": 1796808061.9330773,
+    "https://ecfr.eu/podcasts/episode/europes-year-of-elections/": 1796808061.9330773,
+    "title:Europe’s year of elections": 1796808061.9330773
   },
   "events": [
     {
@@ -2333,6 +2356,14 @@
     {
       "key": "歐洲集體防衛轉型",
       "timestamp": 1796805645.496498
+    },
+    {
+      "key": "中美AI合作與網路安全",
+      "timestamp": 1796808033.8070996
+    },
+    {
+      "key": "邊緣AI與無人載具通訊",
+      "timestamp": 1796808053.4367008
     }
   ]
 }
