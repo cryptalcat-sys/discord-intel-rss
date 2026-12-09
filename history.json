@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show": 1796557242.0679832,
-    "https://one.sightlinemg.com/defensenews/?p=88545": 1796557242.0679832,
-    "title:The PLA super-sizes its weapons displays it at China’s biennial air show": 1796557242.0679832,
     "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1796558447.2257197,
     "https://warontherocks.com/?p=48614": 1796558447.2257197,
     "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1796558447.2257197,
@@ -1980,7 +1977,13 @@
     "title:How Lockheed is approaching the growing missile and missile defense market": 1796814056.4062347,
     "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet": 1796815236.6151135,
     "https://breakingdefense.com/?p=103145": 1796815236.6151135,
-    "title:Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet": 1796815236.6151135
+    "title:Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet": 1796815236.6151135,
+    "https://www.cna.com.tw/news/acn/202612090291.aspx": 1796816446.4564755,
+    "CNA/2026-12-09/202612090291": 1796816446.4564755,
+    "title:明道、吳克群出席中國文聯大會 陸委會：持續關注": 1796816446.4564755,
+    "https://www.cna.com.tw/news/acn/202612090287.aspx": 1796816456.0488112,
+    "CNA/2026-12-09/202612090287": 1796816456.0488112,
+    "title:中國傳以「貸款免還」誘台灣人辦身分證 陸委會：已移請查處": 1796816456.0488112
   },
   "events": [
     {
@@ -2418,6 +2421,14 @@
     {
       "key": "丹麥防務調整無人化轉型",
       "timestamp": 1796815238.468149
+    },
+    {
+      "key": "藝人赴中統戰活動",
+      "timestamp": 1796816448.0481863
+    },
+    {
+      "key": "中共對台滲透統戰",
+      "timestamp": 1796816457.6688871
     }
   ]
 }
