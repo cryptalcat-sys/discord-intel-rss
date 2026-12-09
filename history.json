@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612060112.aspx": 1796546431.2573924,
-    "CNA/2026-12-06/202612060112": 1796546431.2573924,
-    "title:陸委會：習近平第4任期 對台將採「未統先治」策略": 1796546431.2573924,
-    "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms": 1796546442.4924884,
-    "https://warontherocks.com/?p=48901": 1796546442.4924884,
-    "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1796546442.4924884,
     "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2": 1796547648.5538604,
     "1135881": 1796547648.5538604,
     "title:Southeast Asia Is Stuck in the G-2": 1796547648.5538604,
@@ -1911,13 +1905,21 @@
     "title:煙硝味飄全球各地 多國呼籲存糧備水｜ 公共電視 - 尖鋒對話": 1796803261.822231,
     "https://www.cna.com.tw/news/aopl/202612040168.aspx": 1796804434.6374855,
     "CNA/2026-12-04/202612040168": 1796804434.6374855,
-    "title:馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題": 1796804434.6374855
+    "title:馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題": 1796804434.6374855,
+    "https://www.youtube.com/shorts/mCOE0toeZoE": 1796805634.2995033,
+    "yt:video:mCOE0toeZoE": 1796805634.2995033,
+    "title:藥師高薪還缺工 成本攀升逼藥局洗牌｜ 公共電視 - 尖鋒對話": 1796805634.2995033,
+    "https://www.youtube.com/shorts/eT9AyfP4bt0": 1796805642.8178072,
+    "yt:video:eT9AyfP4bt0": 1796805642.8178072,
+    "title:Japan Seeks ‘Strategic Depth’ With India and Australia | Taiwan Talks #shorts": 1796805642.8178072,
+    "https://www.youtube.com/shorts/u3vR5QCc53Y": 1796805642.8178446,
+    "yt:video:u3vR5QCc53Y": 1796805642.8178446,
+    "title:Why Japan Sees Luzon as Key To Deterring China | Taiwan Talks #shorts": 1796805642.8178446,
+    "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1796805644.1204684,
+    "https://warontherocks.com/?p=48932": 1796805644.1204684,
+    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1796805644.1204684
   },
   "events": [
-    {
-      "key": "習近平第四任期對台未統先治",
-      "timestamp": 1796546432.9233055
-    },
     {
       "key": "台灣強化後備教召",
       "timestamp": 1796563236.6558177
@@ -2329,6 +2331,10 @@
     {
       "key": "丹麥採購奧卡無人艇",
       "timestamp": 1796803252.2892919
+    },
+    {
+      "key": "歐洲集體防衛轉型",
+      "timestamp": 1796805645.496498
     }
   ]
 }
