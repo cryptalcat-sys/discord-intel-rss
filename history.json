@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro": 1796569252.7706306,
-    "https://www.atlanticcouncil.org/?p=964416": 1796569252.7706306,
-    "title:Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro": 1796569252.7706306,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-and-de-kruijf-quoted-in-el-economista-on-legal-loopholes-in-the-us-russia-diesel-deal": 1796569252.7706606,
-    "https://www.atlanticcouncil.org/?p=964355": 1796569252.7706606,
-    "title:Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal": 1796569252.7706606,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips": 1796569252.7706892,
-    "https://www.atlanticcouncil.org/?p=964352": 1796569252.7706892,
-    "title:Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips": 1796569252.7706892,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-hegemony-on-how-china-is-bolstering-its-economic-presence-in-africa": 1796569252.7707167,
-    "https://www.atlanticcouncil.org/?p=964350": 1796569252.7707167,
-    "title:De Kruijf cited in Hegemony on how China is bolstering its economic presence in Africa": 1796569252.7707167,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement": 1796569252.7707443,
-    "https://www.atlanticcouncil.org/?p=964348": 1796569252.7707443,
-    "title:De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement": 1796569252.7707443,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-al-jazeera-on-potential-us-tariffs-on-mexico": 1796569252.7707705,
-    "https://www.atlanticcouncil.org/?p=964344": 1796569252.7707705,
-    "title:Chalecki quoted in Al Jazeera on potential US tariffs on Mexico": 1796569252.7707705,
-    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1796569255.9343796,
-    "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1796569255.9343796,
-    "title:The gun or the olive branch: The power struggles remaking Hamas": 1796569255.9343796,
     "https://www.cna.com.tw/news/acn/202612060186.aspx": 1796571630.0434787,
     "CNA/2026-12-06/202612060186": 1796571630.0434787,
     "title:曾負責中國獵狐行動 公安部退休副部長孟慶豐被調查": 1796571630.0434787,
@@ -1997,7 +1976,19 @@
     "title:The Pentagon needs $45B in new missile money, comptroller says": 1796827254.508677,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship": 1796827266.65665,
     "https://www.atlanticcouncil.org/?p=965305": 1796827266.65665,
-    "title:‘Skinny deals’ are the path forward for the US–Mexico economic relationship": 1796827266.65665
+    "title:‘Skinny deals’ are the path forward for the US–Mexico economic relationship": 1796827266.65665,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-israel-the-opportunity-to-regain-the-political-initiative": 1796828451.1678886,
+    "https://www.atlanticcouncil.org/?p=964625": 1796828451.1678886,
+    "title:Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative": 1796828451.1678886,
+    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test": 1796828457.6762319,
+    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test/": 1796828457.6762319,
+    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796828457.6762319,
+    "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet": 1796828461.672513,
+    "https://news.usni.org/?p=127004": 1796828461.672513,
+    "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796828461.672513,
+    "https://breakingdefense.com/2026/12/peru-signs-deal-to-double-f-16-buy-totaling-24-jets": 1796828461.9728453,
+    "https://breakingdefense.com/?p=103183": 1796828461.9728453,
+    "title:Peru signs deal to double F-16 buy, totaling 24 jets": 1796828461.9728453
   },
   "events": [
     {
@@ -2471,6 +2462,10 @@
     {
       "key": "五角大廈彈藥預算增補",
       "timestamp": 1796827257.966843
+    },
+    {
+      "key": "秘魯擴編F-16戰機",
+      "timestamp": 1796828501.4642303
     }
   ]
 }
