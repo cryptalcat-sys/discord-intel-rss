@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/e_Vb1RMfu3U": 1796575234.0424998,
-    "yt:video:e_Vb1RMfu3U": 1796575234.0424998,
-    "title:The U.S. Government’s Deal to Buy Lukoil’s Assets, Explained": 1796575234.0424998,
-    "https://news.usni.org/2026/11/27/80000-tons-of-liberte": 1796575237.5278275,
-    "https://news.usni.org/?p=126863": 1796575237.5278275,
-    "title:80,000 Tons of Liberté": 1796575237.5278275,
-    "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1796575237.8759227,
-    "title:Hug and hope is still Australia’s alliance mantra": 1796575237.8759227,
-    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1796575242.9931238,
-    "https://www.atlanticcouncil.org/?p=962594": 1796575242.9931238,
-    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1796575242.9931238,
     "https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view": 1796576455.4642425,
     "title:張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳": 1796576455.4642425,
     "https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view": 1796576455.464282,
@@ -2014,7 +2003,15 @@
     "https://warontherocks.com/?p=48893": 1796833241.6484199,
     "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1796833241.6484199,
     "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed": 1796833241.7450066,
-    "title:Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund": 1796833241.7450066
+    "title:Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund": 1796833241.7450066,
+    "https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps": 1796834433.912388,
+    "title:徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪": 1796834433.912388,
+    "https://jamestown.org/estonia-closes-russian-border-as-baltic-finnish-frontier-hardens": 1796834444.8332279,
+    "https://jamestown.org/?p=887224": 1796834444.8332279,
+    "title:Estonia Closes Russian Border as Baltic–Finnish Frontier Hardens": 1796834444.8332279,
+    "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035": 1796834445.4305754,
+    "https://one.sightlinemg.com/defensenews/?p=88728": 1796834445.4305754,
+    "title:France starts work on ground-launched deep-strike ballistic missile for 2035": 1796834445.4305754
   },
   "events": [
     {
@@ -2504,6 +2501,10 @@
     {
       "key": "俄影子船隊聯合查緝",
       "timestamp": 1796832113.2186956
+    },
+    {
+      "key": "法軍研發地對地遠程導彈",
+      "timestamp": 1796834447.287217
     }
   ]
 }
