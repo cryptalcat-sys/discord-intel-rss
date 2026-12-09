@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/new-skills-form-basis-of-plas-revised-pre-service-training": 1796590861.4862545,
-    "https://jamestown.org/?p=887243": 1796590861.4862545,
-    "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1796590861.4862545,
-    "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch": 1796592038.1971793,
-    "https://www.navalnews.com/?p=94566": 1796592038.1971793,
-    "title:Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch": 1796592038.1971793,
-    "https://jamestown.org/houthis-seize-mocha-and-expand-war-toward-bab-al-mandab-strait": 1796592038.7045822,
-    "https://jamestown.org/?p=887252": 1796592038.7045822,
-    "title:Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait": 1796592038.7045822,
     "https://jamestown.org/thailands-deep-south-insurgency-flares-up-again": 1796593233.7438512,
     "https://jamestown.org/?p=887261": 1796593233.7438512,
     "title:Thailand’s Deep South Insurgency Flares Up Again": 1796593233.7438512,
@@ -2052,7 +2043,16 @@
     "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1796850061.2725403,
     "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1796850061.273025,
     "https://www.atlanticcouncil.org/?p=963151": 1796850061.273025,
-    "title:Why Trump’s newest tariffs could stick": 1796850061.273025
+    "title:Why Trump’s newest tariffs could stick": 1796850061.273025,
+    "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity": 1796851229.8035352,
+    "https://breakingdefense.com/?p=103180": 1796851229.8035352,
+    "title:Space Force developing new plan to expand US launch capacity": 1796851229.8035352,
+    "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796851249.5927603,
+    "https://news.usni.org/?p=127018": 1796851249.5927603,
+    "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796851249.5927603,
+    "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal": 1796851250.4131606,
+    "https://www.twz.com/?p=6614732": 1796851250.4131606,
+    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1796851250.4131606
   },
   "events": [
     {
@@ -2590,6 +2590,14 @@
     {
       "key": "美軍取消維吉尼亞級首航後造船廠期",
       "timestamp": 1796848841.5350833
+    },
+    {
+      "key": "美軍太空發射能力擴展",
+      "timestamp": 1796851232.03418
+    },
+    {
+      "key": "美軍協同戰鬥無人機長程飛行",
+      "timestamp": 1796851252.1709201
     }
   ]
 }
