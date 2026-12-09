@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east": 1796595632.7926354,
-    "https://www.twz.com/?p=6611082": 1796595632.7926354,
-    "title:Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)": 1796595632.7926354,
-    "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders": 1796595635.0024378,
-    "title:Nervous Lenders Are Safe Lenders": 1796595635.0024378,
     "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1796601662.5316455,
     "title:As billions flow to deterrence, conflict prevention waits its turn": 1796601662.5316455,
     "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building": 1796602830.9359186,
@@ -2053,7 +2048,25 @@
     "title:Sabotage Against Critical Infrastructure: Signs of “Threshold Terrorism” in Germany": 1796853692.8744545,
     "https://jamestown.org/blas-naval-wing-potential-turning-point-in-the-balochistan-insurgency": 1796853692.8744893,
     "https://jamestown.org/?p=887255": 1796853692.8744893,
-    "title:BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency": 1796853692.8744893
+    "title:BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency": 1796853692.8744893,
+    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/former-australian-pm-kevin-rudd-on-decoding-xi-and-trumps-diplomacy-with-china": 1796854833.51951,
+    "https://www.atlanticcouncil.org/?p=965725": 1796854833.51951,
+    "title:Former Australian PM Kevin Rudd on decoding Xi and Trump’s diplomacy with China": 1796854833.51951,
+    "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work": 1796854847.34482,
+    "https://news.usni.org/?p=127168": 1796854847.34482,
+    "title:House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work": 1796854847.34482,
+    "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces": 1796854862.7833784,
+    "https://news.usni.org/?p=126956": 1796854862.7833784,
+    "title:Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces": 1796854862.7833784,
+    "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast": 1796854864.7494645,
+    "https://www.twz.com/?p=6613144": 1796854864.7494645,
+    "title:Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast": 1796854864.7494645,
+    "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery": 1796854864.750328,
+    "https://www.twz.com/?p=6611417": 1796854864.750328,
+    "title:New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery": 1796854864.750328,
+    "https://jamestown.org/special-report-from-southern-jordan-the-church-massacre-in-al-karak": 1796854871.0069213,
+    "https://jamestown.org/?p=887264": 1796854871.0069213,
+    "title:Special Report from Southern Jordan: The Church Massacre in Al-Karak": 1796854871.0069213
   },
   "events": [
     {
@@ -2611,6 +2624,14 @@
     {
       "key": "美軍T-7教練機採購與訓練限制",
       "timestamp": 1796853684.7492886
+    },
+    {
+      "key": "陸克文解析美中外交",
+      "timestamp": 1796854839.1388564
+    },
+    {
+      "key": "美參眾兩院造艦預算案",
+      "timestamp": 1796854854.7809865
     }
   ]
 }
