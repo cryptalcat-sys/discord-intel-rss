@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months": 1796577649.9253666,
-    "https://one.sightlinemg.com/defensenews/?p=88587": 1796577649.9253666,
-    "title:Austria to extend compulsory military service to 9 months": 1796577649.9253666,
-    "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s": 1796577654.5309741,
-    "https://www.twz.com/?p=6612863": 1796577654.5309741,
-    "title:Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s": 1796577654.5309741,
     "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze": 1796578833.4395056,
     "https://news.usni.org/?p=127012": 1796578833.4395056,
     "title:Polar Star Heads to Antarctica for Annual Operation Deep Freeze": 1796578833.4395056,
@@ -2010,7 +2004,17 @@
     "https://news.usni.org/?p=126863": 1796835651.205619,
     "title:80,000 Tons of Liberté": 1796835651.205619,
     "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1796835652.736982,
-    "title:Hug and hope is still Australia’s alliance mantra": 1796835652.736982
+    "title:Hug and hope is still Australia’s alliance mantra": 1796835652.736982,
+    "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1796836832.8087475,
+    "https://www.twz.com/?p=6614714": 1796836832.8087475,
+    "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1796836832.8087475,
+    "https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view": 1796836888.4657247,
+    "title:小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題": 1796836888.4657247,
+    "https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts": 1796836888.4657736,
+    "title:18張圖表，帶你看2026九合一大選關鍵結果": 1796836888.4657736,
+    "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition": 1796836888.5950613,
+    "https://breakingdefense.com/?p=103223": 1796836888.5950613,
+    "title:Officials from 18 states nominate sites for new US base competition": 1796836888.5950613
   },
   "events": [
     {
@@ -2504,6 +2508,14 @@
     {
       "key": "法軍研發地對地遠程導彈",
       "timestamp": 1796834447.287217
+    },
+    {
+      "key": "德軍重建陸軍防空",
+      "timestamp": 1796836874.4756272
+    },
+    {
+      "key": "美國本土新基地選址競標",
+      "timestamp": 1796836890.2810616
     }
   ]
 }
