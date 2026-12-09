@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected": 1796584629.7323472,
-    "https://www.atlanticcouncil.org/?p=964491": 1796584629.7323472,
-    "title:Six charts that show how the US and Mexican auto industries are interconnected": 1796584629.7323472,
-    "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount": 1796584630.2315881,
-    "https://one.sightlinemg.com/defensenews/?p=88590": 1796584630.2315881,
-    "title:Russia expands military sites near Finland as tensions with Europe mount": 1796584630.2315881,
-    "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon": 1796584828.886991,
-    "https://www.twz.com/?p=6611931": 1796584828.886991,
-    "title:Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon": 1796584828.886991,
     "https://www.youtube.com/shorts/-KOQ8LQ94kU": 1796587252.8964043,
     "yt:video:-KOQ8LQ94kU": 1796587252.8964043,
     "title:CDC Mission": 1796587252.8964043,
@@ -2040,7 +2031,16 @@
     "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796842751.1913931,
     "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796842752.0362318,
     "https://news.usni.org/?p=126930": 1796842752.0362318,
-    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796842752.0362318
+    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796842752.0362318,
+    "https://breakingdefense.com/2026/12/army-to-test-aerial-jammer-at-fort-bragg-this-spring": 1796845229.8591268,
+    "https://breakingdefense.com/?p=103219": 1796845229.8591268,
+    "title:Army to test aerial jammer at Fort Bragg this spring": 1796845229.8591268,
+    "https://warontherocks.com/what-surprised-us-in-2026": 1796845258.6458027,
+    "https://warontherocks.com/?p=48982": 1796845258.6458027,
+    "title:What Surprised Us in 2026": 1796845258.6458027,
+    "https://www.twz.com/uncategorized/france-eyes-conventional-medium-range-ballistic-missile-capability": 1796845278.6110916,
+    "https://www.twz.com/?p=6614777": 1796845278.6110916,
+    "title:France Eyes Conventional Medium-Range Ballistic Missile Capability": 1796845278.6110916
   },
   "events": [
     {
@@ -2562,6 +2562,18 @@
     {
       "key": "美海軍造船與國會防務",
       "timestamp": 1796842741.7798765
+    },
+    {
+      "key": "陸軍空中干擾測試",
+      "timestamp": 1796845248.6993446
+    },
+    {
+      "key": "2026全球地緣政治回顧",
+      "timestamp": 1796845260.4728558
+    },
+    {
+      "key": "法國常規中程彈道飛彈",
+      "timestamp": 1796845282.3976996
     }
   ]
 }
