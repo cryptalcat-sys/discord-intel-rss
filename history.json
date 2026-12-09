@@ -1,32 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1796558447.2257197,
-    "https://warontherocks.com/?p=48614": 1796558447.2257197,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1796558447.2257197,
-    "https://www.youtube.com/shorts/CY8lJBOtYhg": 1796558448.8037846,
-    "yt:video:CY8lJBOtYhg": 1796558448.8037846,
-    "title:Chinese Vloggers Accused of Passing Off Dhaka as New Delhi | Taiwan Talks #shorts": 1796558448.8037846,
-    "https://www.foreignaffairs.com/united-states/how-slow-ai-race": 1796558452.4896626,
-    "1135858": 1796558452.4896626,
-    "title:How to Slow the AI Race": 1796558452.4896626,
-    "https://www.foreignaffairs.com/iran/irans-dispensable-leaders": 1796558452.4900134,
-    "1135795": 1796558452.4900134,
-    "title:Iran’s Dispensable Leaders": 1796558452.4900134,
-    "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power": 1796558452.490105,
-    "1135794": 1796558452.490105,
-    "title:How AI Innovation Becomes Geopolitical Power": 1796558452.490105,
-    "https://www.foreignaffairs.com/united-states/spheres-influence-delusion": 1796558452.4901953,
-    "1135796": 1796558452.4901953,
-    "title:The Spheres-of-Influence Delusion": 1796558452.4901953,
-    "https://www.foreignaffairs.com/china/china-preparing-end-detente-trump-yun-sun": 1796558452.4906435,
-    "1135784": 1796558452.4906435,
-    "title:China Is Preparing for the End of Détente": 1796558452.4906435,
-    "https://www.youtube.com/shorts/cYztQLtJdhI": 1796558453.170041,
-    "yt:video:cYztQLtJdhI": 1796558453.170041,
-    "title:華為5G前車之鑑 封鎖反養出對手?!｜ 公共電視 - 尖鋒對話": 1796558453.170041,
-    "https://www.youtube.com/shorts/yuf-Um9A-7I": 1796558453.1703947,
-    "yt:video:yuf-Um9A-7I": 1796558453.1703947,
-    "title:丟失台中陷大逆風 藍營2028布局生變｜ 公共電視 - 尖鋒對話": 1796558453.1703947,
     "https://www.cna.com.tw/news/acn/202612060164.aspx": 1796563234.8979805,
     "CNA/2026-12-06/202612060164": 1796563234.8979805,
     "title:教召擴大 軍事專家余宗基：未必針對戴維森窗口": 1796563234.8979805,
@@ -1983,7 +1956,18 @@
     "title:明道、吳克群出席中國文聯大會 陸委會：持續關注": 1796816446.4564755,
     "https://www.cna.com.tw/news/acn/202612090287.aspx": 1796816456.0488112,
     "CNA/2026-12-09/202612090287": 1796816456.0488112,
-    "title:中國傳以「貸款免還」誘台灣人辦身分證 陸委會：已移請查處": 1796816456.0488112
+    "title:中國傳以「貸款免還」誘台灣人辦身分證 陸委會：已移請查處": 1796816456.0488112,
+    "https://www.piie.com/publications/policy-briefs/2026/north-american-labor-strategy-critical-minerals": 1796817646.6572495,
+    "title:A North American labor strategy for critical minerals": 1796817646.6572495,
+    "https://www.cna.com.tw/news/acn/202612090285.aspx": 1796817649.3628898,
+    "CNA/2026-12-09/202612090285": 1796817649.3628898,
+    "title:香港也要傳達中共20屆五中全會精神": 1796817649.3628898,
+    "https://www.cna.com.tw/news/acn/202612090267.aspx": 1796817655.9122894,
+    "CNA/2026-12-09/202612090267": 1796817655.9122894,
+    "title:陸批上海台辦正副主任不能赴台 陸委會：沒有卡關問題": 1796817655.9122894,
+    "https://www.cna.com.tw/news/acn/202612090239.aspx": 1796817670.6972826,
+    "CNA/2026-12-09/202612090239": 1796817670.6972826,
+    "title:歐盟祭貿易防禦措施 中國：堅決維護自身權益": 1796817670.6972826
   },
   "events": [
     {
@@ -2429,6 +2413,14 @@
     {
       "key": "中共對台滲透統戰",
       "timestamp": 1796816457.6688871
+    },
+    {
+      "key": "雙城論壇人員審查",
+      "timestamp": 1796817662.6969376
+    },
+    {
+      "key": "歐中貿易防禦措施",
+      "timestamp": 1796817672.6748352
     }
   ]
 }
