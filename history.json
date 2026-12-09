@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test": 1796566841.6912065,
-    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test/": 1796566841.6912065,
-    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1796566841.6912065,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-israel-the-opportunity-to-regain-the-political-initiative": 1796566843.2344713,
-    "https://www.atlanticcouncil.org/?p=964625": 1796566843.2344713,
-    "title:Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative": 1796566843.2344713,
-    "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet": 1796568036.5764365,
-    "https://news.usni.org/?p=127004": 1796568036.5764365,
-    "title:CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet": 1796568036.5764365,
-    "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show": 1796568042.1111674,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/": 1796568042.1111674,
-    "title:China to display wide array of weapons at air show": 1796568042.1111674,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro": 1796569252.7706306,
     "https://www.atlanticcouncil.org/?p=964416": 1796569252.7706306,
     "title:Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro": 1796569252.7706306,
@@ -2000,7 +1988,16 @@
     "title:General Atomics “Enthusiastic” About Railgun Renaissance That Goes Beyond The United States": 1796823671.3438857,
     "https://www.youtube.com/shorts/xo3k-F0tb6c": 1796826030.70705,
     "yt:video:xo3k-F0tb6c": 1796826030.70705,
-    "title:Can the U.S. Rebuild trust in Public Health?": 1796826030.70705
+    "title:Can the U.S. Rebuild trust in Public Health?": 1796826030.70705,
+    "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea": 1796827235.8528287,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/": 1796827235.8528287,
+    "title:US Navy successfully tests new missile launcher to boost NATO’s power at sea": 1796827235.8528287,
+    "https://breakingdefense.com/2026/12/the-pentagon-needs-45b-in-new-missile-money-comptroller-says": 1796827254.508677,
+    "https://breakingdefense.com/?p=103100": 1796827254.508677,
+    "title:The Pentagon needs $45B in new missile money, comptroller says": 1796827254.508677,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship": 1796827266.65665,
+    "https://www.atlanticcouncil.org/?p=965305": 1796827266.65665,
+    "title:‘Skinny deals’ are the path forward for the US–Mexico economic relationship": 1796827266.65665
   },
   "events": [
     {
@@ -2466,6 +2463,14 @@
     {
       "key": "通用原子電磁砲復興",
       "timestamp": 1796823672.8488169
+    },
+    {
+      "key": "美軍防空飛彈海上實彈測試",
+      "timestamp": 1796827241.3614998
+    },
+    {
+      "key": "五角大廈彈藥預算增補",
+      "timestamp": 1796827257.966843
     }
   ]
 }
