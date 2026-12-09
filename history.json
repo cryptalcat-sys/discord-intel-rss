@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796582429.2420008,
-    "https://news.usni.org/?p=126930": 1796582429.2420008,
-    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796582429.2420008,
-    "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall": 1796582434.9504886,
-    "https://www.twz.com/?p=6612658": 1796582434.9504886,
-    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796582434.9504886,
     "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected": 1796584629.7323472,
     "https://www.atlanticcouncil.org/?p=964491": 1796584629.7323472,
     "title:Six charts that show how the US and Mexican auto industries are interconnected": 1796584629.7323472,
@@ -2031,7 +2025,10 @@
     "https://www.defensenews.com/news/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/": 1796840483.572537,
     "title:US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress": 1796840483.572537,
     "https://www.piie.com/blogs/realtime-economics/2026/growth-helps-budget-twice": 1796840508.8115067,
-    "title:Growth Helps the Budget Twice": 1796840508.8115067
+    "title:Growth Helps the Budget Twice": 1796840508.8115067,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796841641.752173,
+    "https://www.atlanticcouncil.org/?p=959232": 1796841641.752173,
+    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796841641.752173
   },
   "events": [
     {
