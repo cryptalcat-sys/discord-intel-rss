@@ -1,32 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612040111.aspx": 1796535637.9838295,
-    "CNA/2026-12-04/202612040111": 1796535637.9838295,
-    "title:富比世AI新星孫凡耘深耕機器人訓練 看好台灣引領實體浪潮【專訪】": 1796535637.9838295,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1796536844.8948405,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1796536844.8948405,
-    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796536844.8948405,
-    "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding": 1796536845.587761,
-    "https://news.usni.org/?p=126860": 1796536845.587761,
-    "title:Ford-class Redesign, Battleship Funds on White House List for CR Anomaly Funding": 1796536845.587761,
-    "https://www.cna.com.tw/news/acn/202612060067.aspx": 1796536847.0950084,
-    "CNA/2026-12-06/202612060067": 1796536847.0950084,
-    "title:高速公路隧道火燒車26死 福建書記下令全省安全大清查": 1796536847.0950084,
-    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1796536852.2420425,
-    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1796536852.2420425,
-    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1796536852.2425067,
-    "title:From joining to becoming NATO: Learning how the alliance works": 1796536852.2425067,
-    "https://www.lowyinstitute.org/the-interpreter/australia-needs-asia-expertise-to-see-how-disasters-become-security-crises": 1796536852.2428517,
-    "title:Australia needs Asia expertise to see how disasters become security crises": 1796536852.2428517,
-    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1796536853.439105,
-    "https://www.atlanticcouncil.org/?p=962833": 1796536853.439105,
-    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1796536853.439105,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1796536853.4391394,
-    "https://www.atlanticcouncil.org/?p=963046": 1796536853.4391394,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796536853.4391394,
-    "https://www.cna.com.tw/news/ait/202612040134.aspx": 1796539240.4134545,
-    "CNA/2026-12-04/202612040134": 1796539240.4134545,
-    "title:駁AI泡沫化 AWS高層：AI代理推升算力需求、趨勢加速": 1796539240.4134545,
     "https://www.cna.com.tw/news/ait/202612030146.aspx": 1796540466.1033857,
     "CNA/2026-12-03/202612030146": 1796540466.1033857,
     "title:AI資金押注少數贏家 王威廉：實體AI將引爆ASIC熱潮": 1796540466.1033857,
@@ -1923,7 +1896,16 @@
     "title:中國文聯作協大會 國台辦：23名台灣代表與會": 1796793133.229073,
     "https://www.cna.com.tw/news/acn/202612090049.aspx": 1796793134.3670313,
     "CNA/2026-12-09/202612090049": 1796793134.3670313,
-    "title:美媒：中國強調支持消費穩定房地產 但重心仍在增強科技實力": 1796793134.3670313
+    "title:美媒：中國強調支持消費穩定房地產 但重心仍在增強科技實力": 1796793134.3670313,
+    "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy": 1796798433.0713065,
+    "https://www.navalnews.com/?p=94386": 1796798433.0713065,
+    "title:South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine": 1796798433.0713065,
+    "https://www.cna.com.tw/news/acn/202612090140.aspx": 1796798448.5979772,
+    "CNA/2026-12-09/202612090140": 1796798448.5979772,
+    "title:張國清空降接掌上海 分析：以副總理身分鎮住當地官場": 1796798448.5979772,
+    "https://www.cna.com.tw/news/acn/202612090136.aspx": 1796798452.3176003,
+    "CNA/2026-12-09/202612090136": 1796798452.3176003,
+    "title:張國清兼任上海市委書記首日 瞻仰中共一大會址": 1796798452.3176003
   },
   "events": [
     {
@@ -2337,6 +2319,14 @@
     {
       "key": "中國經濟政策轉向",
       "timestamp": 1796793135.9769773
+    },
+    {
+      "key": "韓核動力潛艦基本戰略",
+      "timestamp": 1796798434.7790549
+    },
+    {
+      "key": "中共高層人事異動",
+      "timestamp": 1796798456.873316
     }
   ]
 }
