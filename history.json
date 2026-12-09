@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796581241.1290777,
-    "https://www.atlanticcouncil.org/?p=959232": 1796581241.1290777,
-    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796581241.1290777,
     "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796582429.2420008,
     "https://news.usni.org/?p=126930": 1796582429.2420008,
     "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796582429.2420008,
@@ -2023,7 +2020,18 @@
     "title:How Turkey can leverage the Mecca defense pact to expand its regional leadership": 1796839315.6838715,
     "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1796839315.6841807,
     "https://www.atlanticcouncil.org/?p=962838": 1796839315.6841807,
-    "title:What it will take for nuclear energy to take off across Europe": 1796839315.6841807
+    "title:What it will take for nuclear energy to take off across Europe": 1796839315.6841807,
+    "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones": 1796840430.929043,
+    "https://news.usni.org/?p=127157": 1796840430.929043,
+    "title:Taiwan’s Air Force Commissions First Batch of MQ-9 Drones": 1796840430.929043,
+    "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796840478.2271898,
+    "https://news.usni.org/?p=126936": 1796840478.2271898,
+    "title:George Washington Carrier Strike Group Now in the South China Sea": 1796840478.2271898,
+    "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress": 1796840483.572537,
+    "https://www.defensenews.com/news/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/": 1796840483.572537,
+    "title:US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress": 1796840483.572537,
+    "https://www.piie.com/blogs/realtime-economics/2026/growth-helps-budget-twice": 1796840508.8115067,
+    "title:Growth Helps the Budget Twice": 1796840508.8115067
   },
   "events": [
     {
@@ -2533,6 +2541,14 @@
     {
       "key": "福特級電磁彈射器評估",
       "timestamp": 1796839307.3960328
+    },
+    {
+      "key": "台軍MQ-9B服役",
+      "timestamp": 1796840470.2236736
+    },
+    {
+      "key": "美軍波斯灣反無人機防務",
+      "timestamp": 1796840495.8706422
     }
   ]
 }
