@@ -2028,7 +2028,19 @@
     "title:Growth Helps the Budget Twice": 1796840508.8115067,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796841641.752173,
     "https://www.atlanticcouncil.org/?p=959232": 1796841641.752173,
-    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796841641.752173
+    "title:Can a US-EU ‘digital dialogue’ succeed?": 1796841641.752173,
+    "https://breakingdefense.com/2026/12/rep-joe-courtney-on-navy-shipbuilding-bipartisan-priorities-and-trumps-battleship": 1796842727.7753954,
+    "https://breakingdefense.com/?p=103254": 1796842727.7753954,
+    "title:Rep. Joe Courtney on Navy shipbuilding, bipartisan priorities and Trump’s battleship": 1796842727.7753954,
+    "https://breakingdefense.com/2026/12/how-the-armys-mv-75-tiltrotor-of-the-future-is-shaped-by-mosa": 1796842749.7802088,
+    "https://breakingdefense.com/?p=103137": 1796842749.7802088,
+    "title:How the Army’s MV-75 tiltrotor of the future is shaped by MOSA": 1796842749.7802088,
+    "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall": 1796842751.1913931,
+    "https://www.twz.com/?p=6612658": 1796842751.1913931,
+    "title:How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall": 1796842751.1913931,
+    "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026": 1796842752.0362318,
+    "https://news.usni.org/?p=126930": 1796842752.0362318,
+    "title:USNI News Fleet and Marine Tracker: Nov. 30, 2026": 1796842752.0362318
   },
   "events": [
     {
@@ -2546,6 +2558,10 @@
     {
       "key": "美軍波斯灣反無人機防務",
       "timestamp": 1796840495.8706422
+    },
+    {
+      "key": "美海軍造船與國會防務",
+      "timestamp": 1796842741.7798765
     }
   ]
 }
