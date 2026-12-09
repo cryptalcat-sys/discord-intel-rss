@@ -1974,7 +1974,10 @@
     "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1796810457.8108225,
     "https://www.cna.com.tw/news/ait/202612070242.aspx": 1796812830.1302407,
     "CNA/2026-12-07/202612070242": 1796812830.1302407,
-    "title:韓國國家AI資料中心遭駭 輝達GPU驅動程式漏洞疑成破口": 1796812830.1302407
+    "title:韓國國家AI資料中心遭駭 輝達GPU驅動程式漏洞疑成破口": 1796812830.1302407,
+    "https://breakingdefense.com/2026/12/how-lockheed-is-approaching-the-growing-missile-and-missile-defense-market": 1796814056.4062347,
+    "https://breakingdefense.com/?p=103037": 1796814056.4062347,
+    "title:How Lockheed is approaching the growing missile and missile defense market": 1796814056.4062347
   },
   "events": [
     {
@@ -2404,6 +2407,10 @@
     {
       "key": "日本多用途無人艇下水",
       "timestamp": 1796809244.6598196
+    },
+    {
+      "key": "洛馬飛彈防禦市場",
+      "timestamp": 1796814095.4134746
     }
   ]
 }
