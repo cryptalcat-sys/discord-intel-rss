@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612060164.aspx": 1796563234.8979805,
-    "CNA/2026-12-06/202612060164": 1796563234.8979805,
-    "title:教召擴大 軍事專家余宗基：未必針對戴維森窗口": 1796563234.8979805,
     "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says": 1796565656.9805007,
     "https://one.sightlinemg.com/defensenews/?p=88564": 1796565656.9805007,
     "title:Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says": 1796565656.9805007,
@@ -1988,13 +1985,12 @@
     "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1796818846.0652966,
     "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations": 1796818846.905904,
     "https://one.sightlinemg.com/defensenews/?p=88714": 1796818846.905904,
-    "title:Romania joins Germany in buying air-defense tech for Black Sea operations": 1796818846.905904
+    "title:Romania joins Germany in buying air-defense tech for Black Sea operations": 1796818846.905904,
+    "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary": 1796822432.9002438,
+    "https://breakingdefense.com/?p=103071": 1796822432.9002438,
+    "title:Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary": 1796822432.9002438
   },
   "events": [
-    {
-      "key": "台灣強化後備教召",
-      "timestamp": 1796563236.6558177
-    },
     {
       "key": "中共公安高官落馬",
       "timestamp": 1796571634.6114268
@@ -2446,6 +2442,10 @@
     {
       "key": "羅馬尼亞採購防空系統",
       "timestamp": 1796818848.438153
+    },
+    {
+      "key": "霍爾木茲海峽掃雷",
+      "timestamp": 1796822460.2068152
     }
   ]
 }
