@@ -1897,7 +1897,15 @@
     "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1796781657.1201925,
     "title:Challenging the Blob, Down Under": 1796781657.1201925,
     "https://www.lowyinstitute.org/the-interpreter/climate-finance-is-failing-to-fund-what-s-unbankable": 1796781657.1205125,
-    "title:Climate finance is failing to fund what’s unbankable": 1796781657.1205125
+    "title:Climate finance is failing to fund what’s unbankable": 1796781657.1205125,
+    "https://www.cna.com.tw/news/acn/202612090038.aspx": 1796785251.608881,
+    "CNA/2026-12-09/202612090038": 1796785251.608881,
+    "title:日本：中國海警船連續4天駛入釣魚台「領海」": 1796785251.608881,
+    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1796785268.3046436,
+    "title:Australia’s new energy security agenda appears to miss one big risk": 1796785268.3046436,
+    "https://www.cna.com.tw/news/acn/202612090046.aspx": 1796785277.9981055,
+    "CNA/2026-12-09/202612090046": 1796785277.9981055,
+    "title:國台辦：雙城論壇12/16日台北舉行 將簽署合作備忘錄": 1796785277.9981055
   },
   "events": [
     {
@@ -2283,6 +2291,18 @@
     {
       "key": "新型射頻導引防空攔截彈",
       "timestamp": 1796775633.4528835
+    },
+    {
+      "key": "釣魚台海警巡航對峙",
+      "timestamp": 1796785255.5053117
+    },
+    {
+      "key": "澳洲能源安全韌性",
+      "timestamp": 1796785269.8660934
+    },
+    {
+      "key": "台北上海雙城論壇",
+      "timestamp": 1796785279.5659049
     }
   ]
 }
