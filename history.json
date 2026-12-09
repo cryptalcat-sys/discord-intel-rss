@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea": 1796580057.6539824,
-    "https://news.usni.org/?p=126936": 1796580057.6539824,
-    "title:George Washington Carrier Strike Group Now in the South China Sea": 1796580057.6539824,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed": 1796581241.1290777,
     "https://www.atlanticcouncil.org/?p=959232": 1796581241.1290777,
     "title:Can a US-EU ‘digital dialogue’ succeed?": 1796581241.1290777,
@@ -2011,7 +2008,22 @@
     "title:Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog": 1796838043.3994493,
     "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s": 1796838043.400125,
     "https://www.twz.com/?p=6612863": 1796838043.400125,
-    "title:Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s": 1796838043.400125
+    "title:Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s": 1796838043.400125,
+    "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan": 1796839255.919199,
+    "https://breakingdefense.com/?p=103177": 1796839255.919199,
+    "title:SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan": 1796839255.919199,
+    "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze": 1796839304.0653977,
+    "https://news.usni.org/?p=127012": 1796839304.0653977,
+    "title:Polar Star Heads to Antarctica for Annual Operation Deep Freeze": 1796839304.0653977,
+    "https://www.twz.com/sea/navys-electromagnetic-catapult-review-wont-affect-existing-ford-class-carriers-cno-confirms": 1796839305.8184025,
+    "https://www.twz.com/?p=6614565": 1796839305.8184025,
+    "title:Navy’s Electromagnetic Catapult Review Won’t Affect Existing Ford-Class Carriers, CNO Confirms": 1796839305.8184025,
+    "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-expands-regional-leadership-with-mecca-defense-pact": 1796839315.6838715,
+    "https://www.atlanticcouncil.org/?p=963486": 1796839315.6838715,
+    "title:How Turkey can leverage the Mecca defense pact to expand its regional leadership": 1796839315.6838715,
+    "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe": 1796839315.6841807,
+    "https://www.atlanticcouncil.org/?p=962838": 1796839315.6841807,
+    "title:What it will take for nuclear energy to take off across Europe": 1796839315.6841807
   },
   "events": [
     {
@@ -2513,6 +2525,14 @@
     {
       "key": "美國本土新基地選址競標",
       "timestamp": 1796836890.2810616
+    },
+    {
+      "key": "美太空軍軌道作戰",
+      "timestamp": 1796839294.7589617
+    },
+    {
+      "key": "福特級電磁彈射器評估",
+      "timestamp": 1796839307.3960328
     }
   ]
 }
