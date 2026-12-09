@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612030146.aspx": 1796540466.1033857,
-    "CNA/2026-12-03/202612030146": 1796540466.1033857,
-    "title:AI資金押注少數贏家 王威廉：實體AI將引爆ASIC熱潮": 1796540466.1033857,
-    "https://www.youtube.com/shorts/ghzkplt5J7E": 1796541630.3925989,
-    "yt:video:ghzkplt5J7E": 1796541630.3925989,
-    "title:煙硝味飄全球各地 多國呼籲存糧備水｜ 公共電視 - 尖鋒對話": 1796541630.3925989,
-    "https://www.cna.com.tw/news/acn/202612060103.aspx": 1796541632.1068728,
-    "CNA/2026-12-06/202612060103": 1796541632.1068728,
-    "title:談陸配亞亞案 檢察官林達：應嚴格審查": 1796541632.1068728,
-    "https://www.cna.com.tw/news/acn/202612060092.aspx": 1796541641.4300888,
-    "CNA/2026-12-06/202612060092": 1796541641.4300888,
-    "title:財新：Megaspeed崛起 源於中國對於高階算力需求": 1796541641.4300888,
     "https://www.cna.com.tw/news/acn/202612060084.aspx": 1796542838.201515,
     "CNA/2026-12-06/202612060084": 1796542838.201515,
     "title:雙城論壇將舉行 邱垂正：參考過去兩岸情勢作為審查依據": 1796542838.201515,
@@ -1920,17 +1908,12 @@
     "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1796799659.35538,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1796799659.3554127,
     "https://www.atlanticcouncil.org/?p=963046": 1796799659.3554127,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796799659.3554127
+    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796799659.3554127,
+    "https://www.cna.com.tw/news/acn/202612090145.aspx": 1796800830.653535,
+    "CNA/2026-12-09/202612090145": 1796800830.653535,
+    "title:國台辦批沈伯洋 陸委會：惡意操作謠言": 1796800830.653535
   },
   "events": [
-    {
-      "key": "陸配居留嚴格審查",
-      "timestamp": 1796541633.4297583
-    },
-    {
-      "key": "中國AI算力需求",
-      "timestamp": 1796541643.1076849
-    },
     {
       "key": "雙城論壇兩岸審查",
       "timestamp": 1796542839.987787
@@ -2342,6 +2325,10 @@
     {
       "key": "中共高層人事異動",
       "timestamp": 1796798456.873316
+    },
+    {
+      "key": "國台辦批沈伯洋",
+      "timestamp": 1796800836.7343519
     }
   ]
 }
