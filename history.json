@@ -1,39 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1796673643.3100379,
-    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1796673643.3100379,
-    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1796673643.3101048,
-    "title:Power, influence and the Australia–Solomon Islands treaty": 1796673643.3101048,
-    "https://www.foreignaffairs.com/united-states/democracy-global-anti-authoritarian-wave-illusion": 1796673647.5295122,
-    "1135780": 1796673647.5295122,
-    "title:The Global Antiauthoritarian Wave Is an Illusion": 1796673647.5295122,
-    "https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri": 1796673647.529682,
-    "1135789": 1796673647.529682,
-    "title:The Real Nvidia Scandal": 1796673647.529682,
-    "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026": 1796673654.0644317,
-    "https://news.usni.org/?p=127044": 1796673654.0644317,
-    "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1796673654.0644317,
-    "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796673654.065018,
-    "https://news.usni.org/?p=126967": 1796673654.065018,
-    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796673654.065018,
-    "https://news.usni.org/2026/11/25/marine-corps-trials-portable-5g-network-for-deployments": 1796673654.0656142,
-    "https://news.usni.org/?p=126889": 1796673654.0656142,
-    "title:Marine Corps Trials Portable 5G Network for Deployments": 1796673654.0656142,
-    "https://news.usni.org/2026/11/25/opening-remarks-from-richard-breckenridge-to-be-the-navys-chief-acquisition-official": 1796673654.0656786,
-    "https://news.usni.org/?p=126810": 1796673654.0656786,
-    "title:Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official": 1796673654.0656786,
-    "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate": 1796673655.6822474,
-    "https://breakingdefense.com/?p=102751": 1796673655.6822474,
-    "title:VCNO Kilby retires amid pending Skillman nomination in the Senate": 1796673655.6822474,
-    "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing": 1796673655.6823056,
-    "https://breakingdefense.com/?p=102715": 1796673655.6823056,
-    "title:Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing": 1796673655.6823056,
-    "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general": 1796673656.1252313,
-    "https://www.twz.com/?p=6612393": 1796673656.1252313,
-    "title:Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General": 1796673656.1252313,
-    "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report": 1796673656.125899,
-    "https://www.twz.com/?p=6611330": 1796673656.125899,
-    "title:Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report": 1796673656.125899,
     "https://www.cna.com.tw/news/ait/202612060006.aspx": 1796674839.6629243,
     "CNA/2026-12-06/202612060006": 1796674839.6629243,
     "title:密碼安全受威脅 Anthropic、OpenAI加速升級防護": 1796674839.6629243,
@@ -2081,7 +2047,19 @@
     "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1796931639.868522,
     "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1796931656.4873421,
     "https://breakingdefense.com/?p=103375": 1796931656.4873421,
-    "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1796931656.4873421
+    "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1796931656.4873421,
+    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1796932867.2208521,
+    "https://warontherocks.com/?p=48958": 1796932867.2208521,
+    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1796932867.2208521,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1796932869.5618134,
+    "https://www.atlanticcouncil.org/?p=957097": 1796932869.5618134,
+    "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1796932869.5618134,
+    "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities": 1796932872.8136632,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/": 1796932872.8136632,
+    "title:Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications": 1796932872.8136632,
+    "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east": 1796932882.1513178,
+    "https://breakingdefense.com/?p=103378": 1796932882.1513178,
+    "title:Airbus pushes drone-killer role for Tiger helo after French success in Middle East": 1796932882.1513178
   },
   "events": [
     {
@@ -2627,6 +2605,10 @@
     {
       "key": "五角大廈造船產業投資風險",
       "timestamp": 1796931660.8262784
+    },
+    {
+      "key": "虎式直升機中東防空升級",
+      "timestamp": 1796932899.9641263
     }
   ]
 }
