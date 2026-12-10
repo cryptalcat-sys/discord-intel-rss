@@ -1,18 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1796666456.12355,
-    "https://news.usni.org/?p=127038": 1796666456.12355,
-    "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1796666456.12355,
-    "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery": 1796666460.7982802,
-    "https://www.twz.com/?p=6613403": 1796666460.7982802,
-    "title:Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery": 1796666460.7982802,
-    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut": 1796666460.7983644,
-    "https://www.twz.com/?p=6613428": 1796666460.7983644,
-    "title:China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut": 1796666460.7983644,
-    "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1796666461.020898,
-    "title:What's next for the EU-UK relationship?": 1796666461.020898,
-    "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china": 1796666475.6225007,
-    "title:China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO": 1796666475.6225007,
     "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them": 1796667634.7483437,
     "title:AI Will Help Budgets, Unlikely to Save Them": 1796667634.7483437,
     "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1796667648.1629326,
@@ -2056,13 +2043,20 @@
     "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1796924439.067726,
     "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle": 1796924464.2355082,
     "https://breakingdefense.com/?p=103350": 1796924464.2355082,
-    "title:Rheinmetall unveils mock-up of Germany’s future air defense missile vehicle": 1796924464.2355082
+    "title:Rheinmetall unveils mock-up of Germany’s future air defense missile vehicle": 1796924464.2355082,
+    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1796925664.926786,
+    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796925664.926786,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/outlooks-on-trade-and-ai-at-the-miami-g20-summit": 1796925665.1007059,
+    "https://www.atlanticcouncil.org/?p=964358": 1796925665.1007059,
+    "title:Outlooks on trade and AI at the Miami G20 Leaders’ summit": 1796925665.1007059,
+    "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1796925689.7689173,
+    "https://www.atlanticcouncil.org/?p=964223": 1796925689.7689173,
+    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796925689.7689173,
+    "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1796925705.824455,
+    "https://www.twz.com/?p=6609945": 1796925705.824455,
+    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1796925705.824455
   },
   "events": [
-    {
-      "key": "英歐重啟合作",
-      "timestamp": 1796666467.6195767
-    },
     {
       "key": "全球AI生產力預測",
       "timestamp": 1796667639.5797825
@@ -2586,6 +2580,10 @@
     {
       "key": "萊茵金屬防空車",
       "timestamp": 1796924479.7043016
+    },
+    {
+      "key": "邁阿密G20峰會",
+      "timestamp": 1796925681.7672296
     }
   ]
 }
