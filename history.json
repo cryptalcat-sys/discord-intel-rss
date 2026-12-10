@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612050092.aspx": 1796619658.9027529,
-    "CNA/2026-12-05/202612050092": 1796619658.9027529,
-    "title:AI威脅加密技術 Google、Mozilla擬淘汰舊標準": 1796619658.9027529,
-    "https://www.cna.com.tw/news/afe/202612040086.aspx": 1796620831.6116722,
-    "CNA/2026-12-04/202612040086": 1796620831.6116722,
-    "title:擬出席台積電美廠擴建典禮 AWS副總裁：沒有魏哲家活不下去": 1796620831.6116722,
-    "https://www.cna.com.tw/news/ait/202612040059.aspx": 1796620831.611707,
-    "CNA/2026-12-04/202612040059": 1796620831.611707,
-    "title:AWS蓋機房像寫軟體 資料中心建置期縮至12個月": 1796620831.611707,
-    "https://www.cna.com.tw/news/acn/202612070087.aspx": 1796623253.8775136,
-    "CNA/2026-12-07/202612070087": 1796623253.8775136,
-    "title:雙城論壇 邱垂正：依照2024年慣例處理": 1796623253.8775136,
-    "https://www.cna.com.tw/news/acn/202612070140.aspx": 1796628035.905377,
-    "CNA/2026-12-07/202612070140": 1796628035.905377,
-    "title:中共政治局會議談2027經濟 強調擴大內需、就業優先": 1796628035.905377,
-    "https://www.cna.com.tw/news/ait/202612040097.aspx": 1796629229.376251,
-    "CNA/2026-12-04/202612040097": 1796629229.376251,
-    "title:科技巨頭促升級加密技術 AWS：自研晶片早已就緒": 1796629229.376251,
-    "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform": 1796629230.4901292,
-    "https://www.navalnews.com/?p=94567": 1796629230.4901292,
-    "title:Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform": 1796629230.4901292,
-    "https://www.youtube.com/shorts/x00i6H3WjAA": 1796629235.3674836,
-    "yt:video:x00i6H3WjAA": 1796629235.3674836,
-    "title:憂美中俄峰會遭出賣 北韓向中討說法｜ 公共電視 - 尖鋒對話": 1796629235.3674836,
     "https://www.cna.com.tw/news/acn/202612070171.aspx": 1796632839.146314,
     "CNA/2026-12-07/202612070171": 1796632839.146314,
     "title:邱垂正：國人可委託合法旅行社出團赴陸": 1796632839.146314,
@@ -2064,17 +2040,15 @@
     "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1796877643.5040216,
     "title:Kim’s great power plays, from Beijing to Washington": 1796877643.5040216,
     "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1796877643.5046213,
-    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796877643.5046213
+    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1796877643.5046213,
+    "https://www.youtube.com/shorts/-Lo8MdSNOTY": 1796889648.2999709,
+    "yt:video:-Lo8MdSNOTY": 1796889648.2999709,
+    "title:Does China Use ‘Self-Defense’ as Pretext for Aggression? | Taiwan Talks #shorts": 1796889648.2999709,
+    "https://www.navalnews.com/naval-news/2026/12/aselsan-kilic-autonomous-underwater-vehicle": 1796889652.3247185,
+    "https://www.navalnews.com/?p=94795": 1796889652.3247185,
+    "title:ASELSAN Scales Up Serial Production of KILIÇ Autonomous Underwater Vehicles": 1796889652.3247185
   },
   "events": [
-    {
-      "key": "雙城論壇陸方派員",
-      "timestamp": 1796623292.5219438
-    },
-    {
-      "key": "中共中央政治局經濟工作會議",
-      "timestamp": 1796628038.291441
-    },
     {
       "key": "陸委會放行赴陸團",
       "timestamp": 1796632840.57124
@@ -2610,6 +2584,10 @@
     {
       "key": "CPTPP貿易政策預測性指數",
       "timestamp": 1796871654.8008578
+    },
+    {
+      "key": "土耳其量產劍魚無人潛航器",
+      "timestamp": 1796889654.5079103
     }
   ]
 }
