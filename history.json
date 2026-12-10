@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them": 1796667634.7483437,
-    "title:AI Will Help Budgets, Unlikely to Save Them": 1796667634.7483437,
-    "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1796667648.1629326,
-    "https://news.usni.org/?p=127072": 1796667648.1629326,
-    "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1796667648.1629326,
-    "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official": 1796667660.3440135,
-    "https://breakingdefense.com/?p=102908": 1796667660.3440135,
-    "title:New Swedish cabinet sticking to Ukraine support, own military expansion: Official": 1796667660.3440135,
-    "https://jamestown.org/beijing-to-host-telecoms-conference-taiwan-fears-sidelining": 1796667672.5668373,
-    "https://jamestown.org/?p=887227": 1796667672.5668373,
-    "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796667672.5668373,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1796672447.7130704,
     "https://www.atlanticcouncil.org/?p=957097": 1796672447.7130704,
     "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1796672447.7130704,
@@ -2054,21 +2043,23 @@
     "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796925689.7689173,
     "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1796925705.824455,
     "https://www.twz.com/?p=6609945": 1796925705.824455,
-    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1796925705.824455
+    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1796925705.824455,
+    "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1796926846.5090737,
+    "https://news.usni.org/?p=127038": 1796926846.5090737,
+    "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1796926846.5090737,
+    "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1796926848.5313685,
+    "title:What's next for the EU-UK relationship?": 1796926848.5313685,
+    "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery": 1796926861.7459414,
+    "https://www.twz.com/?p=6613403": 1796926861.7459414,
+    "title:Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery": 1796926861.7459414,
+    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut": 1796926861.7459962,
+    "https://www.twz.com/?p=6613428": 1796926861.7459962,
+    "title:China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut": 1796926861.7459962,
+    "https://breakingdefense.com/2026/12/dia-director-says-china-making-deliberate-effort-to-expand-electronic-warfare-into-joint-ops": 1796926864.5926197,
+    "https://breakingdefense.com/?p=103376": 1796926864.5926197,
+    "title:DIA director says China making ‘deliberate effort’ to expand electronic warfare into joint ops": 1796926864.5926197
   },
   "events": [
-    {
-      "key": "全球AI生產力預測",
-      "timestamp": 1796667639.5797825
-    },
-    {
-      "key": "美軍航艦遠征部署動態",
-      "timestamp": 1796667649.9070072
-    },
-    {
-      "key": "瑞典新內閣深化北約防務",
-      "timestamp": 1796667664.0769067
-    },
     {
       "key": "美國造船與海事重振",
       "timestamp": 1796672455.4577167
@@ -2584,6 +2575,14 @@
     {
       "key": "邁阿密G20峰會",
       "timestamp": 1796925681.7672296
+    },
+    {
+      "key": "英國脫歐與歐英關係",
+      "timestamp": 1796926850.9263167
+    },
+    {
+      "key": "共軍電磁戰聯合行動",
+      "timestamp": 1796926871.7937863
     }
   ]
 }
