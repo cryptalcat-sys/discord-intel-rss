@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/watch": 1796678431.4625933,
-    "yt:video:qXGhxbvPpA0": 1796678431.4625933,
-    "title:Turkey likely to ditch Russian S-400 for F-35 !": 1796678431.4625933,
-    "https://www.youtube.com/shorts/LNmHcTmg-yM": 1796678444.008302,
-    "yt:video:LNmHcTmg-yM": 1796678444.008302,
-    "title:The Deadliest Day In Naval Special Warfare History": 1796678444.008302,
-    "https://www.youtube.com/shorts/fry41inv8ts": 1796678444.0083728,
-    "yt:video:fry41inv8ts": 1796678444.0083728,
-    "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1796678444.0083728,
-    "https://www.youtube.com/shorts/LZGs4u0YllI": 1796678444.008472,
-    "yt:video:LZGs4u0YllI": 1796678444.008472,
-    "title:A Bird Drone Evaded Air Force Detection": 1796678444.008472,
-    "https://www.youtube.com/shorts/_HRR2UikgVU": 1796678444.0085838,
-    "yt:video:_HRR2UikgVU": 1796678444.0085838,
-    "title:Marine artillery battalion trades in M777 for NMESIS anti-ship weapon #usmc #artillery #nmesis": 1796678444.0085838,
-    "https://www.twz.com/air/x-bat-vtol-fighter-drone-achieves-engine-light-off": 1796678444.4480493,
-    "https://www.twz.com/?p=6614121": 1796678444.4480493,
-    "title:X-BAT VTOL ‘Fighter’ Drone Achieves Engine Light-Off": 1796678444.4480493,
     "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit": 1796678460.763999,
     "https://warontherocks.com/?p=48787": 1796678460.763999,
     "title:Winners and Losers from the Shenzhen Summit": 1796678460.763999,
@@ -2051,13 +2033,18 @@
     "title:How Colombia can keep drone warfare expertise out of cartel hands": 1796936459.4089072,
     "https://www.cna.com.tw/news/aopl/202612090009.aspx": 1796936480.3227372,
     "CNA/2026-12-09/202612090009": 1796936480.3227372,
-    "title:美國國安局稱與AI業者合作 防範外國間諜": 1796936480.3227372
+    "title:美國國安局稱與AI業者合作 防範外國間諜": 1796936480.3227372,
+    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1796937636.9868124,
+    "https://warontherocks.com/?p=48915": 1796937636.9868124,
+    "title:Bridges, Blockades, and (Political) Banishment": 1796937636.9868124,
+    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1796937636.9876335,
+    "https://warontherocks.com/?p=48808": 1796937636.9876335,
+    "title:Britain’s Balancing Act Between Washington and Brussels": 1796937636.9876335,
+    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1796937636.9877396,
+    "https://warontherocks.com/?p=48796": 1796937636.9877396,
+    "title:Does Congress Really Want Its War Powers Back?": 1796937636.9877396
   },
   "events": [
-    {
-      "key": "土耳其棄S400換F35",
-      "timestamp": 1796678433.4528208
-    },
     {
       "key": "X-BAT垂直起降無人機點火",
       "timestamp": 1796678452.3569977
