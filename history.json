@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/violence-against-women-is-more-than-a-women-s-issue": 1796685659.3068738,
-    "title:Violence against women is more than a women’s issue": 1796685659.3068738,
-    "https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean": 1796686014.4256692,
-    "https://news.usni.org/?p=127112": 1796686014.4256692,
-    "title:USS Zumwalt Back to Navy After 3 Year Modernization, Now Underway in the Caribbean": 1796686014.4256692,
-    "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges": 1796686029.966396,
-    "https://www.twz.com/?p=6611968": 1796686029.966396,
-    "title:Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges": 1796686029.966396,
     "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors": 1796690436.7497513,
     "https://news.usni.org/?p=127115": 1796690436.7497513,
     "title:Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors": 1796690436.7497513,
@@ -2025,13 +2017,23 @@
     "title:ASEAN: Caught between China’s export surge and new US tariffs": 1796944846.726583,
     "https://jamestown.org/united-front-middleman-links-seoul-to-zhejiang": 1796944847.3664906,
     "https://jamestown.org/?p=887273": 1796944847.3664906,
-    "title:United Front Middleman Links Seoul to Zhejiang": 1796944847.3664906
+    "title:United Front Middleman Links Seoul to Zhejiang": 1796944847.3664906,
+    "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran": 1796946039.384508,
+    "https://news.usni.org/?p=127067": 1796946039.384508,
+    "title:Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran": 1796946039.384508,
+    "https://www.twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter": 1796946041.7079225,
+    "https://www.twz.com/?p=6615380": 1796946041.7079225,
+    "title:F-16 Loss Over May Have Involved Radar Lock By Another US Fighter": 1796946041.7079225,
+    "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report": 1796946051.1812327,
+    "https://www.twz.com/?p=6613561": 1796946051.1812327,
+    "title:This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report": 1796946051.1812327,
+    "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy": 1796946051.4598117,
+    "https://www.atlanticcouncil.org/?p=964212": 1796946051.4598117,
+    "title:Experts react: How the just-passed BAAJA permitting bill will change US energy": 1796946051.4598117,
+    "https://www.piie.com/commentary/speeches-papers/2026/us-china-trade-and-economic-relations": 1796946052.401313,
+    "title:US-China trade and economic relations": 1796946052.401313
   },
   "events": [
-    {
-      "key": "朱瓦特號現代化升級重返海上",
-      "timestamp": 1796686019.9383326
-    },
     {
       "key": "珍珠港遺骸尋回",
       "timestamp": 1796690475.6419117
@@ -2567,6 +2569,10 @@
     {
       "key": "美以雙邊關係重組",
       "timestamp": 1796940074.5239236
+    },
+    {
+      "key": "美軍F-16戰機中東失事",
+      "timestamp": 1796946043.1787572
     }
   ]
 }
