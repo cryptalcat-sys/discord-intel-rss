@@ -2056,7 +2056,18 @@
     "title:Drones give Australia a stronger hand in AUKUS": 1796920841.5856764,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796920848.121036,
     "https://www.atlanticcouncil.org/?p=963341": 1796920848.121036,
-    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796920848.121036
+    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796920848.121036,
+    "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet": 1796922054.479426,
+    "https://news.usni.org/?p=127173": 1796922054.479426,
+    "title:CNO Caudle Announces Creation of U.S. 9th Fleet": 1796922054.479426,
+    "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question": 1796922065.6950471,
+    "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/": 1796922065.6950471,
+    "title:Shockwaves from Saxony-Anhalt: The AfD in power and Europe’s German question": 1796922065.6950471,
+    "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option": 1796922074.068064,
+    "title:Moscow’s scorched-orbit option": 1796922074.068064,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership": 1796922074.8197649,
+    "https://www.atlanticcouncil.org/?p=963362": 1796922074.8197649,
+    "title:Advancing electricity abundance for US AI leadership": 1796922074.8197649
   },
   "events": [
     {
@@ -2586,6 +2597,10 @@
     {
       "key": "美中晶片管制",
       "timestamp": 1796914874.8821988
+    },
+    {
+      "key": "美軍重組第九艦隊",
+      "timestamp": 1796922056.3568227
     }
   ]
 }
