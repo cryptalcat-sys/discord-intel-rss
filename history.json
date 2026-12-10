@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul": 1796655650.510332,
-    "https://www.navalnews.com/?p=94628": 1796655650.510332,
-    "title:Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul": 1796655650.510332,
-    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe": 1796655652.6974328,
-    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/": 1796655652.6974328,
-    "title:After the aftermath: What China’s response to the Shenzhen meeting tells Europe": 1796655652.6974328,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796655656.935105,
-    "https://www.atlanticcouncil.org/?p=963330": 1796655656.935105,
-    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796655656.935105,
     "https://www.cna.com.tw/news/acn/202612070286.aspx": 1796656831.473946,
     "CNA/2026-12-07/202612070286": 1796656831.473946,
     "title:張國清兼上海市委書記首次會議 向習近平表忠心": 1796656831.473946,
@@ -2064,7 +2055,19 @@
     "title:Europe’s MMPC Patrol Corvette Enters Stage 2 Development": 1796913641.2465694,
     "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink": 1796913651.8437097,
     "https://breakingdefense.com/?p=103276": 1796913651.8437097,
-    "title:Space Force will test space-based interceptors on orbit next year: Meink": 1796913651.8437097
+    "title:Space Force will test space-based interceptors on orbit next year: Meink": 1796913651.8437097,
+    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1796914860.9072824,
+    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1796914860.9072824,
+    "title:Lost in ratification: How to build support for EU enlargement in France": 1796914860.9072824,
+    "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition": 1796914864.168727,
+    "https://news.usni.org/?p=127109": 1796914864.168727,
+    "title:GAO Report on Weapon Systems Acquisition": 1796914864.168727,
+    "https://www.cna.com.tw/news/acn/202612100359.aspx": 1796914868.2646763,
+    "CNA/2026-12-10/202612100359": 1796914868.2646763,
+    "title:美國防授權法案擬加強對中晶片管制 北京揚言反制": 1796914868.2646763,
+    "https://www.cna.com.tw/news/acn/202612100351.aspx": 1796914882.882569,
+    "CNA/2026-12-10/202612100351": 1796914882.882569,
+    "title:中國擴大內需列經濟工作首位 專家：關鍵在穩就業、增收入": 1796914882.882569
   },
   "events": [
     {
@@ -2618,6 +2621,10 @@
     {
       "key": "美中太空攔截兵力部署",
       "timestamp": 1796913656.0117598
+    },
+    {
+      "key": "美中晶片管制",
+      "timestamp": 1796914874.8821988
     }
   ]
 }
