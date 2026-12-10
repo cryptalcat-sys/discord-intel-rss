@@ -2040,7 +2040,13 @@
     "title:落實兩岸共同打擊犯罪 梁文傑：經雙方協商目前運作順暢": 1796896863.032479,
     "https://www.cna.com.tw/news/acn/202612100251.aspx": 1796896872.7147682,
     "CNA/2026-12-10/202612100251": 1796896872.7147682,
-    "title:海基會官員赴陸交流受阻 梁文傑：盼增加日常性互動": 1796896872.7147682
+    "title:海基會官員赴陸交流受阻 梁文傑：盼增加日常性互動": 1796896872.7147682,
+    "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine": 1796898039.1245434,
+    "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/": 1796898039.1245434,
+    "title:The bear’s new claws: Russia’s military after Ukraine": 1796898039.1245434,
+    "https://www.cna.com.tw/news/acn/202612100234.aspx": 1796898043.1888418,
+    "CNA/2026-12-10/202612100234": 1796898043.1888418,
+    "title:雙城論壇16日舉行 陸委會：核准100人來台": 1796898043.1888418
   },
   "events": [
     {
@@ -2582,6 +2588,10 @@
     {
       "key": "海基會官員赴陸受阻",
       "timestamp": 1796896874.1920557
+    },
+    {
+      "key": "台北上海雙城論壇",
+      "timestamp": 1796898047.5449045
     }
   ]
 }
