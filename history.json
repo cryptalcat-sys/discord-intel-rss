@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans": 1796650830.3943925,
-    "https://www.navalnews.com/?p=94610": 1796650830.3943925,
-    "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796650830.3943925,
-    "https://www.piie.com/blogs/realtime-economics/2026/brazils-public-debt-challenges-are-not-what-you-think": 1796650832.6810055,
-    "title:Brazil's public debt challenges are not what you think": 1796650832.6810055,
-    "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense": 1796650832.8527718,
-    "https://one.sightlinemg.com/defensenews/?p=88647": 1796650832.8527718,
-    "title:US Army officials want unique ‘data backbone’ to power NATO eastern defense": 1796650832.8527718,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power": 1796652055.865206,
-    "https://www.atlanticcouncil.org/?p=964446": 1796652055.865206,
-    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1796652055.865206,
     "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1796654435.681021,
     "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1796654435.681021,
     "title:Lost in ratification: How to build support for EU enlargement in France": 1796654435.681021,
@@ -2049,17 +2038,21 @@
     "title:明道、吳克群出席中國文聯大會 梁文傑：可能採取處置": 1796907668.4862523,
     "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis": 1796908844.5751112,
     "https://breakingdefense.com/?p=103281": 1796908844.5751112,
-    "title:Air Force aims to slash EW update time in half with new AI, ‘Anubis’": 1796908844.5751112
+    "title:Air Force aims to slash EW update time in half with new AI, ‘Anubis’": 1796908844.5751112,
+    "https://www.cna.com.tw/news/acn/202612100347.aspx": 1796911254.2972872,
+    "CNA/2026-12-10/202612100347": 1796911254.2972872,
+    "title:中央經濟工作會議拉動內需擺首位 分析指成效難見": 1796911254.2972872,
+    "https://www.cna.com.tw/news/acn/202612100346.aspx": 1796911271.2851405,
+    "CNA/2026-12-10/202612100346": 1796911271.2851405,
+    "title:中央經濟工作會議重提「共同富裕」 分析：反映中國經濟困境": 1796911271.2851405,
+    "https://breakingdefense.com/2026/12/super-intelligence-at-the-edge-starts-with-the-mission-not-the-model": 1796911287.3924685,
+    "https://breakingdefense.com/?p=103207": 1796911287.3924685,
+    "title:Super Intelligence at the edge starts with the mission, not the model": 1796911287.3924685,
+    "https://www.atlanticcouncil.org/dispatches/what-i-saw-in-kyiv-and-how-ukrainians-want-the-war-to-end": 1796911287.6034744,
+    "https://www.atlanticcouncil.org/?p=965178": 1796911287.6034744,
+    "title:What I saw in Kyiv—and how Ukrainians want the war to end": 1796911287.6034744
   },
   "events": [
-    {
-      "key": "美軍建構北約東翼數據骨幹",
-      "timestamp": 1796650834.3120818
-    },
-    {
-      "key": "中國全球資訊戰略",
-      "timestamp": 1796652058.4514432
-    },
     {
       "key": "法國歐盟擴員",
       "timestamp": 1796654442.383001
@@ -2603,6 +2596,10 @@
     {
       "key": "美軍AI電子戰系統升級",
       "timestamp": 1796908847.3048887
+    },
+    {
+      "key": "中國內需政策",
+      "timestamp": 1796911263.2847648
     }
   ]
 }
