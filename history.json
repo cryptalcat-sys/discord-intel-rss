@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1796614837.4217513,
-    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1796614837.4217513,
-    "https://www.cna.com.tw/news/acn/202612070063.aspx": 1796616049.8984597,
-    "CNA/2026-12-07/202612070063": 1796616049.8984597,
-    "title:中國人如何看待黃仁勳遭嚴厲質詢 紐時：同情與關切": 1796616049.8984597,
     "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled": 1796616059.987703,
     "https://www.twz.com/?p=6611756": 1796616059.987703,
     "title:New MH-60R/CG U.S. Coast Guard Helicopter Unveiled (Updated)": 1796616059.987703,
@@ -2064,17 +2059,12 @@
     "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1796870454.3396094,
     "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796870454.3396094,
     "https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy": 1796871652.9103456,
-    "title:Trade openness means little without predictable policy": 1796871652.9103456
+    "title:Trade openness means little without predictable policy": 1796871652.9103456,
+    "https://www.cna.com.tw/news/ait/202612080083.aspx": 1796875248.3386269,
+    "CNA/2026-12-08/202612080083": 1796875248.3386269,
+    "title:NASA羅曼太空望遠鏡首批影像出爐 超廣角拍下宇宙全貌": 1796875248.3386269
   },
   "events": [
-    {
-      "key": "巴基斯坦礦區安全危機",
-      "timestamp": 1796614838.8875663
-    },
-    {
-      "key": "黃仁勳遭美議員質詢",
-      "timestamp": 1796616051.5780926
-    },
     {
       "key": "雙城論壇陸方派員",
       "timestamp": 1796623292.5219438
