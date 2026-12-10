@@ -2066,7 +2066,19 @@
     "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796928042.680149,
     "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb": 1796928048.8754199,
     "https://www.twz.com/?p=6615016": 1796928048.8754199,
-    "title:Police Logs Detail Frantic Hunt For Drone Intruders Over Langley AFB": 1796928048.8754199
+    "title:Police Logs Detail Frantic Hunt For Drone Intruders Over Langley AFB": 1796928048.8754199,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion": 1796929255.3730912,
+    "https://www.atlanticcouncil.org/?p=965463": 1796929255.3730912,
+    "title:Ukraine’s new army chief helps stem the tide of Russia’s invasion": 1796929255.3730912,
+    "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project": 1796929258.5755875,
+    "https://breakingdefense.com/?p=103396": 1796929258.5755875,
+    "title:UK selects Anduril for Apache drone wingman project": 1796929258.5755875,
+    "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1796929270.8563275,
+    "https://news.usni.org/?p=127072": 1796929270.8563275,
+    "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1796929270.8563275,
+    "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say": 1796929276.441893,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/": 1796929276.441893,
+    "title:US Air Force restricts software delivery platform after discovering Chinese code, sources say": 1796929276.441893
   },
   "events": [
     {
@@ -2600,6 +2612,14 @@
     {
       "key": "蘭利基地無人機入侵",
       "timestamp": 1796928088.227114
+    },
+    {
+      "key": "英軍阿帕契無人僚機專案",
+      "timestamp": 1796929260.2011511
+    },
+    {
+      "key": "美軍軟體供應鏈安全",
+      "timestamp": 1796929324.0051904
     }
   ]
 }
