@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership": 1796660461.727291,
-    "https://www.atlanticcouncil.org/?p=963362": 1796660461.727291,
-    "title:Advancing electricity abundance for US AI leadership": 1796660461.727291,
-    "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option": 1796660461.9233787,
-    "title:Moscow’s scorched-orbit option": 1796660461.9233787,
-    "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm": 1796660465.3953428,
-    "https://one.sightlinemg.com/defensenews/?p=88580": 1796660465.3953428,
-    "title:Refining layered drone defense: commanders discuss how to ‘stop the swarm’": 1796660465.3953428,
-    "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany": 1796661639.2314658,
-    "https://www.navalnews.com/?p=94713": 1796661639.2314658,
-    "title:German Navy’s Fifth P-8A Poseidon has arrived in Germany": 1796661639.2314658,
     "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1796664045.9792223,
     "https://www.twz.com/?p=6609945": 1796664045.9792223,
     "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1796664045.9792223,
@@ -2059,21 +2048,17 @@
     "title:劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節": 1796919642.837822,
     "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy": 1796919645.0883577,
     "https://news.usni.org/?p=126963": 1796919645.0883577,
-    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796919645.0883577
+    "title:Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy": 1796919645.0883577,
+    "https://www.twz.com/air/why-boeing-won-f-a-xx-according-to-the-chief-of-naval-operations": 1796920836.0935025,
+    "https://www.twz.com/?p=6613815": 1796920836.0935025,
+    "title:Why Boeing Won F/A-XX According To The Chief Of Naval Operations": 1796920836.0935025,
+    "https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus": 1796920841.5856764,
+    "title:Drones give Australia a stronger hand in AUKUS": 1796920841.5856764,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1796920848.121036,
+    "https://www.atlanticcouncil.org/?p=963341": 1796920848.121036,
+    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1796920848.121036
   },
   "events": [
-    {
-      "key": "美軍F-A-XX下一代戰機",
-      "timestamp": 1796660451.6208751
-    },
-    {
-      "key": "AUSA無人機蜂群防禦",
-      "timestamp": 1796660475.9638205
-    },
-    {
-      "key": "德軍P-8A海巡機交付",
-      "timestamp": 1796661646.2938604
-    },
     {
       "key": "戰機自動機炮打無人機",
       "timestamp": 1796664060.1624908
