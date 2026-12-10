@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1796634051.313025,
-    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1796634051.313025,
-    "title:The new right’s vision for Europe": 1796634051.313025,
-    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1796634052.6217988,
-    "https://warontherocks.com/?p=48924": 1796634052.6217988,
-    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1796634052.6217988,
-    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1796634062.3849466,
-    "https://warontherocks.com/?p=48860": 1796634062.3849466,
-    "title:The Cyber Conflict We See and the One We Miss": 1796634062.3849466,
-    "https://www.youtube.com/shorts/BtW7fHtmmdo": 1796634066.332266,
-    "yt:video:BtW7fHtmmdo": 1796634066.332266,
-    "title:俄烏戰火外溢風險升 盧比歐籲北約應對｜ 公共電視 - 尖鋒對話": 1796634066.332266,
-    "https://www.youtube.com/shorts/iPYTsrHN1ck": 1796634066.3324625,
-    "yt:video:iPYTsrHN1ck": 1796634066.3324625,
-    "title:美朝峰會在中舉行? 專家:為彌補金遭冷落｜ 公共電視 - 尖鋒對話": 1796634066.3324625,
-    "https://www.cna.com.tw/news/ait/202612040141.aspx": 1796634068.260436,
-    "CNA/2026-12-04/202612040141": 1796634068.260436,
-    "title:輝達晶片走私風波 中國取得管道及國產技術進展受關注": 1796634068.260436,
     "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai": 1796635232.0959218,
     "https://warontherocks.com/?p=48839": 1796635232.0959218,
     "title:How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI": 1796635232.0959218,
@@ -2046,17 +2028,21 @@
     "title:走私難防.晶片賣給黑名單 輝達信任度大降｜ 公共電視 - 尖鋒對話": 1796890835.4800568,
     "https://www.navalnews.com/naval-news/2026/12/maresco-unveils-mar-01-greeces-first-domestically-developed-auv": 1796892033.7219865,
     "https://www.navalnews.com/?p=94490": 1796892033.7219865,
-    "title:MARESCO Unveils MAR-01, Greece’s First Domestically Developed AUV": 1796892033.7219865
+    "title:MARESCO Unveils MAR-01, Greece’s First Domestically Developed AUV": 1796892033.7219865,
+    "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines": 1796893255.2393813,
+    "https://www.navalnews.com/?p=94809": 1796893255.2393813,
+    "title:Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines": 1796893255.2393813,
+    "https://www.foreignaffairs.com/united-states/right-way-wield-american-power": 1796893264.9869754,
+    "1135917": 1796893264.9869754,
+    "title:The Right Way to Wield American Power": 1796893264.9869754,
+    "https://www.foreignaffairs.com/united-states/rise-alt-west": 1796893264.9870436,
+    "1135925": 1796893264.9870436,
+    "title:The Rise of the Alt-West": 1796893264.9870436,
+    "https://www.youtube.com/shorts/2L7Y9P3UjGo": 1796893274.1807127,
+    "yt:video:2L7Y9P3UjGo": 1796893274.1807127,
+    "title:美國全面圍堵激起反效果? 中國仍落後｜ 公共電視 - 尖鋒對話": 1796893274.1807127
   },
   "events": [
-    {
-      "key": "中國經濟發展情勢",
-      "timestamp": 1796632849.9903085
-    },
-    {
-      "key": "伊拉克壓制伊朗親伊民兵",
-      "timestamp": 1796634054.384289
-    },
     {
       "key": "法軍推動CUES納入無人載具",
       "timestamp": 1796636435.5604954
@@ -2588,6 +2574,10 @@
     {
       "key": "希臘首款自主水下載具",
       "timestamp": 1796892035.4735074
+    },
+    {
+      "key": "韓美希三方潛艦合作與在地維修",
+      "timestamp": 1796893256.8892276
     }
   ]
 }
