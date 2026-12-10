@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612070171.aspx": 1796632839.146314,
-    "CNA/2026-12-07/202612070171": 1796632839.146314,
-    "title:邱垂正：國人可委託合法旅行社出團赴陸": 1796632839.146314,
-    "https://www.cna.com.tw/news/acn/202612070165.aspx": 1796632848.571585,
-    "CNA/2026-12-07/202612070165": 1796632848.571585,
-    "title:習近平談中國經濟：2027年國際國內環境仍複雜嚴峻": 1796632848.571585,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1796634051.313025,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1796634051.313025,
     "title:The new right’s vision for Europe": 1796634051.313025,
@@ -2049,13 +2043,12 @@
     "title:ASELSAN Scales Up Serial Production of KILIÇ Autonomous Underwater Vehicles": 1796889652.3247185,
     "https://www.youtube.com/shorts/mDtLBqp65bE": 1796890835.4800568,
     "yt:video:mDtLBqp65bE": 1796890835.4800568,
-    "title:走私難防.晶片賣給黑名單 輝達信任度大降｜ 公共電視 - 尖鋒對話": 1796890835.4800568
+    "title:走私難防.晶片賣給黑名單 輝達信任度大降｜ 公共電視 - 尖鋒對話": 1796890835.4800568,
+    "https://www.navalnews.com/naval-news/2026/12/maresco-unveils-mar-01-greeces-first-domestically-developed-auv": 1796892033.7219865,
+    "https://www.navalnews.com/?p=94490": 1796892033.7219865,
+    "title:MARESCO Unveils MAR-01, Greece’s First Domestically Developed AUV": 1796892033.7219865
   },
   "events": [
-    {
-      "key": "陸委會放行赴陸團",
-      "timestamp": 1796632840.57124
-    },
     {
       "key": "中國經濟發展情勢",
       "timestamp": 1796632849.9903085
@@ -2591,6 +2584,10 @@
     {
       "key": "土耳其量產劍魚無人潛航器",
       "timestamp": 1796889654.5079103
+    },
+    {
+      "key": "希臘首款自主水下載具",
+      "timestamp": 1796892035.4735074
     }
   ]
 }
