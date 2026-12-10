@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612070258.aspx": 1796646036.654468,
-    "CNA/2026-12-07/202612070258": 1796646036.654468,
-    "title:中國海警釣魚台海域驅離日船後 再赴周邊巡航": 1796646036.654468,
-    "https://www.cna.com.tw/news/acn/202612070246.aspx": 1796646052.563933,
-    "CNA/2026-12-07/202612070246": 1796646052.563933,
-    "title:陳吉寧落馬 中國副總理張國清兼任上海市委書記": 1796646052.563933,
-    "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained": 1796647241.5349212,
-    "https://one.sightlinemg.com/defensenews/?p=88475": 1796647241.5349212,
-    "title:The long reach of the US Army’s Multi-Domain Task Forces, explained": 1796647241.5349212,
     "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order": 1796648451.672615,
     "https://www.navalnews.com/?p=94699": 1796648451.672615,
     "title:Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order": 1796648451.672615,
@@ -2049,21 +2040,21 @@
     "title:How the EU can get enlargement right": 1796902851.8027654,
     "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796902853.4486837,
     "https://warontherocks.com/?p=48764": 1796902853.4486837,
-    "title:Where Soldiers Enjoyed Thanksgiving": 1796902853.4486837
+    "title:Where Soldiers Enjoyed Thanksgiving": 1796902853.4486837,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1796906436.9369583,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1796906436.9369583,
+    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1796906436.9369583,
+    "https://www.navalnews.com/naval-news/2026/12/reconcraft-shipbuilding-expansion-oregon": 1796906453.8100333,
+    "https://www.navalnews.com/?p=94774": 1796906453.8100333,
+    "title:RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest": 1796906453.8100333,
+    "https://www.cna.com.tw/news/acn/202612100316.aspx": 1796906465.9750228,
+    "CNA/2026-12-10/202612100316": 1796906465.9750228,
+    "title:中共召開中央經濟工作會議 2027年強調擴大內需與就業": 1796906465.9750228,
+    "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests": 1796906475.802387,
+    "https://one.sightlinemg.com/defensenews/?p=88764": 1796906475.802387,
+    "title:Elbit Systems sells UK drone engine plant following years of anti-Israel protests": 1796906475.802387
   },
   "events": [
-    {
-      "key": "釣魚台海警巡航對峙",
-      "timestamp": 1796646038.9763682
-    },
-    {
-      "key": "上海市委書記人事調動",
-      "timestamp": 1796646056.5898023
-    },
-    {
-      "key": "美軍多域特遣隊部署",
-      "timestamp": 1796647243.3264418
-    },
     {
       "key": "澳洲NSM驗收",
       "timestamp": 1796648475.9630325
@@ -2603,6 +2594,22 @@
     {
       "key": "歐盟東擴地緣經濟",
       "timestamp": 1796902843.800491
+    },
+    {
+      "key": "中歐外交博弈圖斯克訪中",
+      "timestamp": 1796906438.7627194
+    },
+    {
+      "key": "美軍工造船產能擴張",
+      "timestamp": 1796906455.4733365
+    },
+    {
+      "key": "中共中央經濟工作會議",
+      "timestamp": 1796906467.431813
+    },
+    {
+      "key": "艾比特出售英國無人機廠",
+      "timestamp": 1796906477.8014126
     }
   ]
 }
