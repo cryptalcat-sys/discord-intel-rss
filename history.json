@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1796654435.681021,
-    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1796654435.681021,
-    "title:Lost in ratification: How to build support for EU enlargement in France": 1796654435.681021,
     "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul": 1796655650.510332,
     "https://www.navalnews.com/?p=94628": 1796655650.510332,
     "title:Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul": 1796655650.510332,
@@ -2061,13 +2058,15 @@
     "title:Not quite mercenaries: Are Russia’s foreign fighters mercenaries, combatants, or trafficking victims?": 1796912448.5630045,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power": 1796912448.5631623,
     "https://www.atlanticcouncil.org/?p=964446": 1796912448.5631623,
-    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1796912448.5631623
+    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1796912448.5631623,
+    "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development": 1796913641.2465694,
+    "https://www.navalnews.com/?p=94826": 1796913641.2465694,
+    "title:Europe’s MMPC Patrol Corvette Enters Stage 2 Development": 1796913641.2465694,
+    "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink": 1796913651.8437097,
+    "https://breakingdefense.com/?p=103276": 1796913651.8437097,
+    "title:Space Force will test space-based interceptors on orbit next year: Meink": 1796913651.8437097
   },
   "events": [
-    {
-      "key": "法國歐盟擴員",
-      "timestamp": 1796654442.383001
-    },
     {
       "key": "中國高層人事調整",
       "timestamp": 1796656840.599488
@@ -2611,6 +2610,14 @@
     {
       "key": "中國內需政策",
       "timestamp": 1796911263.2847648
+    },
+    {
+      "key": "歐洲多國巡邏護衛艦研發",
+      "timestamp": 1796913643.5120988
+    },
+    {
+      "key": "美中太空攔截兵力部署",
+      "timestamp": 1796913656.0117598
     }
   ]
 }
