@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile": 1796641267.539325,
-    "https://www.navalnews.com/?p=94674": 1796641267.539325,
-    "title:U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile": 1796641267.539325,
-    "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel": 1796642435.833856,
-    "https://www.navalnews.com/?p=94609": 1796642435.833856,
-    "title:Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel": 1796642435.833856,
-    "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1796642435.9283938,
-    "1135857": 1796642435.9283938,
-    "title:It’s Time to Recognize Palestine": 1796642435.9283938,
-    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796642438.967149,
-    "https://warontherocks.com/?p=48764": 1796642438.967149,
-    "title:Where Soldiers Enjoyed Thanksgiving": 1796642438.967149,
     "https://www.cna.com.tw/news/ait/202612050205.aspx": 1796643629.8863835,
     "CNA/2026-12-05/202612050205": 1796643629.8863835,
     "title:AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級": 1796643629.8863835,
@@ -2046,13 +2034,15 @@
     "title:The bear’s new claws: Russia’s military after Ukraine": 1796898039.1245434,
     "https://www.cna.com.tw/news/acn/202612100234.aspx": 1796898043.1888418,
     "CNA/2026-12-10/202612100234": 1796898043.1888418,
-    "title:雙城論壇16日舉行 陸委會：核准100人來台": 1796898043.1888418
+    "title:雙城論壇16日舉行 陸委會：核准100人來台": 1796898043.1888418,
+    "https://www.cna.com.tw/news/acn/202612100291.aspx": 1796901645.575437,
+    "CNA/2026-12-10/202612100291": 1796901645.575437,
+    "title:G20期間美中領導人會晤 梁文傑：政府關注程度高於雙城論壇": 1796901645.575437,
+    "https://www.cna.com.tw/news/acn/202612100287.aspx": 1796901655.2489312,
+    "CNA/2026-12-10/202612100287": 1796901655.2489312,
+    "title:梁文傑：因領中國4種證件 自2025年已132人喪失台灣身分": 1796901655.2489312
   },
   "events": [
-    {
-      "key": "美軍黑鬍子極音速飛彈",
-      "timestamp": 1796641269.6995707
-    },
     {
       "key": "釣魚台海警巡航對峙",
       "timestamp": 1796646038.9763682
@@ -2592,6 +2582,14 @@
     {
       "key": "台北上海雙城論壇",
       "timestamp": 1796898047.5449045
+    },
+    {
+      "key": "G20川習會與兩岸動態",
+      "timestamp": 1796901647.2485187
+    },
+    {
+      "key": "兩岸身分法規管制",
+      "timestamp": 1796901658.8664565
     }
   ]
 }
