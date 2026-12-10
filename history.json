@@ -2057,7 +2057,16 @@
     "title:China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut": 1796926861.7459962,
     "https://breakingdefense.com/2026/12/dia-director-says-china-making-deliberate-effort-to-expand-electronic-warfare-into-joint-ops": 1796926864.5926197,
     "https://breakingdefense.com/?p=103376": 1796926864.5926197,
-    "title:DIA director says China making ‘deliberate effort’ to expand electronic warfare into joint ops": 1796926864.5926197
+    "title:DIA director says China making ‘deliberate effort’ to expand electronic warfare into joint ops": 1796926864.5926197,
+    "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it": 1796928032.3519022,
+    "https://breakingdefense.com/?p=103191": 1796928032.3519022,
+    "title:The US Navy has a shipbuilding problem. Here’s how to start fixing it.": 1796928032.3519022,
+    "https://jamestown.org/beijing-to-host-telecoms-conference-taiwan-fears-sidelining": 1796928042.680149,
+    "https://jamestown.org/?p=887227": 1796928042.680149,
+    "title:Beijing to Host Telecoms Conference, Taiwan Fears Sidelining": 1796928042.680149,
+    "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb": 1796928048.8754199,
+    "https://www.twz.com/?p=6615016": 1796928048.8754199,
+    "title:Police Logs Detail Frantic Hunt For Drone Intruders Over Langley AFB": 1796928048.8754199
   },
   "events": [
     {
@@ -2583,6 +2592,14 @@
     {
       "key": "共軍電磁戰聯合行動",
       "timestamp": 1796926871.7937863
+    },
+    {
+      "key": "美軍造艦危機與國防改革",
+      "timestamp": 1796928034.147307
+    },
+    {
+      "key": "蘭利基地無人機入侵",
+      "timestamp": 1796928088.227114
     }
   ]
 }
