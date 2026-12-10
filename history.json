@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612070286.aspx": 1796656831.473946,
-    "CNA/2026-12-07/202612070286": 1796656831.473946,
-    "title:張國清兼上海市委書記首次會議 向習近平表忠心": 1796656831.473946,
-    "https://www.cna.com.tw/news/acn/202612070275.aspx": 1796656837.3645196,
-    "CNA/2026-12-07/202612070275": 1796656837.3645196,
-    "title:張國清兼任上海市委書記 分析：「入常」機率升": 1796656837.3645196,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court": 1796656849.5326095,
-    "https://www.atlanticcouncil.org/?p=964413": 1796656849.5326095,
-    "title:De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court": 1796656849.5326095,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/unlocking-the-economic-benefits-of-health-investment-in-latin-america-and-the-caribbean": 1796656849.5333397,
-    "https://www.atlanticcouncil.org/?p=963503": 1796656849.5333397,
-    "title:Unlocking the economic benefits of health investment in Latin America and the Caribbean": 1796656849.5333397,
-    "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet": 1796656854.3829567,
-    "https://www.navalnews.com/?p=94654": 1796656854.3829567,
-    "title:France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet": 1796656854.3829567,
     "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec": 1796658048.1766512,
     "https://breakingdefense.com/?p=102627": 1796658048.1766512,
     "title:Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec": 1796658048.1766512,
@@ -2067,13 +2052,18 @@
     "title:美國防授權法案擬加強對中晶片管制 北京揚言反制": 1796914868.2646763,
     "https://www.cna.com.tw/news/acn/202612100351.aspx": 1796914882.882569,
     "CNA/2026-12-10/202612100351": 1796914882.882569,
-    "title:中國擴大內需列經濟工作首位 專家：關鍵在穩就業、增收入": 1796914882.882569
+    "title:中國擴大內需列經濟工作首位 專家：關鍵在穩就業、增收入": 1796914882.882569,
+    "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs": 1796916040.594958,
+    "https://www.navalnews.com/?p=94837": 1796916040.594958,
+    "title:Taiwan Receives First Two MQ-9B SeaGuardian UAVs": 1796916040.594958,
+    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe": 1796916065.9856412,
+    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/": 1796916065.9856412,
+    "title:After the aftermath: What China’s response to the Shenzhen meeting tells Europe": 1796916065.9856412,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1796916070.36202,
+    "https://www.atlanticcouncil.org/?p=963330": 1796916070.36202,
+    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1796916070.36202
   },
   "events": [
-    {
-      "key": "中國高層人事調整",
-      "timestamp": 1796656840.599488
-    },
     {
       "key": "全球多域武器演進",
       "timestamp": 1796659286.7384589
