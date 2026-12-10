@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1796664045.9792223,
-    "https://www.twz.com/?p=6609945": 1796664045.9792223,
-    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1796664045.9792223,
-    "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier": 1796664075.0403585,
-    "https://one.sightlinemg.com/defensenews/?p=88673": 1796664075.0403585,
-    "title:British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier": 1796664075.0403585,
-    "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions": 1796665244.2744725,
-    "https://breakingdefense.com/?p=102773": 1796665244.2744725,
-    "title:Beyond humanoids: China’s military robotics ambitions": 1796665244.2744725,
-    "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems": 1796665263.0861716,
-    "https://breakingdefense.com/?p=102586": 1796665263.0861716,
-    "title:DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems": 1796665263.0861716,
-    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1796665264.560412,
-    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1796665264.560412,
-    "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1796665269.6364813,
-    "https://www.atlanticcouncil.org/?p=964223": 1796665269.6364813,
-    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1796665269.6364813,
     "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1796666456.12355,
     "https://news.usni.org/?p=127038": 1796666456.12355,
     "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1796666456.12355,
@@ -2067,21 +2050,15 @@
     "title:Moscow’s scorched-orbit option": 1796922074.068064,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership": 1796922074.8197649,
     "https://www.atlanticcouncil.org/?p=963362": 1796922074.8197649,
-    "title:Advancing electricity abundance for US AI leadership": 1796922074.8197649
+    "title:Advancing electricity abundance for US AI leadership": 1796922074.8197649,
+    "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella": 1796924439.067726,
+    "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella/": 1796924439.067726,
+    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1796924439.067726,
+    "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle": 1796924464.2355082,
+    "https://breakingdefense.com/?p=103350": 1796924464.2355082,
+    "title:Rheinmetall unveils mock-up of Germany’s future air defense missile vehicle": 1796924464.2355082
   },
   "events": [
-    {
-      "key": "戰機自動機炮打無人機",
-      "timestamp": 1796664060.1624908
-    },
-    {
-      "key": "英航母試飛獵鷹無人機",
-      "timestamp": 1796664082.5738046
-    },
-    {
-      "key": "中國軍用機器人採購",
-      "timestamp": 1796665255.083983
-    },
     {
       "key": "英歐重啟合作",
       "timestamp": 1796666467.6195767
@@ -2601,6 +2578,14 @@
     {
       "key": "美軍重組第九艦隊",
       "timestamp": 1796922056.3568227
+    },
+    {
+      "key": "美日韓核保護傘與延伸威懾",
+      "timestamp": 1796924443.2388062
+    },
+    {
+      "key": "萊茵金屬防空車",
+      "timestamp": 1796924479.7043016
     }
   ]
 }
