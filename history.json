@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612060006.aspx": 1796674839.6629243,
-    "CNA/2026-12-06/202612060006": 1796674839.6629243,
-    "title:密碼安全受威脅 Anthropic、OpenAI加速升級防護": 1796674839.6629243,
     "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796676040.1021335,
     "https://news.usni.org/?p=126845": 1796676040.1021335,
     "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796676040.1021335,
@@ -2059,7 +2056,20 @@
     "title:Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications": 1796932872.8136632,
     "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east": 1796932882.1513178,
     "https://breakingdefense.com/?p=103378": 1796932882.1513178,
-    "title:Airbus pushes drone-killer role for Tiger helo after French success in Middle East": 1796932882.1513178
+    "title:Airbus pushes drone-killer role for Tiger helo after French success in Middle East": 1796932882.1513178,
+    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1796934038.6965685,
+    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1796934038.6965685,
+    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1796934038.6966317,
+    "title:Power, influence and the Australia–Solomon Islands treaty": 1796934038.6966317,
+    "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general": 1796934039.2008839,
+    "https://www.twz.com/?p=6612393": 1796934039.2008839,
+    "title:Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General": 1796934039.2008839,
+    "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026": 1796934041.060486,
+    "https://news.usni.org/?p=127044": 1796934041.060486,
+    "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1796934041.060486,
+    "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796934041.0610912,
+    "https://news.usni.org/?p=126967": 1796934041.0610912,
+    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796934041.0610912
   },
   "events": [
     {
