@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies": 1796649631.255199,
-    "https://breakingdefense.com/?p=102753": 1796649631.255199,
-    "title:EUCOM commander: Hybrid attacks require ‘unified response’ from NATO allies": 1796649631.255199,
-    "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027": 1796649648.5510325,
-    "https://www.navalnews.com/?p=94705": 1796649648.5510325,
-    "title:Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027": 1796649648.5510325,
     "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans": 1796650830.3943925,
     "https://www.navalnews.com/?p=94610": 1796650830.3943925,
     "title:UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans": 1796650830.3943925,
@@ -2052,17 +2046,12 @@
     "title:Elbit Systems sells UK drone engine plant following years of anti-Israel protests": 1796906475.802387,
     "https://www.cna.com.tw/news/acn/202612100307.aspx": 1796907668.4862523,
     "CNA/2026-12-10/202612100307": 1796907668.4862523,
-    "title:明道、吳克群出席中國文聯大會 梁文傑：可能採取處置": 1796907668.4862523
+    "title:明道、吳克群出席中國文聯大會 梁文傑：可能採取處置": 1796907668.4862523,
+    "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis": 1796908844.5751112,
+    "https://breakingdefense.com/?p=103281": 1796908844.5751112,
+    "title:Air Force aims to slash EW update time in half with new AI, ‘Anubis’": 1796908844.5751112
   },
   "events": [
-    {
-      "key": "北約應對混合作戰威脅",
-      "timestamp": 1796649637.8101158
-    },
-    {
-      "key": "英軍艦載無人機試驗",
-      "timestamp": 1796649653.0285156
-    },
     {
       "key": "美軍建構北約東翼數據骨幹",
       "timestamp": 1796650834.3120818
@@ -2610,6 +2599,10 @@
     {
       "key": "台藝人文聯參會",
       "timestamp": 1796907675.6216543
+    },
+    {
+      "key": "美軍AI電子戰系統升級",
+      "timestamp": 1796908847.3048887
     }
   ]
 }
