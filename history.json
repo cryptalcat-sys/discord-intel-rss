@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1796672447.7130704,
-    "https://www.atlanticcouncil.org/?p=957097": 1796672447.7130704,
-    "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1796672447.7130704,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1796673643.3100379,
     "title:Australia’s conflict prevention choice: build the system, not just the parts": 1796673643.3100379,
     "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1796673643.3101048,
@@ -2078,13 +2075,15 @@
     "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1796929270.8563275,
     "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say": 1796929276.441893,
     "https://one.sightlinemg.com/defensenews/news/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/": 1796929276.441893,
-    "title:US Air Force restricts software delivery platform after discovering Chinese code, sources say": 1796929276.441893
+    "title:US Air Force restricts software delivery platform after discovering Chinese code, sources say": 1796929276.441893,
+    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1796931639.868522,
+    "https://news.usni.org/?p=127178": 1796931639.868522,
+    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1796931639.868522,
+    "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1796931656.4873421,
+    "https://breakingdefense.com/?p=103375": 1796931656.4873421,
+    "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1796931656.4873421
   },
   "events": [
-    {
-      "key": "美國造船與海事重振",
-      "timestamp": 1796672455.4577167
-    },
     {
       "key": "土耳其棄S400換F35",
       "timestamp": 1796678433.4528208
@@ -2620,6 +2619,14 @@
     {
       "key": "美軍軟體供應鏈安全",
       "timestamp": 1796929324.0051904
+    },
+    {
+      "key": "日軍部署極音速滑翔彈",
+      "timestamp": 1796931642.1615536
+    },
+    {
+      "key": "五角大廈造船產業投資風險",
+      "timestamp": 1796931660.8262784
     }
   ]
 }
