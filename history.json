@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles": 1796676040.1021335,
-    "https://news.usni.org/?p=126845": 1796676040.1021335,
-    "title:Philippine Forces Train to Secure Luzon Strait with Warships, BrahMos Missiles": 1796676040.1021335,
-    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1796676040.5706494,
-    "https://warontherocks.com/?p=48915": 1796676040.5706494,
-    "title:Bridges, Blockades, and (Political) Banishment": 1796676040.5706494,
-    "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore": 1796677250.0113738,
-    "https://news.usni.org/?p=126837": 1796677250.0113738,
-    "title:Amphibs USS Makin Island, USS John P. Murtha Depart Singapore": 1796677250.0113738,
-    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1796677259.8905873,
-    "https://warontherocks.com/?p=48808": 1796677259.8905873,
-    "title:Britain’s Balancing Act Between Washington and Brussels": 1796677259.8905873,
-    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1796677259.8906617,
-    "https://warontherocks.com/?p=48796": 1796677259.8906617,
-    "title:Does Congress Really Want Its War Powers Back?": 1796677259.8906617,
-    "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic": 1796677263.3251562,
-    "https://breakingdefense.com/?p=102833": 1796677263.3251562,
-    "title:OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’": 1796677263.3251562,
-    "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow": 1796677263.3252718,
-    "https://breakingdefense.com/?p=102746": 1796677263.3252718,
-    "title:Machina plans new AI-powered robotics factory in Huntsville, with two more to follow": 1796677263.3252718,
-    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report": 1796677263.3253117,
-    "https://breakingdefense.com/?p=102748": 1796677263.3253117,
-    "title:China tested a space-based interceptor: Report": 1796677263.3253117,
     "https://www.youtube.com/watch": 1796678431.4625933,
     "yt:video:qXGhxbvPpA0": 1796678431.4625933,
     "title:Turkey likely to ditch Russian S-400 for F-35 !": 1796678431.4625933,
@@ -2069,7 +2045,13 @@
     "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1796934041.060486,
     "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796934041.0610912,
     "https://news.usni.org/?p=126967": 1796934041.0610912,
-    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796934041.0610912
+    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796934041.0610912,
+    "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1796936459.4089072,
+    "https://www.atlanticcouncil.org/?p=965871": 1796936459.4089072,
+    "title:How Colombia can keep drone warfare expertise out of cartel hands": 1796936459.4089072,
+    "https://www.cna.com.tw/news/aopl/202612090009.aspx": 1796936480.3227372,
+    "CNA/2026-12-09/202612090009": 1796936480.3227372,
+    "title:美國國安局稱與AI業者合作 防範外國間諜": 1796936480.3227372
   },
   "events": [
     {
@@ -2619,6 +2601,10 @@
     {
       "key": "虎式直升機中東防空升級",
       "timestamp": 1796932899.9641263
+    },
+    {
+      "key": "哥倫比亞無人機戰術外流",
+      "timestamp": 1796936467.2525756
     }
   ]
 }
