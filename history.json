@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612050205.aspx": 1796643629.8863835,
-    "CNA/2026-12-05/202612050205": 1796643629.8863835,
-    "title:AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級": 1796643629.8863835,
     "https://www.cna.com.tw/news/acn/202612070258.aspx": 1796646036.654468,
     "CNA/2026-12-07/202612070258": 1796646036.654468,
     "title:中國海警釣魚台海域驅離日船後 再赴周邊巡航": 1796646036.654468,
@@ -2040,7 +2037,19 @@
     "title:G20期間美中領導人會晤 梁文傑：政府關注程度高於雙城論壇": 1796901645.575437,
     "https://www.cna.com.tw/news/acn/202612100287.aspx": 1796901655.2489312,
     "CNA/2026-12-10/202612100287": 1796901655.2489312,
-    "title:梁文傑：因領中國4種證件 自2025年已132人喪失台灣身分": 1796901655.2489312
+    "title:梁文傑：因領中國4種證件 自2025年已132人喪失台灣身分": 1796901655.2489312,
+    "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1796902838.7513778,
+    "1135857": 1796902838.7513778,
+    "title:It’s Time to Recognize Palestine": 1796902838.7513778,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1796902840.711355,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1796902840.711355,
+    "title:Ode to joining: The geoeconomic case for a bigger EU": 1796902840.711355,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1796902851.8027654,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1796902851.8027654,
+    "title:How the EU can get enlargement right": 1796902851.8027654,
+    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796902853.4486837,
+    "https://warontherocks.com/?p=48764": 1796902853.4486837,
+    "title:Where Soldiers Enjoyed Thanksgiving": 1796902853.4486837
   },
   "events": [
     {
@@ -2590,6 +2599,10 @@
     {
       "key": "兩岸身分法規管制",
       "timestamp": 1796901658.8664565
+    },
+    {
+      "key": "歐盟東擴地緣經濟",
+      "timestamp": 1796902843.800491
     }
   ]
 }
