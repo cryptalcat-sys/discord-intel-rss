@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612070034.aspx": 1796611246.9465387,
-    "CNA/2026-12-07/202612070034": 1796611246.9465387,
-    "title:立委赴中納管 陸委會盼兩岸條例修法盡速付委審查": 1796611246.9465387,
     "https://www.cna.com.tw/news/acn/202612070031.aspx": 1796611258.3404257,
     "CNA/2026-12-07/202612070031": 1796611258.3404257,
     "title:港媒：毛誕前夕 韶山嚴禁攻擊資本主義激烈行為": 1796611258.3404257,
@@ -2063,13 +2060,14 @@
     "title:Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building": 1796868056.1876292,
     "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay": 1796869239.4883666,
     "https://www.twz.com/?p=6611769": 1796869239.4883666,
-    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796869239.4883666
+    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796869239.4883666,
+    "https://www.cna.com.tw/news/aopl/202612080041.aspx": 1796870451.5888987,
+    "CNA/2026-12-08/202612080041": 1796870451.5888987,
+    "title:英祭重罰護兒少 2027年起擬禁16歲以下使用臉書和IG": 1796870451.5888987,
+    "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1796870454.3396094,
+    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1796870454.3396094
   },
   "events": [
-    {
-      "key": "立委赴中納管修法爭議",
-      "timestamp": 1796611248.7866192
-    },
     {
       "key": "韶山毛誕維穩管制",
       "timestamp": 1796611260.1022756
