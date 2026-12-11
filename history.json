@@ -1,24 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test": 1796694049.3223417,
-    "https://www.twz.com/?p=6612131": 1796694049.3223417,
-    "title:Pentagon “Aware” Of Chinese Space-Based Weapon Test": 1796694049.3223417,
-    "https://www.lowyinstitute.org/the-interpreter/what-will-china-learn-from-australia-solomon-islands-treaty": 1796695249.1528466,
-    "title:What will China learn from the Australia–Solomon Islands treaty?": 1796695249.1528466,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1796695253.9444892,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1796695253.9444892,
-    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796695253.9444892,
-    "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert": 1796696432.7419593,
-    "https://breakingdefense.com/?p=102857": 1796696432.7419593,
-    "title:GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert": 1796696432.7419593,
-    "https://www.cna.com.tw/news/aopl/202612080029.aspx": 1796697635.8731675,
-    "CNA/2026-12-08/202612080029": 1796697635.8731675,
-    "title:輝達醜聞延燒 美國會擬推3法案加嚴對中晶片管制": 1796697635.8731675,
-    "https://www.cna.com.tw/news/afe/202612060025.aspx": 1796697645.118098,
-    "CNA/2026-12-06/202612060025": 1796697645.118098,
-    "title:AI量測步態免穿戴 助攻精準醫療掌握復健進度": 1796697645.118098,
-    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1796698848.382013,
-    "title:A narrow G20 agenda needs its own Plaza Accord": 1796698848.382013,
     "https://www.cna.com.tw/news/acn/202612080056.aspx": 1796702460.747715,
     "CNA/2026-12-08/202612080056": 1796702460.747715,
     "title:陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤": 1796702460.747715,
@@ -1940,17 +1921,12 @@
     "title:Handshakes Without Headway": 1796952909.2963276,
     "https://warontherocks.com/taiwans-political-and-security-future": 1796952909.2977865,
     "https://warontherocks.com/?p=48633": 1796952909.2977865,
-    "title:Taiwan’s Political and Security Future": 1796952909.2977865
+    "title:Taiwan’s Political and Security Future": 1796952909.2977865,
+    "https://www.cna.com.tw/news/ait/202612090085.aspx": 1796961655.78363,
+    "CNA/2026-12-09/202612090085": 1796961655.78363,
+    "title:Google台灣今年度搜尋榜出爐 世足居首Gemini衝第2": 1796961655.78363
   },
   "events": [
-    {
-      "key": "美中晶片管制",
-      "timestamp": 1796697637.11705
-    },
-    {
-      "key": "G20貿易失衡調控",
-      "timestamp": 1796698857.3228807
-    },
     {
       "key": "金門縣長赴陸會談",
       "timestamp": 1796702473.4398894
