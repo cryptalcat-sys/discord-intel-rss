@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats": 1796769650.396928,
-    "https://news.usni.org/?p=127143": 1796769650.396928,
-    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1796769650.396928,
     "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess": 1796772033.9744673,
     "https://breakingdefense.com/?p=103140": 1796772033.9744673,
     "title:Space Force working to speed shift to maneuverable sats: CSO Schiess": 1796772033.9744673,
@@ -1907,13 +1904,14 @@
     "title:China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft": 1797027652.346408,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield": 1797028841.8599362,
     "https://www.atlanticcouncil.org/?p=964544": 1797028841.8599362,
-    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1797028841.8599362
+    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1797028841.8599362,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1797030057.175655,
+    "https://www.atlanticcouncil.org/?p=963549": 1797030057.175655,
+    "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1797030057.175655,
+    "https://www.lowyinstitute.org/the-interpreter/turning-up-australia-at-the-colombo-security-conclave": 1797030061.9565964,
+    "title:Turning up: Australia at the Colombo Security Conclave": 1797030061.9565964
   },
   "events": [
-    {
-      "key": "美軍航母打擊群官兵心理危機",
-      "timestamp": 1796769657.4113681
-    },
     {
       "key": "美軍太空軍推進可機動衛星",
       "timestamp": 1796772036.062885
