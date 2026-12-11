@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch": 1796733636.877575,
-    "https://one.sightlinemg.com/defensenews/?p=88683": 1796733636.877575,
-    "title:Germany restores Army air defense unit 14 years after disbanding the branch": 1796733636.877575,
-    "https://breakingdefense.com/2026/12/building-space-power-together": 1796737241.929291,
-    "https://breakingdefense.com/?p=102900": 1796737241.929291,
-    "title:Building space power together": 1796737241.929291,
-    "https://www.cna.com.tw/news/acn/202612080266.aspx": 1796737242.533736,
-    "CNA/2026-12-08/202612080266": 1796737242.533736,
-    "title:4中國海警船侵擾金門水域 海巡艇併航監控要求航離": 1796737242.533736,
     "https://www.cna.com.tw/news/acn/202612080292.aspx": 1796737257.2021916,
     "CNA/2026-12-08/202612080292": 1796737257.2021916,
     "title:習近平對文藝工作者喊話：守護好意識形態、管好網路陣地": 1796737257.2021916,
@@ -1916,17 +1907,12 @@
     "title:Ratings, debt, and deficits: An exploration": 1796990458.5640275,
     "https://www.cna.com.tw/news/acn/202612110244.aspx": 1796991639.2979298,
     "CNA/2026-12-11/202612110244": 1796991639.2979298,
-    "title:中共中央經濟會議關注內需 學者：共同富裕有助消費": 1796991639.2979298
+    "title:中共中央經濟會議關注內需 學者：共同富裕有助消費": 1796991639.2979298,
+    "https://www.cna.com.tw/news/acn/202612110261.aspx": 1796996440.1588423,
+    "CNA/2026-12-11/202612110261": 1796996440.1588423,
+    "title:中共中央經濟會議 解讀：房市新定位列經濟轉型一環": 1796996440.1588423
   },
   "events": [
-    {
-      "key": "德軍重建陸軍防空",
-      "timestamp": 1796733661.1738484
-    },
-    {
-      "key": "中國海警侵擾金門水域",
-      "timestamp": 1796737248.0534713
-    },
     {
       "key": "中共意識形態管控",
       "timestamp": 1796737264.2768295
@@ -2426,6 +2412,10 @@
     {
       "key": "兩岸金融詐騙防範",
       "timestamp": 1796988053.8310707
+    },
+    {
+      "key": "中國中央經濟會議",
+      "timestamp": 1796996443.4933584
     }
   ]
 }
