@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/nuclear-ambitions-unresolved-waste": 1796750461.2346795,
-    "title:Nuclear ambitions, unresolved waste": 1796750461.2346795,
-    "https://www.lowyinstitute.org/the-interpreter/china-and-the-iran-war-peacemaker-or-profiteer": 1796751631.0907803,
-    "title:China and the Iran War: Peacemaker or Profiteer?": 1796751631.0907803,
-    "https://www.lowyinstitute.org/the-interpreter/india-s-voter-rolls-microsoft-s-outage-why-software-should-bug-you": 1796751631.091114,
-    "title:India’s voter rolls, Microsoft’s outage: why software should bug you": 1796751631.091114,
-    "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party": 1796751631.392775,
-    "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party/": 1796751631.392775,
-    "title:Networked nationalism: The global ambitions of Spain’s Vox party": 1796751631.392775,
-    "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages": 1796751634.9699056,
-    "https://news.usni.org/?p=126801": 1796751634.9699056,
-    "title:GAO on How the Defense Department can Address Munitions Shortages": 1796751634.9699056,
-    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan": 1796751637.4036272,
-    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan/": 1796751637.4036272,
-    "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1796751637.4036272,
-    "https://www.atlanticcouncil.org/content-series/inflection-points/a-divided-america-confronts-a-dangerous-world": 1796751639.38693,
-    "https://www.atlanticcouncil.org/?p=963292": 1796751639.38693,
-    "title:A divided America confronts a dangerous world": 1796751639.38693,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1796755243.7879949,
     "https://www.atlanticcouncil.org/?p=964354": 1796755243.7879949,
     "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1796755243.7879949,
@@ -1924,7 +1906,13 @@
     "https://one.sightlinemg.com/defensenews/?p=88829": 1797009637.8365722,
     "title:Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake": 1797009637.8365722,
     "https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes": 1797009658.3495,
-    "title:陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？": 1797009658.3495
+    "title:陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？": 1797009658.3495,
+    "https://jamestown.org/lessons-learned-from-russias-war-against-ukraine-the-case-of-sweden": 1797013237.8563507,
+    "https://jamestown.org/?p=887305": 1797013237.8563507,
+    "title:Lessons Learned From Russia’s War Against Ukraine: The Case of Sweden": 1797013237.8563507,
+    "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil": 1797013286.824011,
+    "https://breakingdefense.com/?p=103537": 1797013286.824011,
+    "title:Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil": 1797013286.824011
   },
   "events": [
     {
@@ -2438,6 +2426,14 @@
     {
       "key": "義國防企增持應對收購",
       "timestamp": 1797009639.814007
+    },
+    {
+      "key": "瑞典加入北約",
+      "timestamp": 1797013278.6842995
+    },
+    {
+      "key": "美加太空軍事同盟合作",
+      "timestamp": 1797013290.5337324
     }
   ]
 }
