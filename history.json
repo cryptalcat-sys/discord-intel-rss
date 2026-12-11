@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon": 1796748101.3934615,
-    "https://news.usni.org/?p=126989": 1796748101.3934615,
-    "title:Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon": 1796748101.3934615,
-    "https://www.youtube.com/shorts/jm91ai1VsZQ": 1796749249.5221603,
-    "yt:video:jm91ai1VsZQ": 1796749249.5221603,
-    "title:U.S. Measles Elimination Status": 1796749249.5221603,
-    "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute": 1796749254.1102648,
-    "https://news.usni.org/?p=127119": 1796749254.1102648,
-    "title:Chinese, Philippine Cutters Spar in Luzon Strait Dispute": 1796749254.1102648,
-    "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program": 1796749273.9486637,
-    "https://www.navalnews.com/?p=93562": 1796749273.9486637,
-    "title:U.S. Navy Accelerates SSN(X) Next Generation Nuclear Attack Submarine Program": 1796749273.9486637,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/cbdc-tracker-cited-in-imf-policy-paper-on-which-countries-are-developing-digital-currencies": 1796749307.623444,
     "https://www.atlanticcouncil.org/?p=962259": 1796749307.623444,
     "title:CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies": 1796749307.623444,
@@ -1918,21 +1906,21 @@
     "title:Shock treatment: What Europeans should tell Xi in Miami": 1797007258.6545627,
     "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help": 1797007268.8407166,
     "https://breakingdefense.com/?p=102794": 1797007268.8407166,
-    "title:The Army’s wheeled fleet needs Congress’s help": 1797007268.8407166
+    "title:The Army’s wheeled fleet needs Congress’s help": 1797007268.8407166,
+    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe": 1797008459.006987,
+    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/": 1797008459.006987,
+    "title:Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe": 1797008459.006987,
+    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive": 1797008459.0070243,
+    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/": 1797008459.0070243,
+    "title:The jungle playbook: How the EU can adapt to survive": 1797008459.0070243,
+    "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show": 1797008460.8146923,
+    "https://news.usni.org/?p=127185": 1797008460.8146923,
+    "title:PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show": 1797008460.8146923,
+    "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence": 1797008486.434607,
+    "https://www.twz.com/?p=6615569": 1797008486.434607,
+    "title:Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence": 1797008486.434607
   },
   "events": [
-    {
-      "key": "歐盟體制改革",
-      "timestamp": 1796748092.9196618
-    },
-    {
-      "key": "呂宋海峽海警衝突",
-      "timestamp": 1796749265.0828032
-    },
-    {
-      "key": "美軍SSN(X)潛艇加速",
-      "timestamp": 1796749299.1478963
-    },
     {
       "key": "珠海航展反潛直升機",
       "timestamp": 1796750448.3590252
@@ -2436,6 +2424,14 @@
     {
       "key": "美軍輪型車隊後勤整備",
       "timestamp": 1797007270.4111116
+    },
+    {
+      "key": "共軍珠海航展極音速飛彈展示",
+      "timestamp": 1797008464.0698342
+    },
+    {
+      "key": "美軍核武嚇阻艦隊重組",
+      "timestamp": 1797008493.238987
     }
   ]
 }
