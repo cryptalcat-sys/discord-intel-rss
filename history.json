@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612080056.aspx": 1796702460.747715,
-    "CNA/2026-12-08/202612080056": 1796702460.747715,
-    "title:陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤": 1796702460.747715,
-    "https://www.cna.com.tw/news/acn/202612080065.aspx": 1796702487.6918738,
-    "CNA/2026-12-08/202612080065": 1796702487.6918738,
-    "title:邱垂正：中共對台具敵意 引進外國代理人登記制度尚不成熟": 1796702487.6918738,
-    "https://www.cna.com.tw/news/acn/202612080063.aspx": 1796702502.7251792,
-    "CNA/2026-12-08/202612080063": 1796702502.7251792,
-    "title:中國學者：黃仁勳露出嚴重破綻 已無法全身而退": 1796702502.7251792,
-    "https://www.cna.com.tw/news/acn/202612080046.aspx": 1796703639.9219232,
-    "CNA/2026-12-08/202612080046": 1796703639.9219232,
-    "title:中國2027年經濟工作部署 機構：穩字當頭": 1796703639.9219232,
     "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2": 1796704828.6347249,
     "https://one.sightlinemg.com/defensenews/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/": 1796704828.6347249,
     "title:Nidal Hasan executed by firing squad at Fort Hood": 1796704828.6347249,
@@ -1924,25 +1912,28 @@
     "title:Taiwan’s Political and Security Future": 1796952909.2977865,
     "https://www.cna.com.tw/news/ait/202612090085.aspx": 1796961655.78363,
     "CNA/2026-12-09/202612090085": 1796961655.78363,
-    "title:Google台灣今年度搜尋榜出爐 世足居首Gemini衝第2": 1796961655.78363
+    "title:Google台灣今年度搜尋榜出爐 世足居首Gemini衝第2": 1796961655.78363,
+    "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test": 1796962834.2941241,
+    "https://www.twz.com/?p=6612131": 1796962834.2941241,
+    "title:Pentagon “Aware” Of Chinese Space-Based Weapon Test": 1796962834.2941241,
+    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1796962835.127331,
+    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1796962835.127331,
+    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796962835.127331,
+    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1796962840.3185267,
+    "title:A narrow G20 agenda needs its own Plaza Accord": 1796962840.3185267,
+    "https://www.lowyinstitute.org/the-interpreter/what-will-china-learn-from-australia-solomon-islands-treaty": 1796962840.31945,
+    "title:What will China learn from the Australia–Solomon Islands treaty?": 1796962840.31945,
+    "https://www.cna.com.tw/news/aopl/202612080029.aspx": 1796962840.6499238,
+    "CNA/2026-12-08/202612080029": 1796962840.6499238,
+    "title:輝達醜聞延燒 美國會擬推3法案加嚴對中晶片管制": 1796962840.6499238,
+    "https://www.cna.com.tw/news/acn/202612110081.aspx": 1796962840.7537448,
+    "CNA/2026-12-11/202612110081": 1796962840.7537448,
+    "title:雙城論壇上海台辦未獲准來台 蔣萬安：不希望美中不足": 1796962840.7537448,
+    "https://www.cna.com.tw/news/acn/202612110059.aspx": 1796962845.0218956,
+    "CNA/2026-12-11/202612110059": 1796962845.0218956,
+    "title:王毅會晤法外長、幕安會主席 強調務實合作多邊主義": 1796962845.0218956
   },
   "events": [
-    {
-      "key": "金門縣長赴陸會談",
-      "timestamp": 1796702473.4398894
-    },
-    {
-      "key": "陸委會反外國代理人",
-      "timestamp": 1796702494.724794
-    },
-    {
-      "key": "輝達黃仁勳國會質詢",
-      "timestamp": 1796702511.1290963
-    },
-    {
-      "key": "中國經濟工作部署",
-      "timestamp": 1796703649.6093538
-    },
     {
       "key": "中德外長會面與貿易",
       "timestamp": 1796708444.8754048
@@ -2466,6 +2457,10 @@
     {
       "key": "加拿大民主政治與地緣經濟",
       "timestamp": 1796952035.1575677
+    },
+    {
+      "key": "中法外交與多邊合作",
+      "timestamp": 1796962846.9197028
     }
   ]
 }
