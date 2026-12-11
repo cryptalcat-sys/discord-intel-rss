@@ -2031,7 +2031,17 @@
     "https://www.atlanticcouncil.org/?p=964212": 1796946051.4598117,
     "title:Experts react: How the just-passed BAAJA permitting bill will change US energy": 1796946051.4598117,
     "https://www.piie.com/commentary/speeches-papers/2026/us-china-trade-and-economic-relations": 1796946052.401313,
-    "title:US-China trade and economic relations": 1796946052.401313
+    "title:US-China trade and economic relations": 1796946052.401313,
+    "https://www.lowyinstitute.org/the-interpreter/the-hard-truths-behind-bougainville-s-disappointment": 1796947256.5069747,
+    "title:The hard truths behind Bougainville’s disappointment": 1796947256.5069747,
+    "https://www.lowyinstitute.org/the-interpreter/violence-against-women-is-more-than-a-women-s-issue": 1796947266.2639296,
+    "title:Violence against women is more than a women’s issue": 1796947266.2639296,
+    "https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean": 1796947274.4121096,
+    "https://news.usni.org/?p=127112": 1796947274.4121096,
+    "title:UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization": 1796947274.4121096,
+    "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges": 1796947275.545754,
+    "https://www.twz.com/?p=6611968": 1796947275.545754,
+    "title:Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges": 1796947275.545754
   },
   "events": [
     {
@@ -2573,6 +2583,10 @@
     {
       "key": "美軍F-16戰機中東失事",
       "timestamp": 1796946043.1787572
+    },
+    {
+      "key": "布干維爾獨立公投受挫",
+      "timestamp": 1796947258.2612457
     }
   ]
 }
