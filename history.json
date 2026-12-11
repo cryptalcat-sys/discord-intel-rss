@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1796755243.7879949,
-    "https://www.atlanticcouncil.org/?p=964354": 1796755243.7879949,
-    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1796755243.7879949,
-    "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed": 1796756452.2143364,
-    "https://breakingdefense.com/?p=103018": 1796756452.2143364,
-    "title:Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’": 1796756452.2143364,
-    "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts": 1796756467.1458712,
-    "https://www.twz.com/?p=6614275": 1796756467.1458712,
-    "title:Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts": 1796756467.1458712,
     "https://www.cna.com.tw/news/acn/202612080332.aspx": 1796757631.6976075,
     "CNA/2026-12-08/202612080332": 1796757631.6976075,
     "title:張國清空降上海 分析：獲高層信任「入常」機率大": 1796757631.6976075,
@@ -1922,17 +1913,12 @@
     "title:China and the Iran War: Peacemaker or Profiteer?": 1797014436.9802883,
     "https://www.atlanticcouncil.org/content-series/inflection-points/a-divided-america-confronts-a-dangerous-world": 1797014440.2829819,
     "https://www.atlanticcouncil.org/?p=963292": 1797014440.2829819,
-    "title:A divided America confronts a dangerous world": 1797014440.2829819
+    "title:A divided America confronts a dangerous world": 1797014440.2829819,
+    "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026": 1797015654.6401706,
+    "https://news.usni.org/?p=127192": 1797015654.6401706,
+    "title:USNI News Western Pacific Pulse: Dec. 11, 2026": 1797015654.6401706
   },
   "events": [
-    {
-      "key": "美台拉美科技夥伴關係",
-      "timestamp": 1796755249.1042001
-    },
-    {
-      "key": "五角大廈AI自主預算",
-      "timestamp": 1796756458.1789584
-    },
     {
       "key": "澳美高超音速試射",
       "timestamp": 1796756514.8506072
@@ -2444,6 +2430,10 @@
     {
       "key": "美加太空軍事同盟合作",
       "timestamp": 1797013290.5337324
+    },
+    {
+      "key": "美航艦聯合日本演訓",
+      "timestamp": 1797015656.4499936
     }
   ]
 }
