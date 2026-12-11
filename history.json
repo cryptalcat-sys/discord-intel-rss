@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1796745649.3105023,
-    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1796745649.3105023,
-    "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-1": 1796745652.722455,
-    "title:台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？": 1796745652.722455,
-    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1796746841.382142,
-    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1796746841.382142,
     "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe": 1796748034.973301,
     "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/": 1796748034.973301,
     "title:Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe": 1796748034.973301,
@@ -1909,7 +1903,13 @@
     "title:Braw on Global Roaming to discuss attacks on undersea cables": 1797003654.043624,
     "https://www.cna.com.tw/news/acn/202612110291.aspx": 1797003657.965964,
     "CNA/2026-12-11/202612110291": 1797003657.965964,
-    "title:川習4會前 中美舉行國防部工作會晤": 1797003657.965964
+    "title:川習4會前 中美舉行國防部工作會晤": 1797003657.965964,
+    "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles": 1797006042.8602893,
+    "https://one.sightlinemg.com/defensenews/?p=88823": 1797006042.8602893,
+    "title:German parliament approves €3 billion in military purchases, mostly Patriot missiles": 1797006042.8602893,
+    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1797006061.3622658,
+    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1797006061.3622658,
+    "title:China Wants to Build the JF-17 of the Stealth Age": 1797006061.3622658
   },
   "events": [
     {
@@ -2415,6 +2415,10 @@
     {
       "key": "中美國防部會晤",
       "timestamp": 1797003665.573677
+    },
+    {
+      "key": "德議會核准愛國者導彈採購",
+      "timestamp": 1797006051.3297505
     }
   ]
 }
