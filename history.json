@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers": 1796750433.613751,
-    "https://one.sightlinemg.com/defensenews/?p=88694": 1796750433.613751,
-    "title:China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers": 1796750433.613751,
     "https://www.lowyinstitute.org/the-interpreter/nuclear-ambitions-unresolved-waste": 1796750461.2346795,
     "title:Nuclear ambitions, unresolved waste": 1796750461.2346795,
     "https://www.lowyinstitute.org/the-interpreter/china-and-the-iran-war-peacemaker-or-profiteer": 1796751631.0907803,
@@ -1919,13 +1916,17 @@
     "title:Chinese, Philippine Cutters Spar in Luzon Strait Dispute": 1797008686.8227863,
     "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon": 1797008686.8233864,
     "https://news.usni.org/?p=126989": 1797008686.8233864,
-    "title:Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon": 1797008686.8233864
+    "title:Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon": 1797008686.8233864,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/cbdc-tracker-cited-in-imf-policy-paper-on-which-countries-are-developing-digital-currencies": 1797009635.4245007,
+    "https://www.atlanticcouncil.org/?p=962259": 1797009635.4245007,
+    "title:CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies": 1797009635.4245007,
+    "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake": 1797009637.8365722,
+    "https://one.sightlinemg.com/defensenews/?p=88829": 1797009637.8365722,
+    "title:Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake": 1797009637.8365722,
+    "https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes": 1797009658.3495,
+    "title:陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？": 1797009658.3495
   },
   "events": [
-    {
-      "key": "珠海航展反潛直升機",
-      "timestamp": 1796750448.3590252
-    },
     {
       "key": "美台拉美科技夥伴關係",
       "timestamp": 1796755249.1042001
@@ -2433,6 +2434,10 @@
     {
       "key": "美軍核武嚇阻艦隊重組",
       "timestamp": 1797008493.238987
+    },
+    {
+      "key": "義國防企增持應對收購",
+      "timestamp": 1797009639.814007
     }
   ]
 }
