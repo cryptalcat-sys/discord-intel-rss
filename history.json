@@ -1,18 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2": 1796704828.6347249,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/": 1796704828.6347249,
-    "title:Nidal Hasan executed by firing squad at Fort Hood": 1796704828.6347249,
-    "https://www.lowyinstitute.org/the-interpreter/singapore-and-japan-at-60-ageing-well-together": 1796704829.1296184,
-    "title:Singapore and Japan at 60: Ageing well together": 1796704829.1296184,
-    "https://www.lowyinstitute.org/the-interpreter/australia-wants-to-regulate-ai-the-way-it-tamed-social-media": 1796704829.1302743,
-    "title:Australia wants to regulate AI the way it tamed social media": 1796704829.1302743,
-    "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding": 1796708432.0465655,
-    "https://breakingdefense.com/?p=102866": 1796708432.0465655,
-    "title:What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding": 1796708432.0465655,
-    "https://www.cna.com.tw/news/acn/202612080087.aspx": 1796708433.6344357,
-    "CNA/2026-12-08/202612080087": 1796708433.6344357,
-    "title:中德外長會面 關注對話處理分歧及歐中貿易失衡": 1796708433.6344357,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation": 1796709656.3033354,
     "title:Australia’s next critical mineral step is metallisation": 1796709656.3033354,
     "https://pourquoi.tw/39th-anniversary-of-the-lifting-of-martial-law": 1796710840.3998277,
@@ -1931,13 +1918,12 @@
     "title:雙城論壇上海台辦未獲准來台 蔣萬安：不希望美中不足": 1796962840.7537448,
     "https://www.cna.com.tw/news/acn/202612110059.aspx": 1796962845.0218956,
     "CNA/2026-12-11/202612110059": 1796962845.0218956,
-    "title:王毅會晤法外長、幕安會主席 強調務實合作多邊主義": 1796962845.0218956
+    "title:王毅會晤法外長、幕安會主席 強調務實合作多邊主義": 1796962845.0218956,
+    "https://www.cna.com.tw/news/ait/202612110085.aspx": 1796967634.2129714,
+    "CNA/2026-12-11/202612110085": 1796967634.2129714,
+    "title:Anthropic示警自動化研發風險 批科技巨頭不懂AI本質": 1796967634.2129714
   },
   "events": [
-    {
-      "key": "中德外長會面與貿易",
-      "timestamp": 1796708444.8754048
-    },
     {
       "key": "美菲同盟南海博弈",
       "timestamp": 1796718034.9390602
@@ -2461,6 +2447,10 @@
     {
       "key": "中法外交與多邊合作",
       "timestamp": 1796962846.9197028
+    },
+    {
+      "key": "AI自動化研發風險",
+      "timestamp": 1796967635.976507
     }
   ]
 }
