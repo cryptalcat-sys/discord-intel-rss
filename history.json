@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao": 1796762433.5625403,
-    "https://breakingdefense.com/?p=103050": 1796762433.5625403,
-    "title:DoD acquisition reforms hindered by internal resistance, external limits: GAO": 1796762433.5625403,
     "https://www.foreignaffairs.com/israel/eisenkot-doctrine": 1796762452.1950293,
     "1135883": 1796762452.1950293,
     "title:The Eisenkot Doctrine": 1796762452.1950293,
@@ -1883,13 +1880,42 @@
     "title:Braw in BBC on how AI helps track Russia’s shadow fleet": 1797020433.369853,
     "https://www.atlanticcouncil.org/commentary/braw-in-rapporteur-on-russian-shadow-fleets-vessels-increasingly-flying-russian-flag": 1797020433.3702166,
     "https://www.atlanticcouncil.org/?p=966337": 1797020433.3702166,
-    "title:Braw in Rapporteur on Russian shadow fleets vessels increasingly flying Russian flag": 1797020433.3702166
+    "title:Braw in Rapporteur on Russian shadow fleets vessels increasingly flying Russian flag": 1797020433.3702166,
+    "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1797021634.167809,
+    "https://www.atlanticcouncil.org/?p=964120": 1797021634.167809,
+    "title:The risks of US dependence on Nvidia—and how to manage them": 1797021634.167809,
+    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/governor-josh-shapiro-on-trump-iran-and-the-future-of-us-foreign-policy": 1797021634.1688168,
+    "https://www.atlanticcouncil.org/?p=962807": 1797021634.1688168,
+    "title:Governor Josh Shapiro on Trump, Iran, and the future of US foreign policy": 1797021634.1688168,
+    "https://www.twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says": 1797021636.5371659,
+    "https://www.twz.com/?p=6614104": 1797021636.5371659,
+    "title:Navy Munitions Inventories Never Dipped Below Warning Thresholds During Epic Fury, CNO Says": 1797021636.5371659,
+    "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market": 1797021636.5376954,
+    "https://www.twz.com/?p=6612909": 1797021636.5376954,
+    "title:China’s New Lightweight Stealth Fighter Aimed At The Export Market (Updated)": 1797021636.5376954,
+    "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise": 1797021636.5377305,
+    "https://www.twz.com/?p=6612864": 1797021636.5377305,
+    "title:USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise": 1797021636.5377305,
+    "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions": 1797021636.5379012,
+    "https://www.twz.com/?p=6612349": 1797021636.5379012,
+    "title:Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions": 1797021636.5379012,
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested": 1797021636.537932,
+    "https://www.twz.com/?p=6612364": 1797021636.537932,
+    "title:Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested": 1797021636.537932,
+    "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack": 1797021641.6136906,
+    "https://warontherocks.com/?p=48867": 1797021641.6136906,
+    "title:What Are the Real Risks of a Dirty Bomb Attack?": 1797021641.6136906,
+    "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys": 1797021641.6137943,
+    "https://warontherocks.com/?p=48830": 1797021641.6137943,
+    "title:Bold Abroad, Guarded at Home: Understanding the Two Zelenskys": 1797021641.6137943,
+    "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment": 1797021643.4393296,
+    "https://news.usni.org/?p=127129": 1797021643.4393296,
+    "title:Carrier USS George Washington Drills Near Japan Following Middle East Deployment": 1797021643.4393296,
+    "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea": 1797021643.4397361,
+    "https://news.usni.org/?p=126991": 1797021643.4397361,
+    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1797021643.4397361
   },
   "events": [
-    {
-      "key": "五角大廈軍備採購改革受阻",
-      "timestamp": 1796762442.9537008
-    },
     {
       "key": "德極右翼美歐裂痕",
       "timestamp": 1796762459.5519578
