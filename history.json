@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/israel/eisenkot-doctrine": 1796762452.1950293,
-    "1135883": 1796762452.1950293,
-    "title:The Eisenkot Doctrine": 1796762452.1950293,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-german-far-right-is-no-us-ally-it-says-so-itself": 1796762452.5400789,
-    "https://www.atlanticcouncil.org/?p=964607": 1796762452.5400789,
-    "title:The German far right is no US ally. It says so itself.": 1796762452.5400789,
-    "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate": 1796762882.0642657,
-    "https://news.usni.org/?p=126999": 1796762882.0642657,
-    "title:SASC Sends Cao, Toti, Breckenridge Nominations to Full Senate": 1796762882.0642657,
-    "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes": 1796762882.0646544,
-    "https://news.usni.org/?p=126909": 1796762882.0646544,
-    "title:Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes": 1796762882.0646544,
-    "https://www.atlanticcouncil.org/dispatches/the-rohingya-genocide-ruling-faces-a-geopolitical-test": 1796762886.0738468,
-    "https://www.atlanticcouncil.org/?p=962750": 1796762886.0738468,
-    "title:The Rohingya genocide ruling faces a geopolitical test": 1796762886.0738468,
     "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part": 1796766038.766901,
     "https://www.twz.com/?p=6614334": 1796766038.766901,
     "title:Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part": 1796766038.766901,
@@ -1913,13 +1898,15 @@
     "title:Carrier USS George Washington Drills Near Japan Following Middle East Deployment": 1797021643.4393296,
     "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea": 1797021643.4397361,
     "https://news.usni.org/?p=126991": 1797021643.4397361,
-    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1797021643.4397361
+    "title:EU Forces Stop Russian Shadow Tanker in the Arabian Sea": 1797021643.4397361,
+    "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027": 1797024032.6395285,
+    "https://www.atlanticcouncil.org/?p=966359": 1797024032.6395285,
+    "title:The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027": 1797024032.6395285,
+    "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers": 1797024047.759993,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/": 1797024047.759993,
+    "title:Adversary drone cooperation expands amid new, higher casualty numbers": 1797024047.759993
   },
   "events": [
-    {
-      "key": "德極右翼美歐裂痕",
-      "timestamp": 1796762459.5519578
-    },
     {
       "key": "美軍無人艦艇跨洋部署瓶頸",
       "timestamp": 1796766040.9042919
@@ -2407,6 +2394,14 @@
     {
       "key": "美航艦聯合日本演訓",
       "timestamp": 1797015656.4499936
+    },
+    {
+      "key": "聯準會利率政策走向",
+      "timestamp": 1797024035.1375768
+    },
+    {
+      "key": "敵對無人機戰術合作",
+      "timestamp": 1797024049.328049
     }
   ]
 }
