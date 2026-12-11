@@ -2041,7 +2041,10 @@
     "title:UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization": 1796947274.4121096,
     "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges": 1796947275.545754,
     "https://www.twz.com/?p=6611968": 1796947275.545754,
-    "title:Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges": 1796947275.545754
+    "title:Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges": 1796947275.545754,
+    "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet": 1796948437.2426696,
+    "https://one.sightlinemg.com/defensenews/?p=88782": 1796948437.2426696,
+    "title:BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet": 1796948437.2426696
   },
   "events": [
     {
@@ -2587,6 +2590,10 @@
     {
       "key": "布干維爾獨立公投受挫",
       "timestamp": 1796947258.2612457
+    },
+    {
+      "key": "英軍戰機十年後勤維修",
+      "timestamp": 1796948439.4367688
     }
   ]
 }
