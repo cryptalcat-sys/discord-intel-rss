@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/geotech-cues/will-a-million-more-satellites-end-astronomys-golden-age": 1796743240.754097,
-    "https://www.atlanticcouncil.org/?p=964199": 1796743240.754097,
-    "title:Will a million more satellites end astronomy’s golden age?": 1796743240.754097,
-    "https://www.atlanticcouncil.org/commentary/braw-on-global-roaming-to-discuss-attacks-on-undersea-cables": 1796743240.7546027,
-    "https://www.atlanticcouncil.org/?p=965347": 1796743240.7546027,
-    "title:Braw on Global Roaming to discuss attacks on undersea cables": 1796743240.7546027,
     "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1796745649.3105023,
     "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1796745649.3105023,
     "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-1": 1796745652.722455,
@@ -1891,7 +1885,19 @@
     "title:Ali al-Amoudi": 1797000037.3192754,
     "https://www.youtube.com/shorts/Qa01A1A2e_I": 1797001262.9437861,
     "yt:video:Qa01A1A2e_I": 1797001262.9437861,
-    "title:South Korea’s Economic Resilience": 1797001262.9437861
+    "title:South Korea’s Economic Resilience": 1797001262.9437861,
+    "https://www.atlanticcouncil.org/uncategorized/braw-in-tagesspiegel-on-undersea-hybrid-war": 1797002439.3049383,
+    "https://www.atlanticcouncil.org/?p=965346": 1797002439.3049383,
+    "title:Braw in Tagesspiegel on undersea hybrid war": 1797002439.3049383,
+    "https://www.atlanticcouncil.org/commentary/braw-in-dw-news-on-russias-shadow-fleet": 1797002439.3049712,
+    "https://www.atlanticcouncil.org/?p=965344": 1797002439.3049712,
+    "title:Braw in DW News on Russia’s shadow fleet": 1797002439.3049712,
+    "https://www.atlanticcouncil.org/commentary/braw-in-unherd-on-russias-undersea-threat-to-britain": 1797002439.305456,
+    "https://www.atlanticcouncil.org/?p=965345": 1797002439.305456,
+    "title:Braw in UnHerd on Russia’s undersea threat to Britain": 1797002439.305456,
+    "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo": 1797002439.6624322,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/": 1797002439.6624322,
+    "title:Replacing Trump-class battleships with destroyers would save $66 billion: CBO": 1797002439.6624322
   },
   "events": [
     {
@@ -2385,6 +2391,10 @@
     {
       "key": "韓國經濟韌性評估",
       "timestamp": 1797001270.7796552
+    },
+    {
+      "key": "美軍戰艦預算調整",
+      "timestamp": 1797002475.8358045
     }
   ]
 }
