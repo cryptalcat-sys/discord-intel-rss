@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/interview-barbara-demick": 1796720456.5772445,
-    "title:從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌": 1796720456.5772445,
     "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market": 1796721637.4116094,
     "https://warontherocks.com/?p=48928": 1796721637.4116094,
     "title:The Arsenal of Democracy Needs the Credit Market": 1796721637.4116094,
@@ -1907,13 +1905,33 @@
     "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1796976061.771785,
     "https://www.youtube.com/shorts/GbYRciBH_BI": 1796978443.795587,
     "yt:video:GbYRciBH_BI": 1796978443.795587,
-    "title:哥哥爸爸不夠偉大? 幼兒嗆\"找阿公\"助陣｜ 公共電視 - 尖鋒對話": 1796978443.795587
+    "title:哥哥爸爸不夠偉大? 幼兒嗆\"找阿公\"助陣｜ 公共電視 - 尖鋒對話": 1796978443.795587,
+    "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz": 1796979649.9783077,
+    "https://www.twz.com/?p=6613741": 1796979649.9783077,
+    "title:F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)": 1796979649.9783077,
+    "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1796979650.5222976,
+    "https://www.atlanticcouncil.org/?p=962202": 1796979650.5222976,
+    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1796979650.5222976,
+    "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl": 1796979650.6085224,
+    "1135870": 1796979650.6085224,
+    "title:The New MAD": 1796979650.6085224,
+    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say": 1796979651.5513613,
+    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say/": 1796979651.5513613,
+    "title:‘Squad’ Nations to Establish Coordination Hub in the Philippines, Defense Chiefs Say": 1796979651.5513613,
+    "https://www.cna.com.tw/news/acn/202612110157.aspx": 1796979651.821394,
+    "CNA/2026-12-11/202612110157": 1796979651.821394,
+    "title:中國外交部：習近平將出席G20峰會": 1796979651.821394,
+    "https://www.cna.com.tw/news/acn/202612110132.aspx": 1796979662.1857376,
+    "CNA/2026-12-11/202612110132": 1796979662.1857376,
+    "title:中國企業尋求在美國租用輝達晶片算力 繞開出口管制": 1796979662.1857376,
+    "https://www.cna.com.tw/news/acn/202612110156.aspx": 1796979673.3428102,
+    "CNA/2026-12-11/202612110156": 1796979673.3428102,
+    "title:衛報：中國展出新式無人機、機器兵 縮小與美差距": 1796979673.3428102,
+    "https://www.youtube.com/shorts/4SwhkXU8hUg": 1796979683.6137445,
+    "yt:video:4SwhkXU8hUg": 1796979683.6137445,
+    "title:短影音.3C育兒 專注力耐心下降難忍挫折｜ 公共電視 - 尖鋒對話": 1796979683.6137445
   },
   "events": [
-    {
-      "key": "德米克非虛構寫作專訪",
-      "timestamp": 1796720458.1802216
-    },
     {
       "key": "美國飛彈庫存重建",
       "timestamp": 1796721639.5112724
@@ -2433,6 +2451,18 @@
     {
       "key": "AI自動化研發風險",
       "timestamp": 1796967635.976507
+    },
+    {
+      "key": "習近平出席G20峰會",
+      "timestamp": 1796979654.1849904
+    },
+    {
+      "key": "中國企業租用輝達算力",
+      "timestamp": 1796979663.5296574
+    },
+    {
+      "key": "珠海航展無人裝備",
+      "timestamp": 1796979674.8731494
     }
   ]
 }
