@@ -1,32 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612080281.aspx": 1796738464.8416655,
-    "CNA/2026-12-08/202612080281": 1796738464.8416655,
-    "title:雙城論壇 陸委會：同意上海副市長盧山率團訪台": 1796738464.8416655,
-    "https://www.cna.com.tw/news/acn/202612080273.aspx": 1796738479.3341894,
-    "CNA/2026-12-08/202612080273": 1796738479.3341894,
-    "title:中國1至11月稀土出口量年減8.5% 金額年增47.4%": 1796738479.3341894,
-    "https://www.twz.com/news-features/chinas-largest-publicly-disclosed-stealth-flying-wing-showcased-at-zhuhai-airshow": 1796738490.906662,
-    "https://www.twz.com/?p=6612640": 1796738490.906662,
-    "title:China’s Largest Publicly Disclosed Stealth Flying Wing Showcased At Zhuhai Airshow": 1796738490.906662,
-    "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace": 1796739645.321647,
-    "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/": 1796739645.321647,
-    "title:Bosnia and Herzegovina: The price of peace": 1796739645.321647,
-    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari": 1796739645.321691,
-    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari/": 1796739645.321691,
-    "title:Haitham al-Huwajari": 1796739645.321691,
-    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab": 1796739645.321727,
-    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab/": 1796739645.321727,
-    "title:Mohannad Rajab": 1796739645.321727,
-    "https://ecfr.eu/special/mapping_palestinian_politics/ali-al-amoudi": 1796739645.3217614,
-    "https://ecfr.eu/special/mapping_palestinian_politics/ali-al-amoudi/": 1796739645.3217614,
-    "title:Ali al-Amoudi": 1796739645.3217614,
-    "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih": 1796739645.3217952,
-    "https://ecfr.eu/special/mapping_palestinian_politics/nafiz-sobaih/": 1796739645.3217952,
-    "title:Nafiz Sobaih": 1796739645.3217952,
-    "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": 1796739647.0885608,
-    "1135782": 1796739647.0885608,
-    "title:How Europe Comes Apart": 1796739647.0885608,
     "https://www.atlanticcouncil.org/uncategorized/braw-in-tagesspiegel-on-undersea-hybrid-war": 1796742051.6541338,
     "https://www.atlanticcouncil.org/?p=965346": 1796742051.6541338,
     "title:Braw in Tagesspiegel on undersea hybrid war": 1796742051.6541338,
@@ -1903,17 +1876,15 @@
     "title:Wartime central banking in a European democracy": 1796997654.8918746,
     "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms": 1796997659.6790352,
     "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms/": 1796997659.6790352,
-    "title:Mind the gap: How the EU can stop accession treaties becoming waiting rooms": 1796997659.6790352
+    "title:Mind the gap: How the EU can stop accession treaties becoming waiting rooms": 1796997659.6790352,
+    "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network": 1796998836.201551,
+    "https://breakingdefense.com/?p=103385": 1796998836.201551,
+    "title:Space Force standing up new acquisition shop for global orbital cargo delivery network": 1796998836.201551,
+    "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold": 1796998854.4760365,
+    "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/": 1796998854.4760365,
+    "title:Two years on: How Europeans can help Syria’s transition hold": 1796998854.4760365
   },
   "events": [
-    {
-      "key": "陸委會批雙城論壇",
-      "timestamp": 1796738471.333774
-    },
-    {
-      "key": "中國稀土出口管制",
-      "timestamp": 1796738481.701685
-    },
     {
       "key": "梅洛尼勒龐和解",
       "timestamp": 1796748045.4594524
@@ -2397,6 +2368,10 @@
     {
       "key": "中國中央經濟會議",
       "timestamp": 1796996443.4933584
+    },
+    {
+      "key": "美軍太空軍創設全球軌道貨運",
+      "timestamp": 1796998842.9381347
     }
   ]
 }
