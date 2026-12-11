@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1796769633.8552563,
-    "https://www.atlanticcouncil.org/?p=963549": 1796769633.8552563,
-    "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1796769633.8552563,
-    "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration": 1796769633.97671,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/": 1796769633.97671,
-    "title:US Air Force confirms space weapons testing amid China’s own acceleration": 1796769633.97671,
     "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats": 1796769650.396928,
     "https://news.usni.org/?p=127143": 1796769650.396928,
     "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1796769650.396928,
@@ -1910,13 +1904,12 @@
     "title:New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific": 1797027652.3457031,
     "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft": 1797027652.346408,
     "https://www.twz.com/?p=6612560": 1797027652.346408,
-    "title:China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft": 1797027652.346408
+    "title:China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft": 1797027652.346408,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield": 1797028841.8599362,
+    "https://www.atlanticcouncil.org/?p=964544": 1797028841.8599362,
+    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1797028841.8599362
   },
   "events": [
-    {
-      "key": "美軍太空武器測試",
-      "timestamp": 1796769640.7310321
-    },
     {
       "key": "美軍航母打擊群官兵心理危機",
       "timestamp": 1796769657.4113681
