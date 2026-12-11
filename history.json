@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier": 1796724073.5226307,
-    "https://www.navalnews.com/?p=94638": 1796724073.5226307,
-    "title:Video: Kership Unveils SV70 DC Drone Carrier": 1796724073.5226307,
-    "https://www.lowyinstitute.org/the-interpreter/marape-reassures-beijing-after-png-s-pacts-with-the-west": 1796724074.7781012,
-    "title:Marape reassures Beijing after PNG’s pacts with the West": 1796724074.7781012,
     "https://www.cna.com.tw/news/acn/202612080258.aspx": 1796726435.3382213,
     "CNA/2026-12-08/202612080258": 1796726435.3382213,
     "title:路透：中國批准2023年以來首批鎵出口美國": 1796726435.3382213,
@@ -1932,13 +1927,14 @@
     "title:The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security": 1796983259.8486705,
     "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1796983259.8489158,
     "https://warontherocks.com/?p=48724": 1796983259.8489158,
-    "title:George Washington’s Thanksgiving Proclamation": 1796983259.8489158
+    "title:George Washington’s Thanksgiving Proclamation": 1796983259.8489158,
+    "https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture": 1796984439.8373582,
+    "title:陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」": 1796984439.8373582,
+    "https://www.cna.com.tw/news/ait/202612090274.aspx": 1796984446.273623,
+    "CNA/2026-12-09/202612090274": 1796984446.273623,
+    "title:Google發表新圖像模型 可一鍵去背精準修圖": 1796984446.273623
   },
   "events": [
-    {
-      "key": "比國布魯日號首航",
-      "timestamp": 1796724065.5218995
-    },
     {
       "key": "中鎵出口解禁",
       "timestamp": 1796726473.8855956
