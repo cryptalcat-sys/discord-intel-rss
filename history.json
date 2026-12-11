@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield": 1796768430.853096,
-    "https://www.atlanticcouncil.org/?p=964544": 1796768430.853096,
-    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1796768430.853096,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1796769633.8552563,
     "https://www.atlanticcouncil.org/?p=963549": 1796769633.8552563,
     "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1796769633.8552563,
@@ -1898,7 +1895,22 @@
     "title:The Eisenkot Doctrine": 1797025236.0297964,
     "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part": 1797026451.0469298,
     "https://www.twz.com/?p=6614334": 1797026451.0469298,
-    "title:Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part": 1797026451.0469298
+    "title:Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part": 1797026451.0469298,
+    "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again": 1797027635.960594,
+    "https://www.atlanticcouncil.org/?p=966383": 1797027635.960594,
+    "title:Nasdaq CEO Adena Friedman: ‘Let’s make IPOs great again’": 1797027635.960594,
+    "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-launches-bipartisan-task-force-to-develop-a-new-framework-for-global-security-and-prosperity": 1797027645.8249922,
+    "https://www.atlanticcouncil.org/?p=965230": 1797027645.8249922,
+    "title:Atlantic Council launches bipartisan task force to develop a new framework for global security and prosperity": 1797027645.8249922,
+    "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons": 1797027652.3456476,
+    "https://www.twz.com/?p=6613760": 1797027652.3456476,
+    "title:China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)": 1797027652.3456476,
+    "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general": 1797027652.3457031,
+    "https://www.twz.com/?p=6613767": 1797027652.3457031,
+    "title:New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific": 1797027652.3457031,
+    "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft": 1797027652.346408,
+    "https://www.twz.com/?p=6612560": 1797027652.346408,
+    "title:China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft": 1797027652.346408
   },
   "events": [
     {
@@ -2392,6 +2404,10 @@
     {
       "key": "敵對無人機戰術合作",
       "timestamp": 1797024049.328049
+    },
+    {
+      "key": "納斯達克IPO復甦",
+      "timestamp": 1797027637.816853
     }
   ]
 }
