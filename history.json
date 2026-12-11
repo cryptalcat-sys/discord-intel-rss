@@ -1897,7 +1897,19 @@
     "title:Braw in UnHerd on Russia’s undersea threat to Britain": 1797002439.305456,
     "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo": 1797002439.6624322,
     "https://one.sightlinemg.com/defensenews/news/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/": 1797002439.6624322,
-    "title:Replacing Trump-class battleships with destroyers would save $66 billion: CBO": 1797002439.6624322
+    "title:Replacing Trump-class battleships with destroyers would save $66 billion: CBO": 1797002439.6624322,
+    "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement": 1797003633.0872855,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/": 1797003633.0872855,
+    "title:Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement": 1797003633.0872855,
+    "https://www.atlanticcouncil.org/blogs/geotech-cues/will-a-million-more-satellites-end-astronomys-golden-age": 1797003654.0432336,
+    "https://www.atlanticcouncil.org/?p=964199": 1797003654.0432336,
+    "title:Will a million more satellites end astronomy’s golden age?": 1797003654.0432336,
+    "https://www.atlanticcouncil.org/commentary/braw-on-global-roaming-to-discuss-attacks-on-undersea-cables": 1797003654.043624,
+    "https://www.atlanticcouncil.org/?p=965347": 1797003654.043624,
+    "title:Braw on Global Roaming to discuss attacks on undersea cables": 1797003654.043624,
+    "https://www.cna.com.tw/news/acn/202612110291.aspx": 1797003657.965964,
+    "CNA/2026-12-11/202612110291": 1797003657.965964,
+    "title:川習4會前 中美舉行國防部工作會晤": 1797003657.965964
   },
   "events": [
     {
@@ -2395,6 +2407,14 @@
     {
       "key": "美軍戰艦預算調整",
       "timestamp": 1797002475.8358045
+    },
+    {
+      "key": "洛馬無人機群演習",
+      "timestamp": 1797003640.5224442
+    },
+    {
+      "key": "中美國防部會晤",
+      "timestamp": 1797003665.573677
     }
   ]
 }
