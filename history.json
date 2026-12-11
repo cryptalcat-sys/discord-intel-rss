@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe": 1796748034.973301,
-    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/": 1796748034.973301,
-    "title:Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe": 1796748034.973301,
-    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive": 1796748053.459783,
-    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/": 1796748053.459783,
-    "title:The jungle playbook: How the EU can adapt to survive": 1796748053.459783,
     "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon": 1796748101.3934615,
     "https://news.usni.org/?p=126989": 1796748101.3934615,
     "title:Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon": 1796748101.3934615,
@@ -1909,13 +1903,24 @@
     "title:German parliament approves €3 billion in military purchases, mostly Patriot missiles": 1797006042.8602893,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1797006061.3622658,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1797006061.3622658,
-    "title:China Wants to Build the JF-17 of the Stealth Age": 1797006061.3622658
+    "title:China Wants to Build the JF-17 of the Stealth Age": 1797006061.3622658,
+    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1797007231.9788976,
+    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1797007231.9788976,
+    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1797007231.9790218,
+    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1797007231.9790218,
+    "https://www.atlanticcouncil.org/news/transcripts/us-senator-chris-coons-fixing-trade-relationships-with-allies-is-the-first-job-for-the-new-congress": 1797007233.599641,
+    "https://www.atlanticcouncil.org/?p=966153": 1797007233.599641,
+    "title:US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress": 1797007233.599641,
+    "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-1": 1797007253.9768164,
+    "title:台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？": 1797007253.9768164,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami": 1797007258.6545627,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/": 1797007258.6545627,
+    "title:Shock treatment: What Europeans should tell Xi in Miami": 1797007258.6545627,
+    "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help": 1797007268.8407166,
+    "https://breakingdefense.com/?p=102794": 1797007268.8407166,
+    "title:The Army’s wheeled fleet needs Congress’s help": 1797007268.8407166
   },
   "events": [
-    {
-      "key": "梅洛尼勒龐和解",
-      "timestamp": 1796748045.4594524
-    },
     {
       "key": "歐盟體制改革",
       "timestamp": 1796748092.9196618
@@ -2419,6 +2424,18 @@
     {
       "key": "德議會核准愛國者導彈採購",
       "timestamp": 1797006051.3297505
+    },
+    {
+      "key": "美歐貿易關係",
+      "timestamp": 1797007240.101849
+    },
+    {
+      "key": "歐中經貿談判施壓",
+      "timestamp": 1797007260.360964
+    },
+    {
+      "key": "美軍輪型車隊後勤整備",
+      "timestamp": 1797007270.4111116
     }
   ]
 }
