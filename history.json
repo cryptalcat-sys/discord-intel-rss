@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market": 1796721637.4116094,
-    "https://warontherocks.com/?p=48928": 1796721637.4116094,
-    "title:The Arsenal of Democracy Needs the Credit Market": 1796721637.4116094,
-    "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously": 1796721647.5142622,
-    "https://warontherocks.com/?p=48848": 1796721647.5142622,
-    "title:Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.": 1796721647.5142622,
     "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal": 1796722839.16598,
     "https://warontherocks.com/?p=48857": 1796722839.16598,
     "title:Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal": 1796722839.16598,
@@ -1929,13 +1923,23 @@
     "title:衛報：中國展出新式無人機、機器兵 縮小與美差距": 1796979673.3428102,
     "https://www.youtube.com/shorts/4SwhkXU8hUg": 1796979683.6137445,
     "yt:video:4SwhkXU8hUg": 1796979683.6137445,
-    "title:短影音.3C育兒 專注力耐心下降難忍挫折｜ 公共電視 - 尖鋒對話": 1796979683.6137445
+    "title:短影音.3C育兒 專注力耐心下降難忍挫折｜ 公共電視 - 尖鋒對話": 1796979683.6137445,
+    "https://www.twreporter.org/a/interview-barbara-demick": 1796980835.1499608,
+    "title:從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌": 1796980835.1499608,
+    "https://www.cna.com.tw/news/acn/202612110119.aspx": 1796980835.8997803,
+    "CNA/2026-12-11/202612110119": 1796980835.8997803,
+    "title:中國全國婦聯有新主管 于立軍任中共統戰部副部長": 1796980835.8997803,
+    "https://www.youtube.com/shorts/EwkWt_0kwO4": 1796980857.9496806,
+    "yt:video:EwkWt_0kwO4": 1796980857.9496806,
+    "title:Expert: Southeast Asia Seeks To Coexist With China Without Being Bullied | Taiwan Talks #shorts": 1796980857.9496806,
+    "https://www.youtube.com/shorts/RoL3PIse_wM": 1796980857.9497147,
+    "yt:video:RoL3PIse_wM": 1796980857.9497147,
+    "title:Why Taiwan-Japan Cooperation Matters to the First Island Chain | Taiwan Talks #shorts": 1796980857.9497147,
+    "https://www.youtube.com/shorts/hm0m41JckOU": 1796980857.9497476,
+    "yt:video:hm0m41JckOU": 1796980857.9497476,
+    "title:Scholar: China Pushing Manila Closer to US | Taiwan Talks #shorts": 1796980857.9497476
   },
   "events": [
-    {
-      "key": "美國飛彈庫存重建",
-      "timestamp": 1796721639.5112724
-    },
     {
       "key": "比國布魯日號首航",
       "timestamp": 1796724065.5218995
@@ -2463,6 +2467,10 @@
     {
       "key": "珠海航展無人裝備",
       "timestamp": 1796979674.8731494
+    },
+    {
+      "key": "中共高層人事調整",
+      "timestamp": 1796980843.87108
     }
   ]
 }
