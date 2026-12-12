@@ -1,28 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1796808044.7294395,
-    "https://warontherocks.com/?p=48795": 1796808044.7294395,
-    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1796808044.7294395,
-    "https://www.youtube.com/shorts/tuifv629wRg": 1796808046.4356472,
-    "yt:video:tuifv629wRg": 1796808046.4356472,
-    "title:Expert: China May Be Mapping Philippine Waters for Submarines | Taiwan Talks #shorts": 1796808046.4356472,
-    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1796808047.1442394,
-    "title:AUKUS: Is there a Dickie Williams in the building?": 1796808047.1442394,
-    "https://www.cna.com.tw/news/ait/202612070190.aspx": 1796808050.1104639,
-    "CNA/2026-12-07/202612070190": 1796808050.1104639,
-    "title:NASA將公布羅曼太空望遠鏡首批影像 揭探索宇宙全新視野": 1796808050.1104639,
-    "https://www.navalnews.com/naval-news/2026/12/edge-ai-keeps-usv-operators-informed-under-degraded-satcom": 1796808051.8718638,
-    "https://www.navalnews.com/?p=94470": 1796808051.8718638,
-    "title:Edge AI Keeps USV Operators Informed Under Degraded SATCOM": 1796808051.8718638,
-    "https://ecfr.eu/podcasts/episode/europes-year-of-elections": 1796808061.9330773,
-    "https://ecfr.eu/podcasts/episode/europes-year-of-elections/": 1796808061.9330773,
-    "title:Europe’s year of elections": 1796808061.9330773,
-    "https://www.navalnews.com/naval-news/2026/12/japan-launches-combat-support-multipurpose-usv-prototype": 1796809235.4657187,
-    "https://www.navalnews.com/?p=94763": 1796809235.4657187,
-    "title:Japan Launches Combat Support Multipurpose USV Prototype": 1796809235.4657187,
-    "https://www.cna.com.tw/news/ait/202612070203.aspx": 1796809253.7484896,
-    "CNA/2026-12-07/202612070203": 1796809253.7484896,
-    "title:泰國力拚太空自主 研議太空港發展、盼與台灣探索合作【專訪】": 1796809253.7484896,
     "https://www.bruegel.org/node/12486": 1796810457.810468,
     "12486 at https://www.bruegel.org": 1796810457.810468,
     "title:Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka": 1796810457.810468,
@@ -1892,17 +1869,18 @@
     "title:The Promise and Peril of Underwater Autonomy": 1797067238.698094,
     "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms": 1797067238.698188,
     "https://warontherocks.com/?p=48901": 1797067238.698188,
-    "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1797067238.698188
+    "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1797067238.698188,
+    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797068434.1901174,
+    "1135942": 1797068434.1901174,
+    "title:China’s Hidden Cyber Risk": 1797068434.1901174,
+    "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2": 1797068434.1904633,
+    "1135881": 1797068434.1904633,
+    "title:Southeast Asia Is Stuck in the G-2": 1797068434.1904633,
+    "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests": 1797068440.3533115,
+    "https://www.navalnews.com/?p=94881": 1797068440.3533115,
+    "title:Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima": 1797068440.3533115
   },
   "events": [
-    {
-      "key": "邊緣AI與無人載具通訊",
-      "timestamp": 1796808053.4367008
-    },
-    {
-      "key": "日本多用途無人艇下水",
-      "timestamp": 1796809244.6598196
-    },
     {
       "key": "洛馬飛彈防禦市場",
       "timestamp": 1796814095.4134746
@@ -2338,6 +2316,10 @@
     {
       "key": "美國量子出口管制",
       "timestamp": 1797066059.5587173
+    },
+    {
+      "key": "日本12式反艦彈試射",
+      "timestamp": 1797068464.3632662
     }
   ]
 }
