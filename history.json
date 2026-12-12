@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612090063.aspx": 1796793133.229073,
-    "CNA/2026-12-09/202612090063": 1796793133.229073,
-    "title:中國文聯作協大會 國台辦：23名台灣代表與會": 1796793133.229073,
-    "https://www.cna.com.tw/news/acn/202612090049.aspx": 1796793134.3670313,
-    "CNA/2026-12-09/202612090049": 1796793134.3670313,
-    "title:美媒：中國強調支持消費穩定房地產 但重心仍在增強科技實力": 1796793134.3670313,
-    "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy": 1796798433.0713065,
-    "https://www.navalnews.com/?p=94386": 1796798433.0713065,
-    "title:South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine": 1796798433.0713065,
-    "https://www.cna.com.tw/news/acn/202612090140.aspx": 1796798448.5979772,
-    "CNA/2026-12-09/202612090140": 1796798448.5979772,
-    "title:張國清空降接掌上海 分析：以副總理身分鎮住當地官場": 1796798448.5979772,
-    "https://www.cna.com.tw/news/acn/202612090136.aspx": 1796798452.3176003,
-    "CNA/2026-12-09/202612090136": 1796798452.3176003,
-    "title:張國清兼任上海市委書記首日 瞻仰中共一大會址": 1796798452.3176003,
     "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1796799650.3150532,
     "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1796799650.3150532,
     "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796799650.3150532,
@@ -1904,21 +1889,15 @@
     "title:Modi in Canada: trade warms, trust lags": 1797051657.3874393,
     "https://www.cna.com.tw/news/ait/202612120071.aspx": 1797051658.4528124,
     "CNA/2026-12-12/202612120071": 1797051658.4528124,
-    "title:分析：輝達改採晶片租賃模式 營收轉型同時面臨硬體折舊風險": 1797051658.4528124
+    "title:分析：輝達改採晶片租賃模式 營收轉型同時面臨硬體折舊風險": 1797051658.4528124,
+    "https://www.cna.com.tw/news/acn/202612120074.aspx": 1797057646.3509212,
+    "CNA/2026-12-12/202612120074": 1797057646.3509212,
+    "title:王毅會晤英國安顧問鮑爾 強調增進政治互信": 1797057646.3509212,
+    "https://www.cna.com.tw/news/ait/202612100161.aspx": 1797057660.814091,
+    "CNA/2026-12-10/202612100161": 1797057660.814091,
+    "title:微軟總裁示警AI模型恐失控 「神經語」令人類難以理解": 1797057660.814091
   },
   "events": [
-    {
-      "key": "中國經濟政策轉向",
-      "timestamp": 1796793135.9769773
-    },
-    {
-      "key": "韓核動力潛艦基本戰略",
-      "timestamp": 1796798434.7790549
-    },
-    {
-      "key": "中共高層人事異動",
-      "timestamp": 1796798456.873316
-    },
     {
       "key": "國台辦批沈伯洋",
       "timestamp": 1796800836.7343519
@@ -2370,6 +2349,10 @@
     {
       "key": "輝達AI晶片租賃轉型",
       "timestamp": 1797051660.8108406
+    },
+    {
+      "key": "中英高層戰略會晤",
+      "timestamp": 1797057648.0343566
     }
   ]
 }
