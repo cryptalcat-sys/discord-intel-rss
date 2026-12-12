@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/indonesia-s-fiscal-credibility-can-t-afford-to-hinge-on-one-minister": 1796773230.9698727,
-    "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1796773230.9698727,
-    "https://www.cna.com.tw/news/ait/202612070012.aspx": 1796774451.6009073,
-    "CNA/2026-12-07/202612070012": 1796774451.6009073,
-    "title:防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究": 1796774451.6009073,
-    "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods": 1796775631.3703294,
-    "https://www.twz.com/?p=6614472": 1796775631.3703294,
-    "title:New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods": 1796775631.3703294,
     "https://www.lowyinstitute.org/the-interpreter/china-s-small-spacecraft-offer-a-bigger-opening-for-science-diplomacy": 1796779238.4908564,
     "title:China’s small spacecraft offer a bigger opening for science diplomacy": 1796779238.4908564,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes": 1796779238.8833103,
@@ -1909,13 +1901,12 @@
     "title:Turning up: Australia at the Colombo Security Conclave": 1797030061.9565964,
     "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats": 1797031233.0396273,
     "https://news.usni.org/?p=127143": 1797031233.0396273,
-    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1797031233.0396273
+    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1797031233.0396273,
+    "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol": 1797034830.5992358,
+    "https://news.usni.org/?p=127210": 1797034830.5992358,
+    "title:USS George Washington Returns to Japan After Nearly 7-month Patrol": 1797034830.5992358
   },
   "events": [
-    {
-      "key": "新型射頻導引防空攔截彈",
-      "timestamp": 1796775633.4528835
-    },
     {
       "key": "釣魚台海警巡航對峙",
       "timestamp": 1796785255.5053117
@@ -2395,6 +2386,10 @@
     {
       "key": "納斯達克IPO復甦",
       "timestamp": 1797027637.816853
+    },
+    {
+      "key": "美航母重返日本橫須賀",
+      "timestamp": 1797034832.4121342
     }
   ]
 }
