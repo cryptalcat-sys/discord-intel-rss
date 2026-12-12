@@ -1,35 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe": 1796799650.3150532,
-    "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/": 1796799650.3150532,
-    "title:Cleaner together: Why energy cooperation is vital for a fossil-free Europe": 1796799650.3150532,
-    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1796799652.1247516,
-    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1796799652.1247516,
-    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1796799652.1251903,
-    "title:From joining to becoming NATO: Learning how the alliance works": 1796799652.1251903,
-    "https://www.lowyinstitute.org/the-interpreter/australia-needs-asia-expertise-to-see-how-disasters-become-security-crises": 1796799652.1255193,
-    "title:Australia needs Asia expertise to see how disasters become security crises": 1796799652.1255193,
-    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1796799659.35538,
-    "https://www.atlanticcouncil.org/?p=962833": 1796799659.35538,
-    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1796799659.35538,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1796799659.3554127,
-    "https://www.atlanticcouncil.org/?p=963046": 1796799659.3554127,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1796799659.3554127,
-    "https://www.cna.com.tw/news/acn/202612090145.aspx": 1796800830.653535,
-    "CNA/2026-12-09/202612090145": 1796800830.653535,
-    "title:國台辦批沈伯洋 陸委會：惡意操作謠言": 1796800830.653535,
-    "https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title": 1796803250.0070055,
-    "https://www.navalnews.com/?p=94756": 1796803250.0070055,
-    "title:Denmark Acquires ORCA USVs as First Step Toward a Hybrid Naval Fleet": 1796803250.0070055,
-    "https://www.youtube.com/shorts/AY8EpEyMn3Y": 1796803261.8220563,
-    "yt:video:AY8EpEyMn3Y": 1796803261.8220563,
-    "title:慢箋調劑利潤微薄 難撐藥局日漸高昂成本｜ 公共電視 - 尖鋒對話": 1796803261.8220563,
-    "https://www.youtube.com/shorts/ghzkplt5J7E": 1796803261.822231,
-    "yt:video:ghzkplt5J7E": 1796803261.822231,
-    "title:煙硝味飄全球各地 多國呼籲存糧備水｜ 公共電視 - 尖鋒對話": 1796803261.822231,
-    "https://www.cna.com.tw/news/aopl/202612040168.aspx": 1796804434.6374855,
-    "CNA/2026-12-04/202612040168": 1796804434.6374855,
-    "title:馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題": 1796804434.6374855,
     "https://www.youtube.com/shorts/mCOE0toeZoE": 1796805634.2995033,
     "yt:video:mCOE0toeZoE": 1796805634.2995033,
     "title:藥師高薪還缺工 成本攀升逼藥局洗牌｜ 公共電視 - 尖鋒對話": 1796805634.2995033,
@@ -1895,17 +1865,15 @@
     "title:王毅會晤英國安顧問鮑爾 強調增進政治互信": 1797057646.3509212,
     "https://www.cna.com.tw/news/ait/202612100161.aspx": 1797057660.814091,
     "CNA/2026-12-10/202612100161": 1797057660.814091,
-    "title:微軟總裁示警AI模型恐失控 「神經語」令人類難以理解": 1797057660.814091
+    "title:微軟總裁示警AI模型恐失控 「神經語」令人類難以理解": 1797057660.814091,
+    "https://www.youtube.com/shorts/HULbZ7th8ew": 1797063632.3446343,
+    "yt:video:HULbZ7th8ew": 1797063632.3446343,
+    "title:教育部砸一億推諮商 老師怒批搞錯重點｜ 公共電視 - 尖鋒對話": 1797063632.3446343,
+    "https://www.cna.com.tw/news/afe/202612100207.aspx": 1797063639.0118809,
+    "CNA/2026-12-10/202612100207": 1797063639.0118809,
+    "title:仁寶量子運算新進展 從模擬邁向真實量子電腦驗證": 1797063639.0118809
   },
   "events": [
-    {
-      "key": "國台辦批沈伯洋",
-      "timestamp": 1796800836.7343519
-    },
-    {
-      "key": "丹麥採購奧卡無人艇",
-      "timestamp": 1796803252.2892919
-    },
     {
       "key": "歐洲集體防衛轉型",
       "timestamp": 1796805645.496498
