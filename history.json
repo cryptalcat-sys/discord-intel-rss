@@ -1,18 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view": 1796836888.4657247,
-    "title:小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題": 1796836888.4657247,
-    "https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts": 1796836888.4657736,
-    "title:18張圖表，帶你看2026九合一大選關鍵結果": 1796836888.4657736,
-    "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition": 1796836888.5950613,
-    "https://breakingdefense.com/?p=103223": 1796836888.5950613,
-    "title:Officials from 18 states nominate sites for new US base competition": 1796836888.5950613,
-    "https://www.twz.com/air/once-an-a-10-defender-senator-now-says-it-may-be-time-to-retire-the-warthog": 1796838043.3994493,
-    "https://www.twz.com/?p=6613933": 1796838043.3994493,
-    "title:Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog": 1796838043.3994493,
-    "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s": 1796838043.400125,
-    "https://www.twz.com/?p=6612863": 1796838043.400125,
-    "title:Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s": 1796838043.400125,
     "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan": 1796839255.919199,
     "https://breakingdefense.com/?p=103177": 1796839255.919199,
     "title:SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan": 1796839255.919199,
@@ -1856,17 +1843,12 @@
     "https://www.atlanticcouncil.org/?p=962594": 1797096036.3025842,
     "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1797096036.3025842,
     "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1797096037.6851032,
-    "title:Hug and hope is still Australia’s alliance mantra": 1797096037.6851032
+    "title:Hug and hope is still Australia’s alliance mantra": 1797096037.6851032,
+    "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1797097229.99859,
+    "https://www.twz.com/?p=6614714": 1797097229.99859,
+    "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1797097229.99859
   },
   "events": [
-    {
-      "key": "德軍重建陸軍防空",
-      "timestamp": 1796836874.4756272
-    },
-    {
-      "key": "美國本土新基地選址競標",
-      "timestamp": 1796836890.2810616
-    },
     {
       "key": "美太空軍軌道作戰",
       "timestamp": 1796839294.7589617
