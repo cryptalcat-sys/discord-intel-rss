@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612090239.aspx": 1796817670.6972826,
-    "CNA/2026-12-09/202612090239": 1796817670.6972826,
-    "title:歐盟祭貿易防禦措施 中國：堅決維護自身權益": 1796817670.6972826,
-    "https://www.foreignaffairs.com/united-states/how-slow-ai-race": 1796818842.5925848,
-    "1135858": 1796818842.5925848,
-    "title:How to Slow the AI Race": 1796818842.5925848,
-    "https://www.foreignaffairs.com/iran/irans-dispensable-leaders": 1796818842.5927699,
-    "1135795": 1796818842.5927699,
-    "title:Iran’s Dispensable Leaders": 1796818842.5927699,
-    "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power": 1796818842.5928319,
-    "1135794": 1796818842.5928319,
-    "title:How AI Innovation Becomes Geopolitical Power": 1796818842.5928319,
-    "https://www.foreignaffairs.com/united-states/spheres-influence-delusion": 1796818842.592879,
-    "1135796": 1796818842.592879,
-    "title:The Spheres-of-Influence Delusion": 1796818842.592879,
     "https://www.youtube.com/shorts/cYztQLtJdhI": 1796818845.6657023,
     "yt:video:cYztQLtJdhI": 1796818845.6657023,
     "title:華為5G前車之鑑 封鎖反養出對手?!｜ 公共電視 - 尖鋒對話": 1796818845.6657023,
@@ -1890,17 +1875,14 @@
     "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1797073267.2635257,
     "https://www.cna.com.tw/news/acn/202612120155.aspx": 1797076855.3931658,
     "CNA/2026-12-12/202612120155": 1797076855.3931658,
-    "title:復仇者聯盟5中國預售票房近10億 業界盼帶動低迷電影市場": 1797076855.3931658
+    "title:復仇者聯盟5中國預售票房近10億 業界盼帶動低迷電影市場": 1797076855.3931658,
+    "https://www.piie.com/publications/policy-briefs/2026/north-american-labor-strategy-critical-minerals": 1797078037.410672,
+    "title:A North American labor strategy for critical minerals": 1797078037.410672,
+    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797078044.297506,
+    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797078044.297506,
+    "title:Where does the AfD go next?": 1797078044.297506
   },
   "events": [
-    {
-      "key": "雙城論壇人員審查",
-      "timestamp": 1796817662.6969376
-    },
-    {
-      "key": "歐中貿易防禦措施",
-      "timestamp": 1796817672.6748352
-    },
     {
       "key": "羅馬尼亞採購防空系統",
       "timestamp": 1796818848.438153
