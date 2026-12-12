@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1796808032.3138902,
-    "1135942": 1796808032.3138902,
-    "title:China’s Hidden Cyber Risk": 1796808032.3138902,
-    "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2": 1796808041.8087087,
-    "1135881": 1796808041.8087087,
-    "title:Southeast Asia Is Stuck in the G-2": 1796808041.8087087,
     "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1796808044.7294395,
     "https://warontherocks.com/?p=48795": 1796808044.7294395,
     "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1796808044.7294395,
@@ -1883,13 +1877,24 @@
     "title:A U.S. Foreign Policy for a Multipolar World": 1797066070.582874,
     "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats": 1797066070.5829158,
     "1135943": 1797066070.5829158,
-    "title:America’s Vanishing Diplomats": 1797066070.5829158
+    "title:America’s Vanishing Diplomats": 1797066070.5829158,
+    "https://www.youtube.com/shorts/Ulnvqa4TgZI": 1797067235.1398947,
+    "yt:video:Ulnvqa4TgZI": 1797067235.1398947,
+    "title:Philippine Scholar: We Are Not China’s ‘Tributary Kingdom’ | Taiwan Talks #shorts": 1797067235.1398947,
+    "https://www.foreignaffairs.com/united-states/myth-new-nuclear-age": 1797067237.6215744,
+    "1135915": 1797067237.6215744,
+    "title:The Myth of the New Nuclear Age": 1797067237.6215744,
+    "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics": 1797067237.6216085,
+    "1135916": 1797067237.6216085,
+    "title:The Paranoid Style in Chinese Politics": 1797067237.6216085,
+    "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy": 1797067238.698094,
+    "https://warontherocks.com/?p=48905": 1797067238.698094,
+    "title:The Promise and Peril of Underwater Autonomy": 1797067238.698094,
+    "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms": 1797067238.698188,
+    "https://warontherocks.com/?p=48901": 1797067238.698188,
+    "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1797067238.698188
   },
   "events": [
-    {
-      "key": "中美AI合作與網路安全",
-      "timestamp": 1796808033.8070996
-    },
     {
       "key": "邊緣AI與無人載具通訊",
       "timestamp": 1796808053.4367008
