@@ -1,19 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612090038.aspx": 1796785251.608881,
-    "CNA/2026-12-09/202612090038": 1796785251.608881,
-    "title:日本：中國海警船連續4天駛入釣魚台「領海」": 1796785251.608881,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1796785268.3046436,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1796785268.3046436,
-    "https://www.cna.com.tw/news/acn/202612090046.aspx": 1796785277.9981055,
-    "CNA/2026-12-09/202612090046": 1796785277.9981055,
-    "title:國台辦：雙城論壇12/16日台北舉行 將簽署合作備忘錄": 1796785277.9981055,
-    "https://www.cna.com.tw/news/ait/202612070045.aspx": 1796786437.4904048,
-    "CNA/2026-12-07/202612070045": 1796786437.4904048,
-    "title:AI密碼學研究牽動國安 阿特曼稱美政府有意介入監管": 1796786437.4904048,
-    "https://www.cna.com.tw/news/acn/202612090034.aspx": 1796786439.5891142,
-    "CNA/2026-12-09/202612090034": 1796786439.5891142,
-    "title:前中共湖南省委書記沈曉明落馬被查 港媒：涉及檳榔經濟利益": 1796786439.5891142,
     "https://www.cna.com.tw/news/acn/202612090107.aspx": 1796792455.1791992,
     "CNA/2026-12-09/202612090107": 1796792455.1791992,
     "title:中國公民梁傑財紐約遇襲身亡 人民日報籲不分國籍免於暴力侵害": 1796792455.1791992,
@@ -1914,25 +1900,12 @@
     "https://www.lowyinstitute.org/the-interpreter/climate-finance-is-failing-to-fund-what-s-unbankable": 1797043243.1951933,
     "title:Climate finance is failing to fund what’s unbankable": 1797043243.1951933,
     "https://www.lowyinstitute.org/the-interpreter/defining-terrorism-but-what-about-the-politics": 1797043243.1953373,
-    "title:Defining terrorism, but what about the politics?": 1797043243.1953373
+    "title:Defining terrorism, but what about the politics?": 1797043243.1953373,
+    "https://www.cna.com.tw/news/aopl/202612100093.aspx": 1797049246.114992,
+    "CNA/2026-12-10/202612100093": 1797049246.114992,
+    "title:輝達：未見駭客掌握客戶員工資料 外洩資訊多來自供應商": 1797049246.114992
   },
   "events": [
-    {
-      "key": "釣魚台海警巡航對峙",
-      "timestamp": 1796785255.5053117
-    },
-    {
-      "key": "澳洲能源安全韌性",
-      "timestamp": 1796785269.8660934
-    },
-    {
-      "key": "台北上海雙城論壇",
-      "timestamp": 1796785279.5659049
-    },
-    {
-      "key": "沈曉明落馬被查",
-      "timestamp": 1796786441.168873
-    },
     {
       "key": "紐約中國公民遇襲",
       "timestamp": 1796792456.6866205
