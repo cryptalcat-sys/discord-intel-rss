@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity": 1796851229.8035352,
-    "https://breakingdefense.com/?p=103180": 1796851229.8035352,
-    "title:Space Force developing new plan to expand US launch capacity": 1796851229.8035352,
     "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796851249.5927603,
     "https://news.usni.org/?p=127018": 1796851249.5927603,
     "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796851249.5927603,
@@ -1801,13 +1798,39 @@
     "title:USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific": 1797109261.2759445,
     "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war": 1797109273.965071,
     "https://breakingdefense.com/?p=103472": 1797109273.965071,
-    "title:EU lawmakers reach agreement to create a military Schengen zone in case of war": 1797109273.965071
+    "title:EU lawmakers reach agreement to create a military Schengen zone in case of war": 1797109273.965071,
+    "https://warontherocks.com/what-surprised-us-in-2026": 1797110432.2750754,
+    "https://warontherocks.com/?p=48982": 1797110432.2750754,
+    "title:What Surprised Us in 2026": 1797110432.2750754,
+    "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii": 1797110432.2752473,
+    "https://warontherocks.com/?p=48936": 1797110432.2752473,
+    "title:The Two Zelenskys, Part II": 1797110432.2752473,
+    "https://jamestown.org/strict-governance-the-party-dreams-of-electric-sheep": 1797110439.5233283,
+    "https://jamestown.org/?p=887232": 1797110439.5233283,
+    "title:Strict Governance: The Party Dreams of Electric Sheep": 1797110439.5233283,
+    "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability": 1797110440.014848,
+    "https://www.twz.com/?p=6614777": 1797110440.014848,
+    "title:France Eyes Conventional Medium-Range Ballistic Missile Capability": 1797110440.014848,
+    "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage": 1797110440.0153418,
+    "https://www.twz.com/?p=6613897": 1797110440.0153418,
+    "title:China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage": 1797110440.0153418,
+    "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6": 1797110440.3467884,
+    "https://news.usni.org/?p=126974": 1797110440.3467884,
+    "title:First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6": 1797110440.3467884,
+    "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected": 1797110440.5677218,
+    "https://www.atlanticcouncil.org/?p=964491": 1797110440.5677218,
+    "title:Six charts that show how the US and Mexican auto industries are interconnected": 1797110440.5677218,
+    "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine": 1797110440.5686116,
+    "https://www.atlanticcouncil.org/?p=964313": 1797110440.5686116,
+    "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1797110440.5686116,
+    "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain": 1797110440.568998,
+    "https://www.atlanticcouncil.org/?p=963487": 1797110440.568998,
+    "title:What a right-wing coalition would really mean for Spain": 1797110440.568998,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1797110440.5693657,
+    "https://www.atlanticcouncil.org/?p=963151": 1797110440.5693657,
+    "title:Why Trump’s newest tariffs could stick": 1797110440.5693657
   },
   "events": [
-    {
-      "key": "美軍太空發射能力擴展",
-      "timestamp": 1796851232.03418
-    },
     {
       "key": "美軍協同戰鬥無人機長程飛行",
       "timestamp": 1796851252.1709201
