@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work": 1796854847.34482,
-    "https://news.usni.org/?p=127168": 1796854847.34482,
-    "title:House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work": 1796854847.34482,
-    "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces": 1796854862.7833784,
-    "https://news.usni.org/?p=126956": 1796854862.7833784,
-    "title:Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces": 1796854862.7833784,
-    "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast": 1796854864.7494645,
-    "https://www.twz.com/?p=6613144": 1796854864.7494645,
-    "title:Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast": 1796854864.7494645,
-    "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery": 1796854864.750328,
-    "https://www.twz.com/?p=6611417": 1796854864.750328,
-    "title:New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery": 1796854864.750328,
-    "https://jamestown.org/special-report-from-southern-jordan-the-church-massacre-in-al-karak": 1796854871.0069213,
-    "https://jamestown.org/?p=887264": 1796854871.0069213,
-    "title:Special Report from Southern Jordan: The Church Massacre in Al-Karak": 1796854871.0069213,
     "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1796866831.7238529,
     "title:Beyond the perimeter: The missing dimension of mineral security": 1796866831.7238529,
     "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1796868047.371227,
@@ -1819,13 +1804,21 @@
     "title:Don’t overlook the role of religion in great-power competition": 1797114039.2158885,
     "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns": 1797114040.9723847,
     "https://www.twz.com/?p=6613959": 1797114040.9723847,
-    "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1797114040.9723847
+    "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1797114040.9723847,
+    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/former-australian-pm-kevin-rudd-on-decoding-xi-and-trumps-diplomacy-with-china": 1797115233.1534374,
+    "https://www.atlanticcouncil.org/?p=965725": 1797115233.1534374,
+    "title:Former Australian PM Kevin Rudd on decoding Xi and Trump’s diplomacy with China": 1797115233.1534374,
+    "https://jamestown.org/thailands-deep-south-insurgency-flares-up-again": 1797115239.8717542,
+    "https://jamestown.org/?p=887261": 1797115239.8717542,
+    "title:Thailand’s Deep South Insurgency Flares Up Again": 1797115239.8717542,
+    "https://jamestown.org/sabotage-against-critical-infrastructure-signs-of-threshold-terrorism-in-germany": 1797115239.8718143,
+    "https://jamestown.org/?p=887258": 1797115239.8718143,
+    "title:Sabotage Against Critical Infrastructure: Signs of “Threshold Terrorism” in Germany": 1797115239.8718143,
+    "https://jamestown.org/blas-naval-wing-potential-turning-point-in-the-balochistan-insurgency": 1797115239.87185,
+    "https://jamestown.org/?p=887255": 1797115239.87185,
+    "title:BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency": 1797115239.87185
   },
   "events": [
-    {
-      "key": "美參眾兩院造艦預算案",
-      "timestamp": 1796854854.7809865
-    },
     {
       "key": "CPTPP貿易政策預測性指數",
       "timestamp": 1796871654.8008578
