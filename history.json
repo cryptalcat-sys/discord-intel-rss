@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down": 1796853659.1175706,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/": 1796853659.1175706,
-    "title:Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down": 1796853659.1175706,
-    "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns": 1796853677.4376287,
-    "https://breakingdefense.com/?p=103304": 1796853677.4376287,
-    "title:House, Senate lawmakers propose restricting T-7 training over pressing concerns": 1796853677.4376287,
-    "https://jamestown.org/thailands-deep-south-insurgency-flares-up-again": 1796853692.874377,
-    "https://jamestown.org/?p=887261": 1796853692.874377,
-    "title:Thailand’s Deep South Insurgency Flares Up Again": 1796853692.874377,
-    "https://jamestown.org/sabotage-against-critical-infrastructure-signs-of-threshold-terrorism-in-germany": 1796853692.8744545,
-    "https://jamestown.org/?p=887258": 1796853692.8744545,
-    "title:Sabotage Against Critical Infrastructure: Signs of “Threshold Terrorism” in Germany": 1796853692.8744545,
-    "https://jamestown.org/blas-naval-wing-potential-turning-point-in-the-balochistan-insurgency": 1796853692.8744893,
-    "https://jamestown.org/?p=887255": 1796853692.8744893,
-    "title:BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency": 1796853692.8744893,
-    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/former-australian-pm-kevin-rudd-on-decoding-xi-and-trumps-diplomacy-with-china": 1796854833.51951,
-    "https://www.atlanticcouncil.org/?p=965725": 1796854833.51951,
-    "title:Former Australian PM Kevin Rudd on decoding Xi and Trump’s diplomacy with China": 1796854833.51951,
     "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work": 1796854847.34482,
     "https://news.usni.org/?p=127168": 1796854847.34482,
     "title:House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work": 1796854847.34482,
@@ -1825,21 +1807,21 @@
     "title:Ukraine is now openly mocking Putin as Russia boasts of imaginary victories": 1797112852.971631,
     "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal": 1797112856.8184168,
     "https://www.twz.com/?p=6614732": 1797112856.8184168,
-    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1797112856.8184168
+    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1797112856.8184168,
+    "https://jamestown.org/houthis-seize-mocha-and-expand-war-toward-bab-al-mandab-strait": 1797114036.242005,
+    "https://jamestown.org/?p=887252": 1797114036.242005,
+    "title:Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait": 1797114036.242005,
+    "https://jamestown.org/new-skills-form-basis-of-plas-revised-pre-service-training": 1797114036.2420716,
+    "https://jamestown.org/?p=887243": 1797114036.2420716,
+    "title:New Skills Form Basis of PLA’s Revised Pre-service Training": 1797114036.2420716,
+    "https://www.atlanticcouncil.org/dispatches/dont-overlook-the-role-of-religion-in-great-power-competition": 1797114039.2158885,
+    "https://www.atlanticcouncil.org/?p=965881": 1797114039.2158885,
+    "title:Don’t overlook the role of religion in great-power competition": 1797114039.2158885,
+    "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns": 1797114040.9723847,
+    "https://www.twz.com/?p=6613959": 1797114040.9723847,
+    "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1797114040.9723847
   },
   "events": [
-    {
-      "key": "美軍F16誤擊事件",
-      "timestamp": 1796853666.472962
-    },
-    {
-      "key": "美軍T-7教練機採購與訓練限制",
-      "timestamp": 1796853684.7492886
-    },
-    {
-      "key": "陸克文解析美中外交",
-      "timestamp": 1796854839.1388564
-    },
     {
       "key": "美參眾兩院造艦預算案",
       "timestamp": 1796854854.7809865
