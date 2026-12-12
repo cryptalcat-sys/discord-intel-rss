@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary": 1796822432.9002438,
-    "https://breakingdefense.com/?p=103071": 1796822432.9002438,
-    "title:Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary": 1796822432.9002438,
-    "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware": 1796823647.2165036,
-    "https://breakingdefense.com/?p=103086": 1796823647.2165036,
-    "title:New threats don’t always need new hardware": 1796823647.2165036,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/turkey-africa-and-the-search-for-mutual-benefit": 1796823649.0191638,
-    "https://www.atlanticcouncil.org/?p=964748": 1796823649.0191638,
-    "title:Turkey, Africa, and the search for mutual benefit": 1796823649.0191638,
-    "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization": 1796823651.560066,
-    "https://www.navalnews.com/?p=94788": 1796823651.560066,
-    "title:U.S. Navy Destroyer USS Zumwalt Completes Hypersonic Missile Modernization": 1796823651.560066,
-    "https://www.twz.com/sea/general-atomics-enthusiastic-about-railgun-renaissance-that-goes-beyond-the-united-states": 1796823671.3438857,
-    "https://www.twz.com/?p=6614194": 1796823671.3438857,
-    "title:General Atomics “Enthusiastic” About Railgun Renaissance That Goes Beyond The United States": 1796823671.3438857,
     "https://www.youtube.com/shorts/xo3k-F0tb6c": 1796826030.70705,
     "yt:video:xo3k-F0tb6c": 1796826030.70705,
     "title:Can the U.S. Rebuild trust in Public Health?": 1796826030.70705,
@@ -1883,21 +1868,11 @@
     "title:How AI Innovation Becomes Geopolitical Power": 1797079242.7221084,
     "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797080455.6531928,
     "https://warontherocks.com/?p=48614": 1797080455.6531928,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797080455.6531928
+    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797080455.6531928,
+    "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797084061.7086794,
+    "title:Are the Fed and the ECB drifting apart?": 1797084061.7086794
   },
   "events": [
-    {
-      "key": "霍爾木茲海峽掃雷",
-      "timestamp": 1796822460.2068152
-    },
-    {
-      "key": "朱瓦特級極音速飛彈升級",
-      "timestamp": 1796823660.7605608
-    },
-    {
-      "key": "通用原子電磁砲復興",
-      "timestamp": 1796823672.8488169
-    },
     {
       "key": "美軍防空飛彈海上實彈測試",
       "timestamp": 1796827241.3614998
