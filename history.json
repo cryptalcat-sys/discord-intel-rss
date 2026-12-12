@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/estonia-closes-russian-border-as-baltic-finnish-frontier-hardens": 1796834444.8332279,
-    "https://jamestown.org/?p=887224": 1796834444.8332279,
-    "title:Estonia Closes Russian Border as Baltic–Finnish Frontier Hardens": 1796834444.8332279,
-    "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035": 1796834445.4305754,
-    "https://one.sightlinemg.com/defensenews/?p=88728": 1796834445.4305754,
-    "title:France starts work on ground-launched deep-strike ballistic missile for 2035": 1796834445.4305754,
-    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1796835649.497598,
-    "https://www.atlanticcouncil.org/?p=962594": 1796835649.497598,
-    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1796835649.497598,
-    "https://www.youtube.com/shorts/e_Vb1RMfu3U": 1796835650.5568907,
-    "yt:video:e_Vb1RMfu3U": 1796835650.5568907,
-    "title:The U.S. Government’s Deal to Buy Lukoil’s Assets, Explained": 1796835650.5568907,
-    "https://news.usni.org/2026/11/27/80000-tons-of-liberte": 1796835651.205619,
-    "https://news.usni.org/?p=126863": 1796835651.205619,
-    "title:80,000 Tons of Liberté": 1796835651.205619,
-    "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1796835652.736982,
-    "title:Hug and hope is still Australia’s alliance mantra": 1796835652.736982,
     "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1796836832.8087475,
     "https://www.twz.com/?p=6614714": 1796836832.8087475,
     "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1796836832.8087475,
@@ -1868,13 +1851,12 @@
     "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1797093638.4760978,
     "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1797093639.1255898,
     "https://warontherocks.com/?p=48893": 1797093639.1255898,
-    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797093639.1255898
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797093639.1255898,
+    "https://jamestown.org/russias-war-empowers-ukrainian-women": 1797094853.037621,
+    "https://jamestown.org/?p=887299": 1797094853.037621,
+    "title:Russia’s War Empowers Ukrainian Women": 1797094853.037621
   },
   "events": [
-    {
-      "key": "法軍研發地對地遠程導彈",
-      "timestamp": 1796834447.287217
-    },
     {
       "key": "德軍重建陸軍防空",
       "timestamp": 1796836874.4756272
