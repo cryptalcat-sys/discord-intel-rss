@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/cYztQLtJdhI": 1796818845.6657023,
-    "yt:video:cYztQLtJdhI": 1796818845.6657023,
-    "title:華為5G前車之鑑 封鎖反養出對手?!｜ 公共電視 - 尖鋒對話": 1796818845.6657023,
-    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1796818846.0652966,
-    "https://warontherocks.com/?p=48614": 1796818846.0652966,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1796818846.0652966,
-    "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations": 1796818846.905904,
-    "https://one.sightlinemg.com/defensenews/?p=88714": 1796818846.905904,
-    "title:Romania joins Germany in buying air-defense tech for Black Sea operations": 1796818846.905904,
     "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary": 1796822432.9002438,
     "https://breakingdefense.com/?p=103071": 1796822432.9002438,
     "title:Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary": 1796822432.9002438,
@@ -1880,13 +1871,18 @@
     "title:A North American labor strategy for critical minerals": 1797078037.410672,
     "https://ecfr.eu/article/where-does-the-afd-go-next": 1797078044.297506,
     "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797078044.297506,
-    "title:Where does the AfD go next?": 1797078044.297506
+    "title:Where does the AfD go next?": 1797078044.297506,
+    "https://www.foreignaffairs.com/united-states/how-slow-ai-race": 1797079242.7219372,
+    "1135858": 1797079242.7219372,
+    "title:How to Slow the AI Race": 1797079242.7219372,
+    "https://www.foreignaffairs.com/iran/irans-dispensable-leaders": 1797079242.722071,
+    "1135795": 1797079242.722071,
+    "title:Iran’s Dispensable Leaders": 1797079242.722071,
+    "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power": 1797079242.7221084,
+    "1135794": 1797079242.7221084,
+    "title:How AI Innovation Becomes Geopolitical Power": 1797079242.7221084
   },
   "events": [
-    {
-      "key": "羅馬尼亞採購防空系統",
-      "timestamp": 1796818848.438153
-    },
     {
       "key": "霍爾木茲海峽掃雷",
       "timestamp": 1796822460.2068152
