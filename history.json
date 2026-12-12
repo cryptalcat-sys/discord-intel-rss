@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1796851249.5927603,
-    "https://news.usni.org/?p=127018": 1796851249.5927603,
-    "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1796851249.5927603,
-    "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal": 1796851250.4131606,
-    "https://www.twz.com/?p=6614732": 1796851250.4131606,
-    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1796851250.4131606,
-    "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official": 1796852434.1399355,
-    "https://breakingdefense.com/?p=103216": 1796852434.1399355,
-    "title:As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official": 1796852434.1399355,
     "https://jamestown.org/houthis-seize-mocha-and-expand-war-toward-bab-al-mandab-strait": 1796852450.510217,
     "https://jamestown.org/?p=887252": 1796852450.510217,
     "title:Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait": 1796852450.510217,
@@ -1828,17 +1819,15 @@
     "title:What a right-wing coalition would really mean for Spain": 1797110440.568998,
     "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1797110440.5693657,
     "https://www.atlanticcouncil.org/?p=963151": 1797110440.5693657,
-    "title:Why Trump’s newest tariffs could stick": 1797110440.5693657
+    "title:Why Trump’s newest tariffs could stick": 1797110440.5693657,
+    "https://breakingdefense.com/2026/12/northcom-nominee-grilled-over-handling-of-attacks-on-us-forces-in-middle-east": 1797111636.3213007,
+    "https://breakingdefense.com/?p=103465": 1797111636.3213007,
+    "title:NORTHCOM nominee grilled over handling of attacks on US forces in Middle East": 1797111636.3213007,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/putins-weaponized-history-ignores-ukraines-ancient-european-heritage": 1797111637.3394516,
+    "https://www.atlanticcouncil.org/?p=966027": 1797111637.3394516,
+    "title:Putin’s weaponized history ignores Ukraine’s ancient European heritage": 1797111637.3394516
   },
   "events": [
-    {
-      "key": "美軍協同戰鬥無人機長程飛行",
-      "timestamp": 1796851252.1709201
-    },
-    {
-      "key": "北約接管援烏任務",
-      "timestamp": 1796852441.318097
-    },
     {
       "key": "美軍F16誤擊事件",
       "timestamp": 1796853666.472962
