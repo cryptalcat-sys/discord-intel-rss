@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612090107.aspx": 1796792455.1791992,
-    "CNA/2026-12-09/202612090107": 1796792455.1791992,
-    "title:中國公民梁傑財紐約遇襲身亡 人民日報籲不分國籍免於暴力侵害": 1796792455.1791992,
-    "https://www.cna.com.tw/news/acn/202612090099.aspx": 1796792464.687083,
-    "CNA/2026-12-09/202612090099": 1796792464.687083,
-    "title:陸委會海基會赴陸難 國台辦仍稱積極推動兩岸交流": 1796792464.687083,
     "https://www.cna.com.tw/news/acn/202612090063.aspx": 1796793133.229073,
     "CNA/2026-12-09/202612090063": 1796793133.229073,
     "title:中國文聯作協大會 國台辦：23名台灣代表與會": 1796793133.229073,
@@ -1905,17 +1899,14 @@
     "CNA/2026-12-10/202612100093": 1797049246.114992,
     "title:輝達：未見駭客掌握客戶員工資料 外洩資訊多來自供應商": 1797049246.114992,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1797050434.8573067,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1797050434.8573067
+    "title:Australia’s new energy security agenda appears to miss one big risk": 1797050434.8573067,
+    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1797051657.3874393,
+    "title:Modi in Canada: trade warms, trust lags": 1797051657.3874393,
+    "https://www.cna.com.tw/news/ait/202612120071.aspx": 1797051658.4528124,
+    "CNA/2026-12-12/202612120071": 1797051658.4528124,
+    "title:分析：輝達改採晶片租賃模式 營收轉型同時面臨硬體折舊風險": 1797051658.4528124
   },
   "events": [
-    {
-      "key": "紐約中國公民遇襲",
-      "timestamp": 1796792456.6866205
-    },
-    {
-      "key": "兩岸交流受阻",
-      "timestamp": 1796792472.3407557
-    },
     {
       "key": "中國經濟政策轉向",
       "timestamp": 1796793135.9769773
@@ -2375,6 +2366,10 @@
     {
       "key": "美航母重返日本橫須賀",
       "timestamp": 1797034832.4121342
+    },
+    {
+      "key": "輝達AI晶片租賃轉型",
+      "timestamp": 1797051660.8108406
     }
   ]
 }
