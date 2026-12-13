@@ -1,30 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1796932867.2208521,
-    "https://warontherocks.com/?p=48958": 1796932867.2208521,
-    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1796932867.2208521,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1796932869.5618134,
-    "https://www.atlanticcouncil.org/?p=957097": 1796932869.5618134,
-    "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1796932869.5618134,
-    "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities": 1796932872.8136632,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/": 1796932872.8136632,
-    "title:Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications": 1796932872.8136632,
-    "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east": 1796932882.1513178,
-    "https://breakingdefense.com/?p=103378": 1796932882.1513178,
-    "title:Airbus pushes drone-killer role for Tiger helo after French success in Middle East": 1796932882.1513178,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1796934038.6965685,
-    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1796934038.6965685,
-    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1796934038.6966317,
-    "title:Power, influence and the Australia–Solomon Islands treaty": 1796934038.6966317,
-    "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general": 1796934039.2008839,
-    "https://www.twz.com/?p=6612393": 1796934039.2008839,
-    "title:Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General": 1796934039.2008839,
-    "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026": 1796934041.060486,
-    "https://news.usni.org/?p=127044": 1796934041.060486,
-    "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1796934041.060486,
-    "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia": 1796934041.0610912,
-    "https://news.usni.org/?p=126967": 1796934041.0610912,
-    "title:Attack Boat USS Colorado Wraps Repair Period in Australia": 1796934041.0610912,
     "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1796936459.4089072,
     "https://www.atlanticcouncil.org/?p=965871": 1796936459.4089072,
     "title:How Colombia can keep drone warfare expertise out of cartel hands": 1796936459.4089072,
@@ -1820,13 +1795,12 @@
     "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797192048.3017564,
     "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles": 1797192049.1799343,
     "https://breakingdefense.com/?p=103604": 1797192049.1799343,
-    "title:Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles": 1797192049.1799343
+    "title:Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles": 1797192049.1799343,
+    "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1797193234.827101,
+    "https://breakingdefense.com/?p=103375": 1797193234.827101,
+    "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1797193234.827101
   },
   "events": [
-    {
-      "key": "虎式直升機中東防空升級",
-      "timestamp": 1796932899.9641263
-    },
     {
       "key": "哥倫比亞無人機戰術外流",
       "timestamp": 1796936467.2525756
