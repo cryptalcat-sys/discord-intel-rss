@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1796902840.711355,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1796902840.711355,
-    "title:Ode to joining: The geoeconomic case for a bigger EU": 1796902840.711355,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1796902851.8027654,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1796902851.8027654,
-    "title:How the EU can get enlargement right": 1796902851.8027654,
-    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1796902853.4486837,
-    "https://warontherocks.com/?p=48764": 1796902853.4486837,
-    "title:Where Soldiers Enjoyed Thanksgiving": 1796902853.4486837,
     "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1796906436.9369583,
     "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1796906436.9369583,
     "title:How Beijing drowned out Tusk’s “voice of Europe”": 1796906436.9369583,
@@ -1842,13 +1833,12 @@
     "title:The bear’s new claws: Russia’s military after Ukraine": 1797158441.181233,
     "https://www.cna.com.tw/news/acn/202612130142.aspx": 1797162030.3313744,
     "CNA/2026-12-13/202612130142": 1797162030.3313744,
-    "title:中國電影票房低迷 戲院推出看演唱會、冥想頌缽自救": 1797162030.3313744
+    "title:中國電影票房低迷 戲院推出看演唱會、冥想頌缽自救": 1797162030.3313744,
+    "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1797163261.8187685,
+    "1135857": 1797163261.8187685,
+    "title:It’s Time to Recognize Palestine": 1797163261.8187685
   },
   "events": [
-    {
-      "key": "歐盟東擴地緣經濟",
-      "timestamp": 1796902843.800491
-    },
     {
       "key": "中歐外交博弈圖斯克訪中",
       "timestamp": 1796906438.7627194
