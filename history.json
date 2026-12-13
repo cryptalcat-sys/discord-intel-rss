@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612100307.aspx": 1796907668.4862523,
-    "CNA/2026-12-10/202612100307": 1796907668.4862523,
-    "title:明道、吳克群出席中國文聯大會 梁文傑：可能採取處置": 1796907668.4862523,
     "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis": 1796908844.5751112,
     "https://breakingdefense.com/?p=103281": 1796908844.5751112,
     "title:Air Force aims to slash EW update time in half with new AI, ‘Anubis’": 1796908844.5751112,
@@ -1839,13 +1836,12 @@
     "title:Estonia selects CSG to build nation’s explosives plant": 1797165637.4908817,
     "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797166850.2200546,
     "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797166850.2200546,
-    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797166850.2200546
+    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797166850.2200546,
+    "https://www.navalnews.com/naval-news/2026/12/reconcraft-shipbuilding-expansion-oregon": 1797168037.9025385,
+    "https://www.navalnews.com/?p=94774": 1797168037.9025385,
+    "title:RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest": 1797168037.9025385
   },
   "events": [
-    {
-      "key": "台藝人文聯參會",
-      "timestamp": 1796907675.6216543
-    },
     {
       "key": "美軍AI電子戰系統升級",
       "timestamp": 1796908847.3048887
