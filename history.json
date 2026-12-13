@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines": 1796893255.2393813,
-    "https://www.navalnews.com/?p=94809": 1796893255.2393813,
-    "title:Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines": 1796893255.2393813,
-    "https://www.foreignaffairs.com/united-states/right-way-wield-american-power": 1796893264.9869754,
-    "1135917": 1796893264.9869754,
-    "title:The Right Way to Wield American Power": 1796893264.9869754,
-    "https://www.foreignaffairs.com/united-states/rise-alt-west": 1796893264.9870436,
-    "1135925": 1796893264.9870436,
-    "title:The Rise of the Alt-West": 1796893264.9870436,
     "https://www.youtube.com/shorts/2L7Y9P3UjGo": 1796893274.1807127,
     "yt:video:2L7Y9P3UjGo": 1796893274.1807127,
     "title:美國全面圍堵激起反效果? 中國仍落後｜ 公共電視 - 尖鋒對話": 1796893274.1807127,
@@ -1842,13 +1833,27 @@
     "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797151235.5333822,
     "https://www.youtube.com/shorts/mDtLBqp65bE": 1797151241.6560552,
     "yt:video:mDtLBqp65bE": 1797151241.6560552,
-    "title:走私難防.晶片賣給黑名單 輝達信任度大降｜ 公共電視 - 尖鋒對話": 1797151241.6560552
+    "title:走私難防.晶片賣給黑名單 輝達信任度大降｜ 公共電視 - 尖鋒對話": 1797151241.6560552,
+    "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels": 1797152453.0806024,
+    "https://www.navalnews.com/?p=94827": 1797152453.0806024,
+    "title:Norway Advances Procurement of New Standardized Vessels": 1797152453.0806024,
+    "https://www.youtube.com/shorts/vVfN2BFOO-g": 1797152466.220674,
+    "yt:video:vVfN2BFOO-g": 1797152466.220674,
+    "title:Expert: Taiwan, Japan and Philippines Share Same Security Destiny | Taiwan Talks #shorts": 1797152466.220674,
+    "https://www.youtube.com/shorts/cmawVIS-0no": 1797152466.2207558,
+    "yt:video:cmawVIS-0no": 1797152466.2207558,
+    "title:Philippine Scholar: We Must ‘Stand Up’ to China’s Coercion | Taiwan Talks #shorts": 1797152466.2207558,
+    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797152469.481777,
+    "1135951": 1797152469.481777,
+    "title:How Ukraine Gained the Advantage": 1797152469.481777,
+    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797152469.4818645,
+    "1135952": 1797152469.4818645,
+    "title:Israel’s New Foreign Policy Should Start in Syria": 1797152469.4818645,
+    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797152469.4819317,
+    "1135946": 1797152469.4819317,
+    "title:What’s Really Wrong With Europe’s Economy": 1797152469.4819317
   },
   "events": [
-    {
-      "key": "韓美希三方潛艦合作與在地維修",
-      "timestamp": 1796893256.8892276
-    },
     {
       "key": "兩岸共同打擊犯罪",
       "timestamp": 1796896864.71436
@@ -2140,6 +2145,10 @@
     {
       "key": "中共文藝思想整肅",
       "timestamp": 1797133237.1419811
+    },
+    {
+      "key": "挪威推進造艦採購",
+      "timestamp": 1797152455.066072
     }
   ]
 }
