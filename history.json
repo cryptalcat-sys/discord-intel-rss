@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1796931639.868522,
-    "https://news.usni.org/?p=127178": 1796931639.868522,
-    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1796931639.868522,
     "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1796931656.4873421,
     "https://breakingdefense.com/?p=103375": 1796931656.4873421,
     "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1796931656.4873421,
@@ -1814,7 +1811,13 @@
     "https://news.usni.org/?p=127038": 1797189642.9946797,
     "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1797189642.9946797,
     "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1797189643.3534522,
-    "title:What's next for the EU-UK relationship?": 1797189643.3534522
+    "title:What's next for the EU-UK relationship?": 1797189643.3534522,
+    "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1797190835.3376665,
+    "https://news.usni.org/?p=127072": 1797190835.3376665,
+    "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1797190835.3376665,
+    "https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters": 1797190839.409802,
+    "https://www.twz.com/?p=6615609": 1797190839.409802,
+    "title:China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters": 1797190839.409802
   },
   "events": [
     {
