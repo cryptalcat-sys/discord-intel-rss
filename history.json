@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now": 1796918459.4265544,
-    "title:Cryptocalypse now?": 1796918459.4265544,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/wieslander-on-swedish-tv-2": 1796918460.0045745,
-    "https://www.atlanticcouncil.org/?p=965841": 1796918460.0045745,
-    "title:Wieslander on Swedish TV": 1796918460.0045745,
-    "https://www.twreporter.org/a/bookreview-just-and-unjust-wars-2": 1796918462.5313473,
-    "title:葉浩／政治共同體的自決責任──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（下）": 1796918462.5313473,
-    "https://www.twreporter.org/a/bookreview-just-and-unjust-wars-1": 1796918462.5314062,
-    "title:葉浩／戰爭從來不是道德真空──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（上）": 1796918462.5314062,
     "https://www.youtube.com/shorts/xvSpZK9JbDo": 1796919638.70511,
     "yt:video:xvSpZK9JbDo": 1796919638.70511,
     "title:Rebuilding Trust": 1796919638.70511,
@@ -1786,7 +1777,46 @@
     "title:南海民主礁海域 中國海警公祭南京大屠殺罹難者": 1797169242.3996086,
     "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right": 1797176465.0430894,
     "https://www.atlanticcouncil.org/?p=965762": 1797176465.0430894,
-    "title:AI safety must start with getting ‘safe adoption’ fundamentals right": 1797176465.0430894
+    "title:AI safety must start with getting ‘safe adoption’ fundamentals right": 1797176465.0430894,
+    "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs": 1797177648.4153488,
+    "https://www.navalnews.com/?p=94837": 1797177648.4153488,
+    "title:Taiwan Receives First Two MQ-9B SeaGuardian UAVs": 1797177648.4153488,
+    "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development": 1797177648.415445,
+    "https://www.navalnews.com/?p=94826": 1797177648.415445,
+    "title:Europe’s MMPC Patrol Corvette Enters Stage 2 Development": 1797177648.415445,
+    "https://www.piie.com/blogs/realtime-economics/2026/brazils-public-debt-challenges-are-not-what-you-think": 1797177648.5964804,
+    "title:Brazil's public debt challenges are not what you think": 1797177648.5964804,
+    "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding": 1797177652.691573,
+    "title:Beijing shouldn’t bet on American restraint holding": 1797177652.691573,
+    "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition": 1797177663.4541643,
+    "https://news.usni.org/?p=127109": 1797177663.4541643,
+    "title:GAO Report on Weapon Systems Acquisition": 1797177663.4541643,
+    "https://www.atlanticcouncil.org/dispatches/not-quite-mercenaries-are-russias-foreign-fighters-mercenaries-combatants-or-trafficking-victims": 1797177664.5379303,
+    "https://www.atlanticcouncil.org/?p=965090": 1797177664.5379303,
+    "title:Not quite mercenaries: Are Russia’s foreign fighters mercenaries, combatants, or trafficking victims?": 1797177664.5379303,
+    "https://www.atlanticcouncil.org/dispatches/what-i-saw-in-kyiv-and-how-ukrainians-want-the-war-to-end": 1797177664.5379612,
+    "https://www.atlanticcouncil.org/?p=965178": 1797177664.5379612,
+    "title:What I saw in Kyiv—and how Ukrainians want the war to end": 1797177664.5379612,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power": 1797177664.5380943,
+    "https://www.atlanticcouncil.org/?p=964446": 1797177664.5380943,
+    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1797177664.5380943,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court": 1797177664.5383434,
+    "https://www.atlanticcouncil.org/?p=964413": 1797177664.5383434,
+    "title:De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court": 1797177664.5383434,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/unlocking-the-economic-benefits-of-health-investment-in-latin-america-and-the-caribbean": 1797177664.5388331,
+    "https://www.atlanticcouncil.org/?p=963503": 1797177664.5388331,
+    "title:Unlocking the economic benefits of health investment in Latin America and the Caribbean": 1797177664.5388331,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1797177664.5390763,
+    "https://www.atlanticcouncil.org/?p=963330": 1797177664.5390763,
+    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1797177664.5390763,
+    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1797177665.4031258,
+    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1797177665.4031258,
+    "title:Lost in ratification: How to build support for EU enlargement in France": 1797177665.4031258,
+    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe": 1797177665.4032903,
+    "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/": 1797177665.4032903,
+    "title:After the aftermath: What China’s response to the Shenzhen meeting tells Europe": 1797177665.4032903,
+    "https://www.twreporter.org/a/photo-2026-back-to-the-ritual-site-with-songs-of-pastaay": 1797177666.8778455,
+    "title:祭歌未歇──賽夏族paSta'ay十年大祭": 1797177666.8778455
   },
   "events": [
     {
@@ -2024,6 +2054,10 @@
     {
       "key": "黃岩島海警公祭活動",
       "timestamp": 1797169244.1017163
+    },
+    {
+      "key": "美中台海地緣博弈",
+      "timestamp": 1797177653.9685533
     }
   ]
 }
