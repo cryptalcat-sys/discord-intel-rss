@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612100258.aspx": 1796896863.032479,
-    "CNA/2026-12-10/202612100258": 1796896863.032479,
-    "title:落實兩岸共同打擊犯罪 梁文傑：經雙方協商目前運作順暢": 1796896863.032479,
-    "https://www.cna.com.tw/news/acn/202612100251.aspx": 1796896872.7147682,
-    "CNA/2026-12-10/202612100251": 1796896872.7147682,
-    "title:海基會官員赴陸交流受阻 梁文傑：盼增加日常性互動": 1796896872.7147682,
-    "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine": 1796898039.1245434,
-    "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/": 1796898039.1245434,
-    "title:The bear’s new claws: Russia’s military after Ukraine": 1796898039.1245434,
-    "https://www.cna.com.tw/news/acn/202612100234.aspx": 1796898043.1888418,
-    "CNA/2026-12-10/202612100234": 1796898043.1888418,
-    "title:雙城論壇16日舉行 陸委會：核准100人來台": 1796898043.1888418,
     "https://www.cna.com.tw/news/acn/202612100291.aspx": 1796901645.575437,
     "CNA/2026-12-10/202612100291": 1796901645.575437,
     "title:G20期間美中領導人會晤 梁文傑：政府關注程度高於雙城論壇": 1796901645.575437,
@@ -1848,17 +1836,18 @@
     "title:美國全面圍堵激起反效果? 中國仍落後｜ 公共電視 - 尖鋒對話": 1797154835.1469367,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1797156058.3395185,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1797156058.3395185,
-    "title:The new right’s vision for Europe": 1797156058.3395185
+    "title:The new right’s vision for Europe": 1797156058.3395185,
+    "https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa": 1797157237.9326665,
+    "1135832": 1797157237.9326665,
+    "title:How the Cartels Are Infiltrating Africa": 1797157237.9326665,
+    "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro": 1797157237.932712,
+    "1135831": 1797157237.932712,
+    "title:Europe’s Path to Peace With Russia": 1797157237.932712,
+    "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai": 1797157240.8596058,
+    "https://warontherocks.com/?p=48839": 1797157240.8596058,
+    "title:How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI": 1797157240.8596058
   },
   "events": [
-    {
-      "key": "兩岸共同打擊犯罪",
-      "timestamp": 1796896864.71436
-    },
-    {
-      "key": "海基會官員赴陸受阻",
-      "timestamp": 1796896874.1920557
-    },
     {
       "key": "台北上海雙城論壇",
       "timestamp": 1796898047.5449045
