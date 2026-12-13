@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1796931656.4873421,
-    "https://breakingdefense.com/?p=103375": 1796931656.4873421,
-    "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1796931656.4873421,
     "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1796932867.2208521,
     "https://warontherocks.com/?p=48958": 1796932867.2208521,
     "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1796932867.2208521,
@@ -1817,17 +1814,15 @@
     "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1797190835.3376665,
     "https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters": 1797190839.409802,
     "https://www.twz.com/?p=6615609": 1797190839.409802,
-    "title:China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters": 1797190839.409802
+    "title:China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters": 1797190839.409802,
+    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1797192048.3017564,
+    "https://news.usni.org/?p=127178": 1797192048.3017564,
+    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797192048.3017564,
+    "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles": 1797192049.1799343,
+    "https://breakingdefense.com/?p=103604": 1797192049.1799343,
+    "title:Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles": 1797192049.1799343
   },
   "events": [
-    {
-      "key": "日軍部署極音速滑翔彈",
-      "timestamp": 1796931642.1615536
-    },
-    {
-      "key": "五角大廈造船產業投資風險",
-      "timestamp": 1796931660.8262784
-    },
     {
       "key": "虎式直升機中東防空升級",
       "timestamp": 1796932899.9641263
