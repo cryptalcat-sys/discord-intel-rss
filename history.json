@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis": 1796908844.5751112,
-    "https://breakingdefense.com/?p=103281": 1796908844.5751112,
-    "title:Air Force aims to slash EW update time in half with new AI, ‘Anubis’": 1796908844.5751112,
     "https://www.cna.com.tw/news/acn/202612100347.aspx": 1796911254.2972872,
     "CNA/2026-12-10/202612100347": 1796911254.2972872,
     "title:中央經濟工作會議拉動內需擺首位 分析指成效難見": 1796911254.2972872,
@@ -1839,13 +1836,12 @@
     "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797166850.2200546,
     "https://www.navalnews.com/naval-news/2026/12/reconcraft-shipbuilding-expansion-oregon": 1797168037.9025385,
     "https://www.navalnews.com/?p=94774": 1797168037.9025385,
-    "title:RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest": 1797168037.9025385
+    "title:RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest": 1797168037.9025385,
+    "https://www.cna.com.tw/news/acn/202612130153.aspx": 1797169242.3996086,
+    "CNA/2026-12-13/202612130153": 1797169242.3996086,
+    "title:南海民主礁海域 中國海警公祭南京大屠殺罹難者": 1797169242.3996086
   },
   "events": [
-    {
-      "key": "美軍AI電子戰系統升級",
-      "timestamp": 1796908847.3048887
-    },
     {
       "key": "中國內需政策",
       "timestamp": 1796911263.2847648
@@ -2093,6 +2089,10 @@
     {
       "key": "挪威推進造艦採購",
       "timestamp": 1797152455.066072
+    },
+    {
+      "key": "黃岩島海警公祭活動",
+      "timestamp": 1797169244.1017163
     }
   ]
 }
