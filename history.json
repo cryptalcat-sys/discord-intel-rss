@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1796929270.8563275,
-    "https://news.usni.org/?p=127072": 1796929270.8563275,
-    "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1796929270.8563275,
-    "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say": 1796929276.441893,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/": 1796929276.441893,
-    "title:US Air Force restricts software delivery platform after discovering Chinese code, sources say": 1796929276.441893,
     "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1796931639.868522,
     "https://news.usni.org/?p=127178": 1796931639.868522,
     "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1796931639.868522,
@@ -1783,13 +1777,46 @@
     "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1797184857.9218066,
     "https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official": 1797188457.8692343,
     "https://breakingdefense.com/?p=103535": 1797188457.8692343,
-    "title:Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official": 1797188457.8692343
+    "title:Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official": 1797188457.8692343,
+    "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project": 1797189636.0136757,
+    "https://breakingdefense.com/?p=103396": 1797189636.0136757,
+    "title:UK selects Anduril for Apache drone wingman project": 1797189636.0136757,
+    "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it": 1797189636.0137053,
+    "https://breakingdefense.com/?p=103191": 1797189636.0137053,
+    "title:The US Navy has a shipbuilding problem. Here’s how to start fixing it.": 1797189636.0137053,
+    "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic": 1797189640.6084528,
+    "title:Ukraine’s push for lethality: More than a battlefield tactic": 1797189640.6084528,
+    "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb": 1797189642.1025393,
+    "https://www.twz.com/?p=6615016": 1797189642.1025393,
+    "title:Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents": 1797189642.1025393,
+    "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1797189642.1030211,
+    "https://www.twz.com/?p=6609945": 1797189642.1030211,
+    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1797189642.1030211,
+    "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery": 1797189642.1033165,
+    "https://www.twz.com/?p=6613403": 1797189642.1033165,
+    "title:Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery": 1797189642.1033165,
+    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut": 1797189642.1033487,
+    "https://www.twz.com/?p=6613428": 1797189642.1033487,
+    "title:China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut": 1797189642.1033487,
+    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines": 1797189642.4041672,
+    "https://one.sightlinemg.com/defensenews/?p=88841": 1797189642.4041672,
+    "title:Troops’ pay raises outlined as Congress debates budget | Headlines": 1797189642.4041672,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/outlooks-on-trade-and-ai-at-the-miami-g20-summit": 1797189642.532209,
+    "https://www.atlanticcouncil.org/?p=964358": 1797189642.532209,
+    "title:Outlooks on trade and AI at the Miami G20 Leaders’ summit": 1797189642.532209,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion": 1797189642.532353,
+    "https://www.atlanticcouncil.org/?p=965463": 1797189642.532353,
+    "title:Ukraine’s new army chief helps stem the tide of Russia’s invasion": 1797189642.532353,
+    "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1797189642.532965,
+    "https://www.atlanticcouncil.org/?p=964223": 1797189642.532965,
+    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1797189642.532965,
+    "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1797189642.9946797,
+    "https://news.usni.org/?p=127038": 1797189642.9946797,
+    "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1797189642.9946797,
+    "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1797189643.3534522,
+    "title:What's next for the EU-UK relationship?": 1797189643.3534522
   },
   "events": [
-    {
-      "key": "美軍軟體供應鏈安全",
-      "timestamp": 1796929324.0051904
-    },
     {
       "key": "日軍部署極音速滑翔彈",
       "timestamp": 1796931642.1615536
@@ -1989,6 +2016,10 @@
     {
       "key": "美中台海地緣博弈",
       "timestamp": 1797177653.9685533
+    },
+    {
+      "key": "英國脫歐與歐英關係",
+      "timestamp": 1797189645.5737696
     }
   ]
 }
