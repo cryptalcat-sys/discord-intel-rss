@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/reconcraft-shipbuilding-expansion-oregon": 1796906453.8100333,
-    "https://www.navalnews.com/?p=94774": 1796906453.8100333,
-    "title:RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest": 1796906453.8100333,
-    "https://www.cna.com.tw/news/acn/202612100316.aspx": 1796906465.9750228,
-    "CNA/2026-12-10/202612100316": 1796906465.9750228,
-    "title:中共召開中央經濟工作會議 2027年強調擴大內需與就業": 1796906465.9750228,
-    "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests": 1796906475.802387,
-    "https://one.sightlinemg.com/defensenews/?p=88764": 1796906475.802387,
-    "title:Elbit Systems sells UK drone engine plant following years of anti-Israel protests": 1796906475.802387,
     "https://www.cna.com.tw/news/acn/202612100307.aspx": 1796907668.4862523,
     "CNA/2026-12-10/202612100307": 1796907668.4862523,
     "title:明道、吳克群出席中國文聯大會 梁文傑：可能採取處置": 1796907668.4862523,
@@ -1845,25 +1836,12 @@
     "title:How the EU can get enlargement right": 1797164442.0657454,
     "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant": 1797165637.4908817,
     "https://one.sightlinemg.com/defensenews/?p=88815": 1797165637.4908817,
-    "title:Estonia selects CSG to build nation’s explosives plant": 1797165637.4908817
+    "title:Estonia selects CSG to build nation’s explosives plant": 1797165637.4908817,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797166850.2200546,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797166850.2200546,
+    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797166850.2200546
   },
   "events": [
-    {
-      "key": "中歐外交博弈圖斯克訪中",
-      "timestamp": 1796906438.7627194
-    },
-    {
-      "key": "美軍工造船產能擴張",
-      "timestamp": 1796906455.4733365
-    },
-    {
-      "key": "中共中央經濟工作會議",
-      "timestamp": 1796906467.431813
-    },
-    {
-      "key": "艾比特出售英國無人機廠",
-      "timestamp": 1796906477.8014126
-    },
     {
       "key": "台藝人文聯參會",
       "timestamp": 1796907675.6216543
