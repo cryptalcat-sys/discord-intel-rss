@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay": 1796869239.4883666,
-    "https://www.twz.com/?p=6611769": 1796869239.4883666,
-    "title:YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay": 1796869239.4883666,
     "https://www.cna.com.tw/news/aopl/202612080041.aspx": 1796870451.5888987,
     "CNA/2026-12-08/202612080041": 1796870451.5888987,
     "title:英祭重罰護兒少 2027年起擬禁16歲以下使用臉書和IG": 1796870451.5888987,
@@ -1805,7 +1802,38 @@
     "https://www.atlanticcouncil.org/?p=966050": 1797118839.3095882,
     "title:What Israel’s new Eisenkot government means for the region and the world": 1797118839.3095882,
     "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1797127249.511415,
-    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1797127249.511415
+    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1797127249.511415,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1797128434.6223457,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1797128434.6223457,
+    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1797128434.6223457,
+    "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled": 1797128435.346806,
+    "https://www.twz.com/?p=6613203": 1797128435.346806,
+    "title:Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled": 1797128435.346806,
+    "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program": 1797128437.3514214,
+    "https://news.usni.org/?p=127024": 1797128437.3514214,
+    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1797128437.3514214,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/eisenkot-is-on-the-verge-of-becoming-israels-next-prime-minister-now-what": 1797128439.7966392,
+    "https://www.atlanticcouncil.org/?p=964872": 1797128439.7966392,
+    "title:Eisenkot is on the verge of becoming Israel’s next prime minister. Now what?": 1797128439.7966392,
+    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1797128439.7980237,
+    "https://www.atlanticcouncil.org/?p=963244": 1797128439.7980237,
+    "title:What Trump should do next about Iran": 1797128439.7980237,
+    "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1797128441.354978,
+    "title:Beyond the perimeter: The missing dimension of mineral security": 1797128441.354978,
+    "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1797128441.3552308,
+    "title:As billions flow to deterrence, conflict prevention waits its turn": 1797128441.3552308,
+    "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1797128441.355367,
+    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1797128441.355367,
+    "https://www.lowyinstitute.org/the-interpreter/when-violence-is-the-objective-rethinking-prevention": 1797128441.3557448,
+    "title:When violence is the objective: rethinking prevention": 1797128441.3557448,
+    "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1797128441.3564775,
+    "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1797128441.3564775,
+    "https://www.cna.com.tw/news/ait/202612110046.aspx": 1797128442.661377,
+    "CNA/2026-12-11/202612110046": 1797128442.661377,
+    "title:德州電網營運商審查後 取消18項資料中心專案資格": 1797128442.661377,
+    "https://www.cna.com.tw/news/acn/202612130017.aspx": 1797128444.0881193,
+    "CNA/2026-12-13/202612130017": 1797128444.0881193,
+    "title:兩岸電影交流持續 朱延平談台藝人赴陸「要知分寸」": 1797128444.0881193
   },
   "events": [
     {
@@ -2107,6 +2135,10 @@
     {
       "key": "美潛艦西太平洋放無人載具",
       "timestamp": 1797109263.927167
+    },
+    {
+      "key": "兩岸電影交流分寸",
+      "timestamp": 1797128445.9312413
     }
   ]
 }
