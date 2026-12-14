@@ -1813,7 +1813,12 @@
     "title:Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake": 1797270043.9186885,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1797270045.0746384,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1797270045.0746384,
-    "title:China Wants to Build the JF-17 of the Stealth Age": 1797270045.0746384
+    "title:China Wants to Build the JF-17 of the Stealth Age": 1797270045.0746384,
+    "https://www.piie.com/blogs/realtime-economics/2026/ai-and-jobs-so-far-narrow-shock": 1797271254.5843754,
+    "title:AI and Jobs So Far: A Narrow Shock": 1797271254.5843754,
+    "https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules": 1797271263.485373,
+    "https://www.atlanticcouncil.org/?p=966268": 1797271263.485373,
+    "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797271263.485373
   },
   "events": [
     {
@@ -1963,6 +1968,10 @@
     {
       "key": "美軍基地基礎動員與後勤",
       "timestamp": 1797268860.6581154
+    },
+    {
+      "key": "歐盟雲主權立法",
+      "timestamp": 1797271277.9179614
     }
   ]
 }
