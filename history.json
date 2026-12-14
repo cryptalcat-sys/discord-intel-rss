@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612110085.aspx": 1796967634.2129714,
-    "CNA/2026-12-11/202612110085": 1796967634.2129714,
-    "title:Anthropic示警自動化研發風險 批科技巨頭不懂AI本質": 1796967634.2129714,
     "https://www.lowyinstitute.org/the-interpreter/singapore-and-japan-at-60-ageing-well-together": 1796968853.0499444,
     "title:Singapore and Japan at 60: Ageing well together": 1796968853.0499444,
     "https://www.cna.com.tw/news/ait/202612090166.aspx": 1796973641.0382779,
@@ -1783,13 +1780,22 @@
     "title:香港也要學習中共20屆五中全會精神": 1797225641.2825794,
     "https://www.cna.com.tw/news/acn/202612140085.aspx": 1797225650.7528195,
     "CNA/2026-12-14/202612140085": 1797225650.7528195,
-    "title:甘肅會寧強震釀死傷 陸委會表慰問": 1797225650.7528195
+    "title:甘肅會寧強震釀死傷 陸委會表慰問": 1797225650.7528195,
+    "https://www.cna.com.tw/news/acn/202612140071.aspx": 1797226841.0630326,
+    "CNA/2026-12-14/202612140071": 1797226841.0630326,
+    "title:習近平會德總理後 中國商務部將ASML德國供應商解除管制": 1797226841.0630326,
+    "https://www.cna.com.tw/news/ait/202612120086.aspx": 1797226850.8643053,
+    "CNA/2026-12-12/202612120086": 1797226850.8643053,
+    "title:英國再發5張離岸碳封存新執照 封存量上看3億噸": 1797226850.8643053,
+    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1797226852.417122,
+    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1797226852.417122,
+    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1797226852.417122,
+    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1797226852.909735,
+    "title:A narrow G20 agenda needs its own Plaza Accord": 1797226852.909735,
+    "https://www.lowyinstitute.org/the-interpreter/what-will-china-learn-from-australia-solomon-islands-treaty": 1797226852.9108477,
+    "title:What will China learn from the Australia–Solomon Islands treaty?": 1797226852.9108477
   },
   "events": [
-    {
-      "key": "AI自動化研發風險",
-      "timestamp": 1796967635.976507
-    },
     {
       "key": "習近平出席G20峰會",
       "timestamp": 1796979654.1849904
@@ -1957,6 +1963,10 @@
     {
       "key": "甘肅會寧震災慰問",
       "timestamp": 1797225651.8911548
+    },
+    {
+      "key": "中德晶片供應鏈解禁",
+      "timestamp": 1797226842.6779811
     }
   ]
 }
