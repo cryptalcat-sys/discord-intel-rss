@@ -1830,7 +1830,13 @@
     "title:Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil": 1797277241.1775029,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1797277246.0603442,
     "https://www.atlanticcouncil.org/?p=964354": 1797277246.0603442,
-    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1797277246.0603442
+    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1797277246.0603442,
+    "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force": 1797278460.029422,
+    "https://breakingdefense.com/?p=103722": 1797278460.029422,
+    "title:Space firm Katalyst to demo on-orbit fuel depot for Space Force": 1797278460.029422,
+    "https://www.atlanticcouncil.org/dispatches/haitis-gangs-are-losing-ground-washington-should-help-turn-that-momentum-into-elections": 1797278486.8027232,
+    "https://www.atlanticcouncil.org/?p=966317": 1797278486.8027232,
+    "title:Haiti’s gangs are losing ground. Washington should help turn that momentum into elections.": 1797278486.8027232
   },
   "events": [
     {
@@ -1984,6 +1990,14 @@
     {
       "key": "美航母重返日本母港",
       "timestamp": 1797276053.2032976
+    },
+    {
+      "key": "太空燃料補給站",
+      "timestamp": 1797278471.9825509
+    },
+    {
+      "key": "海地黑幫勢力與大選推進",
+      "timestamp": 1797278493.0094528
     }
   ]
 }
