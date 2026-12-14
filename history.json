@@ -1,19 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute": 1797008686.8227863,
-    "https://news.usni.org/?p=127119": 1797008686.8227863,
-    "title:Chinese, Philippine Cutters Spar in Luzon Strait Dispute": 1797008686.8227863,
-    "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon": 1797008686.8233864,
-    "https://news.usni.org/?p=126989": 1797008686.8233864,
-    "title:Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon": 1797008686.8233864,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/cbdc-tracker-cited-in-imf-policy-paper-on-which-countries-are-developing-digital-currencies": 1797009635.4245007,
-    "https://www.atlanticcouncil.org/?p=962259": 1797009635.4245007,
-    "title:CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies": 1797009635.4245007,
-    "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake": 1797009637.8365722,
-    "https://one.sightlinemg.com/defensenews/?p=88829": 1797009637.8365722,
-    "title:Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake": 1797009637.8365722,
-    "https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes": 1797009658.3495,
-    "title:陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？": 1797009658.3495,
     "https://jamestown.org/lessons-learned-from-russias-war-against-ukraine-the-case-of-sweden": 1797013237.8563507,
     "https://jamestown.org/?p=887305": 1797013237.8563507,
     "title:Lessons Learned From Russia’s War Against Ukraine: The Case of Sweden": 1797013237.8563507,
@@ -1778,13 +1764,37 @@
     "title:Braw in The Irish Times on Ireland’s vulnerability to undersea war": 1797267719.2262294,
     "https://www.atlanticcouncil.org/commentary/braw-in-the-scotsman-on-scotlands-undersea-defenses": 1797267719.2263947,
     "https://www.atlanticcouncil.org/?p=966570": 1797267719.2263947,
-    "title:Braw in The Scotsman on Scotland’s undersea defenses": 1797267719.2263947
+    "title:Braw in The Scotsman on Scotland’s undersea defenses": 1797267719.2263947,
+    "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show": 1797268834.373336,
+    "https://news.usni.org/?p=127185": 1797268834.373336,
+    "title:PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show": 1797268834.373336,
+    "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles": 1797268834.6000443,
+    "https://one.sightlinemg.com/defensenews/?p=88823": 1797268834.6000443,
+    "title:German parliament approves €3 billion in military purchases, mostly Patriot missiles": 1797268834.6000443,
+    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1797268834.790672,
+    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1797268834.790672,
+    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1797268834.7909007,
+    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1797268834.7909007,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami": 1797268835.1228266,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/": 1797268835.1228266,
+    "title:Shock treatment: What Europeans should tell Xi in Miami": 1797268835.1228266,
+    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe": 1797268835.1232836,
+    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/": 1797268835.1232836,
+    "title:Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe": 1797268835.1232836,
+    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive": 1797268835.1233199,
+    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/": 1797268835.1233199,
+    "title:The jungle playbook: How the EU can adapt to survive": 1797268835.1233199,
+    "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda": 1797268835.7592266,
+    "https://breakingdefense.com/?p=103700": 1797268835.7592266,
+    "title:From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda": 1797268835.7592266,
+    "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land": 1797268856.294229,
+    "https://breakingdefense.com/?p=103211": 1797268856.294229,
+    "title:The Pentagon’s next base needs more than land": 1797268856.294229,
+    "https://www.atlanticcouncil.org/news/transcripts/us-senator-chris-coons-fixing-trade-relationships-with-allies-is-the-first-job-for-the-new-congress": 1797268870.35557,
+    "https://www.atlanticcouncil.org/?p=966153": 1797268870.35557,
+    "title:US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress": 1797268870.35557
   },
   "events": [
-    {
-      "key": "義國防企增持應對收購",
-      "timestamp": 1797009639.814007
-    },
     {
       "key": "瑞典加入北約",
       "timestamp": 1797013278.6842995
@@ -1924,6 +1934,14 @@
     {
       "key": "英航母女王號演訓",
       "timestamp": 1797267702.6412754
+    },
+    {
+      "key": "美海軍造船廠維修量能",
+      "timestamp": 1797268848.2938998
+    },
+    {
+      "key": "美軍基地基礎動員與後勤",
+      "timestamp": 1797268860.6581154
     }
   ]
 }
