@@ -1793,7 +1793,10 @@
     "title:Taiwan’s Political and Security Future": 1797213660.1307125,
     "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding": 1797214842.993476,
     "https://breakingdefense.com/?p=103664": 1797214842.993476,
-    "title:Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding": 1797214842.993476
+    "title:Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding": 1797214842.993476,
+    "https://www.cna.com.tw/news/acn/202612140048.aspx": 1797219647.945511,
+    "CNA/2026-12-14/202612140048": 1797219647.945511,
+    "title:美媒：陳吉寧落馬與上海AI發展路線悖離中央有關": 1797219647.945511
   },
   "events": [
     {
@@ -1959,6 +1962,10 @@
     {
       "key": "烏和談公投風險",
       "timestamp": 1797210089.3474233
+    },
+    {
+      "key": "上海書記陳吉寧落馬",
+      "timestamp": 1797219649.294434
     }
   ]
 }
