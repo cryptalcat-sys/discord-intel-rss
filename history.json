@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights": 1797016834.401651,
-    "https://breakingdefense.com/?p=103503": 1797016834.401651,
-    "title:From orbit to operations: Turning space intelligence into actionable insights": 1797016834.401651,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1797016835.014913,
-    "https://www.atlanticcouncil.org/?p=964354": 1797016835.014913,
-    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1797016835.014913,
-    "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts": 1797016836.4524856,
-    "https://www.twz.com/?p=6614275": 1797016836.4524856,
-    "title:Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts": 1797016836.4524856,
     "https://www.atlanticcouncil.org/commentary/braw-in-bbc-on-how-ai-helps-track-russias-shadow-fleet": 1797020433.369853,
     "https://www.atlanticcouncil.org/?p=966338": 1797020433.369853,
     "title:Braw in BBC on how AI helps track Russia’s shadow fleet": 1797020433.369853,
@@ -1802,7 +1793,29 @@
     "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797271263.485373,
     "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program": 1797274853.3927255,
     "https://www.twz.com/?p=6615979": 1797274853.3927255,
-    "title:F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program": 1797274853.3927255
+    "title:F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program": 1797274853.3927255,
+    "https://jamestown.org/lessons-learned-from-russias-war-against-ukraine-the-case-of-sweden": 1797276032.1933992,
+    "https://jamestown.org/?p=887305": 1797276032.1933992,
+    "title:Lessons Learned From Russia’s War Against Ukraine: The Case of Sweden": 1797276032.1933992,
+    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan": 1797276032.3037913,
+    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan/": 1797276032.3037913,
+    "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1797276032.3037913,
+    "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026": 1797276033.5692825,
+    "https://news.usni.org/?p=127239": 1797276033.5692825,
+    "title:USNI News Fleet and Marine Tracker: Dec. 14, 2026": 1797276033.5692825,
+    "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026": 1797276044.9754174,
+    "https://news.usni.org/?p=127192": 1797276044.9754174,
+    "title:USNI News Western Pacific Pulse: Dec. 11, 2026": 1797276044.9754174,
+    "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran": 1797276050.2491193,
+    "https://www.twz.com/?p=6615889": 1797276050.2491193,
+    "title:Navy’s Only Forward-Deployed Carrier USS George Washington Returns To Japan After Combat Ops Against Iran": 1797276050.2491193,
+    "https://www.atlanticcouncil.org/content-series/inflection-points/a-divided-america-confronts-a-dangerous-world": 1797276061.5182292,
+    "https://www.atlanticcouncil.org/?p=963292": 1797276061.5182292,
+    "title:A divided America confronts a dangerous world": 1797276061.5182292,
+    "https://www.lowyinstitute.org/the-interpreter/nuclear-ambitions-unresolved-waste": 1797276061.933189,
+    "title:Nuclear ambitions, unresolved waste": 1797276061.933189,
+    "https://www.lowyinstitute.org/the-interpreter/china-and-the-iran-war-peacemaker-or-profiteer": 1797276061.9333706,
+    "title:China and the Iran War: Peacemaker or Profiteer?": 1797276061.9333706
   },
   "events": [
     {
@@ -1948,6 +1961,14 @@
     {
       "key": "F-15EX指揮無人機實彈射擊",
       "timestamp": 1797274859.9482446
+    },
+    {
+      "key": "美軍航艦部署動態",
+      "timestamp": 1797276036.9749286
+    },
+    {
+      "key": "美航母重返日本母港",
+      "timestamp": 1797276053.2032976
     }
   ]
 }
