@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030": 1796988039.1450846,
-    "https://www.navalnews.com/?p=94778": 1796988039.1450846,
-    "title:Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount": 1796988039.1450846,
     "https://www.cna.com.tw/news/acn/202612110230.aspx": 1796988050.8797357,
     "CNA/2026-12-11/202612110230": 1796988050.8797357,
     "title:誘台人赴中貸款免還疑騙貸 海基會未接獲相關求助": 1796988050.8797357,
@@ -1794,13 +1791,12 @@
     "title:George Washington’s Thanksgiving Proclamation": 1797243634.9173386,
     "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power": 1797246058.5570915,
     "https://www.atlanticcouncil.org/?p=966160": 1797246058.5570915,
-    "title:Algeria, the reluctant middle power": 1797246058.5570915
+    "title:Algeria, the reluctant middle power": 1797246058.5570915,
+    "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch": 1797247234.6994557,
+    "https://one.sightlinemg.com/defensenews/?p=88806": 1797247234.6994557,
+    "title:Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch": 1797247234.6994557
   },
   "events": [
-    {
-      "key": "法艦爭取比利時訂單",
-      "timestamp": 1796988040.6348617
-    },
     {
       "key": "兩岸金融詐騙防範",
       "timestamp": 1796988053.8310707
