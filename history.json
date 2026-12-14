@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement": 1797003633.0872855,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/": 1797003633.0872855,
-    "title:Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement": 1797003633.0872855,
     "https://www.atlanticcouncil.org/blogs/geotech-cues/will-a-million-more-satellites-end-astronomys-golden-age": 1797003654.0432336,
     "https://www.atlanticcouncil.org/?p=964199": 1797003654.0432336,
     "title:Will a million more satellites end astronomy’s golden age?": 1797003654.0432336,
@@ -1788,17 +1785,21 @@
     "title:Mohannad Rajab": 1797260470.1993554,
     "https://www.youtube.com/shorts/Qa01A1A2e_I": 1797261639.214568,
     "yt:video:Qa01A1A2e_I": 1797261639.214568,
-    "title:South Korea’s Economic Resilience": 1797261639.214568
+    "title:South Korea’s Economic Resilience": 1797261639.214568,
+    "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo": 1797262832.783689,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/": 1797262832.783689,
+    "title:Replacing Trump-class battleships with destroyers would save $66 billion: CBO": 1797262832.783689,
+    "https://www.atlanticcouncil.org/uncategorized/braw-in-tagesspiegel-on-undersea-hybrid-war": 1797262843.2733996,
+    "https://www.atlanticcouncil.org/?p=965346": 1797262843.2733996,
+    "title:Braw in Tagesspiegel on undersea hybrid war": 1797262843.2733996,
+    "https://www.atlanticcouncil.org/commentary/braw-in-dw-news-on-russias-shadow-fleet": 1797262843.2734346,
+    "https://www.atlanticcouncil.org/?p=965344": 1797262843.2734346,
+    "title:Braw in DW News on Russia’s shadow fleet": 1797262843.2734346,
+    "https://www.atlanticcouncil.org/commentary/braw-in-unherd-on-russias-undersea-threat-to-britain": 1797262843.2738085,
+    "https://www.atlanticcouncil.org/?p=965345": 1797262843.2738085,
+    "title:Braw in UnHerd on Russia’s undersea threat to Britain": 1797262843.2738085
   },
   "events": [
-    {
-      "key": "美軍戰艦預算調整",
-      "timestamp": 1797002475.8358045
-    },
-    {
-      "key": "洛馬無人機群演習",
-      "timestamp": 1797003640.5224442
-    },
     {
       "key": "中美國防部會晤",
       "timestamp": 1797003665.573677
