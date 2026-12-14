@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612090274.aspx": 1796984446.273623,
-    "CNA/2026-12-09/202612090274": 1796984446.273623,
-    "title:Google發表新圖像模型 可一鍵去背精準修圖": 1796984446.273623,
-    "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch": 1796985644.258645,
-    "https://one.sightlinemg.com/defensenews/?p=88806": 1796985644.258645,
-    "title:Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch": 1796985644.258645,
     "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030": 1796988039.1450846,
     "https://www.navalnews.com/?p=94778": 1796988039.1450846,
     "title:Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount": 1796988039.1450846,
@@ -1797,7 +1791,10 @@
     "title:The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security": 1797243634.9172566,
     "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1797243634.9173386,
     "https://warontherocks.com/?p=48724": 1797243634.9173386,
-    "title:George Washington’s Thanksgiving Proclamation": 1797243634.9173386
+    "title:George Washington’s Thanksgiving Proclamation": 1797243634.9173386,
+    "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power": 1797246058.5570915,
+    "https://www.atlanticcouncil.org/?p=966160": 1797246058.5570915,
+    "title:Algeria, the reluctant middle power": 1797246058.5570915
   },
   "events": [
     {
@@ -1971,6 +1968,10 @@
     {
       "key": "江西高官落馬",
       "timestamp": 1797242507.708871
+    },
+    {
+      "key": "阿爾及利亞外交轉向",
+      "timestamp": 1797246059.9176707
     }
   ]
 }
