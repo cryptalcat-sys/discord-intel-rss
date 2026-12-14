@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/EwkWt_0kwO4": 1796980857.9496806,
-    "yt:video:EwkWt_0kwO4": 1796980857.9496806,
-    "title:Expert: Southeast Asia Seeks To Coexist With China Without Being Bullied | Taiwan Talks #shorts": 1796980857.9496806,
-    "https://www.youtube.com/shorts/RoL3PIse_wM": 1796980857.9497147,
-    "yt:video:RoL3PIse_wM": 1796980857.9497147,
-    "title:Why Taiwan-Japan Cooperation Matters to the First Island Chain | Taiwan Talks #shorts": 1796980857.9497147,
-    "https://www.youtube.com/shorts/hm0m41JckOU": 1796980857.9497476,
-    "yt:video:hm0m41JckOU": 1796980857.9497476,
-    "title:Scholar: China Pushing Manila Closer to US | Taiwan Talks #shorts": 1796980857.9497476,
-    "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market": 1796982043.2191947,
-    "https://warontherocks.com/?p=48928": 1796982043.2191947,
-    "title:The Arsenal of Democracy Needs the Credit Market": 1796982043.2191947,
-    "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously": 1796982043.2194078,
-    "https://warontherocks.com/?p=48848": 1796982043.2194078,
-    "title:Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.": 1796982043.2194078,
-    "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda": 1796982047.6462786,
-    "https://www.navalnews.com/?p=94861": 1796982047.6462786,
-    "title:France Launches NCM Mk2 Naval Cruise Missile Program with MBDA": 1796982047.6462786,
     "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal": 1796983259.8485224,
     "https://warontherocks.com/?p=48857": 1796983259.8485224,
     "title:Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal": 1796983259.8485224,
@@ -1755,13 +1737,20 @@
     "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1797240049.1179237,
     "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl": 1797240050.9080646,
     "1135870": 1797240050.9080646,
-    "title:The New MAD": 1797240050.9080646
+    "title:The New MAD": 1797240050.9080646,
+    "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster": 1797241235.5893683,
+    "https://www.navalnews.com/?p=94739": 1797241235.5893683,
+    "title:SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations": 1797241235.5893683,
+    "https://www.youtube.com/shorts/4SwhkXU8hUg": 1797241236.4979303,
+    "yt:video:4SwhkXU8hUg": 1797241236.4979303,
+    "title:短影音.3C育兒 專注力耐心下降難忍挫折｜ 公共電視 - 尖鋒對話": 1797241236.4979303,
+    "https://www.twreporter.org/a/interview-barbara-demick": 1797241238.8622994,
+    "title:從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌": 1797241238.8622994,
+    "https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions": 1797241246.13428,
+    "1135957": 1797241246.13428,
+    "title:The Real Purpose of Russia Sanctions": 1797241246.13428
   },
   "events": [
-    {
-      "key": "法軍艦載巡弋飛彈研發",
-      "timestamp": 1796982049.5638156
-    },
     {
       "key": "法艦爭取比利時訂單",
       "timestamp": 1796988040.6348617
@@ -1925,6 +1914,10 @@
     {
       "key": "出雲號航母化改裝",
       "timestamp": 1797238866.092039
+    },
+    {
+      "key": "俄烏戰爭與經濟制裁",
+      "timestamp": 1797241248.0035133
     }
   ]
 }
