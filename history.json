@@ -1,27 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612090085.aspx": 1796961655.78363,
-    "CNA/2026-12-09/202612090085": 1796961655.78363,
-    "title:Google台灣今年度搜尋榜出爐 世足居首Gemini衝第2": 1796961655.78363,
-    "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test": 1796962834.2941241,
-    "https://www.twz.com/?p=6612131": 1796962834.2941241,
-    "title:Pentagon “Aware” Of Chinese Space-Based Weapon Test": 1796962834.2941241,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1796962835.127331,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1796962835.127331,
-    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1796962835.127331,
-    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1796962840.3185267,
-    "title:A narrow G20 agenda needs its own Plaza Accord": 1796962840.3185267,
-    "https://www.lowyinstitute.org/the-interpreter/what-will-china-learn-from-australia-solomon-islands-treaty": 1796962840.31945,
-    "title:What will China learn from the Australia–Solomon Islands treaty?": 1796962840.31945,
-    "https://www.cna.com.tw/news/aopl/202612080029.aspx": 1796962840.6499238,
-    "CNA/2026-12-08/202612080029": 1796962840.6499238,
-    "title:輝達醜聞延燒 美國會擬推3法案加嚴對中晶片管制": 1796962840.6499238,
-    "https://www.cna.com.tw/news/acn/202612110081.aspx": 1796962840.7537448,
-    "CNA/2026-12-11/202612110081": 1796962840.7537448,
-    "title:雙城論壇上海台辦未獲准來台 蔣萬安：不希望美中不足": 1796962840.7537448,
-    "https://www.cna.com.tw/news/acn/202612110059.aspx": 1796962845.0218956,
-    "CNA/2026-12-11/202612110059": 1796962845.0218956,
-    "title:王毅會晤法外長、幕安會主席 強調務實合作多邊主義": 1796962845.0218956,
     "https://www.cna.com.tw/news/ait/202612110085.aspx": 1796967634.2129714,
     "CNA/2026-12-11/202612110085": 1796967634.2129714,
     "title:Anthropic示警自動化研發風險 批科技巨頭不懂AI本質": 1796967634.2129714,
@@ -1796,13 +1774,18 @@
     "title:Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding": 1797214842.993476,
     "https://www.cna.com.tw/news/acn/202612140048.aspx": 1797219647.945511,
     "CNA/2026-12-14/202612140048": 1797219647.945511,
-    "title:美媒：陳吉寧落馬與上海AI發展路線悖離中央有關": 1797219647.945511
+    "title:美媒：陳吉寧落馬與上海AI發展路線悖離中央有關": 1797219647.945511,
+    "https://www.cna.com.tw/news/ahel/202612140078.aspx": 1797225641.1820257,
+    "CNA/2026-12-14/202612140078": 1797225641.1820257,
+    "title:LINE TODAY年度熱門新聞榜 美伊開戰能源危機居首": 1797225641.1820257,
+    "https://www.cna.com.tw/news/acn/202612140088.aspx": 1797225641.2825794,
+    "CNA/2026-12-14/202612140088": 1797225641.2825794,
+    "title:香港也要學習中共20屆五中全會精神": 1797225641.2825794,
+    "https://www.cna.com.tw/news/acn/202612140085.aspx": 1797225650.7528195,
+    "CNA/2026-12-14/202612140085": 1797225650.7528195,
+    "title:甘肅會寧強震釀死傷 陸委會表慰問": 1797225650.7528195
   },
   "events": [
-    {
-      "key": "中法外交與多邊合作",
-      "timestamp": 1796962846.9197028
-    },
     {
       "key": "AI自動化研發風險",
       "timestamp": 1796967635.976507
@@ -1966,6 +1949,14 @@
     {
       "key": "上海書記陳吉寧落馬",
       "timestamp": 1797219649.294434
+    },
+    {
+      "key": "香港學習五中全會",
+      "timestamp": 1797225642.7524846
+    },
+    {
+      "key": "甘肅會寧震災慰問",
+      "timestamp": 1797225651.8911548
     }
   ]
 }
