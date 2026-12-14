@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/4SwhkXU8hUg": 1796979683.6137445,
-    "yt:video:4SwhkXU8hUg": 1796979683.6137445,
-    "title:短影音.3C育兒 專注力耐心下降難忍挫折｜ 公共電視 - 尖鋒對話": 1796979683.6137445,
-    "https://www.twreporter.org/a/interview-barbara-demick": 1796980835.1499608,
-    "title:從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌": 1796980835.1499608,
-    "https://www.cna.com.tw/news/acn/202612110119.aspx": 1796980835.8997803,
-    "CNA/2026-12-11/202612110119": 1796980835.8997803,
-    "title:中國全國婦聯有新主管 于立軍任中共統戰部副部長": 1796980835.8997803,
     "https://www.youtube.com/shorts/EwkWt_0kwO4": 1796980857.9496806,
     "yt:video:EwkWt_0kwO4": 1796980857.9496806,
     "title:Expert: Southeast Asia Seeks To Coexist With China Without Being Bullied | Taiwan Talks #shorts": 1796980857.9496806,
@@ -1751,17 +1743,21 @@
     "title:哥哥爸爸不夠偉大? 幼兒嗆\"找阿公\"助陣｜ 公共電視 - 尖鋒對話": 1797238856.0455256,
     "https://www.navalnews.com/naval-news/2026/12/japan-js-izumo-redesigned-bow-f-35b-operations": 1797238863.8743188,
     "https://www.navalnews.com/?p=94871": 1797238863.8743188,
-    "title:Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations": 1797238863.8743188
+    "title:Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations": 1797238863.8743188,
+    "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz": 1797240042.5417523,
+    "https://www.twz.com/?p=6613741": 1797240042.5417523,
+    "title:F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)": 1797240042.5417523,
+    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say": 1797240045.3909955,
+    "https://thediplomat.com/2026/11/squad-nations-to-establish-coordination-hub-in-the-philippines-defense-chiefs-say/": 1797240045.3909955,
+    "title:‘Squad’ Nations to Establish Coordination Hub in the Philippines, Defense Chiefs Say": 1797240045.3909955,
+    "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless": 1797240049.1179237,
+    "https://www.atlanticcouncil.org/?p=962202": 1797240049.1179237,
+    "title:Putin didn’t get his Yalta, but he’s happy nonetheless": 1797240049.1179237,
+    "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl": 1797240050.9080646,
+    "1135870": 1797240050.9080646,
+    "title:The New MAD": 1797240050.9080646
   },
   "events": [
-    {
-      "key": "珠海航展無人裝備",
-      "timestamp": 1796979674.8731494
-    },
-    {
-      "key": "中共高層人事調整",
-      "timestamp": 1796980843.87108
-    },
     {
       "key": "法軍艦載巡弋飛彈研發",
       "timestamp": 1796982049.5638156
