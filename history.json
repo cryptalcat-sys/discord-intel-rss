@@ -1827,7 +1827,13 @@
     "title:Turning up: Australia at the Colombo Security Conclave": 1797290438.843193,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1797290444.4227078,
     "https://www.atlanticcouncil.org/?p=963549": 1797290444.4227078,
-    "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1797290444.4227078
+    "title:Kushner interview raises questions over US role in Russia-Ukraine talks": 1797290444.4227078,
+    "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program": 1797291643.3339431,
+    "https://www.twz.com/?p=6616266": 1797291643.3339431,
+    "title:USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program": 1797291643.3339431,
+    "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats": 1797291653.5771594,
+    "https://news.usni.org/?p=127143": 1797291653.5771594,
+    "title:Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats": 1797291653.5771594
   },
   "events": [
     {
@@ -1989,6 +1995,10 @@
     {
       "key": "美烏軍工技術轉移",
       "timestamp": 1797285728.505026
+    },
+    {
+      "key": "美軍加速遠程空對空飛彈研發",
+      "timestamp": 1797291645.011484
     }
   ]
 }
