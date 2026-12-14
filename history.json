@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612110261.aspx": 1796996440.1588423,
-    "CNA/2026-12-11/202612110261": 1796996440.1588423,
-    "title:中共中央經濟會議 解讀：房市新定位列經濟轉型一環": 1796996440.1588423,
     "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure": 1796997650.8909376,
     "https://breakingdefense.com/?p=103213": 1796997650.8909376,
     "title:From factory floor to front line: Super Intelligence scales when it’s trusted and secure": 1796997650.8909376,
@@ -1794,13 +1791,12 @@
     "https://www.atlanticcouncil.org/?p=965079": 1797249662.5527434,
     "title:Atlantic Council names Robert Peters vice president and senior director of Scowcroft Center for Strategy and Security": 1797249662.5527434,
     "https://www.piie.com/publications/working-papers/2026/ratings-debt-and-deficits-exploration": 1797250835.344438,
-    "title:Ratings, debt, and deficits: An exploration": 1797250835.344438
+    "title:Ratings, debt, and deficits: An exploration": 1797250835.344438,
+    "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden": 1797255647.7004347,
+    "https://www.navalnews.com/?p=94948": 1797255647.7004347,
+    "title:Saab delivers first Combat Boat 90 CX to Sweden": 1797255647.7004347
   },
   "events": [
-    {
-      "key": "中國中央經濟會議",
-      "timestamp": 1796996443.4933584
-    },
     {
       "key": "美軍太空軍創設全球軌道貨運",
       "timestamp": 1796998842.9381347
@@ -1968,6 +1964,10 @@
     {
       "key": "中國經濟政策走向",
       "timestamp": 1797248440.563721
+    },
+    {
+      "key": "薩博交付首艘CB90CX",
+      "timestamp": 1797255649.418632
     }
   ]
 }
