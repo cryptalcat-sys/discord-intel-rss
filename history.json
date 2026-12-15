@@ -1,35 +1,5 @@
 {
   "ids": {
-    "https://www.bruegel.org/node/12486": 1797073267.2631881,
-    "12486 at https://www.bruegel.org": 1797073267.2631881,
-    "title:Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka": 1797073267.2631881,
-    "https://www.bruegel.org/node/12451": 1797073267.2632532,
-    "12451 at https://www.bruegel.org": 1797073267.2632532,
-    "title:Session 2a: Can the EU's better regulation agenda deliver competitiveness?": 1797073267.2632532,
-    "https://www.bruegel.org/node/12382": 1797073267.2632947,
-    "12382 at https://www.bruegel.org": 1797073267.2632947,
-    "title:Lunch": 1797073267.2632947,
-    "https://www.bruegel.org/node/12381": 1797073267.2633338,
-    "12381 at https://www.bruegel.org": 1797073267.2633338,
-    "title:Session 1b: Global monetary issues": 1797073267.2633338,
-    "https://www.bruegel.org/node/12380": 1797073267.263373,
-    "12380 at https://www.bruegel.org": 1797073267.263373,
-    "title:Session 2b: What would make the European Economy secure in 2030?": 1797073267.263373,
-    "https://www.bruegel.org/node/12379": 1797073267.263411,
-    "12379 at https://www.bruegel.org": 1797073267.263411,
-    "title:Coffee break": 1797073267.263411,
-    "https://www.bruegel.org/node/12377": 1797073267.2634497,
-    "12377 at https://www.bruegel.org": 1797073267.2634497,
-    "title:Session 1a: Europe's digital sovereignty: lessons from China's AI quest": 1797073267.2634497,
-    "https://www.bruegel.org/node/12376": 1797073267.2634888,
-    "12376 at https://www.bruegel.org": 1797073267.2634888,
-    "title:Session 6b: Can Europe become more “Schumpeterian” and how?": 1797073267.2634888,
-    "https://www.bruegel.org/node/12375": 1797073267.2635257,
-    "12375 at https://www.bruegel.org": 1797073267.2635257,
-    "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1797073267.2635257,
-    "https://www.cna.com.tw/news/acn/202612120155.aspx": 1797076855.3931658,
-    "CNA/2026-12-12/202612120155": 1797076855.3931658,
-    "title:復仇者聯盟5中國預售票房近10億 業界盼帶動低迷電影市場": 1797076855.3931658,
     "https://www.piie.com/publications/policy-briefs/2026/north-american-labor-strategy-critical-minerals": 1797078037.410672,
     "title:A North American labor strategy for critical minerals": 1797078037.410672,
     "https://ecfr.eu/article/where-does-the-afd-go-next": 1797078044.297506,
@@ -1825,7 +1795,25 @@
     "title:Expert: China Could Encircle Japan If It Takes Taiwan | Taiwan Talks #shorts": 1797332459.2611394,
     "https://www.youtube.com/shorts/1bj2Yf75TZc": 1797332459.2611873,
     "yt:video:1bj2Yf75TZc": 1797332459.2611873,
-    "title:Expert: US Would Join Fight if China Attacks Philippines | Taiwan Talks #shorts": 1797332459.2611873
+    "title:Expert: US Would Join Fight if China Attacks Philippines | Taiwan Talks #shorts": 1797332459.2611873,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport": 1797336056.1529915,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport/": 1797336056.1529915,
+    "title:Benefit 2: More resilient transport networks": 1797336056.1529915,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade": 1797336056.153058,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade/": 1797336056.153058,
+    "title:Benefit 1: Trade that flows more freely": 1797336056.153058,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals": 1797336056.153132,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals/": 1797336056.153132,
+    "title:Benefit 3: Minerals and megawatts Europe can count on": 1797336056.153132,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/scorecard": 1797336056.1532469,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/scorecard/": 1797336056.1532469,
+    "title:A scorecard for the neighbourhood": 1797336056.1532469,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry": 1797336056.1533086,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry/": 1797336056.1533086,
+    "title:Benefit 4: A sturdier industrial base": 1797336056.1533086,
+    "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners": 1797336065.4477715,
+    "https://www.navalnews.com/?p=94975": 1797336065.4477715,
+    "title:Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets": 1797336065.4477715
   },
   "events": [
     {
@@ -2023,6 +2011,10 @@
     {
       "key": "西班牙潛射巡航導彈",
       "timestamp": 1797328965.0322855
+    },
+    {
+      "key": "美軍無人化作戰指揮系統合約",
+      "timestamp": 1797336066.9952085
     }
   ]
 }
