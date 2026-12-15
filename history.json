@@ -1825,7 +1825,13 @@
     "title:Polar Star Heads to Antarctica for Annual Operation Deep Freeze": 1797363645.3871646,
     "https://www.twz.com/sea/navys-electromagnetic-catapult-review-wont-affect-existing-ford-class-carriers-cno-confirms": 1797363645.7758627,
     "https://www.twz.com/?p=6614565": 1797363645.7758627,
-    "title:Navy’s Electromagnetic Catapult Review Won’t Affect Existing Ford-Class Carriers, CNO Confirms": 1797363645.7758627
+    "title:Navy’s Electromagnetic Catapult Review Won’t Affect Existing Ford-Class Carriers, CNO Confirms": 1797363645.7758627,
+    "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting": 1797364847.0843434,
+    "https://breakingdefense.com/?p=103860": 1797364847.0843434,
+    "title:SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting": 1797364847.0843434,
+    "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia": 1797364870.2177894,
+    "https://warontherocks.com/?p=49005": 1797364870.2177894,
+    "title:A Conversation with President Edgars Rinkēvičs of Latvia": 1797364870.2177894
   },
   "events": [
     {
@@ -2063,6 +2069,10 @@
     {
       "key": "俄軍重型無人機襲擊",
       "timestamp": 1797361296.6536088
+    },
+    {
+      "key": "美軍太空司令部盟友協防",
+      "timestamp": 1797364848.91846
     }
   ]
 }
