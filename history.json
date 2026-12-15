@@ -1814,7 +1814,10 @@
     "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797345692.5032156,
     "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago": 1797348042.6336055,
     "https://www.atlanticcouncil.org/?p=966768": 1797348042.6336055,
-    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1797348042.6336055
+    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1797348042.6336055,
+    "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines": 1797349874.6463325,
+    "https://breakingdefense.com/?p=103873": 1797349874.6463325,
+    "title:Hegseth announces eight Drone Dominance pathways and product lines": 1797349874.6463325
   },
   "events": [
     {
@@ -2028,6 +2031,10 @@
     {
       "key": "加薩戰局與美以戰略",
       "timestamp": 1797348044.0747068
+    },
+    {
+      "key": "美軍無人機主導戰略",
+      "timestamp": 1797349913.7838175
     }
   ]
 }
