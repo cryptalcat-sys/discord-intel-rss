@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work": 1797116456.8548071,
-    "https://news.usni.org/?p=127168": 1797116456.8548071,
-    "title:House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work": 1797116456.8548071,
-    "https://jamestown.org/special-report-from-southern-jordan-the-church-massacre-in-al-karak": 1797116459.5651069,
-    "https://jamestown.org/?p=887264": 1797116459.5651069,
-    "title:Special Report from Southern Jordan: The Church Massacre in Al-Karak": 1797116459.5651069,
-    "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast": 1797116460.6309605,
-    "https://www.twz.com/?p=6613144": 1797116460.6309605,
-    "title:Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast": 1797116460.6309605,
     "https://www.atlanticcouncil.org/blogs/menasource/israel-is-not-going-to-stop-pursuing-regime-change-in-iran": 1797117638.4431808,
     "https://www.atlanticcouncil.org/?p=965962": 1797117638.4431808,
     "title:Israel is not going to stop pursuing regime change in Iran": 1797117638.4431808,
@@ -1816,7 +1807,15 @@
     "title:China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns": 1797374434.0627384,
     "https://www.atlanticcouncil.org/dispatches/dont-overlook-the-role-of-religion-in-great-power-competition": 1797374435.4540427,
     "https://www.atlanticcouncil.org/?p=965881": 1797374435.4540427,
-    "title:Don’t overlook the role of religion in great-power competition": 1797374435.4540427
+    "title:Don’t overlook the role of religion in great-power competition": 1797374435.4540427,
+    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/former-australian-pm-kevin-rudd-on-decoding-xi-and-trumps-diplomacy-with-china": 1797375659.6924462,
+    "https://www.atlanticcouncil.org/?p=965725": 1797375659.6924462,
+    "title:Former Australian PM Kevin Rudd on decoding Xi and Trump’s diplomacy with China": 1797375659.6924462,
+    "https://www.lowyinstitute.org/the-interpreter/cop32-must-be-africa-s-agenda-not-just-its-address": 1797375664.611281,
+    "title:COP32 must be Africa’s agenda, not just its address": 1797375664.611281,
+    "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims": 1797375666.7337933,
+    "https://www.twz.com/?p=6616290": 1797375666.7337933,
+    "title:Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims": 1797375666.7337933
   },
   "events": [
     {
@@ -2074,6 +2073,10 @@
     {
       "key": "洛克希德PrSM四型試射",
       "timestamp": 1797372079.0989392
+    },
+    {
+      "key": "美軍無人艇封鎖伊朗",
+      "timestamp": 1797375675.7016077
     }
   ]
 }
