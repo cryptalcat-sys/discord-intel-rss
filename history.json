@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions": 1797112849.5231335,
-    "https://news.usni.org/?p=127018": 1797112849.5231335,
-    "title:French Navy Establishes First Drone Unit for Mine Countermeasure Missions": 1797112849.5231335,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories": 1797112852.971631,
-    "https://www.atlanticcouncil.org/?p=966048": 1797112852.971631,
-    "title:Ukraine is now openly mocking Putin as Russia boasts of imaginary victories": 1797112852.971631,
-    "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal": 1797112856.8184168,
-    "https://www.twz.com/?p=6614732": 1797112856.8184168,
-    "title:USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal": 1797112856.8184168,
     "https://jamestown.org/houthis-seize-mocha-and-expand-war-toward-bab-al-mandab-strait": 1797114036.242005,
     "https://jamestown.org/?p=887252": 1797114036.242005,
     "title:Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait": 1797114036.242005,
@@ -1798,7 +1789,37 @@
     "title:U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint": 1797370832.6265419,
     "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future": 1797370848.3331347,
     "https://breakingdefense.com/?p=103934": 1797370848.3331347,
-    "title:Estonian defense plan delays ballistic missile push, outlines CV90 future": 1797370848.3331347
+    "title:Estonian defense plan delays ballistic missile push, outlines CV90 future": 1797370848.3331347,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/putins-weaponized-history-ignores-ukraines-ancient-european-heritage": 1797372056.0090964,
+    "https://www.atlanticcouncil.org/?p=966027": 1797372056.0090964,
+    "title:Putin’s weaponized history ignores Ukraine’s ancient European heritage": 1797372056.0090964,
+    "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected": 1797372056.0099523,
+    "https://www.atlanticcouncil.org/?p=964491": 1797372056.0099523,
+    "title:Six charts that show how the US and Mexican auto industries are interconnected": 1797372056.0099523,
+    "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine": 1797372056.0102503,
+    "https://www.atlanticcouncil.org/?p=964313": 1797372056.0102503,
+    "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1797372056.0102503,
+    "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain": 1797372056.010528,
+    "https://www.atlanticcouncil.org/?p=963487": 1797372056.010528,
+    "title:What a right-wing coalition would really mean for Spain": 1797372056.010528,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1797372056.0107806,
+    "https://www.atlanticcouncil.org/?p=963151": 1797372056.0107806,
+    "title:Why Trump’s newest tariffs could stick": 1797372056.0107806,
+    "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates": 1797372056.875875,
+    "https://www.navalnews.com/?p=94917": 1797372056.875875,
+    "title:South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates": 1797372056.875875,
+    "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific": 1797372066.7105403,
+    "https://www.navalnews.com/?p=94886": 1797372066.7105403,
+    "title:USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific": 1797372066.7105403,
+    "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight": 1797372067.9063504,
+    "https://www.twz.com/?p=6616699": 1797372067.9063504,
+    "title:We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch": 1797372067.9063504,
+    "https://warontherocks.com/what-surprised-us-in-2026": 1797372087.9486256,
+    "https://warontherocks.com/?p=48982": 1797372087.9486256,
+    "title:What Surprised Us in 2026": 1797372087.9486256,
+    "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii": 1797372087.9487426,
+    "https://warontherocks.com/?p=48936": 1797372087.9487426,
+    "title:The Two Zelenskys, Part II": 1797372087.9487426
   },
   "events": [
     {
@@ -2048,6 +2069,14 @@
     {
       "key": "愛沙尼亞防務計畫延遲導彈",
       "timestamp": 1797370849.918535
+    },
+    {
+      "key": "南韓海龍導彈量產",
+      "timestamp": 1797372058.7098649
+    },
+    {
+      "key": "洛克希德PrSM四型試射",
+      "timestamp": 1797372079.0989392
     }
   ]
 }
