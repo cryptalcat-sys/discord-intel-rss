@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/publications/policy-briefs/2026/north-american-labor-strategy-critical-minerals": 1797078037.410672,
-    "title:A North American labor strategy for critical minerals": 1797078037.410672,
-    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797078044.297506,
-    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797078044.297506,
-    "title:Where does the AfD go next?": 1797078044.297506,
-    "https://www.foreignaffairs.com/united-states/how-slow-ai-race": 1797079242.7219372,
-    "1135858": 1797079242.7219372,
-    "title:How to Slow the AI Race": 1797079242.7219372,
-    "https://www.foreignaffairs.com/iran/irans-dispensable-leaders": 1797079242.722071,
-    "1135795": 1797079242.722071,
-    "title:Iran’s Dispensable Leaders": 1797079242.722071,
-    "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power": 1797079242.7221084,
-    "1135794": 1797079242.7221084,
-    "title:How AI Innovation Becomes Geopolitical Power": 1797079242.7221084,
-    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797080455.6531928,
-    "https://warontherocks.com/?p=48614": 1797080455.6531928,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797080455.6531928,
     "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797084061.7086794,
     "title:Are the Fed and the ECB drifting apart?": 1797084061.7086794,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/turkey-africa-and-the-search-for-mutual-benefit": 1797085233.8423104,
@@ -1813,7 +1796,10 @@
     "title:Benefit 4: A sturdier industrial base": 1797336056.1533086,
     "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners": 1797336065.4477715,
     "https://www.navalnews.com/?p=94975": 1797336065.4477715,
-    "title:Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets": 1797336065.4477715
+    "title:Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets": 1797336065.4477715,
+    "https://www.cna.com.tw/news/ait/202612130157.aspx": 1797339665.6296844,
+    "CNA/2026-12-13/202612130157": 1797339665.6296844,
+    "title:AI模型日新月異 比爾蓋茲警告未來1年恐週週有網攻": 1797339665.6296844
   },
   "events": [
     {
