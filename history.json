@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1797096036.3025842,
-    "https://www.atlanticcouncil.org/?p=962594": 1797096036.3025842,
-    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1797096036.3025842,
-    "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1797096037.6851032,
-    "title:Hug and hope is still Australia’s alliance mantra": 1797096037.6851032,
     "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1797097229.99859,
     "https://www.twz.com/?p=6614714": 1797097229.99859,
     "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1797097229.99859,
@@ -1822,7 +1817,13 @@
     "title:British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)": 1797354061.1264167,
     "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base": 1797354070.53071,
     "https://one.sightlinemg.com/defensenews/?p=88923": 1797354070.53071,
-    "title:Chinese-made Wing Loong III combat drones spotted at Ethiopian air base": 1797354070.53071
+    "title:Chinese-made Wing Loong III combat drones spotted at Ethiopian air base": 1797354070.53071,
+    "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans": 1797355232.4188805,
+    "https://breakingdefense.com/?p=103868": 1797355232.4188805,
+    "title:General Atomics reopens Reaper production, pushing back on DoD replacement plans": 1797355232.4188805,
+    "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1797355248.90597,
+    "https://news.usni.org/?p=127296": 1797355248.90597,
+    "title:USS John Finn Returns to Japan After 11 Months": 1797355248.90597
   },
   "events": [
     {
@@ -2044,6 +2045,14 @@
     {
       "key": "翼龍三型埃塞部署",
       "timestamp": 1797354080.467502
+    },
+    {
+      "key": "通用原子重啟死神產線",
+      "timestamp": 1797355234.3490722
+    },
+    {
+      "key": "美艦橫須賀返航部署",
+      "timestamp": 1797355250.5684748
     }
   ]
 }
