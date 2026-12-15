@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/g20-digital-assets-task-force-report": 1797102050.3781197,
-    "https://www.atlanticcouncil.org/?p=965674": 1797102050.3781197,
-    "title:G20 Digital Assets Task Force report": 1797102050.3781197,
     "https://www.piie.com/blogs/realtime-economics/2026/growth-helps-budget-twice": 1797103233.5581372,
     "title:Growth Helps the Budget Twice": 1797103233.5581372,
     "https://www.twz.com/sea/navys-electromagnetic-catapult-review-wont-affect-existing-ford-class-carriers-cno-confirms": 1797103236.32847,
@@ -1828,7 +1825,10 @@
     "title:Trump Class Battleship Faces New Hurdles In Dueling Defense Policy Bills": 1797358847.622422,
     "https://www.twz.com/air/once-an-a-10-defender-senator-now-says-it-may-be-time-to-retire-the-warthog": 1797358847.6229098,
     "https://www.twz.com/?p=6613933": 1797358847.6229098,
-    "title:Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog": 1797358847.6229098
+    "title:Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog": 1797358847.6229098,
+    "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge": 1797361255.2787416,
+    "https://www.twz.com/?p=6616419": 1797361255.2787416,
+    "title:Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge": 1797361255.2787416
   },
   "events": [
     {
@@ -2062,6 +2062,10 @@
     {
       "key": "英造廠擴建核潛艦反應爐",
       "timestamp": 1797356454.9549797
+    },
+    {
+      "key": "俄軍重型無人機襲擊",
+      "timestamp": 1797361296.6536088
     }
   ]
 }
