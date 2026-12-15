@@ -1831,7 +1831,10 @@
     "title:SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting": 1797364847.0843434,
     "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia": 1797364870.2177894,
     "https://warontherocks.com/?p=49005": 1797364870.2177894,
-    "title:A Conversation with President Edgars Rinkēvičs of Latvia": 1797364870.2177894
+    "title:A Conversation with President Edgars Rinkēvičs of Latvia": 1797364870.2177894,
+    "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases": 1797367238.0721068,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/": 1797367238.0721068,
+    "title:Pilot program will test firefighting drone aircraft at military bases": 1797367238.0721068
   },
   "events": [
     {
@@ -2073,6 +2076,10 @@
     {
       "key": "美軍太空司令部盟友協防",
       "timestamp": 1797364848.91846
+    },
+    {
+      "key": "美軍基地消防無人機試驗",
+      "timestamp": 1797367243.3624885
     }
   ]
 }
