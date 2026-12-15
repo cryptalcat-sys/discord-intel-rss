@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/mCOE0toeZoE": 1797065194.416137,
-    "yt:video:mCOE0toeZoE": 1797065194.416137,
-    "title:藥師高薪還缺工 成本攀升逼藥局洗牌｜ 公共電視 - 尖鋒對話": 1797065194.416137,
-    "https://www.cna.com.tw/news/aopl/202612120115.aspx": 1797066057.9331424,
-    "CNA/2026-12-12/202612120115": 1797066057.9331424,
-    "title:美國擴大出口管制項目 納入量子運算相關科技": 1797066057.9331424,
-    "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology": 1797066067.8500192,
-    "https://warontherocks.com/?p=48971": 1797066067.8500192,
-    "title:How the Pentagon Opened Its Doors to Commercial Technology": 1797066067.8500192,
-    "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1797066067.850123,
-    "https://warontherocks.com/?p=48932": 1797066067.850123,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1797066067.850123,
-    "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world": 1797066070.582874,
-    "1135949": 1797066070.582874,
-    "title:A U.S. Foreign Policy for a Multipolar World": 1797066070.582874,
-    "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats": 1797066070.5829158,
-    "1135943": 1797066070.5829158,
-    "title:America’s Vanishing Diplomats": 1797066070.5829158,
     "https://www.youtube.com/shorts/Ulnvqa4TgZI": 1797067235.1398947,
     "yt:video:Ulnvqa4TgZI": 1797067235.1398947,
     "title:Philippine Scholar: We Are Not China’s ‘Tributary Kingdom’ | Taiwan Talks #shorts": 1797067235.1398947,
@@ -1824,13 +1806,31 @@
     "title:美國擴大出口管制納入量子運算等科技 中國揚言維權": 1797319234.6524515,
     "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1797324036.8041754,
     "https://warontherocks.com/?p=49028": 1797324036.8041754,
-    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1797324036.8041754
+    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1797324036.8041754,
+    "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1797325258.2428117,
+    "https://warontherocks.com/?p=48977": 1797325258.2428117,
+    "title:The 2026 War on the Rocks Holiday Reading List": 1797325258.2428117,
+    "https://www.youtube.com/shorts/cr9dyesczTI": 1797325261.7951436,
+    "yt:video:cr9dyesczTI": 1797325261.7951436,
+    "title:教師輕生頻傳 校事會議成霸凌工具?!｜ 公共電視 - 尖鋒對話": 1797325261.7951436,
+    "https://www.youtube.com/shorts/HULbZ7th8ew": 1797325261.795191,
+    "yt:video:HULbZ7th8ew": 1797325261.795191,
+    "title:教育部砸一億推諮商 老師怒批搞錯重點｜ 公共電視 - 尖鋒對話": 1797325261.795191,
+    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1797325268.406088,
+    "https://www.atlanticcouncil.org/?p=962833": 1797325268.406088,
+    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1797325268.406088,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1797325268.4061208,
+    "https://www.atlanticcouncil.org/?p=963046": 1797325268.4061208,
+    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1797325268.4061208,
+    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1797325268.715227,
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1797325268.715227,
+    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1797325268.715585,
+    "title:From joining to becoming NATO: Learning how the alliance works": 1797325268.715585,
+    "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses": 1797325269.3340552,
+    "https://one.sightlinemg.com/defensenews/?p=88890": 1797325269.3340552,
+    "title:Trump says Turkey made a deal to get rid of Russian S-400 missile defenses": 1797325269.3340552
   },
   "events": [
-    {
-      "key": "美國量子出口管制",
-      "timestamp": 1797066059.5587173
-    },
     {
       "key": "日本12式反艦彈試射",
       "timestamp": 1797068464.3632662
@@ -2014,6 +2014,10 @@
     {
       "key": "普拉伯沃印尼外交轉向",
       "timestamp": 1797324039.5242085
+    },
+    {
+      "key": "土耳其棄S400換購F35",
+      "timestamp": 1797325271.1697493
     }
   ]
 }
