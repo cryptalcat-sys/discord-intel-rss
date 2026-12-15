@@ -1,15 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/aopl/202612100093.aspx": 1797049246.114992,
-    "CNA/2026-12-10/202612100093": 1797049246.114992,
-    "title:輝達：未見駭客掌握客戶員工資料 外洩資訊多來自供應商": 1797049246.114992,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1797050434.8573067,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1797050434.8573067,
-    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1797051657.3874393,
-    "title:Modi in Canada: trade warms, trust lags": 1797051657.3874393,
-    "https://www.cna.com.tw/news/ait/202612120071.aspx": 1797051658.4528124,
-    "CNA/2026-12-12/202612120071": 1797051658.4528124,
-    "title:分析：輝達改採晶片租賃模式 營收轉型同時面臨硬體折舊風險": 1797051658.4528124,
     "https://www.cna.com.tw/news/acn/202612120074.aspx": 1797057646.3509212,
     "CNA/2026-12-12/202612120074": 1797057646.3509212,
     "title:王毅會晤英國安顧問鮑爾 強調增進政治互信": 1797057646.3509212,
@@ -1830,13 +1820,15 @@
     "title:Defining terrorism, but what about the politics?": 1797303657.2284896,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes": 1797303668.6108015,
     "https://www.atlanticcouncil.org/?p=964861": 1797303668.6108015,
-    "title:As Putin tries to freeze Ukraine, Russians also face winter woes": 1797303668.6108015
+    "title:As Putin tries to freeze Ukraine, Russians also face winter woes": 1797303668.6108015,
+    "https://www.youtube.com/shorts/fAw1JSNNokU": 1797310862.1276667,
+    "yt:video:fAw1JSNNokU": 1797310862.1276667,
+    "title:Expert: India May Seek to Counter China-Pakistan Ties by Backing Manila | Taiwan Talks #shorts": 1797310862.1276667,
+    "https://www.cna.com.tw/news/acn/202612150082.aspx": 1797310878.0662105,
+    "CNA/2026-12-15/202612150082": 1797310878.0662105,
+    "title:雙城論壇16日登場 陸委會：入出境許可是主權行為不需對外說明": 1797310878.0662105
   },
   "events": [
-    {
-      "key": "輝達AI晶片租賃轉型",
-      "timestamp": 1797051660.8108406
-    },
     {
       "key": "中英高層戰略會晤",
       "timestamp": 1797057648.0343566
@@ -1996,6 +1988,14 @@
     {
       "key": "福斯德勒斯登廠轉型",
       "timestamp": 1797301246.7467773
+    },
+    {
+      "key": "印度對抗中巴印太戰略",
+      "timestamp": 1797310864.3622935
+    },
+    {
+      "key": "雙城論壇入境審查",
+      "timestamp": 1797310885.131375
     }
   ]
 }
