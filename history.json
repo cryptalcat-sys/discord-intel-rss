@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://jamestown.org/russias-war-empowers-ukrainian-women": 1797094853.037621,
-    "https://jamestown.org/?p=887299": 1797094853.037621,
-    "title:Russia’s War Empowers Ukrainian Women": 1797094853.037621,
     "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1797096036.3025842,
     "https://www.atlanticcouncil.org/?p=962594": 1797096036.3025842,
     "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1797096036.3025842,
@@ -1804,7 +1801,28 @@
     "title:Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative": 1797352842.9698906,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas": 1797352844.14755,
     "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/": 1797352844.14755,
-    "title:The gun or the olive branch: The power struggles remaking Hamas": 1797352844.14755
+    "title:The gun or the olive branch: The power struggles remaking Hamas": 1797352844.14755,
+    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1797354059.1206307,
+    "https://warontherocks.com/?p=48893": 1797354059.1206307,
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797354059.1206307,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1797354059.4228995,
+    "https://www.atlanticcouncil.org/?p=963189": 1797354059.4228995,
+    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1797354059.4228995,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1797354059.4229338,
+    "https://www.atlanticcouncil.org/?p=962280": 1797354059.4229338,
+    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1797354059.4229338,
+    "https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet": 1797354060.1467705,
+    "https://news.usni.org/?p=127137": 1797354060.1467705,
+    "title:30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet": 1797354060.1467705,
+    "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean": 1797354060.1470525,
+    "https://news.usni.org/?p=127077": 1797354060.1470525,
+    "title:U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean": 1797354060.1470525,
+    "https://www.twz.com/air/british-ah-64-apaches-to-get-andurils-autonomous-wingmen-reports": 1797354061.1264167,
+    "https://www.twz.com/?p=6615141": 1797354061.1264167,
+    "title:British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)": 1797354061.1264167,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base": 1797354070.53071,
+    "https://one.sightlinemg.com/defensenews/?p=88923": 1797354070.53071,
+    "title:Chinese-made Wing Loong III combat drones spotted at Ethiopian air base": 1797354070.53071
   },
   "events": [
     {
@@ -2022,6 +2040,10 @@
     {
       "key": "美軍無人機主導戰略",
       "timestamp": 1797349913.7838175
+    },
+    {
+      "key": "翼龍三型埃塞部署",
+      "timestamp": 1797354080.467502
     }
   ]
 }
