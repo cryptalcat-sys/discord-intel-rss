@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1797097229.99859,
-    "https://www.twz.com/?p=6614714": 1797097229.99859,
-    "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1797097229.99859,
     "https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills": 1797098458.9677413,
     "https://www.twz.com/?p=6615209": 1797098458.9677413,
     "title:Trump Class Battleship Faces New Hurdles In Dueling Defense Policy Bills": 1797098458.9677413,
@@ -1823,7 +1820,15 @@
     "title:General Atomics reopens Reaper production, pushing back on DoD replacement plans": 1797355232.4188805,
     "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1797355248.90597,
     "https://news.usni.org/?p=127296": 1797355248.90597,
-    "title:USS John Finn Returns to Japan After 11 Months": 1797355248.90597
+    "title:USS John Finn Returns to Japan After 11 Months": 1797355248.90597,
+    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1797356447.3185196,
+    "https://www.atlanticcouncil.org/?p=962594": 1797356447.3185196,
+    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1797356447.3185196,
+    "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus": 1797356448.510779,
+    "https://www.navalnews.com/?p=94982": 1797356448.510779,
+    "title:Rolls-Royce Invests £600 Million in Submarine Reactor Facilities": 1797356448.510779,
+    "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1797356465.507509,
+    "title:Hug and hope is still Australia’s alliance mantra": 1797356465.507509
   },
   "events": [
     {
@@ -2053,6 +2058,10 @@
     {
       "key": "美艦橫須賀返航部署",
       "timestamp": 1797355250.5684748
+    },
+    {
+      "key": "英造廠擴建核潛艦反應爐",
+      "timestamp": 1797356454.9549797
     }
   ]
 }
