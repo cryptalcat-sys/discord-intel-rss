@@ -1845,7 +1845,10 @@
     "title:英國資安事件頻傳 核能所稱已控制並分階段復原": 1797315642.2684176,
     "https://www.navalnews.com/naval-news/2026/12/thales-maritime-modular-capability-containerized-tacticos": 1797318060.0504966,
     "https://www.navalnews.com/?p=94962": 1797318060.0504966,
-    "title:Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026": 1797318060.0504966
+    "title:Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026": 1797318060.0504966,
+    "https://www.cna.com.tw/news/acn/202612150123.aspx": 1797319234.6524515,
+    "CNA/2026-12-15/202612150123": 1797319234.6524515,
+    "title:美國擴大出口管制納入量子運算等科技 中國揚言維權": 1797319234.6524515
   },
   "events": [
     {
@@ -2027,6 +2030,10 @@
     {
       "key": "泰國展出模組化戰鬥系統",
       "timestamp": 1797318064.5424979
+    },
+    {
+      "key": "美中科技出口管制",
+      "timestamp": 1797319236.4045527
     }
   ]
 }
