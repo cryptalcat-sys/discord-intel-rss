@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/tuifv629wRg": 1797069659.2165089,
-    "yt:video:tuifv629wRg": 1797069659.2165089,
-    "title:Expert: China May Be Mapping Philippine Waters for Submarines | Taiwan Talks #shorts": 1797069659.2165089,
-    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1797069662.1568184,
-    "title:AUKUS: Is there a Dickie Williams in the building?": 1797069662.1568184,
-    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1797069668.5607297,
-    "https://warontherocks.com/?p=48795": 1797069668.5607297,
-    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1797069668.5607297,
     "https://www.cna.com.tw/news/acn/202612100279.aspx": 1797070836.2962093,
     "CNA/2026-12-10/202612100279": 1797070836.2962093,
     "title:中國人形機器兵亮相珠海航展 專家估實戰部署仍需5至10年": 1797070836.2962093,
@@ -1831,13 +1823,21 @@
     "title:The Myth of the New Nuclear Age": 1797327646.3935962,
     "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics": 1797327646.3936317,
     "1135916": 1797327646.3936317,
-    "title:The Paranoid Style in Chinese Politics": 1797327646.3936317
+    "title:The Paranoid Style in Chinese Politics": 1797327646.3936317,
+    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797328859.2348611,
+    "1135942": 1797328859.2348611,
+    "title:China’s Hidden Cyber Risk": 1797328859.2348611,
+    "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria": 1797328867.2253764,
+    "https://one.sightlinemg.com/defensenews/?p=88897": 1797328867.2253764,
+    "title:Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria": 1797328867.2253764,
+    "https://www.cna.com.tw/news/acn/202612150166.aspx": 1797328878.597397,
+    "CNA/2026-12-15/202612150166": 1797328878.597397,
+    "title:DeepSeek稱透過輝達晶片更新最先進模型": 1797328878.597397,
+    "https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding": 1797328926.1946397,
+    "https://www.navalnews.com/?p=94938": 1797328926.1946397,
+    "title:Kongsberg’s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding": 1797328926.1946397
   },
   "events": [
-    {
-      "key": "日本12式反艦彈試射",
-      "timestamp": 1797068464.3632662
-    },
     {
       "key": "美潛艦西太平洋放無人載具",
       "timestamp": 1797109263.927167
@@ -2021,6 +2021,18 @@
     {
       "key": "土耳其棄S400換購F35",
       "timestamp": 1797325271.1697493
+    },
+    {
+      "key": "歐洲四國愛國者飛彈採購",
+      "timestamp": 1797328868.9628472
+    },
+    {
+      "key": "DeepSeek晶片訓練",
+      "timestamp": 1797328917.4627829
+    },
+    {
+      "key": "西班牙潛射巡航導彈",
+      "timestamp": 1797328965.0322855
     }
   ]
 }
