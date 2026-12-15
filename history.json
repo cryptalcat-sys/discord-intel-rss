@@ -1826,7 +1826,13 @@
     "title:Expert: India May Seek to Counter China-Pakistan Ties by Backing Manila | Taiwan Talks #shorts": 1797310862.1276667,
     "https://www.cna.com.tw/news/acn/202612150082.aspx": 1797310878.0662105,
     "CNA/2026-12-15/202612150082": 1797310878.0662105,
-    "title:雙城論壇16日登場 陸委會：入出境許可是主權行為不需對外說明": 1797310878.0662105
+    "title:雙城論壇16日登場 陸委會：入出境許可是主權行為不需對外說明": 1797310878.0662105,
+    "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd": 1797312034.5709214,
+    "1135799": 1797312034.5709214,
+    "title:China’s New World Order": 1797312034.5709214,
+    "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem": 1797312044.1372473,
+    "1135918": 1797312044.1372473,
+    "title:“Thinking Through the China Problem”": 1797312044.1372473
   },
   "events": [
     {
@@ -1996,6 +2002,14 @@
     {
       "key": "雙城論壇入境審查",
       "timestamp": 1797310885.131375
+    },
+    {
+      "key": "中國新世界秩序",
+      "timestamp": 1797312036.1368427
+    },
+    {
+      "key": "美中關係正常化",
+      "timestamp": 1797312046.7201033
     }
   ]
 }
