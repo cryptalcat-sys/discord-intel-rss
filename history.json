@@ -1811,7 +1811,10 @@
     "title:Report to Congress on U.S. Southern Command": 1797345645.3690157,
     "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2": 1797345692.5032156,
     "https://news.usni.org/?p=127150": 1797345692.5032156,
-    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797345692.5032156
+    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797345692.5032156,
+    "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago": 1797348042.6336055,
+    "https://www.atlanticcouncil.org/?p=966768": 1797348042.6336055,
+    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1797348042.6336055
   },
   "events": [
     {
@@ -2021,6 +2024,10 @@
     {
       "key": "美南司令部轄區",
       "timestamp": 1797345684.5022664
+    },
+    {
+      "key": "加薩戰局與美以戰略",
+      "timestamp": 1797348044.0747068
     }
   ]
 }
