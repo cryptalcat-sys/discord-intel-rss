@@ -1797,7 +1797,21 @@
     "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797340841.583974,
     "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know": 1797344444.34245,
     "https://breakingdefense.com/?p=103849": 1797344444.34245,
-    "title:Congress kicked the budget fight to March. Here’s what to know.": 1797344444.34245
+    "title:Congress kicked the budget fight to March. Here’s what to know.": 1797344444.34245,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/turkey-africa-and-the-search-for-mutual-benefit": 1797345640.9064648,
+    "https://www.atlanticcouncil.org/?p=964748": 1797345640.9064648,
+    "title:Turkey, Africa, and the search for mutual benefit": 1797345640.9064648,
+    "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797345642.9591074,
+    "title:Are the Fed and the ECB drifting apart?": 1797345642.9591074,
+    "https://www.twz.com/sea/general-atomics-enthusiastic-about-railgun-renaissance-that-goes-beyond-the-united-states": 1797345643.371547,
+    "https://www.twz.com/?p=6614194": 1797345643.371547,
+    "title:General Atomics “Enthusiastic” About Railgun Renaissance That Goes Beyond The United States": 1797345643.371547,
+    "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command": 1797345645.3690157,
+    "https://news.usni.org/?p=127154": 1797345645.3690157,
+    "title:Report to Congress on U.S. Southern Command": 1797345645.3690157,
+    "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2": 1797345692.5032156,
+    "https://news.usni.org/?p=127150": 1797345692.5032156,
+    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797345692.5032156
   },
   "events": [
     {
@@ -2003,6 +2017,10 @@
     {
       "key": "美國國會預算與國防撥款",
       "timestamp": 1797344446.0237572
+    },
+    {
+      "key": "美南司令部轄區",
+      "timestamp": 1797345684.5022664
     }
   ]
 }
