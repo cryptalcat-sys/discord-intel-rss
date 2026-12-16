@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612130142.aspx": 1797162030.3313744,
-    "CNA/2026-12-13/202612130142": 1797162030.3313744,
-    "title:中國電影票房低迷 戲院推出看演唱會、冥想頌缽自救": 1797162030.3313744,
-    "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine": 1797163261.8187685,
-    "1135857": 1797163261.8187685,
-    "title:It’s Time to Recognize Palestine": 1797163261.8187685,
     "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1797164441.8254073,
     "https://warontherocks.com/?p=48764": 1797164441.8254073,
     "title:Where Soldiers Enjoyed Thanksgiving": 1797164441.8254073,
@@ -1853,7 +1847,19 @@
     "title:IG與臉書一度當機 Meta致歉：技術問題已修復": 1797420032.7842093,
     "https://www.cna.com.tw/news/aopl/202612140241.aspx": 1797420032.7842972,
     "CNA/2026-12-14/202612140241": 1797420032.7842972,
-    "title:AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性": 1797420032.7842972
+    "title:AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性": 1797420032.7842972,
+    "https://www.cna.com.tw/news/acn/202612160325.aspx": 1797422451.2225266,
+    "CNA/2026-12-16/202612160325": 1797422451.2225266,
+    "title:川習4會 陸委會：台海現狀不因中共錯假敘事改變": 1797422451.2225266,
+    "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age": 1797422506.890176,
+    "https://www.atlanticcouncil.org/?p=966464": 1797422506.890176,
+    "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1797422506.890176,
+    "https://www.cna.com.tw/news/acn/202612160287.aspx": 1797422507.197206,
+    "CNA/2026-12-16/202612160287": 1797422507.197206,
+    "title:吳克群出席中國文聯大會 陸委會：依兩岸條例查處": 1797422507.197206,
+    "https://www.cna.com.tw/news/afe/202612160312.aspx": 1797422517.0755455,
+    "CNA/2026-12-16/202612160312": 1797422517.0755455,
+    "title:鴻海擴充在台算力 亞灣超算砸273億取得設備": 1797422517.0755455
   },
   "events": [
     {
@@ -2151,6 +2157,18 @@
     {
       "key": "中日元首峰會交談",
       "timestamp": 1797415257.1206427
+    },
+    {
+      "key": "川習會台海現狀",
+      "timestamp": 1797422491.9982433
+    },
+    {
+      "key": "藝人赴中參會查處",
+      "timestamp": 1797422508.7822595
+    },
+    {
+      "key": "鴻海亞灣超算投資",
+      "timestamp": 1797422519.05016
     }
   ]
 }
