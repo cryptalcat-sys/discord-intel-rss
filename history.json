@@ -1880,7 +1880,10 @@
     "title:Ode to joining: The geoeconomic case for a bigger EU": 1797428444.163321,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1797428444.1635363,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1797428444.1635363,
-    "title:How the EU can get enlargement right": 1797428444.1635363
+    "title:How the EU can get enlargement right": 1797428444.1635363,
+    "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission": 1797430861.4738762,
+    "https://www.navalnews.com/?p=95014": 1797430861.4738762,
+    "title:Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army": 1797430861.4738762
   },
   "events": [
     {
@@ -2190,6 +2193,10 @@
     {
       "key": "秘魯海軍服役登陸支援艦",
       "timestamp": 1797427250.2023792
+    },
+    {
+      "key": "美軍無人運補船部署",
+      "timestamp": 1797430900.8115413
     }
   ]
 }
