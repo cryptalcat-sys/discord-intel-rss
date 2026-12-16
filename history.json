@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1797193234.827101,
-    "https://breakingdefense.com/?p=103375": 1797193234.827101,
-    "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1797193234.827101,
     "https://www.cna.com.tw/news/ait/202612120007.aspx": 1797194434.424965,
     "CNA/2026-12-12/202612120007": 1797194434.424965,
     "title:AI恐威脅數位加密防線 OpenAI推新模型並強化安全性": 1797194434.424965,
@@ -1874,7 +1871,16 @@
     "title:Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents": 1797451280.4519053,
     "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1797451280.4527946,
     "https://www.twz.com/?p=6609945": 1797451280.4527946,
-    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1797451280.4527946
+    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1797451280.4527946,
+    "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program": 1797452443.410844,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/": 1797452443.410844,
+    "title:Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program": 1797452443.410844,
+    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1797452459.603263,
+    "https://news.usni.org/?p=127178": 1797452459.603263,
+    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797452459.603263,
+    "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf": 1797452460.358447,
+    "https://www.twz.com/?p=6616941": 1797452460.358447,
+    "title:Oil Tankers Face New Threat In Northern Persian Gulf": 1797452460.358447
   },
   "events": [
     {
@@ -2212,6 +2218,14 @@
     {
       "key": "英國脫歐與歐英關係",
       "timestamp": 1797451269.4274952
+    },
+    {
+      "key": "五角大廈擴大無人機統治",
+      "timestamp": 1797452446.0333133
+    },
+    {
+      "key": "波斯灣油輪襲擊事件",
+      "timestamp": 1797452466.2127624
     }
   ]
 }
