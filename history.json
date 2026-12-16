@@ -1804,7 +1804,13 @@
     "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1797388847.121219,
     "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program": 1797388847.68031,
     "https://news.usni.org/?p=127024": 1797388847.68031,
-    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1797388847.68031
+    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1797388847.68031,
+    "https://www.cna.com.tw/news/acn/202612160037.aspx": 1797390055.125648,
+    "CNA/2026-12-16/202612160037": 1797390055.125648,
+    "title:川普：曾與習近平提到黃仁勳風波 指此事已傷害美國經濟": 1797390055.125648,
+    "https://www.cna.com.tw/news/acn/202612150321.aspx": 1797390064.761289,
+    "CNA/2026-12-15/202612150321": 1797390064.761289,
+    "title:雙城論壇歡迎晚宴 蔣萬安以暗戀桃花源喻彼此理解": 1797390064.761289
   },
   "events": [
     {
@@ -2062,6 +2068,14 @@
     {
       "key": "美軍無人艇封鎖伊朗",
       "timestamp": 1797375675.7016077
+    },
+    {
+      "key": "川普習近平黃仁勳風波",
+      "timestamp": 1797390056.7605734
+    },
+    {
+      "key": "雙城論壇兩岸交流",
+      "timestamp": 1797390066.0252037
     }
   ]
 }
