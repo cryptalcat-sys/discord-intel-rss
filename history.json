@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines": 1797153639.3648703,
-    "https://www.navalnews.com/?p=94809": 1797153639.3648703,
-    "title:Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines": 1797153639.3648703,
-    "https://www.foreignaffairs.com/united-states/right-way-wield-american-power": 1797153642.4822633,
-    "1135917": 1797153642.4822633,
-    "title:The Right Way to Wield American Power": 1797153642.4822633,
-    "https://www.foreignaffairs.com/united-states/rise-alt-west": 1797153642.4823372,
-    "1135925": 1797153642.4823372,
-    "title:The Rise of the Alt-West": 1797153642.4823372,
     "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1797154834.3731787,
     "https://warontherocks.com/?p=48924": 1797154834.3731787,
     "title:How Iran Adapts to an Increasingly Hostile Iraq": 1797154834.3731787,
@@ -1827,7 +1818,24 @@
     "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797411680.8995042,
     "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797411680.8996487,
     "https://warontherocks.com/?p=48989": 1797411680.8996487,
-    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797411680.8996487
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797411680.8996487,
+    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797412832.4262261,
+    "1135952": 1797412832.4262261,
+    "title:Israel’s New Foreign Policy Should Start in Syria": 1797412832.4262261,
+    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797412832.4262693,
+    "1135946": 1797412832.4262693,
+    "title:What’s Really Wrong With Europe’s Economy": 1797412832.4262693,
+    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797412832.4263144,
+    "1135951": 1797412832.4263144,
+    "title:How Ukraine Gained the Advantage": 1797412832.4263144,
+    "https://www.youtube.com/shorts/vVfN2BFOO-g": 1797412836.940987,
+    "yt:video:vVfN2BFOO-g": 1797412836.940987,
+    "title:Expert: Taiwan, Japan and Philippines Share Same Security Destiny | Taiwan Talks #shorts": 1797412836.940987,
+    "https://www.youtube.com/shorts/cmawVIS-0no": 1797412836.9410226,
+    "yt:video:cmawVIS-0no": 1797412836.9410226,
+    "title:Philippine Scholar: We Must ‘Stand Up’ to China’s Coercion | Taiwan Talks #shorts": 1797412836.9410226,
+    "https://www.twreporter.org/a/podcast-2026-12-16": 1797412841.7898703,
+    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797412841.7898703
   },
   "events": [
     {
@@ -2113,6 +2121,10 @@
     {
       "key": "美軍造船勞動力轉型",
       "timestamp": 1797411672.8934708
+    },
+    {
+      "key": "生命末期善終自主權拔河",
+      "timestamp": 1797412843.8300667
     }
   ]
 }
