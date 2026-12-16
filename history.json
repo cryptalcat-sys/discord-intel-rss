@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/content-series/atlantic-debrief/atlanticdebrief-what-is-europes-new-playbook-for-the-mediterranean-a-debrief-from-commissioner-dubravka-suica": 1797180032.242761,
-    "https://www.atlanticcouncil.org/?p=965358": 1797180032.242761,
-    "title:#AtlanticDebrief – What is Europe’s new playbook for the Mediterranean? | A Debrief from Commissioner Dubravka Šuica": 1797180032.242761,
     "https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus": 1797181247.5453918,
     "title:Drones give Australia a stronger hand in AUKUS": 1797181247.5453918,
     "https://www.twz.com/air/why-boeing-won-f-a-xx-according-to-the-chief-of-naval-operations": 1797181251.5614934,
@@ -1877,7 +1874,18 @@
     "title:祭歌未歇──賽夏族paSta'ay十年大祭": 1797438091.3736,
     "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1797438094.6099875,
     "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1797438094.6099875,
-    "title:Lost in ratification: How to build support for EU enlargement in France": 1797438094.6099875
+    "title:Lost in ratification: How to build support for EU enlargement in France": 1797438094.6099875,
+    "https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now": 1797439246.9443798,
+    "title:Cryptocalypse now?": 1797439246.9443798,
+    "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment": 1797439248.3919082,
+    "https://news.usni.org/?p=127309": 1797439248.3919082,
+    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797439248.3919082,
+    "https://www.atlanticcouncil.org/blogs/africasource/the-us-drc-minerals-partnership-needs-a-new-definition-of-success": 1797439262.980319,
+    "https://www.atlanticcouncil.org/?p=963603": 1797439262.980319,
+    "title:The US-DRC minerals partnership needs a new definition of success": 1797439262.980319,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/wieslander-on-swedish-tv-2": 1797439262.981656,
+    "https://www.atlanticcouncil.org/?p=965841": 1797439262.981656,
+    "title:Wieslander on Swedish TV": 1797439262.981656
   },
   "events": [
     {
@@ -2199,6 +2207,10 @@
     {
       "key": "巴西接收英製LPD",
       "timestamp": 1797438082.4900389
+    },
+    {
+      "key": "美軍油輪中東部署",
+      "timestamp": 1797439254.579202
     }
   ]
 }
