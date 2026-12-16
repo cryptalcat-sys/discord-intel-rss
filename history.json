@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1797156058.3395185,
-    "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1797156058.3395185,
-    "title:The new right’s vision for Europe": 1797156058.3395185,
     "https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa": 1797157237.9326665,
     "1135832": 1797157237.9326665,
     "title:How the Cartels Are Infiltrating Africa": 1797157237.9326665,
@@ -1835,7 +1832,19 @@
     "title:The Rise of the Alt-West": 1797414033.9451134,
     "https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge": 1797414045.9596543,
     "https://www.navalnews.com/?p=94786": 1797414045.9596543,
-    "title:Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge": 1797414045.9596543
+    "title:Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge": 1797414045.9596543,
+    "https://www.cna.com.tw/news/acn/202612160279.aspx": 1797415251.1043415,
+    "CNA/2026-12-16/202612160279": 1797415251.1043415,
+    "title:中日元首G20峰會場邊短暫交談 中國外交部未多說明": 1797415251.1043415,
+    "https://www.cna.com.tw/news/acn/202612160243.aspx": 1797415265.1210234,
+    "CNA/2026-12-16/202612160243": 1797415265.1210234,
+    "title:評價雙城論壇 陸委會：中共未停止對台武力威嚇": 1797415265.1210234,
+    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1797415270.3004386,
+    "https://warontherocks.com/?p=48924": 1797415270.3004386,
+    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1797415270.3004386,
+    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1797415270.3006215,
+    "https://warontherocks.com/?p=48860": 1797415270.3006215,
+    "title:The Cyber Conflict We See and the One We Miss": 1797415270.3006215
   },
   "events": [
     {
@@ -2129,6 +2138,10 @@
     {
       "key": "丹麥延緩護衛艦採購",
       "timestamp": 1797414059.8319495
+    },
+    {
+      "key": "中日元首峰會交談",
+      "timestamp": 1797415257.1206427
     }
   ]
 }
