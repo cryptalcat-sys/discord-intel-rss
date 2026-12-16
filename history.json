@@ -1824,7 +1824,10 @@
     "CNA/2026-12-16/202612160128": 1797402054.9294798,
     "title:海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調": 1797402054.9294798,
     "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above": 1797404455.366469,
-    "title:On AI, Australia must punch up, not just above": 1797404455.366469
+    "title:On AI, Australia must punch up, not just above": 1797404455.366469,
+    "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract": 1797405641.7832415,
+    "https://www.navalnews.com/?p=94979": 1797405641.7832415,
+    "title:Norway Awards Contract for Two New Naval Training Vessels": 1797405641.7832415
   },
   "events": [
     {
@@ -2102,6 +2105,10 @@
     {
       "key": "澳洲AI外交戰略",
       "timestamp": 1797404458.3894162
+    },
+    {
+      "key": "挪威海軍訓練艦採購",
+      "timestamp": 1797405650.0029135
     }
   ]
 }
