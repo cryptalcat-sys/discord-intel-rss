@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1797192048.3017564,
-    "https://news.usni.org/?p=127178": 1797192048.3017564,
-    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797192048.3017564,
-    "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles": 1797192049.1799343,
-    "https://breakingdefense.com/?p=103604": 1797192049.1799343,
-    "title:Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles": 1797192049.1799343,
     "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney": 1797193234.827101,
     "https://breakingdefense.com/?p=103375": 1797193234.827101,
     "title:Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney": 1797193234.827101,
@@ -1851,7 +1845,36 @@
     "title:Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test": 1797447666.5636077,
     "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says": 1797450039.1974072,
     "https://breakingdefense.com/?p=103729": 1797450039.1974072,
-    "title:Oshkosh Defense tapped as second JLTV supplier for Marine Corps, firm says": 1797450039.1974072
+    "title:Oshkosh Defense tapped as second JLTV supplier for Marine Corps, firm says": 1797450039.1974072,
+    "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao": 1797451251.0401175,
+    "https://breakingdefense.com/?p=104067": 1797451251.0401175,
+    "title:Pentagon sees decade-long slip in aircraft readiness rates: GAO": 1797451251.0401175,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/outlooks-on-trade-and-ai-at-the-miami-g20-summit": 1797451262.2527592,
+    "https://www.atlanticcouncil.org/?p=964358": 1797451262.2527592,
+    "title:Outlooks on trade and AI at the Miami G20 Leaders’ summit": 1797451262.2527592,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion": 1797451262.25306,
+    "https://www.atlanticcouncil.org/?p=965463": 1797451262.25306,
+    "title:Ukraine’s new army chief helps stem the tide of Russia’s invasion": 1797451262.25306,
+    "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink": 1797451262.254016,
+    "https://www.atlanticcouncil.org/?p=964223": 1797451262.254016,
+    "title:NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’": 1797451262.254016,
+    "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026": 1797451264.0070825,
+    "https://news.usni.org/?p=127072": 1797451264.0070825,
+    "title:USNI News Fleet and Marine Tracker: Dec. 7, 2026": 1797451264.0070825,
+    "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity": 1797451264.0073135,
+    "https://news.usni.org/?p=127038": 1797451264.0073135,
+    "title:VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim": 1797451264.0073135,
+    "https://www.piie.com/events/2026/whats-next-eu-uk-relationship": 1797451267.4845223,
+    "title:What's next for the EU-UK relationship?": 1797451267.4845223,
+    "https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters": 1797451280.4516826,
+    "https://www.twz.com/?p=6615609": 1797451280.4516826,
+    "title:China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters": 1797451280.4516826,
+    "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb": 1797451280.4519053,
+    "https://www.twz.com/?p=6615016": 1797451280.4519053,
+    "title:Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents": 1797451280.4519053,
+    "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles": 1797451280.4527946,
+    "https://www.twz.com/?p=6609945": 1797451280.4527946,
+    "title:Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles": 1797451280.4527946
   },
   "events": [
     {
@@ -2181,6 +2204,14 @@
     {
       "key": "Ursa Major 高機動飛彈試射",
       "timestamp": 1797447709.7681544
+    },
+    {
+      "key": "美軍戰機妥善率下滑",
+      "timestamp": 1797451253.0518825
+    },
+    {
+      "key": "英國脫歐與歐英關係",
+      "timestamp": 1797451269.4274952
     }
   ]
 }
