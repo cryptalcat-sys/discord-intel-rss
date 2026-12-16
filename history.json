@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612130153.aspx": 1797169242.3996086,
-    "CNA/2026-12-13/202612130153": 1797169242.3996086,
-    "title:南海民主礁海域 中國海警公祭南京大屠殺罹難者": 1797169242.3996086,
     "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right": 1797176465.0430894,
     "https://www.atlanticcouncil.org/?p=965762": 1797176465.0430894,
     "title:AI safety must start with getting ‘safe adoption’ fundamentals right": 1797176465.0430894,
@@ -1871,13 +1868,21 @@
     "title:Session 6b: Can Europe become more “Schumpeterian” and how?": 1797427263.1304655,
     "https://www.bruegel.org/node/12375": 1797427263.1305008,
     "12375 at https://www.bruegel.org": 1797427263.1305008,
-    "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1797427263.1305008
+    "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1797427263.1305008,
+    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1797428443.4200048,
+    "https://warontherocks.com/?p=48764": 1797428443.4200048,
+    "title:Where Soldiers Enjoyed Thanksgiving": 1797428443.4200048,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797428444.1632576,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797428444.1632576,
+    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797428444.1632576,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1797428444.163321,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1797428444.163321,
+    "title:Ode to joining: The geoeconomic case for a bigger EU": 1797428444.163321,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1797428444.1635363,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1797428444.1635363,
+    "title:How the EU can get enlargement right": 1797428444.1635363
   },
   "events": [
-    {
-      "key": "黃岩島海警公祭活動",
-      "timestamp": 1797169244.1017163
-    },
     {
       "key": "美中台海地緣博弈",
       "timestamp": 1797177653.9685533
