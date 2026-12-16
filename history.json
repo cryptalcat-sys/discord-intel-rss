@@ -1,27 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612120007.aspx": 1797194434.424965,
-    "CNA/2026-12-12/202612120007": 1797194434.424965,
-    "title:AI恐威脅數位加密防線 OpenAI推新模型並強化安全性": 1797194434.424965,
-    "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026": 1797194435.6517453,
-    "https://news.usni.org/?p=127044": 1797194435.6517453,
-    "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1797194435.6517453,
-    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1797194436.2760806,
-    "https://warontherocks.com/?p=48958": 1797194436.2760806,
-    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1797194436.2760806,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1797194436.6376967,
-    "https://www.atlanticcouncil.org/?p=957097": 1797194436.6376967,
-    "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1797194436.6376967,
-    "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east": 1797194438.1361468,
-    "https://breakingdefense.com/?p=103378": 1797194438.1361468,
-    "title:Airbus pushes drone-killer role for Tiger helo after French success in Middle East": 1797194438.1361468,
-    "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities": 1797194438.3850265,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/": 1797194438.3850265,
-    "title:Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications": 1797194438.3850265,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-conflict-prevention-choice-build-the-system-not-just-the-parts": 1797194443.1128788,
-    "title:Australia’s conflict prevention choice: build the system, not just the parts": 1797194443.1128788,
-    "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty": 1797194443.112946,
-    "title:Power, influence and the Australia–Solomon Islands treaty": 1797194443.112946,
     "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns": 1797195668.8523855,
     "https://www.twz.com/?p=6615797": 1797195668.8523855,
     "title:Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns": 1797195668.8523855,
@@ -1880,7 +1858,13 @@
     "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797452459.603263,
     "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf": 1797452460.358447,
     "https://www.twz.com/?p=6616941": 1797452460.358447,
-    "title:Oil Tankers Face New Threat In Northern Persian Gulf": 1797452460.358447
+    "title:Oil Tankers Face New Threat In Northern Persian Gulf": 1797452460.358447,
+    "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near": 1797453639.507484,
+    "https://warontherocks.com/?p=49053": 1797453639.507484,
+    "title:The Information Front: Ukraine Looks to Europe as Elections Near": 1797453639.507484,
+    "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training": 1797453640.0936656,
+    "https://news.usni.org/?p=127327": 1797453640.0936656,
+    "title:Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training": 1797453640.0936656
   },
   "events": [
     {
@@ -2226,6 +2210,10 @@
     {
       "key": "波斯灣油輪襲擊事件",
       "timestamp": 1797452466.2127624
+    },
+    {
+      "key": "兩棲遠征群海上整合訓練",
+      "timestamp": 1797453643.9488869
     }
   ]
 }
