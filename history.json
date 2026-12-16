@@ -1822,7 +1822,9 @@
     "title:甘肅會寧地震 國台辦：目前沒有台灣人傷亡": 1797402044.2948272,
     "https://www.cna.com.tw/news/acn/202612160128.aspx": 1797402054.9294798,
     "CNA/2026-12-16/202612160128": 1797402054.9294798,
-    "title:海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調": 1797402054.9294798
+    "title:海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調": 1797402054.9294798,
+    "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above": 1797404455.366469,
+    "title:On AI, Australia must punch up, not just above": 1797404455.366469
   },
   "events": [
     {
@@ -2096,6 +2098,10 @@
     {
       "key": "海基會人員赴陸受阻",
       "timestamp": 1797402056.676724
+    },
+    {
+      "key": "澳洲AI外交戰略",
+      "timestamp": 1797404458.3894162
     }
   ]
 }
