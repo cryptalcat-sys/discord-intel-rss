@@ -1883,7 +1883,10 @@
     "title:How the EU can get enlargement right": 1797428444.1635363,
     "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission": 1797430861.4738762,
     "https://www.navalnews.com/?p=95014": 1797430861.4738762,
-    "title:Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army": 1797430861.4738762
+    "title:Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army": 1797430861.4738762,
+    "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm": 1797433252.1073885,
+    "https://breakingdefense.com/?p=104004": 1797433252.1073885,
+    "title:Nuclear threats justify further investment in the Sentinel ICBM": 1797433252.1073885
   },
   "events": [
     {
@@ -2197,6 +2200,10 @@
     {
       "key": "美軍無人運補船部署",
       "timestamp": 1797430900.8115413
+    },
+    {
+      "key": "哨兵洲際導彈投資",
+      "timestamp": 1797433291.6376712
     }
   ]
 }
