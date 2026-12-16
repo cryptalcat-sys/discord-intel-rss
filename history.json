@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612130042.aspx": 1797133234.856099,
-    "CNA/2026-12-13/202612130042": 1797133234.856099,
-    "title:中國民航局擬規定 不得在飛機上使用行動電源": 1797133234.856099,
-    "https://www.cna.com.tw/news/acn/202612130038.aspx": 1797133235.4645584,
-    "CNA/2026-12-13/202612130038": 1797133235.4645584,
-    "title:蔡奇要求中國文聯與作協 引導文藝工作者「聽黨話跟黨走」": 1797133235.4645584,
-    "https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy": 1797134452.3701627,
-    "title:Trade openness means little without predictable policy": 1797134452.3701627,
-    "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1797134452.3709443,
-    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1797134452.3709443,
-    "https://www.cna.com.tw/news/ait/202612110101.aspx": 1797136834.614694,
-    "CNA/2026-12-11/202612110101": 1797136834.614694,
-    "title:Anthropic研究：AI兩年內恐在多數認知領域超越人類": 1797136834.614694,
-    "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1797138056.844787,
-    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1797138056.844787,
-    "https://www.lowyinstitute.org/the-interpreter/asking-who-will-be-the-next-un-secretary-general-is-the-wrong-question": 1797138056.8451273,
-    "title:Asking “who will be the next UN Secretary-General” is the wrong question": 1797138056.8451273,
-    "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1797138056.845296,
-    "title:Kim’s great power plays, from Beijing to Washington": 1797138056.845296,
-    "https://www.lowyinstitute.org/the-interpreter/icj-genocide-ruling-what-now-for-over-1-million-rohingya-survivors-in-exile": 1797138056.8455694,
-    "title:ICJ genocide ruling: what now for over 1 million Rohingya survivors in exile?": 1797138056.8455694,
     "https://www.youtube.com/shorts/gOjO6gvk1TY": 1797148855.1616697,
     "yt:video:gOjO6gvk1TY": 1797148855.1616697,
     "title:利用少年免死牌 \"成少共犯\"成治安破口｜ 公共電視 - 尖鋒對話": 1797148855.1616697,
@@ -1818,13 +1797,15 @@
     "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1797391255.3254,
     "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1797391255.3254,
     "https://www.lowyinstitute.org/the-interpreter/when-violence-is-the-objective-rethinking-prevention": 1797391255.325692,
-    "title:When violence is the objective: rethinking prevention": 1797391255.325692
+    "title:When violence is the objective: rethinking prevention": 1797391255.325692,
+    "https://www.cna.com.tw/news/acn/202612160113.aspx": 1797398433.4956481,
+    "CNA/2026-12-16/202612160113": 1797398433.4956481,
+    "title:雙城論壇台北召開 上海學者：對話交流加強理解": 1797398433.4956481,
+    "https://www.cna.com.tw/news/acn/202612160112.aspx": 1797398438.1243715,
+    "CNA/2026-12-16/202612160112": 1797398438.1243715,
+    "title:廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制": 1797398438.1243715
   },
   "events": [
-    {
-      "key": "中共文藝思想整肅",
-      "timestamp": 1797133237.1419811
-    },
     {
       "key": "挪威推進造艦採購",
       "timestamp": 1797152455.066072
@@ -2084,6 +2065,10 @@
     {
       "key": "雙城論壇兩岸交流",
       "timestamp": 1797390066.0252037
+    },
+    {
+      "key": "廈金空中運行協調",
+      "timestamp": 1797398442.8720586
     }
   ]
 }
