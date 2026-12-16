@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet": 1797182443.8723204,
-    "https://news.usni.org/?p=127173": 1797182443.8723204,
-    "title:CNO Caudle Announces Creation of U.S. 9th Fleet": 1797182443.8723204,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system": 1797182443.994668,
-    "https://www.atlanticcouncil.org/?p=963341": 1797182443.994668,
-    "title:Export permits are not enough: Ukraine needs a wartime defense sales system": 1797182443.994668,
-    "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher": 1797182450.620997,
-    "https://breakingdefense.com/?p=103545": 1797182450.620997,
-    "title:Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher": 1797182450.620997,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership": 1797183633.7632382,
     "https://www.atlanticcouncil.org/?p=963362": 1797183633.7632382,
     "title:Advancing electricity abundance for US AI leadership": 1797183633.7632382,
@@ -1883,7 +1874,15 @@
     "title:Wieslander on Swedish TV": 1797439262.981656,
     "https://www.atlanticcouncil.org/content-series/atlantic-debrief/atlanticdebrief-what-is-europes-new-playbook-for-the-mediterranean-a-debrief-from-commissioner-dubravka-suica": 1797440456.6035202,
     "https://www.atlanticcouncil.org/?p=965358": 1797440456.6035202,
-    "title:#AtlanticDebrief – What is Europe’s new playbook for the Mediterranean? | A Debrief from Commissioner Dubravka Šuica": 1797440456.6035202
+    "title:#AtlanticDebrief – What is Europe’s new playbook for the Mediterranean? | A Debrief from Commissioner Dubravka Šuica": 1797440456.6035202,
+    "https://www.twz.com/air/why-boeing-won-f-a-xx-according-to-the-chief-of-naval-operations": 1797441639.5961387,
+    "https://www.twz.com/?p=6613815": 1797441639.5961387,
+    "title:Why Boeing Won F/A-XX According To The Chief Of Naval Operations": 1797441639.5961387,
+    "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production": 1797441646.8620026,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/": 1797441646.8620026,
+    "title:General Atomics to spend around $600 million to resume Reaper drone production": 1797441646.8620026,
+    "https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus": 1797441667.6619198,
+    "title:Drones give Australia a stronger hand in AUKUS": 1797441667.6619198
   },
   "events": [
     {
@@ -2209,6 +2208,10 @@
     {
       "key": "美軍油輪中東部署",
       "timestamp": 1797439254.579202
+    },
+    {
+      "key": "MQ-9死神無人機復產",
+      "timestamp": 1797441655.8296402
     }
   ]
 }
