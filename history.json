@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1797154834.3731787,
-    "https://warontherocks.com/?p=48924": 1797154834.3731787,
-    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1797154834.3731787,
-    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1797154834.3733642,
-    "https://warontherocks.com/?p=48860": 1797154834.3733642,
-    "title:The Cyber Conflict We See and the One We Miss": 1797154834.3733642,
-    "https://www.youtube.com/shorts/2L7Y9P3UjGo": 1797154835.1469367,
-    "yt:video:2L7Y9P3UjGo": 1797154835.1469367,
-    "title:美國全面圍堵激起反效果? 中國仍落後｜ 公共電視 - 尖鋒對話": 1797154835.1469367,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1797156058.3395185,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1797156058.3395185,
     "title:The new right’s vision for Europe": 1797156058.3395185,
@@ -1835,7 +1826,16 @@
     "yt:video:cmawVIS-0no": 1797412836.9410226,
     "title:Philippine Scholar: We Must ‘Stand Up’ to China’s Coercion | Taiwan Talks #shorts": 1797412836.9410226,
     "https://www.twreporter.org/a/podcast-2026-12-16": 1797412841.7898703,
-    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797412841.7898703
+    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797412841.7898703,
+    "https://www.foreignaffairs.com/united-states/right-way-wield-american-power": 1797414033.9450388,
+    "1135917": 1797414033.9450388,
+    "title:The Right Way to Wield American Power": 1797414033.9450388,
+    "https://www.foreignaffairs.com/united-states/rise-alt-west": 1797414033.9451134,
+    "1135925": 1797414033.9451134,
+    "title:The Rise of the Alt-West": 1797414033.9451134,
+    "https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge": 1797414045.9596543,
+    "https://www.navalnews.com/?p=94786": 1797414045.9596543,
+    "title:Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge": 1797414045.9596543
   },
   "events": [
     {
@@ -2125,6 +2125,10 @@
     {
       "key": "生命末期善終自主權拔河",
       "timestamp": 1797412843.8300667
+    },
+    {
+      "key": "丹麥延緩護衛艦採購",
+      "timestamp": 1797414059.8319495
     }
   ]
 }
