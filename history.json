@@ -1,21 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1797128441.354978,
-    "title:Beyond the perimeter: The missing dimension of mineral security": 1797128441.354978,
-    "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1797128441.3552308,
-    "title:As billions flow to deterrence, conflict prevention waits its turn": 1797128441.3552308,
-    "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1797128441.355367,
-    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1797128441.355367,
-    "https://www.lowyinstitute.org/the-interpreter/when-violence-is-the-objective-rethinking-prevention": 1797128441.3557448,
-    "title:When violence is the objective: rethinking prevention": 1797128441.3557448,
-    "https://www.lowyinstitute.org/the-interpreter/penny-wong-and-the-unlamented-death-of-the-foreign-policy-white-paper": 1797128441.3564775,
-    "title:Penny Wong and the unlamented death of the foreign policy White Paper": 1797128441.3564775,
-    "https://www.cna.com.tw/news/ait/202612110046.aspx": 1797128442.661377,
-    "CNA/2026-12-11/202612110046": 1797128442.661377,
-    "title:德州電網營運商審查後 取消18項資料中心專案資格": 1797128442.661377,
-    "https://www.cna.com.tw/news/acn/202612130017.aspx": 1797128444.0881193,
-    "CNA/2026-12-13/202612130017": 1797128444.0881193,
-    "title:兩岸電影交流持續 朱延平談台藝人赴陸「要知分寸」": 1797128444.0881193,
     "https://www.cna.com.tw/news/acn/202612130042.aspx": 1797133234.856099,
     "CNA/2026-12-13/202612130042": 1797133234.856099,
     "title:中國民航局擬規定 不得在飛機上使用行動電源": 1797133234.856099,
@@ -1808,13 +1792,21 @@
     "https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year": 1797386463.3820841,
     "title:China claims it can build 100,000 attack drones a year": 1797386463.3820841,
     "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1797387638.7475295,
-    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1797387638.7475295
+    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1797387638.7475295,
+    "https://www.atlanticcouncil.org/content-series/fastthinking/eisenkot-is-on-the-verge-of-becoming-israels-next-prime-minister-now-what": 1797388839.255245,
+    "https://www.atlanticcouncil.org/?p=964872": 1797388839.255245,
+    "title:Eisenkot is on the verge of becoming Israel’s next prime minister. Now what?": 1797388839.255245,
+    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1797388839.257008,
+    "https://www.atlanticcouncil.org/?p=963244": 1797388839.257008,
+    "title:What Trump should do next about Iran": 1797388839.257008,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1797388847.121219,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1797388847.121219,
+    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1797388847.121219,
+    "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program": 1797388847.68031,
+    "https://news.usni.org/?p=127024": 1797388847.68031,
+    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1797388847.68031
   },
   "events": [
-    {
-      "key": "兩岸電影交流分寸",
-      "timestamp": 1797128445.9312413
-    },
     {
       "key": "中共文藝思想整肅",
       "timestamp": 1797133237.1419811
