@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official": 1797188457.8692343,
-    "https://breakingdefense.com/?p=103535": 1797188457.8692343,
-    "title:Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official": 1797188457.8692343,
     "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project": 1797189636.0136757,
     "https://breakingdefense.com/?p=103396": 1797189636.0136757,
     "title:UK selects Anduril for Apache drone wingman project": 1797189636.0136757,
@@ -1891,7 +1888,10 @@
     "title:Moscow’s scorched-orbit option": 1797444060.9007308,
     "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella": 1797445167.5036151,
     "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella/": 1797445167.5036151,
-    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1797445167.5036151
+    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1797445167.5036151,
+    "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test": 1797447666.5636077,
+    "https://www.twz.com/?p=6616944": 1797447666.5636077,
+    "title:Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test": 1797447666.5636077
   },
   "events": [
     {
@@ -2221,6 +2221,10 @@
     {
       "key": "MQ-9死神無人機復產",
       "timestamp": 1797441655.8296402
+    },
+    {
+      "key": "Ursa Major 高機動飛彈試射",
+      "timestamp": 1797447709.7681544
     }
   ]
 }
