@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns": 1797195668.8523855,
-    "https://www.twz.com/?p=6615797": 1797195668.8523855,
-    "title:Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns": 1797195668.8523855,
     "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1797196834.712452,
     "https://www.atlanticcouncil.org/?p=965871": 1797196834.712452,
     "title:How Colombia can keep drone warfare expertise out of cartel hands": 1797196834.712452,
@@ -1864,7 +1861,22 @@
     "title:The Information Front: Ukraine Looks to Europe as Elections Near": 1797453639.507484,
     "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training": 1797453640.0936656,
     "https://news.usni.org/?p=127327": 1797453640.0936656,
-    "title:Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training": 1797453640.0936656
+    "title:Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training": 1797453640.0936656,
+    "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026": 1797454855.160766,
+    "https://news.usni.org/?p=127044": 1797454855.160766,
+    "title:USNI News Western Pacific Pulse: Dec. 4, 2026": 1797454855.160766,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base": 1797454858.7360747,
+    "https://www.atlanticcouncil.org/?p=957097": 1797454858.7360747,
+    "title:A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base": 1797454858.7360747,
+    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1797454862.8870282,
+    "https://warontherocks.com/?p=48958": 1797454862.8870282,
+    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1797454862.8870282,
+    "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice": 1797454863.9757135,
+    "https://www.twz.com/?p=6616037": 1797454863.9757135,
+    "title:Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice": 1797454863.9757135,
+    "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control": 1797454864.2185185,
+    "https://breakingdefense.com/?p=104106": 1797454864.2185185,
+    "title:Army names Lockheed ‘deployment manager’ for Next Gen Command and Control": 1797454864.2185185
   },
   "events": [
     {
@@ -2214,6 +2226,10 @@
     {
       "key": "兩棲遠征群海上整合訓練",
       "timestamp": 1797453643.9488869
+    },
+    {
+      "key": "美軍次世代C2部署管理",
+      "timestamp": 1797454865.8672068
     }
   ]
 }
