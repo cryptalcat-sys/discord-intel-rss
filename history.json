@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels": 1797152453.0806024,
-    "https://www.navalnews.com/?p=94827": 1797152453.0806024,
-    "title:Norway Advances Procurement of New Standardized Vessels": 1797152453.0806024,
-    "https://www.youtube.com/shorts/vVfN2BFOO-g": 1797152466.220674,
-    "yt:video:vVfN2BFOO-g": 1797152466.220674,
-    "title:Expert: Taiwan, Japan and Philippines Share Same Security Destiny | Taiwan Talks #shorts": 1797152466.220674,
-    "https://www.youtube.com/shorts/cmawVIS-0no": 1797152466.2207558,
-    "yt:video:cmawVIS-0no": 1797152466.2207558,
-    "title:Philippine Scholar: We Must ‘Stand Up’ to China’s Coercion | Taiwan Talks #shorts": 1797152466.2207558,
-    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797152469.481777,
-    "1135951": 1797152469.481777,
-    "title:How Ukraine Gained the Advantage": 1797152469.481777,
-    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797152469.4818645,
-    "1135952": 1797152469.4818645,
-    "title:Israel’s New Foreign Policy Should Start in Syria": 1797152469.4818645,
-    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797152469.4819317,
-    "1135946": 1797152469.4819317,
-    "title:What’s Really Wrong With Europe’s Economy": 1797152469.4819317,
     "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines": 1797153639.3648703,
     "https://www.navalnews.com/?p=94809": 1797153639.3648703,
     "title:Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines": 1797153639.3648703,
@@ -1827,13 +1809,27 @@
     "title:BrahMos Deal: Did China Fail To Intimidate the Philippines? | Taiwan Talks #shorts": 1797410441.1759026,
     "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain": 1797410441.7522416,
     "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/": 1797410441.7522416,
-    "title:India Reforms the Agnipath Military Recruitment Scheme, But Questions Remain": 1797410441.7522416
+    "title:India Reforms the Agnipath Military Recruitment Scheme, But Questions Remain": 1797410441.7522416,
+    "https://www.youtube.com/shorts/fMH3RT-CC5A": 1797411654.5612464,
+    "yt:video:fMH3RT-CC5A": 1797411654.5612464,
+    "title:Does the ‘Gray Zone’ Label Give China a Free Pass? | Taiwan Talks #shorts": 1797411654.5612464,
+    "https://www.navalnews.com/naval-news/2026/12/lockheed-martin-himars-flight-test-prsm-increment-4": 1797411655.7065277,
+    "https://www.navalnews.com/?p=95002": 1797411655.7065277,
+    "title:Lockheed Martin Conducts First HIMARS Flight Test of 1,000-km PrSM Increment 4": 1797411655.7065277,
+    "https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence": 1797411671.138629,
+    "1135958": 1797411671.138629,
+    "title:Trump’s Hollow Sphere of Influence": 1797411671.138629,
+    "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines": 1797411671.6344311,
+    "https://warontherocks.com/?p=49035": 1797411671.6344311,
+    "title:“Thirty Days, Not Years”: Shortening Workforce Training Pipelines": 1797411671.6344311,
+    "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1797411680.8995042,
+    "https://warontherocks.com/?p=49023": 1797411680.8995042,
+    "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797411680.8995042,
+    "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797411680.8996487,
+    "https://warontherocks.com/?p=48989": 1797411680.8996487,
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797411680.8996487
   },
   "events": [
-    {
-      "key": "挪威推進造艦採購",
-      "timestamp": 1797152455.066072
-    },
     {
       "key": "黃岩島海警公祭活動",
       "timestamp": 1797169244.1017163
@@ -2109,6 +2105,14 @@
     {
       "key": "挪威海軍訓練艦採購",
       "timestamp": 1797405650.0029135
+    },
+    {
+      "key": "海馬士遠程飛彈飛行測試",
+      "timestamp": 1797411657.7669497
+    },
+    {
+      "key": "美軍造船勞動力轉型",
+      "timestamp": 1797411672.8934708
     }
   ]
 }
