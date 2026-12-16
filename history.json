@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1797198035.1818087,
-    "https://warontherocks.com/?p=48915": 1797198035.1818087,
-    "title:Bridges, Blockades, and (Political) Banishment": 1797198035.1818087,
-    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1797198035.182373,
-    "https://warontherocks.com/?p=48808": 1797198035.182373,
-    "title:Britain’s Balancing Act Between Washington and Brussels": 1797198035.182373,
-    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1797198035.1824617,
-    "https://warontherocks.com/?p=48796": 1797198035.1824617,
-    "title:Does Congress Really Want Its War Powers Back?": 1797198035.1824617,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/insights-and-outcomes-from-the-first-island-chain-defense-and-economic-security-dialogue": 1797198040.7989147,
-    "https://www.atlanticcouncil.org/?p=965372": 1797198040.7989147,
-    "title:Insights and outcomes from the first island chain defense and economic security dialogue": 1797198040.7989147,
     "https://www.youtube.com/watch": 1797199258.3981256,
     "yt:video:dJvnvPNIFM4": 1797199258.3981256,
     "title:A US-Led Coalition Is Deploying To Gaza To Disarm Hamas": 1797199258.3981256,
@@ -1879,7 +1867,13 @@
     "title:Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost": 1797456042.4782197,
     "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns": 1797456043.6211123,
     "https://www.twz.com/?p=6615797": 1797456043.6211123,
-    "title:Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns": 1797456043.6211123
+    "title:Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns": 1797456043.6211123,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia": 1797457239.6211889,
+    "https://www.atlanticcouncil.org/?p=966777": 1797457239.6211889,
+    "title:How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia": 1797457239.6211889,
+    "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1797457249.8741791,
+    "https://www.atlanticcouncil.org/?p=965871": 1797457249.8741791,
+    "title:How Colombia can keep drone warfare expertise out of cartel hands": 1797457249.8741791
   },
   "events": [
     {
@@ -2233,6 +2227,10 @@
     {
       "key": "美軍次世代C2部署管理",
       "timestamp": 1797454865.8672068
+    },
+    {
+      "key": "美日韓三方安全合作",
+      "timestamp": 1797457241.870531
     }
   ]
 }
