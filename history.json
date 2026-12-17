@@ -1,30 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran": 1797276050.2491193,
-    "https://www.twz.com/?p=6615889": 1797276050.2491193,
-    "title:Navy’s Only Forward-Deployed Carrier USS George Washington Returns To Japan After Combat Ops Against Iran": 1797276050.2491193,
-    "https://www.atlanticcouncil.org/content-series/inflection-points/a-divided-america-confronts-a-dangerous-world": 1797276061.5182292,
-    "https://www.atlanticcouncil.org/?p=963292": 1797276061.5182292,
-    "title:A divided America confronts a dangerous world": 1797276061.5182292,
-    "https://www.lowyinstitute.org/the-interpreter/nuclear-ambitions-unresolved-waste": 1797276061.933189,
-    "title:Nuclear ambitions, unresolved waste": 1797276061.933189,
-    "https://www.lowyinstitute.org/the-interpreter/china-and-the-iran-war-peacemaker-or-profiteer": 1797276061.9333706,
-    "title:China and the Iran War: Peacemaker or Profiteer?": 1797276061.9333706,
-    "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts": 1797277239.6801066,
-    "https://www.twz.com/?p=6614275": 1797277239.6801066,
-    "title:Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts": 1797277239.6801066,
-    "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage": 1797277241.1767,
-    "https://breakingdefense.com/?p=103765": 1797277241.1767,
-    "title:The missing ingredient in AI-powered military intelligence is persistent satellite coverage": 1797277241.1767,
-    "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights": 1797277241.1774333,
-    "https://breakingdefense.com/?p=103503": 1797277241.1774333,
-    "title:From orbit to operations: Turning space intelligence into actionable insights": 1797277241.1774333,
-    "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil": 1797277241.1775029,
-    "https://breakingdefense.com/?p=103537": 1797277241.1775029,
-    "title:Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil": 1797277241.1775029,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america": 1797277246.0603442,
-    "https://www.atlanticcouncil.org/?p=964354": 1797277246.0603442,
-    "title:Advancing US-Taiwan emerging technology partnerships in Latin America": 1797277246.0603442,
     "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force": 1797278460.029422,
     "https://breakingdefense.com/?p=103722": 1797278460.029422,
     "title:Space firm Katalyst to demo on-orbit fuel depot for Space Force": 1797278460.029422,
@@ -1816,13 +1791,18 @@
     "title:DIU awards Hermeus $921 million for high-speed aircraft work": 1797535240.4664829,
     "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program": 1797535241.740259,
     "https://www.twz.com/?p=6615979": 1797535241.740259,
-    "title:F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program": 1797535241.740259
+    "title:F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program": 1797535241.740259,
+    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan": 1797536446.0538428,
+    "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan/": 1797536446.0538428,
+    "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1797536446.0538428,
+    "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026": 1797536446.2627914,
+    "https://news.usni.org/?p=127239": 1797536446.2627914,
+    "title:USNI News Fleet and Marine Tracker: Dec. 14, 2026": 1797536446.2627914,
+    "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026": 1797536446.2629983,
+    "https://news.usni.org/?p=127192": 1797536446.2629983,
+    "title:USNI News Western Pacific Pulse: Dec. 11, 2026": 1797536446.2629983
   },
   "events": [
-    {
-      "key": "美航母重返日本母港",
-      "timestamp": 1797276053.2032976
-    },
     {
       "key": "太空燃料補給站",
       "timestamp": 1797278471.9825509
