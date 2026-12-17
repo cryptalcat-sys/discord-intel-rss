@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway": 1797267662.8359728,
-    "https://news.usni.org/?p=127226": 1797267662.8359728,
-    "title:Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway": 1797267662.8359728,
     "https://www.atlanticcouncil.org/commentary/braw-in-the-irish-times-on-irelands-vulnerability-to-undersea-war": 1797267719.2262294,
     "https://www.atlanticcouncil.org/?p=966569": 1797267719.2262294,
     "title:Braw in The Irish Times on Ireland’s vulnerability to undersea war": 1797267719.2262294,
@@ -1813,7 +1810,10 @@
     "title:Will a million more satellites end astronomy’s golden age?": 1797525648.7621303,
     "https://www.atlanticcouncil.org/commentary/braw-on-global-roaming-to-discuss-attacks-on-undersea-cables": 1797525648.7624395,
     "https://www.atlanticcouncil.org/?p=965347": 1797525648.7624395,
-    "title:Braw on Global Roaming to discuss attacks on undersea cables": 1797525648.7624395
+    "title:Braw on Global Roaming to discuss attacks on undersea cables": 1797525648.7624395,
+    "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion": 1797526851.6804893,
+    "https://www.navalnews.com/?p=94943": 1797526851.6804893,
+    "title:Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year": 1797526851.6804893
   },
   "events": [
     {
@@ -2199,6 +2199,10 @@
     {
       "key": "美太空司令部換將",
       "timestamp": 1797520890.2879975
+    },
+    {
+      "key": "希臘接收FDI防空巡防艦",
+      "timestamp": 1797526859.9378917
     }
   ]
 }
