@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again": 1797288038.1115487,
-    "https://www.atlanticcouncil.org/?p=966383": 1797288038.1115487,
-    "title:Nasdaq CEO Adena Friedman: ‘Let’s make IPOs great again’": 1797288038.1115487,
-    "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-launches-bipartisan-task-force-to-develop-a-new-framework-for-global-security-and-prosperity": 1797289253.077709,
-    "https://www.atlanticcouncil.org/?p=965230": 1797289253.077709,
-    "title:Atlantic Council launches bipartisan task force to develop a new framework for global security and prosperity": 1797289253.077709,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield": 1797289253.0783973,
-    "https://www.atlanticcouncil.org/?p=964544": 1797289253.0783973,
-    "title:Putin turns to terror tactics as Russia’s invasion falters on the battlefield": 1797289253.0783973,
-    "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons": 1797289256.5688553,
-    "https://www.twz.com/?p=6613760": 1797289256.5688553,
-    "title:China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)": 1797289256.5688553,
-    "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general": 1797289256.568885,
-    "https://www.twz.com/?p=6613767": 1797289256.568885,
-    "title:New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific": 1797289256.568885,
     "https://www.lowyinstitute.org/the-interpreter/turning-up-australia-at-the-colombo-security-conclave": 1797290438.843193,
     "title:Turning up: Australia at the Colombo Security Conclave": 1797290438.843193,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks": 1797290444.4227078,
@@ -1821,7 +1806,14 @@
     "title:Braw in Rapporteur on Russian shadow fleets vessels increasingly flying Russian flag": 1797546381.137949,
     "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them": 1797546381.1386578,
     "https://www.atlanticcouncil.org/?p=964120": 1797546381.1386578,
-    "title:The risks of US dependence on Nvidia—and how to manage them": 1797546381.1386578
+    "title:The risks of US dependence on Nvidia—and how to manage them": 1797546381.1386578,
+    "https://www.lowyinstitute.org/the-interpreter/philippines-and-vietnam-move-closer-on-defence-but-not-in-step": 1797548459.0271568,
+    "title:Philippines and Vietnam move closer on defence, but not in step": 1797548459.0271568,
+    "https://www.lowyinstitute.org/the-interpreter/asia-capability-risks-becoming-merely-a-government-slogan": 1797548470.7663066,
+    "title:Asia capability risks becoming merely a government slogan": 1797548470.7663066,
+    "https://www.atlanticcouncil.org/dispatches/more-than-400-incidents-this-year-alone-confirm-russia-is-at-war-with-europe": 1797548473.643431,
+    "https://www.atlanticcouncil.org/?p=967551": 1797548473.643431,
+    "title:More than 400 incidents this year alone confirm: Russia is at war with Europe": 1797548473.643431
   },
   "events": [
     {
@@ -2207,6 +2199,14 @@
     {
       "key": "阿靈頓號非計畫維修",
       "timestamp": 1797546056.2555773
+    },
+    {
+      "key": "菲越防務合作動向",
+      "timestamp": 1797548462.7642796
+    },
+    {
+      "key": "俄歐混合戰爭",
+      "timestamp": 1797548512.9534166
     }
   ]
 }
