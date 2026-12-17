@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold": 1797260470.1990142,
-    "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/": 1797260470.1990142,
-    "title:Two years on: How Europeans can help Syria’s transition hold": 1797260470.1990142,
-    "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace": 1797260470.1992414,
-    "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/": 1797260470.1992414,
-    "title:Bosnia and Herzegovina: The price of peace": 1797260470.1992414,
-    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari": 1797260470.1992955,
-    "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari/": 1797260470.1992955,
-    "title:Haitham al-Huwajari": 1797260470.1992955,
-    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab": 1797260470.1993554,
-    "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab/": 1797260470.1993554,
-    "title:Mohannad Rajab": 1797260470.1993554,
-    "https://www.youtube.com/shorts/Qa01A1A2e_I": 1797261639.214568,
-    "yt:video:Qa01A1A2e_I": 1797261639.214568,
-    "title:South Korea’s Economic Resilience": 1797261639.214568,
     "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo": 1797262832.783689,
     "https://one.sightlinemg.com/defensenews/news/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/": 1797262832.783689,
     "title:Replacing Trump-class battleships with destroyers would save $66 billion: CBO": 1797262832.783689,
@@ -1803,7 +1788,16 @@
     "title:Wartime central banking in a European democracy": 1797519658.1708639,
     "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space": 1797519666.3765092,
     "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/": 1797519666.3765092,
-    "title:In a Taiwan War, Would China Strike First in Space?": 1797519666.3765092
+    "title:In a Taiwan War, Would China Strike First in Space?": 1797519666.3765092,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine": 1797520849.5837684,
+    "https://www.atlanticcouncil.org/?p=966817": 1797520849.5837684,
+    "title:Western leaders must overcome their fear of Russian defeat in Ukraine": 1797520849.5837684,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu": 1797520849.5842512,
+    "https://www.atlanticcouncil.org/?p=966449": 1797520849.5842512,
+    "title:Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu": 1797520849.5842512,
+    "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command": 1797520849.8744311,
+    "https://news.usni.org/?p=127277": 1797520849.8744311,
+    "title:Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Force Command": 1797520849.8744311
   },
   "events": [
     {
@@ -2189,6 +2183,10 @@
     {
       "key": "歐洲央行高層人事任命",
       "timestamp": 1797518468.1472135
+    },
+    {
+      "key": "美太空司令部換將",
+      "timestamp": 1797520890.2879975
     }
   ]
 }
