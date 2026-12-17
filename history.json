@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612140071.aspx": 1797226841.0630326,
-    "CNA/2026-12-14/202612140071": 1797226841.0630326,
-    "title:習近平會德總理後 中國商務部將ASML德國供應商解除管制": 1797226841.0630326,
-    "https://www.cna.com.tw/news/ait/202612120086.aspx": 1797226850.8643053,
-    "CNA/2026-12-12/202612120086": 1797226850.8643053,
-    "title:英國再發5張離岸碳封存新執照 封存量上看3億噸": 1797226850.8643053,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1797226852.417122,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1797226852.417122,
-    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1797226852.417122,
-    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1797226852.909735,
-    "title:A narrow G20 agenda needs its own Plaza Accord": 1797226852.909735,
-    "https://www.lowyinstitute.org/the-interpreter/what-will-china-learn-from-australia-solomon-islands-treaty": 1797226852.9108477,
-    "title:What will China learn from the Australia–Solomon Islands treaty?": 1797226852.9108477,
-    "https://www.cna.com.tw/news/ait/202612110085.aspx": 1797228064.6839666,
-    "CNA/2026-12-11/202612110085": 1797228064.6839666,
-    "title:Anthropic示警自動化研發風險 批科技巨頭不懂AI本質": 1797228064.6839666,
-    "https://www.lowyinstitute.org/the-interpreter/singapore-and-japan-at-60-ageing-well-together": 1797229237.7945974,
-    "title:Singapore and Japan at 60: Ageing well together": 1797229237.7945974,
     "https://www.cna.com.tw/news/ait/202612140137.aspx": 1797234040.4614835,
     "CNA/2026-12-14/202612140137": 1797234040.4614835,
     "title:亞洲AI交易熱潮退燒 晶片股重挫各國政府啟動護盤措施": 1797234040.4614835,
@@ -1817,13 +1799,12 @@
     "title:川習四會 川普和中國對台灣、晶片議題說法截然不同": 1797484848.0904992,
     "https://www.cna.com.tw/news/acn/202612170084.aspx": 1797484849.2950988,
     "CNA/2026-12-17/202612170084": 1797484849.2950988,
-    "title:港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制": 1797484849.2950988
+    "title:港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制": 1797484849.2950988,
+    "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning": 1797488446.5356112,
+    "https://www.navalnews.com/?p=95113": 1797488446.5356112,
+    "title:Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates": 1797488446.5356112
   },
   "events": [
-    {
-      "key": "中德晶片供應鏈解禁",
-      "timestamp": 1797226842.6779811
-    },
     {
       "key": "亞洲AI晶片股重挫",
       "timestamp": 1797234041.99447
@@ -2187,6 +2168,10 @@
     {
       "key": "港澳國安與對台滲透",
       "timestamp": 1797484850.4403164
+    },
+    {
+      "key": "澳造最上級匿蹤巡防艦",
+      "timestamp": 1797488448.1016185
     }
   ]
 }
