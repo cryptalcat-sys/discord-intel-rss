@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030": 1797248432.365827,
-    "https://www.navalnews.com/?p=94778": 1797248432.365827,
-    "title:Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount": 1797248432.365827,
-    "https://www.cna.com.tw/news/acn/202612140245.aspx": 1797248438.7855508,
-    "CNA/2026-12-14/202612140245": 1797248438.7855508,
-    "title:中國2027年經濟政策 中財辦：財政支出只增不減": 1797248438.7855508,
     "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1797249659.5092046,
     "https://warontherocks.com/?p=48709": 1797249659.5092046,
     "title:Battlefield Power Is Running Short": 1797249659.5092046,
@@ -1796,13 +1790,12 @@
     "title:韓國3企業「全民AI」上線 李在明：重要里程碑": 1797505254.4012556,
     "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power": 1797506436.1292055,
     "https://www.atlanticcouncil.org/?p=966160": 1797506436.1292055,
-    "title:Algeria, the reluctant middle power": 1797506436.1292055
+    "title:Algeria, the reluctant middle power": 1797506436.1292055,
+    "https://www.youtube.com/shorts/W0JO8aOsNb0": 1797507638.8499842,
+    "yt:video:W0JO8aOsNb0": 1797507638.8499842,
+    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797507638.8499842
   },
   "events": [
-    {
-      "key": "中國經濟政策走向",
-      "timestamp": 1797248440.563721
-    },
     {
       "key": "薩博交付首艘CB90CX",
       "timestamp": 1797255649.418632
@@ -2162,6 +2155,10 @@
     {
       "key": "廈門翔安機場啟用兩岸溝通",
       "timestamp": 1797502862.7961223
+    },
+    {
+      "key": "美中台高層互動",
+      "timestamp": 1797507641.0608997
     }
   ]
 }
