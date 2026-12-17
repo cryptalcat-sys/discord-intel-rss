@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit": 1797285664.2397778,
-    "https://news.usni.org/?p=127269": 1797285664.2397778,
-    "title:USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit": 1797285664.2397778,
     "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue": 1797285675.5710976,
     "https://one.sightlinemg.com/defensenews/news/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/": 1797285675.5710976,
     "title:After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue": 1797285675.5710976,
@@ -1833,13 +1830,15 @@
     "title:Realists at Odds: The Greatest Family Feud in International Affairs": 1797542451.2012038,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace": 1797543634.5360324,
     "https://www.atlanticcouncil.org/?p=967045": 1797543634.5360324,
-    "title:Putin just confirmed at G20 that he has no interest whatsoever in peace": 1797543634.5360324
+    "title:Putin just confirmed at G20 that he has no interest whatsoever in peace": 1797543634.5360324,
+    "https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing": 1797544847.131467,
+    "https://news.usni.org/?p=127361": 1797544847.131467,
+    "title:PLAN’s New Carrier Air Wing Puts on Show for Beijing": 1797544847.131467,
+    "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/senator-chris-coons-on-how-the-new-congress-could-reshape-us-foreign-policy": 1797544866.5705078,
+    "https://www.atlanticcouncil.org/?p=967562": 1797544866.5705078,
+    "title:Senator Chris Coons on how the new Congress could reshape US foreign policy": 1797544866.5705078
   },
   "events": [
-    {
-      "key": "朱瓦特艦返太平洋",
-      "timestamp": 1797285666.815764
-    },
     {
       "key": "美軍C130戰術自救裝備",
       "timestamp": 1797285678.2174392
@@ -2223,6 +2222,10 @@
     {
       "key": "G20峰會地緣博弈",
       "timestamp": 1797542443.1987784
+    },
+    {
+      "key": "共軍航母艦載機珠海秀",
+      "timestamp": 1797544852.770034
     }
   ]
 }
