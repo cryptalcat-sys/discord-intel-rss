@@ -1,33 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/commentary/braw-in-the-irish-times-on-irelands-vulnerability-to-undersea-war": 1797267719.2262294,
-    "https://www.atlanticcouncil.org/?p=966569": 1797267719.2262294,
-    "title:Braw in The Irish Times on Ireland’s vulnerability to undersea war": 1797267719.2262294,
-    "https://www.atlanticcouncil.org/commentary/braw-in-the-scotsman-on-scotlands-undersea-defenses": 1797267719.2263947,
-    "https://www.atlanticcouncil.org/?p=966570": 1797267719.2263947,
-    "title:Braw in The Scotsman on Scotland’s undersea defenses": 1797267719.2263947,
-    "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show": 1797268834.373336,
-    "https://news.usni.org/?p=127185": 1797268834.373336,
-    "title:PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show": 1797268834.373336,
-    "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles": 1797268834.6000443,
-    "https://one.sightlinemg.com/defensenews/?p=88823": 1797268834.6000443,
-    "title:German parliament approves €3 billion in military purchases, mostly Patriot missiles": 1797268834.6000443,
-    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1797268834.790672,
-    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1797268834.790672,
-    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1797268834.7909007,
-    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1797268834.7909007,
-    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami": 1797268835.1228266,
-    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/": 1797268835.1228266,
-    "title:Shock treatment: What Europeans should tell Xi in Miami": 1797268835.1228266,
-    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe": 1797268835.1232836,
-    "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/": 1797268835.1232836,
-    "title:Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe": 1797268835.1232836,
-    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive": 1797268835.1233199,
-    "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/": 1797268835.1233199,
-    "title:The jungle playbook: How the EU can adapt to survive": 1797268835.1233199,
-    "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda": 1797268835.7592266,
-    "https://breakingdefense.com/?p=103700": 1797268835.7592266,
-    "title:From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda": 1797268835.7592266,
     "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land": 1797268856.294229,
     "https://breakingdefense.com/?p=103211": 1797268856.294229,
     "title:The Pentagon’s next base needs more than land": 1797268856.294229,
@@ -1813,13 +1785,12 @@
     "title:Braw on Global Roaming to discuss attacks on undersea cables": 1797525648.7624395,
     "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion": 1797526851.6804893,
     "https://www.navalnews.com/?p=94943": 1797526851.6804893,
-    "title:Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year": 1797526851.6804893
+    "title:Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year": 1797526851.6804893,
+    "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway": 1797528040.4330735,
+    "https://news.usni.org/?p=127226": 1797528040.4330735,
+    "title:Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway": 1797528040.4330735
   },
   "events": [
-    {
-      "key": "英航母女王號演訓",
-      "timestamp": 1797267702.6412754
-    },
     {
       "key": "美海軍造船廠維修量能",
       "timestamp": 1797268848.2938998
