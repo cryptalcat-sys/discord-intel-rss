@@ -1802,7 +1802,18 @@
     "title:港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制": 1797484849.2950988,
     "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning": 1797488446.5356112,
     "https://www.navalnews.com/?p=95113": 1797488446.5356112,
-    "title:Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates": 1797488446.5356112
+    "title:Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates": 1797488446.5356112,
+    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1797489636.1819556,
+    "title:A narrow G20 agenda needs its own Plaza Accord": 1797489636.1819556,
+    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1797489637.0044837,
+    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1797489637.0044837,
+    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1797489637.0044837,
+    "https://www.cna.com.tw/news/ait/202612170139.aspx": 1797489642.572352,
+    "CNA/2026-12-17/202612170139": 1797489642.572352,
+    "title:台積電、三星電子齊加碼德州 打造美國半導體製造重鎮": 1797489642.572352,
+    "https://www.cna.com.tw/news/ait/202612150157.aspx": 1797489654.5552866,
+    "CNA/2026-12-15/202612150157": 1797489654.5552866,
+    "title:昔核試基地成無人機實驗室 衛星照揭中國空戰布局": 1797489654.5552866
   },
   "events": [
     {
@@ -2172,6 +2183,10 @@
     {
       "key": "澳造最上級匿蹤巡防艦",
       "timestamp": 1797488448.1016185
+    },
+    {
+      "key": "台積電三星赴美設廠",
+      "timestamp": 1797489646.5541208
     }
   ]
 }
