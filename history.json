@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden": 1797255647.7004347,
-    "https://www.navalnews.com/?p=94948": 1797255647.7004347,
-    "title:Saab delivers first Combat Boat 90 CX to Sweden": 1797255647.7004347,
     "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific": 1797256855.0948236,
     "https://breakingdefense.com/?p=103659": 1797256855.0948236,
     "title:Beyond the tyranny of distance: Rethinking military readiness in the Pacific": 1797256855.0948236,
@@ -1802,13 +1799,12 @@
     "title:Pentagon seeks ‘elite engineers’ for new weapons development group": 1797512508.1587808,
     "https://www.cna.com.tw/news/aopl/202612150319.aspx": 1797512534.173998,
     "CNA/2026-12-15/202612150319": 1797512534.173998,
-    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797512534.173998
+    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797512534.173998,
+    "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates": 1797514839.9550335,
+    "https://www.navalnews.com/?p=95137": 1797514839.9550335,
+    "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797514839.9550335
   },
   "events": [
-    {
-      "key": "薩博交付首艘CB90CX",
-      "timestamp": 1797255649.418632
-    },
     {
       "key": "美歐產能過剩貿易爭端",
       "timestamp": 1797256865.0015898
@@ -2184,6 +2180,10 @@
     {
       "key": "五角大樓技術投資",
       "timestamp": 1797512522.3973167
+    },
+    {
+      "key": "瑞典新級巡防艦艦砲合約",
+      "timestamp": 1797514842.0328562
     }
   ]
 }
