@@ -1810,7 +1810,10 @@
     "title:First squadron to shoot down Japanese plane in WWII resurrected for F-35 training": 1797531644.6598196,
     "https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules": 1797531655.1720302,
     "https://www.atlanticcouncil.org/?p=966268": 1797531655.1720302,
-    "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797531655.1720302
+    "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797531655.1720302,
+    "https://www.atlanticcouncil.org/dispatches/the-next-congress-will-inherit-three-big-foreign-policy-funding-decisions": 1797532015.5392616,
+    "https://www.atlanticcouncil.org/?p=967406": 1797532015.5392616,
+    "title:The next Congress will inherit three big foreign policy funding decisions": 1797532015.5392616
   },
   "events": [
     {
@@ -2188,6 +2191,10 @@
     {
       "key": "美軍重啟F-35戰鬥機中隊",
       "timestamp": 1797531646.40942
+    },
+    {
+      "key": "美國國會外交撥款",
+      "timestamp": 1797532022.866325
     }
   ]
 }
