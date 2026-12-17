@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision": 1797235249.4215326,
-    "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision/": 1797235249.4215326,
-    "title:The new right’s geopolitical vision": 1797235249.4215326,
-    "https://www.cna.com.tw/news/ait/202612140164.aspx": 1797237643.062465,
-    "CNA/2026-12-14/202612140164": 1797237643.062465,
-    "title:AI晶片抵押融資達7.7兆元 專家警告景氣反轉恐釀風險": 1797237643.062465,
     "https://www.youtube.com/shorts/GbYRciBH_BI": 1797238856.0455256,
     "yt:video:GbYRciBH_BI": 1797238856.0455256,
     "title:哥哥爸爸不夠偉大? 幼兒嗆\"找阿公\"助陣｜ 公共電視 - 尖鋒對話": 1797238856.0455256,
@@ -1816,13 +1810,15 @@
     "title:中國企業新招規避美國AI算力管制 微信赫見有人兜售輝達晶片": 1797492047.3184495,
     "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron": 1797493232.72731,
     "https://www.navalnews.com/?p=95044": 1797493232.72731,
-    "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797493232.72731
+    "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797493232.72731,
+    "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation": 1797496843.8583817,
+    "https://warontherocks.com/?p=49065": 1797496843.8583817,
+    "title:Europe’s Glue: NATO 3.0 and the Risk of Fragmentation": 1797496843.8583817,
+    "https://www.youtube.com/shorts/up5YNxijk9A": 1797496859.1325126,
+    "yt:video:up5YNxijk9A": 1797496859.1325126,
+    "title:Has China’s Philippine Strategy Failed? | Taiwan Talks #shorts": 1797496859.1325126
   },
   "events": [
-    {
-      "key": "AI晶片融資風險",
-      "timestamp": 1797237644.4240746
-    },
     {
       "key": "出雲號航母化改裝",
       "timestamp": 1797238866.092039
@@ -2194,6 +2190,10 @@
     {
       "key": "法軍成立首支無人機中隊",
       "timestamp": 1797493237.531283
+    },
+    {
+      "key": "歐洲北約防衛自主與戰略轉型",
+      "timestamp": 1797496847.0009747
     }
   ]
 }
