@@ -1799,13 +1799,20 @@
     "title:CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies": 1797530463.2002368,
     "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence": 1797530464.5690777,
     "https://www.twz.com/?p=6615569": 1797530464.5690777,
-    "title:Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence": 1797530464.5690777
+    "title:Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence": 1797530464.5690777,
+    "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development": 1797531636.0633843,
+    "https://www.twz.com/?p=6616443": 1797531636.0633843,
+    "title:MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development": 1797531636.0633843,
+    "https://www.piie.com/blogs/realtime-economics/2026/ai-and-jobs-so-far-narrow-shock": 1797531638.7825637,
+    "title:AI and Jobs So Far: A Narrow Shock": 1797531638.7825637,
+    "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training": 1797531644.6598196,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/": 1797531644.6598196,
+    "title:First squadron to shoot down Japanese plane in WWII resurrected for F-35 training": 1797531644.6598196,
+    "https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules": 1797531655.1720302,
+    "https://www.atlanticcouncil.org/?p=966268": 1797531655.1720302,
+    "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797531655.1720302
   },
   "events": [
-    {
-      "key": "歐盟雲主權立法",
-      "timestamp": 1797271277.9179614
-    },
     {
       "key": "F-15EX指揮無人機實彈射擊",
       "timestamp": 1797274859.9482446
@@ -2177,6 +2184,10 @@
     {
       "key": "希臘接收FDI防空巡防艦",
       "timestamp": 1797526859.9378917
+    },
+    {
+      "key": "美軍重啟F-35戰鬥機中隊",
+      "timestamp": 1797531646.40942
     }
   ]
 }
