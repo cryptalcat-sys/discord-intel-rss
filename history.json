@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612140137.aspx": 1797234040.4614835,
-    "CNA/2026-12-14/202612140137": 1797234040.4614835,
-    "title:亞洲AI交易熱潮退燒 晶片股重挫各國政府啟動護盤措施": 1797234040.4614835,
     "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision": 1797235249.4215326,
     "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision/": 1797235249.4215326,
     "title:The new right’s geopolitical vision": 1797235249.4215326,
@@ -1816,13 +1813,12 @@
     "title:昔核試基地成無人機實驗室 衛星照揭中國空戰布局": 1797489654.5552866,
     "https://www.cna.com.tw/news/acn/202612170140.aspx": 1797492047.3184495,
     "CNA/2026-12-17/202612170140": 1797492047.3184495,
-    "title:中國企業新招規避美國AI算力管制 微信赫見有人兜售輝達晶片": 1797492047.3184495
+    "title:中國企業新招規避美國AI算力管制 微信赫見有人兜售輝達晶片": 1797492047.3184495,
+    "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron": 1797493232.72731,
+    "https://www.navalnews.com/?p=95044": 1797493232.72731,
+    "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797493232.72731
   },
   "events": [
-    {
-      "key": "亞洲AI晶片股重挫",
-      "timestamp": 1797234041.99447
-    },
     {
       "key": "AI晶片融資風險",
       "timestamp": 1797237644.4240746
@@ -2194,6 +2190,10 @@
     {
       "key": "美中AI晶片博弈",
       "timestamp": 1797492048.7083538
+    },
+    {
+      "key": "法軍成立首支無人機中隊",
+      "timestamp": 1797493237.531283
     }
   ]
 }
