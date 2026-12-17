@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program": 1797274853.3927255,
-    "https://www.twz.com/?p=6615979": 1797274853.3927255,
-    "title:F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program": 1797274853.3927255,
     "https://jamestown.org/lessons-learned-from-russias-war-against-ukraine-the-case-of-sweden": 1797276032.1933992,
     "https://jamestown.org/?p=887305": 1797276032.1933992,
     "title:Lessons Learned From Russia’s War Against Ukraine: The Case of Sweden": 1797276032.1933992,
@@ -1819,13 +1816,15 @@
     "title:Rocket Lab wraps up Iridium buy, solidifying vertical integration push": 1797532843.4387262,
     "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain": 1797532864.1547458,
     "https://warontherocks.com/?p=49075": 1797532864.1547458,
-    "title:Stretched Thin: Iran, Readiness, and the First Island Chain": 1797532864.1547458
+    "title:Stretched Thin: Iran, Readiness, and the First Island Chain": 1797532864.1547458,
+    "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027": 1797534055.7720718,
+    "https://one.sightlinemg.com/defensenews/?p=89025": 1797534055.7720718,
+    "title:EU defense R&D fund to cover railgun, lasers and drone swarms in 2027": 1797534055.7720718,
+    "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark": 1797534079.6598701,
+    "https://www.twz.com/?p=6617379": 1797534079.6598701,
+    "title:EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark": 1797534079.6598701
   },
   "events": [
-    {
-      "key": "F-15EX指揮無人機實彈射擊",
-      "timestamp": 1797274859.9482446
-    },
     {
       "key": "美軍航艦部署動態",
       "timestamp": 1797276036.9749286
@@ -2205,6 +2204,14 @@
     {
       "key": "火箭實驗室收購銥星",
       "timestamp": 1797532853.7214675
+    },
+    {
+      "key": "歐盟防務研發投入前瞻武器",
+      "timestamp": 1797534064.8239553
+    },
+    {
+      "key": "咆哮者掛載響尾蛇與擊殺標記",
+      "timestamp": 1797534085.5385346
     }
   ]
 }
