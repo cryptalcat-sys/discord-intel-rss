@@ -1813,7 +1813,13 @@
     "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797531655.1720302,
     "https://www.atlanticcouncil.org/dispatches/the-next-congress-will-inherit-three-big-foreign-policy-funding-decisions": 1797532015.5392616,
     "https://www.atlanticcouncil.org/?p=967406": 1797532015.5392616,
-    "title:The next Congress will inherit three big foreign policy funding decisions": 1797532015.5392616
+    "title:The next Congress will inherit three big foreign policy funding decisions": 1797532015.5392616,
+    "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push": 1797532843.4387262,
+    "https://breakingdefense.com/?p=104165": 1797532843.4387262,
+    "title:Rocket Lab wraps up Iridium buy, solidifying vertical integration push": 1797532843.4387262,
+    "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain": 1797532864.1547458,
+    "https://warontherocks.com/?p=49075": 1797532864.1547458,
+    "title:Stretched Thin: Iran, Readiness, and the First Island Chain": 1797532864.1547458
   },
   "events": [
     {
@@ -2195,6 +2201,10 @@
     {
       "key": "美國國會外交撥款",
       "timestamp": 1797532022.866325
+    },
+    {
+      "key": "火箭實驗室收購銥星",
+      "timestamp": 1797532853.7214675
     }
   ]
 }
