@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1797249659.5092046,
-    "https://warontherocks.com/?p=48709": 1797249659.5092046,
-    "title:Battlefield Power Is Running Short": 1797249659.5092046,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1797249659.5092654,
-    "https://warontherocks.com/?p=48759": 1797249659.5092654,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797249659.5092654,
-    "https://www.foreignaffairs.com/united-states/after-american-primacy": 1797249660.09599,
-    "1135797": 1797249660.09599,
-    "title:After American Primacy": 1797249660.09599,
-    "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending": 1797249661.9413846,
-    "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/": 1797249661.9413846,
-    "title:Plot twist: How Europeans can rewrite the Lukoil saga’s ending": 1797249661.9413846,
-    "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-names-robert-peters-vice-president-and-senior-director-of-scowcroft-center": 1797249662.5527434,
-    "https://www.atlanticcouncil.org/?p=965079": 1797249662.5527434,
-    "title:Atlantic Council names Robert Peters vice president and senior director of Scowcroft Center for Strategy and Security": 1797249662.5527434,
     "https://www.piie.com/publications/working-papers/2026/ratings-debt-and-deficits-exploration": 1797250835.344438,
     "title:Ratings, debt, and deficits: An exploration": 1797250835.344438,
     "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden": 1797255647.7004347,
@@ -1793,7 +1778,13 @@
     "title:Algeria, the reluctant middle power": 1797506436.1292055,
     "https://www.youtube.com/shorts/W0JO8aOsNb0": 1797507638.8499842,
     "yt:video:W0JO8aOsNb0": 1797507638.8499842,
-    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797507638.8499842
+    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797507638.8499842,
+    "https://www.cna.com.tw/news/acn/202612170307.aspx": 1797508852.0376344,
+    "CNA/2026-12-17/202612170307": 1797508852.0376344,
+    "title:川習四會 陸委會：新華社通稿是曲解": 1797508852.0376344,
+    "https://www.cna.com.tw/news/acn/202612170299.aspx": 1797508887.078115,
+    "CNA/2026-12-17/202612170299": 1797508887.078115,
+    "title:吳克群出席中國文聯 梁文傑：加入就是向中共效忠": 1797508887.078115
   },
   "events": [
     {
@@ -2159,6 +2150,14 @@
     {
       "key": "美中台高層互動",
       "timestamp": 1797507641.0608997
+    },
+    {
+      "key": "川習會後涉台表述",
+      "timestamp": 1797508879.0777497
+    },
+    {
+      "key": "藝人赴中政治效忠",
+      "timestamp": 1797508888.9088197
     }
   ]
 }
