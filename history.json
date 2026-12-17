@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network": 1797259232.2633893,
-    "https://breakingdefense.com/?p=103385": 1797259232.2633893,
-    "title:Space Force standing up new acquisition shop for global orbital cargo delivery network": 1797259232.2633893,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu": 1797260467.8770802,
     "https://www.atlanticcouncil.org/?p=966449": 1797260467.8770802,
     "title:Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu": 1797260467.8770802,
@@ -1787,7 +1784,21 @@
     "title:Without AI Boom a Much Smaller Trade Deficit": 1797517239.8761668,
     "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain": 1797517239.945393,
     "https://one.sightlinemg.com/defensenews/?p=89005": 1797517239.945393,
-    "title:Leonardo teams with Babcock to propose M-346 jet trainer for Britain": 1797517239.945393
+    "title:Leonardo teams with Babcock to propose M-346 jet trainer for Britain": 1797517239.945393,
+    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization": 1797518433.9411442,
+    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/": 1797518433.9411442,
+    "title:China’s Test an Escalation in Space Weaponization": 1797518433.9411442,
+    "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms": 1797518434.3897567,
+    "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms/": 1797518434.3897567,
+    "title:Mind the gap: How the EU can stop accession treaties becoming waiting rooms": 1797518434.3897567,
+    "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-and-romania-black-sea-defense-partnership": 1797518435.8412368,
+    "https://www.atlanticcouncil.org/?p=967349": 1797518435.8412368,
+    "title:Why Turkey and Romania are building a defense partnership of necessity in the Black Sea": 1797518435.8412368,
+    "https://www.atlanticcouncil.org/blogs/econographics/in-targeting-european-overcapacity-the-us-sends-mixed-signals": 1797518452.4133317,
+    "https://www.atlanticcouncil.org/?p=965769": 1797518452.4133317,
+    "title:In targeting European overcapacity, the US sends mixed signals": 1797518452.4133317,
+    "https://www.piie.com/newsroom/press-releases/2026/piie-congratulates-pablo-hernandez-de-cos-new-president-european": 1797518458.803833,
+    "title:PIIE congratulates Pablo Hernández de Cos, new president of the European Central Bank, and Markus K. Brunnermeier, new ECB chief economist": 1797518458.803833
   },
   "events": [
     {
@@ -2165,6 +2176,14 @@
     {
       "key": "英皇家空軍教練機競標",
       "timestamp": 1797517242.7896342
+    },
+    {
+      "key": "土羅黑海防務夥伴",
+      "timestamp": 1797518444.4093165
+    },
+    {
+      "key": "歐洲央行高層人事任命",
+      "timestamp": 1797518468.1472135
     }
   ]
 }
