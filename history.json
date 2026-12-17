@@ -1788,7 +1788,12 @@
     "title:Handshakes Without Headway": 1797474056.9563322,
     "https://warontherocks.com/taiwans-political-and-security-future": 1797474056.9565942,
     "https://warontherocks.com/?p=48633": 1797474056.9565942,
-    "title:Taiwan’s Political and Security Future": 1797474056.9565942
+    "title:Taiwan’s Political and Security Future": 1797474056.9565942,
+    "https://www.lowyinstitute.org/the-interpreter/new-delhi-wants-capital-not-just-tariff-cuts-for-market-access": 1797476454.9840295,
+    "title:New Delhi wants capital, not just tariff cuts, for market access": 1797476454.9840295,
+    "https://www.cna.com.tw/news/acn/202612170051.aspx": 1797476471.1777587,
+    "CNA/2026-12-17/202612170051": 1797476471.1777587,
+    "title:受限算力不足 中國AI企業四面受困抱怨連連": 1797476471.1777587
   },
   "events": [
     {
@@ -2150,6 +2155,14 @@
     {
       "key": "吉里巴斯斷交法案",
       "timestamp": 1797474047.8894637
+    },
+    {
+      "key": "澳印貿易談判博弈",
+      "timestamp": 1797476459.6641922
+    },
+    {
+      "key": "中國AI算力受限",
+      "timestamp": 1797476479.2290626
     }
   ]
 }
