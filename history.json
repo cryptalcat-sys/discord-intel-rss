@@ -1818,7 +1818,13 @@
     "title:From Taurus to Leopards: Germany splashes $22 billion on major defense programs": 1797540035.750081,
     "https://www.atlanticcouncil.org/dispatches/haitis-gangs-are-losing-ground-washington-should-help-turn-that-momentum-into-elections": 1797540053.660352,
     "https://www.atlanticcouncil.org/?p=966317": 1797540053.660352,
-    "title:Haiti’s gangs are losing ground. Washington should help turn that momentum into elections.": 1797540053.660352
+    "title:Haiti’s gangs are losing ground. Washington should help turn that momentum into elections.": 1797540053.660352,
+    "https://www.cna.com.tw/news/ait/202612160009.aspx": 1797541270.5410776,
+    "CNA/2026-12-16/202612160009": 1797541270.5410776,
+    "title:紐約時報擴大與Google合作 授權AI產品使用新聞內容": 1797541270.5410776,
+    "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat": 1797541275.8806157,
+    "https://www.twz.com/?p=6617457": 1797541275.8806157,
+    "title:Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat": 1797541275.8806157
   },
   "events": [
     {
@@ -2200,6 +2206,10 @@
     {
       "key": "德國百億軍備現代化",
       "timestamp": 1797540041.6397517
+    },
+    {
+      "key": "黑海無人機未爆彈威脅",
+      "timestamp": 1797541285.4153686
     }
   ]
 }
