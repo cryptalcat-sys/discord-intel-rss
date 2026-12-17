@@ -1,25 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific": 1797256855.0948236,
-    "https://breakingdefense.com/?p=103659": 1797256855.0948236,
-    "title:Beyond the tyranny of distance: Rethinking military readiness in the Pacific": 1797256855.0948236,
-    "https://www.atlanticcouncil.org/blogs/econographics/in-targeting-european-overcapacity-the-us-sends-mixed-signals": 1797256862.3113585,
-    "https://www.atlanticcouncil.org/?p=965769": 1797256862.3113585,
-    "title:In targeting European overcapacity, the US sends mixed signals": 1797256862.3113585,
-    "https://www.cna.com.tw/news/acn/202612140256.aspx": 1797256874.2280266,
-    "CNA/2026-12-14/202612140256": 1797256874.2280266,
-    "title:中共官方：2026年經濟成長估4.6% 2027年重政策連續": 1797256874.2280266,
-    "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure": 1797258034.8582435,
-    "https://breakingdefense.com/?p=103213": 1797258034.8582435,
-    "title:From factory floor to front line: Super Intelligence scales when it’s trusted and secure": 1797258034.8582435,
-    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization": 1797258039.8141692,
-    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/": 1797258039.8141692,
-    "title:China’s Test an Escalation in Space Weaponization": 1797258039.8141692,
-    "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms": 1797258040.13633,
-    "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms/": 1797258040.13633,
-    "title:Mind the gap: How the EU can stop accession treaties becoming waiting rooms": 1797258040.13633,
-    "https://www.piie.com/events/2026/wartime-central-banking-european-democracy": 1797258046.4579618,
-    "title:Wartime central banking in a European democracy": 1797258046.4579618,
     "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network": 1797259232.2633893,
     "https://breakingdefense.com/?p=103385": 1797259232.2633893,
     "title:Space Force standing up new acquisition shop for global orbital cargo delivery network": 1797259232.2633893,
@@ -1802,17 +1782,14 @@
     "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797512534.173998,
     "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates": 1797514839.9550335,
     "https://www.navalnews.com/?p=95137": 1797514839.9550335,
-    "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797514839.9550335
+    "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797514839.9550335,
+    "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit": 1797517239.8761668,
+    "title:Without AI Boom a Much Smaller Trade Deficit": 1797517239.8761668,
+    "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain": 1797517239.945393,
+    "https://one.sightlinemg.com/defensenews/?p=89005": 1797517239.945393,
+    "title:Leonardo teams with Babcock to propose M-346 jet trainer for Britain": 1797517239.945393
   },
   "events": [
-    {
-      "key": "美歐產能過剩貿易爭端",
-      "timestamp": 1797256865.0015898
-    },
-    {
-      "key": "中國經濟成長預測",
-      "timestamp": 1797256875.994415
-    },
     {
       "key": "美軍F-47空優計畫",
       "timestamp": 1797264063.4818041
@@ -2184,6 +2161,10 @@
     {
       "key": "瑞典新級巡防艦艦砲合約",
       "timestamp": 1797514842.0328562
+    },
+    {
+      "key": "英皇家空軍教練機競標",
+      "timestamp": 1797517242.7896342
     }
   ]
 }
