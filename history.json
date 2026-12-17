@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power": 1797246058.5570915,
-    "https://www.atlanticcouncil.org/?p=966160": 1797246058.5570915,
-    "title:Algeria, the reluctant middle power": 1797246058.5570915,
     "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch": 1797247234.6994557,
     "https://one.sightlinemg.com/defensenews/?p=88806": 1797247234.6994557,
     "title:Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch": 1797247234.6994557,
@@ -1796,13 +1793,12 @@
     "title:The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security": 1797504037.239964,
     "https://warontherocks.com/george-washingtons-thanksgiving-proclamation-5": 1797504037.2400317,
     "https://warontherocks.com/?p=48724": 1797504037.2400317,
-    "title:George Washington’s Thanksgiving Proclamation": 1797504037.2400317
+    "title:George Washington’s Thanksgiving Proclamation": 1797504037.2400317,
+    "https://www.cna.com.tw/news/ait/202612150283.aspx": 1797505254.4012556,
+    "CNA/2026-12-15/202612150283": 1797505254.4012556,
+    "title:韓國3企業「全民AI」上線 李在明：重要里程碑": 1797505254.4012556
   },
   "events": [
-    {
-      "key": "阿爾及利亞外交轉向",
-      "timestamp": 1797246059.9176707
-    },
     {
       "key": "中國經濟政策走向",
       "timestamp": 1797248440.563721
