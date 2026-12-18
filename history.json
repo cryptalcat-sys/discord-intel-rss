@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans": 1797355232.4188805,
-    "https://breakingdefense.com/?p=103868": 1797355232.4188805,
-    "title:General Atomics reopens Reaper production, pushing back on DoD replacement plans": 1797355232.4188805,
-    "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1797355248.90597,
-    "https://news.usni.org/?p=127296": 1797355248.90597,
-    "title:USS John Finn Returns to Japan After 11 Months": 1797355248.90597,
     "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1797356447.3185196,
     "https://www.atlanticcouncil.org/?p=962594": 1797356447.3185196,
     "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1797356447.3185196,
@@ -1863,17 +1857,38 @@
     "title:Chalecki quoted in Vietnam.vn on how the US uses tariff threats to advance trade negotiations": 1797613370.4495397,
     "https://www.atlanticcouncil.org/uncategorized/hoversen-quoted-in-wall-street-journal-on-the-impacts-of-the-oil-market-and-semiconductor-industry-on-dollar-dominance": 1797613383.5101395,
     "https://www.atlanticcouncil.org/?p=964810": 1797613383.5101395,
-    "title:Hoversen quoted in Wall Street Journal on the impacts of the oil market and semiconductor industry on dollar dominance": 1797613383.5101395
+    "title:Hoversen quoted in Wall Street Journal on the impacts of the oil market and semiconductor industry on dollar dominance": 1797613383.5101395,
+    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1797614435.3091218,
+    "https://warontherocks.com/?p=48893": 1797614435.3091218,
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797614435.3091218,
+    "https://www.atlanticcouncil.org/commentary/braw-in-the-diplomat-on-undersea-war-in-the-indo-pacific": 1797614442.7813554,
+    "https://www.atlanticcouncil.org/?p=967828": 1797614442.7813554,
+    "title:Braw in The Diplomat on undersea war in the Indo-Pacific": 1797614442.7813554,
+    "https://www.atlanticcouncil.org/commentary/braw-on-talktv-on-potential-cyber-attacks-in-the-uk": 1797614442.781389,
+    "https://www.atlanticcouncil.org/?p=967827": 1797614442.781389,
+    "title:Braw on TalkTV on potential cyber attacks in the UK": 1797614442.781389,
+    "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago": 1797614442.7814727,
+    "https://www.atlanticcouncil.org/?p=966768": 1797614442.7814727,
+    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1797614442.7814727,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship": 1797614442.7822561,
+    "https://www.atlanticcouncil.org/?p=965305": 1797614442.7822561,
+    "title:‘Skinny deals’ are the path forward for the US–Mexico economic relationship": 1797614442.7822561,
+    "https://www.lowyinstitute.org/the-interpreter/australia-will-need-new-aukus-champions-in-a-reshuffled-us-congress": 1797614444.8522635,
+    "title:Australia will need new AUKUS champions in a reshuffled US Congress": 1797614444.8522635,
+    "https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet": 1797614445.9974384,
+    "https://news.usni.org/?p=127137": 1797614445.9974384,
+    "title:30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet": 1797614445.9974384,
+    "https://www.twz.com/air/british-ah-64-apaches-to-get-andurils-autonomous-wingmen-reports": 1797614446.5442135,
+    "https://www.twz.com/?p=6615141": 1797614446.5442135,
+    "title:British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)": 1797614446.5442135,
+    "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government": 1797614446.9505985,
+    "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/": 1797614446.9505985,
+    "title:Old story, new characters: The struggle to strengthen Iraq’s central government": 1797614446.9505985,
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships": 1797614464.7847524,
+    "https://www.navalnews.com/?p=95208": 1797614464.7847524,
+    "title:Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships": 1797614464.7847524
   },
   "events": [
-    {
-      "key": "通用原子重啟死神產線",
-      "timestamp": 1797355234.3490722
-    },
-    {
-      "key": "美艦橫須賀返航部署",
-      "timestamp": 1797355250.5684748
-    },
     {
       "key": "英造廠擴建核潛艦反應爐",
       "timestamp": 1797356454.9549797
@@ -2309,6 +2324,10 @@
     {
       "key": "美元霸權地緣挑戰",
       "timestamp": 1797613389.3629403
+    },
+    {
+      "key": "伊拉克中央集權",
+      "timestamp": 1797614455.6067054
     }
   ]
 }
