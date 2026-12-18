@@ -1,35 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/putins-weaponized-history-ignores-ukraines-ancient-european-heritage": 1797372056.0090964,
-    "https://www.atlanticcouncil.org/?p=966027": 1797372056.0090964,
-    "title:Putin’s weaponized history ignores Ukraine’s ancient European heritage": 1797372056.0090964,
-    "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected": 1797372056.0099523,
-    "https://www.atlanticcouncil.org/?p=964491": 1797372056.0099523,
-    "title:Six charts that show how the US and Mexican auto industries are interconnected": 1797372056.0099523,
-    "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine": 1797372056.0102503,
-    "https://www.atlanticcouncil.org/?p=964313": 1797372056.0102503,
-    "title:Five ways European defense has changed since Russia’s invasion of Ukraine": 1797372056.0102503,
-    "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain": 1797372056.010528,
-    "https://www.atlanticcouncil.org/?p=963487": 1797372056.010528,
-    "title:What a right-wing coalition would really mean for Spain": 1797372056.010528,
-    "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick": 1797372056.0107806,
-    "https://www.atlanticcouncil.org/?p=963151": 1797372056.0107806,
-    "title:Why Trump’s newest tariffs could stick": 1797372056.0107806,
-    "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates": 1797372056.875875,
-    "https://www.navalnews.com/?p=94917": 1797372056.875875,
-    "title:South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates": 1797372056.875875,
-    "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific": 1797372066.7105403,
-    "https://www.navalnews.com/?p=94886": 1797372066.7105403,
-    "title:USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific": 1797372066.7105403,
-    "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight": 1797372067.9063504,
-    "https://www.twz.com/?p=6616699": 1797372067.9063504,
-    "title:We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch": 1797372067.9063504,
-    "https://warontherocks.com/what-surprised-us-in-2026": 1797372087.9486256,
-    "https://warontherocks.com/?p=48982": 1797372087.9486256,
-    "title:What Surprised Us in 2026": 1797372087.9486256,
-    "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii": 1797372087.9487426,
-    "https://warontherocks.com/?p=48936": 1797372087.9487426,
-    "title:The Two Zelenskys, Part II": 1797372087.9487426,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories": 1797373238.0841773,
     "https://www.atlanticcouncil.org/?p=966048": 1797373238.0841773,
     "title:Ukraine is now openly mocking Putin as Russia boasts of imaginary victories": 1797373238.0841773,
@@ -1906,17 +1876,15 @@
     "title:When high-density edge computing requires a different thermal-management approach": 1797627662.8722148,
     "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment": 1797630054.5304697,
     "https://www.twz.com/?p=6617600": 1797630054.5304697,
-    "title:Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment": 1797630054.5304697
+    "title:Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment": 1797630054.5304697,
+    "https://www.atlanticcouncil.org/dispatches/slovakias-national-interests-could-bring-it-closer-to-ukraine": 1797631276.8431113,
+    "https://www.atlanticcouncil.org/?p=967832": 1797631276.8431113,
+    "title:Slovakia’s national interests could bring it closer to Ukraine": 1797631276.8431113,
+    "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint": 1797631293.8713894,
+    "https://news.usni.org/?p=127304": 1797631293.8713894,
+    "title:U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint": 1797631293.8713894
   },
   "events": [
-    {
-      "key": "南韓海龍導彈量產",
-      "timestamp": 1797372058.7098649
-    },
-    {
-      "key": "洛克希德PrSM四型試射",
-      "timestamp": 1797372079.0989392
-    },
     {
       "key": "美軍無人艇封鎖伊朗",
       "timestamp": 1797375675.7016077
@@ -2368,6 +2336,10 @@
     {
       "key": "美軍部署微波反無人機",
       "timestamp": 1797630060.9168217
+    },
+    {
+      "key": "斯洛伐克烏克蘭關係",
+      "timestamp": 1797631280.428041
     }
   ]
 }
