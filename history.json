@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines": 1797349874.6463325,
-    "https://breakingdefense.com/?p=103873": 1797349874.6463325,
-    "title:Hegseth announces eight Drone Dominance pathways and product lines": 1797349874.6463325,
-    "https://www.twreporter.org/a/opinion-goodbye-punch": 1797350454.641956,
-    "title:【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣": 1797350454.641956,
     "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture": 1797351645.3228414,
     "https://breakingdefense.com/?p=103872": 1797351645.3228414,
     "title:NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture": 1797351645.3228414,
@@ -1871,13 +1866,25 @@
     "title:Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit": 1797608484.1355765,
     "https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command": 1797608502.9475458,
     "https://news.usni.org/?p=127237": 1797608502.9475458,
-    "title:Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command": 1797608502.9475458
+    "title:Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command": 1797608502.9475458,
+    "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns": 1797609657.1035714,
+    "https://breakingdefense.com/?p=104297": 1797609657.1035714,
+    "title:Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns": 1797609657.1035714,
+    "https://www.lowyinstitute.org/the-interpreter/your-top-10-most-read-articles-on-the-interpreter-2026": 1797609722.2512414,
+    "title:Your top 10 most-read articles on The Interpreter, 2026": 1797609722.2512414,
+    "https://www.twreporter.org/a/opinion-school-discipline-and-overmedicalization": 1797609728.4147348,
+    "title:【投書】診斷是釐清原因，而非放棄規範：兒童精神科醫師看「校園管教與過度醫療化」迷思": 1797609728.4147348,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-cnn-on-russia-at-the-g20-summit-and-the-coordinated-response-from-european-leaders": 1797609730.2761402,
+    "https://www.atlanticcouncil.org/?p=966970": 1797609730.2761402,
+    "title:Lipsky interviewed on CNN on Russia at the G20 summit and the coordinated response from European leaders": 1797609730.2761402,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-the-diplomat-on-the-new-congress-continuing-the-washington-consensus-on-china": 1797609769.0293078,
+    "https://www.atlanticcouncil.org/?p=966730": 1797609769.0293078,
+    "title:De Kruijf cited in The Diplomat on the new congress continuing the Washington Consensus on China": 1797609769.0293078,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-the-block-quoting-governor-christopher-waller-on-future-of-ai": 1797609784.9402015,
+    "https://www.atlanticcouncil.org/?p=966725": 1797609784.9402015,
+    "title:Transatlantic Forum mentioned in The Block quoting Governor Christopher Waller on future of AI": 1797609784.9402015
   },
   "events": [
-    {
-      "key": "美軍無人機主導戰略",
-      "timestamp": 1797349913.7838175
-    },
     {
       "key": "翼龍三型埃塞部署",
       "timestamp": 1797354080.467502
@@ -2285,6 +2292,18 @@
     {
       "key": "G20 AI治理對話",
       "timestamp": 1797608493.762665
+    },
+    {
+      "key": "芬蘭海軍換裝ATMOS",
+      "timestamp": 1797609713.589871
+    },
+    {
+      "key": "美中戰略共識延續",
+      "timestamp": 1797609776.9398744
+    },
+    {
+      "key": "跨大西洋AI治理",
+      "timestamp": 1797609787.018903
     }
   ]
 }
