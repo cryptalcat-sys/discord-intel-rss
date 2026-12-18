@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612130157.aspx": 1797339665.6296844,
-    "CNA/2026-12-13/202612130157": 1797339665.6296844,
-    "title:AI模型日新月異 比爾蓋茲警告未來1年恐週週有網攻": 1797339665.6296844,
     "https://ecfr.eu/article/where-does-the-afd-go-next": 1797340840.9942427,
     "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797340840.9942427,
     "title:Where does the AfD go next?": 1797340840.9942427,
@@ -1818,7 +1815,10 @@
     "title:A scorecard for the neighbourhood": 1797596453.1285872,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry": 1797596453.1286173,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry/": 1797596453.1286173,
-    "title:Benefit 4: A sturdier industrial base": 1797596453.1286173
+    "title:Benefit 4: A sturdier industrial base": 1797596453.1286173,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north": 1797598854.8822188,
+    "https://one.sightlinemg.com/defensenews/?p=89058": 1797598854.8822188,
+    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797598854.8822188
   },
   "events": [
     {
@@ -2188,6 +2188,10 @@
     {
       "key": "華為晶片市占擴張",
       "timestamp": 1797594038.3830292
+    },
+    {
+      "key": "韓軍無人化武裝",
+      "timestamp": 1797598911.8484375
     }
   ]
 }
