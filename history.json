@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1797354059.1206307,
-    "https://warontherocks.com/?p=48893": 1797354059.1206307,
-    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797354059.1206307,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention": 1797354059.4228995,
-    "https://www.atlanticcouncil.org/?p=963189": 1797354059.4228995,
-    "title:Lipsky quoted in New York Times on the Nvidia scandal and the trajectory of economic intervention": 1797354059.4228995,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit": 1797354059.4229338,
-    "https://www.atlanticcouncil.org/?p=962280": 1797354059.4229338,
-    "title:Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit": 1797354059.4229338,
-    "https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet": 1797354060.1467705,
-    "https://news.usni.org/?p=127137": 1797354060.1467705,
-    "title:30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet": 1797354060.1467705,
-    "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean": 1797354060.1470525,
-    "https://news.usni.org/?p=127077": 1797354060.1470525,
-    "title:U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean": 1797354060.1470525,
-    "https://www.twz.com/air/british-ah-64-apaches-to-get-andurils-autonomous-wingmen-reports": 1797354061.1264167,
-    "https://www.twz.com/?p=6615141": 1797354061.1264167,
-    "title:British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)": 1797354061.1264167,
-    "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base": 1797354070.53071,
-    "https://one.sightlinemg.com/defensenews/?p=88923": 1797354070.53071,
-    "title:Chinese-made Wing Loong III combat drones spotted at Ethiopian air base": 1797354070.53071,
     "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans": 1797355232.4188805,
     "https://breakingdefense.com/?p=103868": 1797355232.4188805,
     "title:General Atomics reopens Reaper production, pushing back on DoD replacement plans": 1797355232.4188805,
@@ -1863,13 +1842,30 @@
     "title:Governor Christopher Waller quoted in Bloomberg Podcasts at the Transatlantic Forum": 1797612086.386661,
     "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy": 1797612103.2615566,
     "https://one.sightlinemg.com/defensenews/?p=89074": 1797612103.2615566,
-    "title:Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy": 1797612103.2615566
+    "title:Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy": 1797612103.2615566,
+    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test": 1797613255.3408594,
+    "https://thediplomat.com/2026/12/japans-defense-ai-vision-puts-human-judgment-to-the-test/": 1797613255.3408594,
+    "title:Japan’s Defense AI Vision Puts Human Judgment to the Test": 1797613255.3408594,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-the-hill-quoting-governor-christopher-waller": 1797613255.9215806,
+    "https://www.atlanticcouncil.org/?p=966665": 1797613255.9215806,
+    "title:Transatlantic Forum mentioned in The Hill quoting Governor Christopher Waller": 1797613255.9215806,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-lineas-weekly-agenda": 1797613278.5925794,
+    "https://www.atlanticcouncil.org/?p=965151": 1797613278.5925794,
+    "title:Transatlantic Forum mentioned in Bloomberg Linea’s weekly agenda": 1797613278.5925794,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-asia-times-on-how-nvidia-controversy-may-result-in-stronger-ndaa-provisions": 1797613293.636194,
+    "https://www.atlanticcouncil.org/?p=965147": 1797613293.636194,
+    "title:De Kruijf cited in Asia Times on how Nvidia controversy may result in stronger NDAA provisions": 1797613293.636194,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-politicos-driving-the-week-section": 1797613332.2599037,
+    "https://www.atlanticcouncil.org/?p=965061": 1797613332.2599037,
+    "title:Transatlantic Forum mentioned in Politico’s Driving the Week section": 1797613332.2599037,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-vietnam-vn-on-how-the-us-uses-tariff-threats-to-advance-trade-negotiations": 1797613370.4495397,
+    "https://www.atlanticcouncil.org/?p=965058": 1797613370.4495397,
+    "title:Chalecki quoted in Vietnam.vn on how the US uses tariff threats to advance trade negotiations": 1797613370.4495397,
+    "https://www.atlanticcouncil.org/uncategorized/hoversen-quoted-in-wall-street-journal-on-the-impacts-of-the-oil-market-and-semiconductor-industry-on-dollar-dominance": 1797613383.5101395,
+    "https://www.atlanticcouncil.org/?p=964810": 1797613383.5101395,
+    "title:Hoversen quoted in Wall Street Journal on the impacts of the oil market and semiconductor industry on dollar dominance": 1797613383.5101395
   },
   "events": [
-    {
-      "key": "翼龍三型埃塞部署",
-      "timestamp": 1797354080.467502
-    },
     {
       "key": "通用原子重啟死神產線",
       "timestamp": 1797355234.3490722
@@ -2305,6 +2301,14 @@
     {
       "key": "義美潛艦偵察船",
       "timestamp": 1797612142.3668284
+    },
+    {
+      "key": "美越貿易關稅施壓",
+      "timestamp": 1797613375.5098221
+    },
+    {
+      "key": "美元霸權地緣挑戰",
+      "timestamp": 1797613389.3629403
     }
   ]
 }
