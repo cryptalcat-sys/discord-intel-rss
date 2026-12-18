@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/5NPv4p8EHKg": 1797332459.2611394,
-    "yt:video:5NPv4p8EHKg": 1797332459.2611394,
-    "title:Expert: China Could Encircle Japan If It Takes Taiwan | Taiwan Talks #shorts": 1797332459.2611394,
-    "https://www.youtube.com/shorts/1bj2Yf75TZc": 1797332459.2611873,
-    "yt:video:1bj2Yf75TZc": 1797332459.2611873,
-    "title:Expert: US Would Join Fight if China Attacks Philippines | Taiwan Talks #shorts": 1797332459.2611873,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport": 1797336056.1529915,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport/": 1797336056.1529915,
     "title:Benefit 2: More resilient transport networks": 1797336056.1529915,
@@ -1817,7 +1811,13 @@
     "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1797590498.4582374,
     "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1797590498.4584427,
     "https://warontherocks.com/?p=48795": 1797590498.4584427,
-    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1797590498.4584427
+    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1797590498.4584427,
+    "https://www.cna.com.tw/news/acn/202612180295.aspx": 1797594036.6118093,
+    "CNA/2026-12-18/202612180295": 1797594036.6118093,
+    "title:路透：華為訂明年出貨逾200萬顆AI晶片 恐受記憶體短缺影響": 1797594036.6118093,
+    "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa": 1797594050.85486,
+    "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa/": 1797594050.85486,
+    "title:Rage bait: How information warfare is undermining peace efforts in Africa": 1797594050.85486
   },
   "events": [
     {
@@ -2187,6 +2187,10 @@
     {
       "key": "日安保文書核潛艇",
       "timestamp": 1797590483.7547019
+    },
+    {
+      "key": "華為晶片市占擴張",
+      "timestamp": 1797594038.3830292
     }
   ]
 }
