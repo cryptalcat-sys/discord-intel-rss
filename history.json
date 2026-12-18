@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/thales-maritime-modular-capability-containerized-tacticos": 1797318060.0504966,
-    "https://www.navalnews.com/?p=94962": 1797318060.0504966,
-    "title:Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026": 1797318060.0504966,
-    "https://www.cna.com.tw/news/acn/202612150123.aspx": 1797319234.6524515,
-    "CNA/2026-12-15/202612150123": 1797319234.6524515,
-    "title:美國擴大出口管制納入量子運算等科技 中國揚言維權": 1797319234.6524515,
     "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1797324036.8041754,
     "https://warontherocks.com/?p=49028": 1797324036.8041754,
     "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1797324036.8041754,
@@ -1830,17 +1824,18 @@
     "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1797574865.379236,
     "title:Modi in Canada: trade warms, trust lags": 1797574865.379236,
     "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1797574865.379401,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1797574865.379401
+    "title:Australia’s new energy security agenda appears to miss one big risk": 1797574865.379401,
+    "https://www.youtube.com/shorts/D9wXMNDqIg0": 1797578453.243157,
+    "yt:video:D9wXMNDqIg0": 1797578453.243157,
+    "title:China’s Aircraft Carriers Expose Taiwan’s Eastern Flank | Taiwan Talks #shorts": 1797578453.243157,
+    "https://www.youtube.com/shorts/YJ2EXYNhmvo": 1797578453.243208,
+    "yt:video:YJ2EXYNhmvo": 1797578453.243208,
+    "title:Expert: Philippines Struggles To Track Chinese Ships | Taiwan Talks #shorts": 1797578453.243208,
+    "https://www.youtube.com/shorts/fAw1JSNNokU": 1797578453.243291,
+    "yt:video:fAw1JSNNokU": 1797578453.243291,
+    "title:Expert: India May Seek to Counter China-Pakistan Ties by Backing Manila | Taiwan Talks #shorts": 1797578453.243291
   },
   "events": [
-    {
-      "key": "泰國展出模組化戰鬥系統",
-      "timestamp": 1797318064.5424979
-    },
-    {
-      "key": "美中科技出口管制",
-      "timestamp": 1797319236.4045527
-    },
     {
       "key": "普拉伯沃印尼外交轉向",
       "timestamp": 1797324039.5242085
