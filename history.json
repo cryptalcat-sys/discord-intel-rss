@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know": 1797344444.34245,
-    "https://breakingdefense.com/?p=103849": 1797344444.34245,
-    "title:Congress kicked the budget fight to March. Here’s what to know.": 1797344444.34245,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/turkey-africa-and-the-search-for-mutual-benefit": 1797345640.9064648,
-    "https://www.atlanticcouncil.org/?p=964748": 1797345640.9064648,
-    "title:Turkey, Africa, and the search for mutual benefit": 1797345640.9064648,
-    "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797345642.9591074,
-    "title:Are the Fed and the ECB drifting apart?": 1797345642.9591074,
-    "https://www.twz.com/sea/general-atomics-enthusiastic-about-railgun-renaissance-that-goes-beyond-the-united-states": 1797345643.371547,
-    "https://www.twz.com/?p=6614194": 1797345643.371547,
-    "title:General Atomics “Enthusiastic” About Railgun Renaissance That Goes Beyond The United States": 1797345643.371547,
-    "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command": 1797345645.3690157,
-    "https://news.usni.org/?p=127154": 1797345645.3690157,
-    "title:Report to Congress on U.S. Southern Command": 1797345645.3690157,
-    "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2": 1797345692.5032156,
-    "https://news.usni.org/?p=127150": 1797345692.5032156,
-    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797345692.5032156,
     "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago": 1797348042.6336055,
     "https://www.atlanticcouncil.org/?p=966768": 1797348042.6336055,
     "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1797348042.6336055,
@@ -1832,17 +1815,15 @@
     "title:Where does the AfD go next?": 1797602517.384438,
     "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review": 1797603593.295095,
     "https://breakingdefense.com/?p=103712": 1797603593.295095,
-    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797603593.295095
+    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797603593.295095,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1797604842.8938599,
+    "https://www.atlanticcouncil.org/?p=966391": 1797604842.8938599,
+    "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1797604842.8938599,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-nbc-news-article-quoting-governor-christopher-waller": 1797604852.1773362,
+    "https://www.atlanticcouncil.org/?p=966345": 1797604852.1773362,
+    "title:Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller": 1797604852.1773362
   },
   "events": [
-    {
-      "key": "美國國會預算與國防撥款",
-      "timestamp": 1797344446.0237572
-    },
-    {
-      "key": "美南司令部轄區",
-      "timestamp": 1797345684.5022664
-    },
     {
       "key": "加薩戰局與美以戰略",
       "timestamp": 1797348044.0747068
@@ -2222,6 +2203,14 @@
     {
       "key": "美墨邊境武器測試",
       "timestamp": 1797603604.3503292
+    },
+    {
+      "key": "大西洋理事會輿論提及",
+      "timestamp": 1797604844.1769228
+    },
+    {
+      "key": "美歐央行對話",
+      "timestamp": 1797604891.3830543
     }
   ]
 }
