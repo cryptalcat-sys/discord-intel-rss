@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/econographics/global-climate-governance-is-fragmenting-but-plurilateralism-can-keep-cooperation-alive": 1797356447.3185196,
-    "https://www.atlanticcouncil.org/?p=962594": 1797356447.3185196,
-    "title:Global climate governance is fragmenting. But plurilateralism can keep cooperation alive.": 1797356447.3185196,
-    "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus": 1797356448.510779,
-    "https://www.navalnews.com/?p=94982": 1797356448.510779,
-    "title:Rolls-Royce Invests £600 Million in Submarine Reactor Facilities": 1797356448.510779,
-    "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra": 1797356465.507509,
-    "title:Hug and hope is still Australia’s alliance mantra": 1797356465.507509,
     "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1797357668.9861512,
     "https://www.twz.com/?p=6614714": 1797357668.9861512,
     "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1797357668.9861512,
@@ -1886,13 +1878,18 @@
     "title:Old story, new characters: The struggle to strengthen Iraq’s central government": 1797614446.9505985,
     "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships": 1797614464.7847524,
     "https://www.navalnews.com/?p=95208": 1797614464.7847524,
-    "title:Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships": 1797614464.7847524
+    "title:Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships": 1797614464.7847524,
+    "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat": 1797615636.5753815,
+    "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/": 1797615636.5753815,
+    "title:North Korea’s Looming Undersea Threat": 1797615636.5753815,
+    "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian": 1797615688.8414984,
+    "1135971": 1797615688.8414984,
+    "title:為科技社群主義一辯": 1797615688.8414984,
+    "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026": 1797615737.9780965,
+    "https://news.usni.org/?p=127393": 1797615737.9780965,
+    "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1797615737.9780965
   },
   "events": [
-    {
-      "key": "英造廠擴建核潛艦反應爐",
-      "timestamp": 1797356454.9549797
-    },
     {
       "key": "俄軍重型無人機襲擊",
       "timestamp": 1797361296.6536088
@@ -2328,6 +2325,18 @@
     {
       "key": "伊拉克中央集權",
       "timestamp": 1797614455.6067054
+    },
+    {
+      "key": "北韓核潛艇威脅",
+      "timestamp": 1797615675.3874145
+    },
+    {
+      "key": "美國AI基建公投",
+      "timestamp": 1797615729.652402
+    },
+    {
+      "key": "美艦返航橫須賀部署",
+      "timestamp": 1797615741.7496104
     }
   ]
 }
