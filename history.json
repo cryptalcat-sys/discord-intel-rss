@@ -1,30 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/fAw1JSNNokU": 1797310862.1276667,
-    "yt:video:fAw1JSNNokU": 1797310862.1276667,
-    "title:Expert: India May Seek to Counter China-Pakistan Ties by Backing Manila | Taiwan Talks #shorts": 1797310862.1276667,
-    "https://www.cna.com.tw/news/acn/202612150082.aspx": 1797310878.0662105,
-    "CNA/2026-12-15/202612150082": 1797310878.0662105,
-    "title:雙城論壇16日登場 陸委會：入出境許可是主權行為不需對外說明": 1797310878.0662105,
-    "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd": 1797312034.5709214,
-    "1135799": 1797312034.5709214,
-    "title:China’s New World Order": 1797312034.5709214,
-    "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem": 1797312044.1372473,
-    "1135918": 1797312044.1372473,
-    "title:“Thinking Through the China Problem”": 1797312044.1372473,
-    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1797313246.4608128,
-    "title:Modi in Canada: trade warms, trust lags": 1797313246.4608128,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1797313246.4611032,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1797313246.4611032,
-    "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya": 1797313246.5714934,
-    "1135801": 1797313246.5714934,
-    "title:The End of Lebanon": 1797313246.5714934,
-    "https://www.cna.com.tw/news/ait/202612150076.aspx": 1797313257.9022746,
-    "CNA/2026-12-15/202612150076": 1797313257.9022746,
-    "title:蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲": 1797313257.9022746,
-    "https://www.cna.com.tw/news/ait/202612120071.aspx": 1797313257.9046261,
-    "CNA/2026-12-12/202612120071": 1797313257.9046261,
-    "title:分析：輝達改採晶片租賃模式 營收轉型同時面臨硬體折舊風險": 1797313257.9046261,
     "https://www.cna.com.tw/news/ait/202612130086.aspx": 1797315642.2684176,
     "CNA/2026-12-13/202612130086": 1797315642.2684176,
     "title:英國資安事件頻傳 核能所稱已控制並分階段復原": 1797315642.2684176,
@@ -1839,29 +1814,12 @@
     "title:陸委會發布澳門移交27年情勢報告 指國安成為社會運作準則": 1797566481.0547023,
     "https://www.cna.com.tw/news/acn/202612180055.aspx": 1797567664.4325602,
     "CNA/2026-12-18/202612180055": 1797567664.4325602,
-    "title:川習四會涉台灣議題 沈有忠：中方過度超譯與扭曲": 1797567664.4325602
+    "title:川習四會涉台灣議題 沈有忠：中方過度超譯與扭曲": 1797567664.4325602,
+    "https://www.cna.com.tw/news/acn/202612180098.aspx": 1797573658.1563923,
+    "CNA/2026-12-18/202612180098": 1797573658.1563923,
+    "title:川習四會 沈有忠：實質成果十分有限": 1797573658.1563923
   },
   "events": [
-    {
-      "key": "印度對抗中巴印太戰略",
-      "timestamp": 1797310864.3622935
-    },
-    {
-      "key": "雙城論壇入境審查",
-      "timestamp": 1797310885.131375
-    },
-    {
-      "key": "中國新世界秩序",
-      "timestamp": 1797312036.1368427
-    },
-    {
-      "key": "美中關係正常化",
-      "timestamp": 1797312046.7201033
-    },
-    {
-      "key": "黎巴嫩主權危機",
-      "timestamp": 1797313248.686535
-    },
     {
       "key": "泰國展出模組化戰鬥系統",
       "timestamp": 1797318064.5424979
@@ -2245,6 +2203,10 @@
     {
       "key": "川習會涉台言論交鋒",
       "timestamp": 1797567667.0927637
+    },
+    {
+      "key": "美中元首峰會互動",
+      "timestamp": 1797573659.8520486
     }
   ]
 }
