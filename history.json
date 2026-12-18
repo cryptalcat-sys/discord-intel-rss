@@ -1817,7 +1817,19 @@
     "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1797601258.3103662,
     "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1797601273.967647,
     "https://news.usni.org/?p=127378": 1797601273.967647,
-    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1797601273.967647
+    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1797601273.967647,
+    "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard": 1797602463.9290018,
+    "https://www.navalnews.com/?p=95189": 1797602463.9290018,
+    "title:American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard": 1797602463.9290018,
+    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797602513.5979762,
+    "https://warontherocks.com/?p=48614": 1797602513.5979762,
+    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797602513.5979762,
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china": 1797602517.3840744,
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": 1797602517.3840744,
+    "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1797602517.3840744,
+    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797602517.384438,
+    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797602517.384438,
+    "title:Where does the AfD go next?": 1797602517.384438
   },
   "events": [
     {
@@ -2199,6 +2211,10 @@
     {
       "key": "美軍採購中型登陸艦",
       "timestamp": 1797601276.0920634
+    },
+    {
+      "key": "美軍GMF140護衛艦建廠",
+      "timestamp": 1797602502.8963537
     }
   ]
 }
