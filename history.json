@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases": 1797367238.0721068,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/": 1797367238.0721068,
-    "title:Pilot program will test firefighting drone aircraft at military bases": 1797367238.0721068,
     "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint": 1797370832.6265419,
     "https://news.usni.org/?p=127304": 1797370832.6265419,
     "title:U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint": 1797370832.6265419,
@@ -1903,13 +1900,15 @@
     "title:2026 Closes with Summits, Ceasefires, and Risks": 1797625286.5141747,
     "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test": 1797625334.6320713,
     "https://news.usni.org/?p=127387": 1797625334.6320713,
-    "title:U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test": 1797625334.6320713
+    "title:U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test": 1797625334.6320713,
+    "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia": 1797626454.537782,
+    "https://warontherocks.com/?p=49005": 1797626454.537782,
+    "title:A Conversation with President Edgars Rinkēvičs of Latvia": 1797626454.537782,
+    "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones": 1797626455.3198183,
+    "https://news.usni.org/?p=127157": 1797626455.3198183,
+    "title:Taiwan’s Air Force Commissions First Batch of MQ-9 Drones": 1797626455.3198183
   },
   "events": [
-    {
-      "key": "美軍基地消防無人機試驗",
-      "timestamp": 1797367243.3624885
-    },
     {
       "key": "美菲南海聯合軍演",
       "timestamp": 1797370838.1066978
