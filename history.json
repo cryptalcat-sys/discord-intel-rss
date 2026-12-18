@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612130086.aspx": 1797315642.2684176,
-    "CNA/2026-12-13/202612130086": 1797315642.2684176,
-    "title:英國資安事件頻傳 核能所稱已控制並分階段復原": 1797315642.2684176,
     "https://www.navalnews.com/naval-news/2026/12/thales-maritime-modular-capability-containerized-tacticos": 1797318060.0504966,
     "https://www.navalnews.com/?p=94962": 1797318060.0504966,
     "title:Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026": 1797318060.0504966,
@@ -1817,7 +1814,23 @@
     "title:川習四會涉台灣議題 沈有忠：中方過度超譯與扭曲": 1797567664.4325602,
     "https://www.cna.com.tw/news/acn/202612180098.aspx": 1797573658.1563923,
     "CNA/2026-12-18/202612180098": 1797573658.1563923,
-    "title:川習四會 沈有忠：實質成果十分有限": 1797573658.1563923
+    "title:川習四會 沈有忠：實質成果十分有限": 1797573658.1563923,
+    "https://www.cna.com.tw/news/ait/202612150076.aspx": 1797574861.164147,
+    "CNA/2026-12-15/202612150076": 1797574861.164147,
+    "title:蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲": 1797574861.164147,
+    "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya": 1797574863.2608266,
+    "1135801": 1797574863.2608266,
+    "title:The End of Lebanon": 1797574863.2608266,
+    "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd": 1797574863.2609782,
+    "1135799": 1797574863.2609782,
+    "title:China’s New World Order": 1797574863.2609782,
+    "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem": 1797574863.261049,
+    "1135918": 1797574863.261049,
+    "title:“Thinking Through the China Problem”": 1797574863.261049,
+    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1797574865.379236,
+    "title:Modi in Canada: trade warms, trust lags": 1797574865.379236,
+    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1797574865.379401,
+    "title:Australia’s new energy security agenda appears to miss one big risk": 1797574865.379401
   },
   "events": [
     {
