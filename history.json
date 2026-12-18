@@ -1,34 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy": 1797327646.341071,
-    "https://warontherocks.com/?p=48905": 1797327646.341071,
-    "title:The Promise and Peril of Underwater Autonomy": 1797327646.341071,
-    "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms": 1797327646.3411725,
-    "https://warontherocks.com/?p=48901": 1797327646.3411725,
-    "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1797327646.3411725,
-    "https://www.foreignaffairs.com/united-states/myth-new-nuclear-age": 1797327646.3935962,
-    "1135915": 1797327646.3935962,
-    "title:The Myth of the New Nuclear Age": 1797327646.3935962,
-    "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics": 1797327646.3936317,
-    "1135916": 1797327646.3936317,
-    "title:The Paranoid Style in Chinese Politics": 1797327646.3936317,
-    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797328859.2348611,
-    "1135942": 1797328859.2348611,
-    "title:China’s Hidden Cyber Risk": 1797328859.2348611,
-    "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria": 1797328867.2253764,
-    "https://one.sightlinemg.com/defensenews/?p=88897": 1797328867.2253764,
-    "title:Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria": 1797328867.2253764,
-    "https://www.cna.com.tw/news/acn/202612150166.aspx": 1797328878.597397,
-    "CNA/2026-12-15/202612150166": 1797328878.597397,
-    "title:DeepSeek稱透過輝達晶片更新最先進模型": 1797328878.597397,
-    "https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding": 1797328926.1946397,
-    "https://www.navalnews.com/?p=94938": 1797328926.1946397,
-    "title:Kongsberg’s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding": 1797328926.1946397,
-    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1797330040.8924723,
-    "https://warontherocks.com/?p=48795": 1797330040.8924723,
-    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1797330040.8924723,
-    "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building": 1797330042.5106566,
-    "title:AUKUS: Is there a Dickie Williams in the building?": 1797330042.5106566,
     "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests": 1797331233.1006672,
     "https://www.navalnews.com/?p=94881": 1797331233.1006672,
     "title:Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima": 1797331233.1006672,
@@ -1831,21 +1802,12 @@
     "title:How the Pentagon Opened Its Doors to Commercial Technology": 1797586843.1946487,
     "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1797586843.1948318,
     "https://warontherocks.com/?p=48932": 1797586843.1948318,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1797586843.1948318
+    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1797586843.1948318,
+    "https://ecfr.eu/podcasts/episode/indias-turn-to-europe": 1797589238.4420621,
+    "https://ecfr.eu/podcasts/episode/indias-turn-to-europe/": 1797589238.4420621,
+    "title:India’s turn to Europe": 1797589238.4420621
   },
   "events": [
-    {
-      "key": "歐洲四國愛國者飛彈採購",
-      "timestamp": 1797328868.9628472
-    },
-    {
-      "key": "DeepSeek晶片訓練",
-      "timestamp": 1797328917.4627829
-    },
-    {
-      "key": "西班牙潛射巡航導彈",
-      "timestamp": 1797328965.0322855
-    },
     {
       "key": "美軍無人化作戰指揮系統合約",
       "timestamp": 1797336066.9952085
