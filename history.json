@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797340840.9942427,
-    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797340840.9942427,
-    "title:Where does the AfD go next?": 1797340840.9942427,
-    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797340841.583974,
-    "https://warontherocks.com/?p=48614": 1797340841.583974,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797340841.583974,
     "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know": 1797344444.34245,
     "https://breakingdefense.com/?p=103849": 1797344444.34245,
     "title:Congress kicked the budget fight to March. Here’s what to know.": 1797344444.34245,
@@ -1818,7 +1812,12 @@
     "title:Benefit 4: A sturdier industrial base": 1797596453.1286173,
     "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north": 1797598854.8822188,
     "https://one.sightlinemg.com/defensenews/?p=89058": 1797598854.8822188,
-    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797598854.8822188
+    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797598854.8822188,
+    "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam": 1797601258.3103662,
+    "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1797601258.3103662,
+    "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1797601273.967647,
+    "https://news.usni.org/?p=127378": 1797601273.967647,
+    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1797601273.967647
   },
   "events": [
     {
@@ -2192,6 +2191,14 @@
     {
       "key": "韓軍無人化武裝",
       "timestamp": 1797598911.8484375
+    },
+    {
+      "key": "美國關稅與憲政權力",
+      "timestamp": 1797601259.7812984
+    },
+    {
+      "key": "美軍採購中型登陸艦",
+      "timestamp": 1797601276.0920634
     }
   ]
 }
