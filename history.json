@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago": 1797348042.6336055,
-    "https://www.atlanticcouncil.org/?p=966768": 1797348042.6336055,
-    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1797348042.6336055,
     "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines": 1797349874.6463325,
     "https://breakingdefense.com/?p=103873": 1797349874.6463325,
     "title:Hegseth announces eight Drone Dominance pathways and product lines": 1797349874.6463325,
@@ -1841,13 +1838,18 @@
     "title:Report to Congress on U.S. Southern Command": 1797606122.1950548,
     "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2": 1797606122.1953719,
     "https://news.usni.org/?p=127150": 1797606122.1953719,
-    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797606122.1953719
+    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797606122.1953719,
+    "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help": 1797607236.1044936,
+    "https://breakingdefense.com/?p=104062": 1797607236.1044936,
+    "title:The Pentagon’s acquisition overhaul is stalling. America’s allies can help.": 1797607236.1044936,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-washington-sun-on-the-shift-from-the-precautionary-models-at-previous-summits-on-ai-to-security-and-oversight": 1797607259.7668607,
+    "https://www.atlanticcouncil.org/?p=967216": 1797607259.7668607,
+    "title:Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight": 1797607259.7668607,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-house-quoted-in-washington-post-on-potential-ai-outcomes-from-the-g20": 1797607276.4852517,
+    "https://www.atlanticcouncil.org/?p=967199": 1797607276.4852517,
+    "title:Lipsky and House quoted in Washington Post on potential AI outcomes from the G20": 1797607276.4852517
   },
   "events": [
-    {
-      "key": "加薩戰局與美以戰略",
-      "timestamp": 1797348044.0747068
-    },
     {
       "key": "美軍無人機主導戰略",
       "timestamp": 1797349913.7838175
@@ -2239,6 +2241,18 @@
     {
       "key": "G20峰會川普效應",
       "timestamp": 1797606114.031247
+    },
+    {
+      "key": "美防務採購改革",
+      "timestamp": 1797607242.9970253
+    },
+    {
+      "key": "全球AI安全監管轉型",
+      "timestamp": 1797607268.484945
+    },
+    {
+      "key": "G20人工智慧治理",
+      "timestamp": 1797607278.1944437
     }
   ]
 }
