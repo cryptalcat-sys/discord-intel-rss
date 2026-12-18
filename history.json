@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests": 1797331233.1006672,
-    "https://www.navalnews.com/?p=94881": 1797331233.1006672,
-    "title:Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima": 1797331233.1006672,
     "https://www.youtube.com/shorts/5NPv4p8EHKg": 1797332459.2611394,
     "yt:video:5NPv4p8EHKg": 1797332459.2611394,
     "title:Expert: China Could Encircle Japan If It Takes Taiwan | Taiwan Talks #shorts": 1797332459.2611394,
@@ -1805,7 +1802,22 @@
     "title:Rethinking European Collective Defense, Without Relying as Much on America": 1797586843.1948318,
     "https://ecfr.eu/podcasts/episode/indias-turn-to-europe": 1797589238.4420621,
     "https://ecfr.eu/podcasts/episode/indias-turn-to-europe/": 1797589238.4420621,
-    "title:India’s turn to Europe": 1797589238.4420621
+    "title:India’s turn to Europe": 1797589238.4420621,
+    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797590440.150157,
+    "1135942": 1797590440.150157,
+    "title:China’s Hidden Cyber Risk": 1797590440.150157,
+    "https://www.cna.com.tw/news/acn/202612180284.aspx": 1797590444.3066876,
+    "CNA/2026-12-18/202612180284": 1797590444.3066876,
+    "title:日本通過新版安保3文書 中國促恪守無核武義務": 1797590444.3066876,
+    "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy": 1797590498.458164,
+    "https://warontherocks.com/?p=48905": 1797590498.458164,
+    "title:The Promise and Peril of Underwater Autonomy": 1797590498.458164,
+    "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms": 1797590498.4582374,
+    "https://warontherocks.com/?p=48901": 1797590498.4582374,
+    "title:The Missing Evidence Behind Hegseth’s War College Reforms": 1797590498.4582374,
+    "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring": 1797590498.4584427,
+    "https://warontherocks.com/?p=48795": 1797590498.4584427,
+    "title:Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring": 1797590498.4584427
   },
   "events": [
     {
@@ -2171,6 +2183,10 @@
     {
       "key": "日本造艦計畫與核動力潛艦",
       "timestamp": 1797584467.4564774
+    },
+    {
+      "key": "日安保文書核潛艇",
+      "timestamp": 1797590483.7547019
     }
   ]
 }
