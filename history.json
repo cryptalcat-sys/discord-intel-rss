@@ -1827,7 +1827,16 @@
     "title:New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods": 1797564049.0513518,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes": 1797565232.7131813,
     "https://www.atlanticcouncil.org/?p=964861": 1797565232.7131813,
-    "title:As Putin tries to freeze Ukraine, Russians also face winter woes": 1797565232.7131813
+    "title:As Putin tries to freeze Ukraine, Russians also face winter woes": 1797565232.7131813,
+    "https://www.cna.com.tw/news/acn/202612180058.aspx": 1797566462.049899,
+    "CNA/2026-12-18/202612180058": 1797566462.049899,
+    "title:兩岸就翔安機場簽署協議 沈有忠：不可能完全沒有往來": 1797566462.049899,
+    "https://www.cna.com.tw/news/acn/202612180068.aspx": 1797566471.5050573,
+    "CNA/2026-12-18/202612180068": 1797566471.5050573,
+    "title:外媒：中國低負荷、廢棄資料中心越來越多": 1797566471.5050573,
+    "https://www.cna.com.tw/news/acn/202612180062.aspx": 1797566481.0547023,
+    "CNA/2026-12-18/202612180062": 1797566481.0547023,
+    "title:陸委會發布澳門移交27年情勢報告 指國安成為社會運作準則": 1797566481.0547023
   },
   "events": [
     {
@@ -2217,6 +2226,18 @@
     {
       "key": "國際法院羅興亞裁決",
       "timestamp": 1797559285.6715915
+    },
+    {
+      "key": "金廈機場空域運行協調",
+      "timestamp": 1797566463.4050348
+    },
+    {
+      "key": "中國資料中心過剩",
+      "timestamp": 1797566473.0543458
+    },
+    {
+      "key": "陸委會澳門情勢報告",
+      "timestamp": 1797566482.7786567
     }
   ]
 }
