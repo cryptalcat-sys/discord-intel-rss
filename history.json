@@ -1847,7 +1847,31 @@
     "title:Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight": 1797607259.7668607,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-house-quoted-in-washington-post-on-potential-ai-outcomes-from-the-g20": 1797607276.4852517,
     "https://www.atlanticcouncil.org/?p=967199": 1797607276.4852517,
-    "title:Lipsky and House quoted in Washington Post on potential AI outcomes from the G20": 1797607276.4852517
+    "title:Lipsky and House quoted in Washington Post on potential AI outcomes from the G20": 1797607276.4852517,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/mark-joined-kqed-on-the-global-memory-chip-storage-due-to-ai": 1797608442.1194663,
+    "https://www.atlanticcouncil.org/?p=967505": 1797608442.1194663,
+    "title:Mark joined KQED on the global memory chip storage due to AI": 1797608442.1194663,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls": 1797608442.11952,
+    "https://www.atlanticcouncil.org/?p=967497": 1797608442.11952,
+    "title:Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls": 1797608442.11952,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-by-bill-oreilly-on-trumps-strategy-and-the-aftermath-of-the-g20-summit": 1797608460.8122957,
+    "https://www.atlanticcouncil.org/?p=967489": 1797608460.8122957,
+    "title:Lipsky interviewed by Bill O’Reilly on Trump’s Strategy and the aftermath of the G20 summit": 1797608460.8122957,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/senator-coons-at-the-transatlantic-forum-cited-in-wall-street-journal-on-the-bipartisan-consensus-needed-to-rein-in-tariffs": 1797608461.9967165,
+    "https://www.atlanticcouncil.org/?p=967487": 1797608461.9967165,
+    "title:Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs": 1797608461.9967165,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-on-bloomberg-about-leaders-working-around-trump-at-the-g20-summit": 1797608468.0566726,
+    "https://www.atlanticcouncil.org/?p=967194": 1797608468.0566726,
+    "title:Lichfield quoted on Bloomberg about leaders working around Trump at the G20 summit": 1797608468.0566726,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-the-hill-on-the-g20-summit-in-miami": 1797608478.1258717,
+    "https://www.atlanticcouncil.org/?p=967039": 1797608478.1258717,
+    "title:Chhangani interviewed on The Hill on the G20 summit in Miami": 1797608478.1258717,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/tuteja-interviewed-on-bloomberg-podcasts-on-ai-dominating-conversations-at-the-g20-summit": 1797608484.1355765,
+    "https://www.atlanticcouncil.org/?p=966988": 1797608484.1355765,
+    "title:Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit": 1797608484.1355765,
+    "https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command": 1797608502.9475458,
+    "https://news.usni.org/?p=127237": 1797608502.9475458,
+    "title:Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command": 1797608502.9475458
   },
   "events": [
     {
@@ -2253,6 +2277,14 @@
     {
       "key": "G20人工智慧治理",
       "timestamp": 1797607278.1944437
+    },
+    {
+      "key": "美中晶片管制",
+      "timestamp": 1797608452.8108106
+    },
+    {
+      "key": "G20 AI治理對話",
+      "timestamp": 1797608493.762665
     }
   ]
 }
