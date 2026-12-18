@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture": 1797351645.3228414,
-    "https://breakingdefense.com/?p=103872": 1797351645.3228414,
-    "title:NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture": 1797351645.3228414,
     "https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-1": 1797352833.747975,
     "title:40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化": 1797352833.747975,
     "https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-2": 1797352833.7480068,
@@ -1882,7 +1879,21 @@
     "title:De Kruijf cited in The Diplomat on the new congress continuing the Washington Consensus on China": 1797609769.0293078,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-the-block-quoting-governor-christopher-waller-on-future-of-ai": 1797609784.9402015,
     "https://www.atlanticcouncil.org/?p=966725": 1797609784.9402015,
-    "title:Transatlantic Forum mentioned in The Block quoting Governor Christopher Waller on future of AI": 1797609784.9402015
+    "title:Transatlantic Forum mentioned in The Block quoting Governor Christopher Waller on future of AI": 1797609784.9402015,
+    "https://www.twreporter.org/a/opinion-goodbye-punch": 1797610840.364741,
+    "title:【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣": 1797610840.364741,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-scripps-news-on-expectations-ahead-of-the-g20-summit": 1797610840.606299,
+    "https://www.atlanticcouncil.org/?p=966717": 1797610840.606299,
+    "title:Lipsky interviewed on Scripps News on expectations ahead of the G20 summit": 1797610840.606299,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-article-on-including-russia-and-excluding-ukraine-at-the-g20-summit": 1797610856.9442987,
+    "https://www.atlanticcouncil.org/?p=966697": 1797610856.9442987,
+    "title:Lipsky quoted in Reuters article on including Russia and excluding Ukraine at the G20 summit": 1797610856.9442987,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-bloomberg-article-on-key-countries-missing-from-the-g20-summit": 1797610872.2193015,
+    "https://www.atlanticcouncil.org/?p=966692": 1797610872.2193015,
+    "title:Lipsky quoted in Bloomberg article on key countries missing from the G20 summit": 1797610872.2193015,
+    "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components": 1797610887.1755083,
+    "https://one.sightlinemg.com/defensenews/?p=89068": 1797610887.1755083,
+    "title:RTX awards subcontract to GM for Tomahawk missile components": 1797610887.1755083
   },
   "events": [
     {
@@ -2304,6 +2315,14 @@
     {
       "key": "跨大西洋AI治理",
       "timestamp": 1797609787.018903
+    },
+    {
+      "key": "G20峰會俄烏爭議",
+      "timestamp": 1797610864.218969
+    },
+    {
+      "key": "G20峰會缺席危機",
+      "timestamp": 1797610878.873205
     }
   ]
 }
