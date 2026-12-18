@@ -1829,7 +1829,10 @@
     "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1797602517.3840744,
     "https://ecfr.eu/article/where-does-the-afd-go-next": 1797602517.384438,
     "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797602517.384438,
-    "title:Where does the AfD go next?": 1797602517.384438
+    "title:Where does the AfD go next?": 1797602517.384438,
+    "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review": 1797603593.295095,
+    "https://breakingdefense.com/?p=103712": 1797603593.295095,
+    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797603593.295095
   },
   "events": [
     {
@@ -2215,6 +2218,10 @@
     {
       "key": "美軍GMF140護衛艦建廠",
       "timestamp": 1797602502.8963537
+    },
+    {
+      "key": "美墨邊境武器測試",
+      "timestamp": 1797603604.3503292
     }
   ]
 }
