@@ -1882,7 +1882,16 @@
     "title:France Eyes Conventional Medium-Range Ballistic Missile Capability": 1797633650.907973,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories": 1797633651.1660976,
     "https://www.atlanticcouncil.org/?p=966048": 1797633651.1660976,
-    "title:Ukraine is now openly mocking Putin as Russia boasts of imaginary victories": 1797633651.1660976
+    "title:Ukraine is now openly mocking Putin as Russia boasts of imaginary victories": 1797633651.1660976,
+    "https://www.atlanticcouncil.org/dispatches/who-owns-the-identity-layer-europes-wallet-deadline-and-the-digital-sovereignty-test": 1797634149.1850936,
+    "https://www.atlanticcouncil.org/?p=967130": 1797634149.1850936,
+    "title:Who owns the identity layer? Europe’s wallet deadline and the digital sovereignty test.": 1797634149.1850936,
+    "https://www.atlanticcouncil.org/dispatches/dont-overlook-the-role-of-religion-in-great-power-competition": 1797634159.150733,
+    "https://www.atlanticcouncil.org/?p=965881": 1797634159.150733,
+    "title:Don’t overlook the role of religion in great-power competition": 1797634159.150733,
+    "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country": 1797634162.7451408,
+    "https://news.usni.org/?p=127434": 1797634162.7451408,
+    "title:‘Fulfill the Demands of Our Country’": 1797634162.7451408
   },
   "events": [
     {
@@ -2340,6 +2349,14 @@
     {
       "key": "斯洛伐克烏克蘭關係",
       "timestamp": 1797631280.428041
+    },
+    {
+      "key": "歐盟數位錢包主權",
+      "timestamp": 1797634151.1341724
+    },
+    {
+      "key": "美軍加勒比海航艦部署與行動",
+      "timestamp": 1797634164.5280437
     }
   ]
 }
