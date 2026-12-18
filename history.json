@@ -1827,7 +1827,9 @@
     "title:How Southeast Asia can make US–China cooperation work": 1797555659.6321666,
     "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics": 1797556846.8913982,
     "https://www.twz.com/?p=6617591": 1797556846.8913982,
-    "title:Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics": 1797556846.8913982
+    "title:Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics": 1797556846.8913982,
+    "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake": 1797559282.6804912,
+    "title:ICJ ruling on Rohingya puts ASEAN’s relevance at stake": 1797559282.6804912
   },
   "events": [
     {
@@ -2217,6 +2219,10 @@
     {
       "key": "俄歐混合戰爭",
       "timestamp": 1797548512.9534166
+    },
+    {
+      "key": "國際法院羅興亞裁決",
+      "timestamp": 1797559285.6715915
     }
   ]
 }
