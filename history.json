@@ -1,27 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1797325258.2428117,
-    "https://warontherocks.com/?p=48977": 1797325258.2428117,
-    "title:The 2026 War on the Rocks Holiday Reading List": 1797325258.2428117,
-    "https://www.youtube.com/shorts/cr9dyesczTI": 1797325261.7951436,
-    "yt:video:cr9dyesczTI": 1797325261.7951436,
-    "title:教師輕生頻傳 校事會議成霸凌工具?!｜ 公共電視 - 尖鋒對話": 1797325261.7951436,
-    "https://www.youtube.com/shorts/HULbZ7th8ew": 1797325261.795191,
-    "yt:video:HULbZ7th8ew": 1797325261.795191,
-    "title:教育部砸一億推諮商 老師怒批搞錯重點｜ 公共電視 - 尖鋒對話": 1797325261.795191,
-    "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks": 1797325268.406088,
-    "https://www.atlanticcouncil.org/?p=962833": 1797325268.406088,
-    "title:The Coast Guard offers a model for defending US critical infrastructure against cyberattacks": 1797325268.406088,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air": 1797325268.4061208,
-    "https://www.atlanticcouncil.org/?p=963046": 1797325268.4061208,
-    "title:Ukraine is now a drone superpower at sea, on land, and in the air": 1797325268.4061208,
-    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1797325268.715227,
-    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1797325268.715227,
-    "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works": 1797325268.715585,
-    "title:From joining to becoming NATO: Learning how the alliance works": 1797325268.715585,
-    "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses": 1797325269.3340552,
-    "https://one.sightlinemg.com/defensenews/?p=88890": 1797325269.3340552,
-    "title:Trump says Turkey made a deal to get rid of Russian S-400 missile defenses": 1797325269.3340552,
     "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world": 1797326430.2750387,
     "1135949": 1797326430.2750387,
     "title:A U.S. Foreign Policy for a Multipolar World": 1797326430.2750387,
@@ -1836,13 +1814,21 @@
     "title:European Commission: The enlargement soufflé": 1797580880.089312,
     "https://warontherocks.com/how-sudans-conflict-explains-the-world": 1797583243.9346683,
     "https://warontherocks.com/?p=49040": 1797583243.9346683,
-    "title:How Sudan’s Conflict Explains the World": 1797583243.9346683
+    "title:How Sudan’s Conflict Explains the World": 1797583243.9346683,
+    "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": 1797584454.7276337,
+    "1135962": 1797584454.7276337,
+    "title:Only AI Can Govern AI": 1797584454.7276337,
+    "https://www.youtube.com/shorts/ycxmzcjuMQ8": 1797584455.546617,
+    "yt:video:ycxmzcjuMQ8": 1797584455.546617,
+    "title:歐領袖當面嗆蒲亭 停止殺戮只在一念｜ 公共電視 - 尖鋒對話": 1797584455.546617,
+    "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1797584461.6813703,
+    "https://warontherocks.com/?p=49028": 1797584461.6813703,
+    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1797584461.6813703,
+    "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut": 1797584462.8117976,
+    "https://www.navalnews.com/?p=95163": 1797584462.8117976,
+    "title:Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target": 1797584462.8117976
   },
   "events": [
-    {
-      "key": "土耳其棄S400換購F35",
-      "timestamp": 1797325271.1697493
-    },
     {
       "key": "歐洲四國愛國者飛彈採購",
       "timestamp": 1797328868.9628472
@@ -2214,6 +2200,10 @@
     {
       "key": "美中元首峰會互動",
       "timestamp": 1797573659.8520486
+    },
+    {
+      "key": "日本造艦計畫與核動力潛艦",
+      "timestamp": 1797584467.4564774
     }
   ]
 }
