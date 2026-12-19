@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia": 1797457239.6211889,
-    "https://www.atlanticcouncil.org/?p=966777": 1797457239.6211889,
-    "title:How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia": 1797457239.6211889,
-    "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1797457249.8741791,
-    "https://www.atlanticcouncil.org/?p=965871": 1797457249.8741791,
-    "title:How Colombia can keep drone warfare expertise out of cartel hands": 1797457249.8741791,
     "https://www.lowyinstitute.org/the-interpreter/india-2036-the-hype-the-hubris-and-the-hard-work-ahead": 1797458455.4162383,
     "title:India 2036: the hype, the hubris and the hard work ahead": 1797458455.4162383,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs": 1797458463.5544238,
@@ -1749,13 +1743,24 @@
     "title:Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training": 1797715247.5176694,
     "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands": 1797715247.5184882,
     "https://news.usni.org/?p=127178": 1797715247.5184882,
-    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797715247.5184882
+    "title:Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands": 1797715247.5184882,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons": 1797716448.0568213,
+    "https://www.atlanticcouncil.org/?p=967589": 1797716448.0568213,
+    "title:Ukraine’s innovative defense of critical infrastructure offers important lessons": 1797716448.0568213,
+    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1797716449.5889168,
+    "https://warontherocks.com/?p=48958": 1797716449.5889168,
+    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1797716449.5889168,
+    "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost": 1797716454.49421,
+    "https://www.twz.com/?p=6616820": 1797716454.49421,
+    "title:Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost": 1797716454.49421,
+    "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice": 1797716454.4944732,
+    "https://www.twz.com/?p=6616037": 1797716454.4944732,
+    "title:Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice": 1797716454.4944732,
+    "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns": 1797716454.4946349,
+    "https://www.twz.com/?p=6615797": 1797716454.4946349,
+    "title:Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns": 1797716454.4946349
   },
   "events": [
-    {
-      "key": "美日韓三方安全合作",
-      "timestamp": 1797457241.870531
-    },
     {
       "key": "美軍提豐飛彈轉移",
       "timestamp": 1797459637.219548
