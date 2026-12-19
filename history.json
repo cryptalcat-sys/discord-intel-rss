@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/united-states/right-way-wield-american-power": 1797414033.9450388,
-    "1135917": 1797414033.9450388,
-    "title:The Right Way to Wield American Power": 1797414033.9450388,
-    "https://www.foreignaffairs.com/united-states/rise-alt-west": 1797414033.9451134,
-    "1135925": 1797414033.9451134,
-    "title:The Rise of the Alt-West": 1797414033.9451134,
-    "https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge": 1797414045.9596543,
-    "https://www.navalnews.com/?p=94786": 1797414045.9596543,
-    "title:Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge": 1797414045.9596543,
     "https://www.cna.com.tw/news/acn/202612160279.aspx": 1797415251.1043415,
     "CNA/2026-12-16/202612160279": 1797415251.1043415,
     "title:中日元首G20峰會場邊短暫交談 中國外交部未多說明": 1797415251.1043415,
@@ -1848,13 +1839,29 @@
     "title:“Thirty Days, Not Years”: Shortening Workforce Training Pipelines": 1797672041.156384,
     "https://www.youtube.com/shorts/fMH3RT-CC5A": 1797672043.6513894,
     "yt:video:fMH3RT-CC5A": 1797672043.6513894,
-    "title:Does the ‘Gray Zone’ Label Give China a Free Pass? | Taiwan Talks #shorts": 1797672043.6513894
+    "title:Does the ‘Gray Zone’ Label Give China a Free Pass? | Taiwan Talks #shorts": 1797672043.6513894,
+    "https://www.twreporter.org/a/podcast-2026-12-16": 1797673252.3656335,
+    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797673252.3656335,
+    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797673252.5750175,
+    "1135952": 1797673252.5750175,
+    "title:Israel’s New Foreign Policy Should Start in Syria": 1797673252.5750175,
+    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797673252.5750659,
+    "1135946": 1797673252.5750659,
+    "title:What’s Really Wrong With Europe’s Economy": 1797673252.5750659,
+    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797673252.5751019,
+    "1135951": 1797673252.5751019,
+    "title:How Ukraine Gained the Advantage": 1797673252.5751019,
+    "https://www.youtube.com/shorts/vVfN2BFOO-g": 1797673254.0153418,
+    "yt:video:vVfN2BFOO-g": 1797673254.0153418,
+    "title:Expert: Taiwan, Japan and Philippines Share Same Security Destiny | Taiwan Talks #shorts": 1797673254.0153418,
+    "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1797673258.3411849,
+    "https://warontherocks.com/?p=49023": 1797673258.3411849,
+    "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797673258.3411849,
+    "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797673258.341246,
+    "https://warontherocks.com/?p=48989": 1797673258.341246,
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797673258.341246
   },
   "events": [
-    {
-      "key": "生命末期善終自主權拔河",
-      "timestamp": 1797412843.8300667
-    },
     {
       "key": "丹麥延緩護衛艦採購",
       "timestamp": 1797414059.8319495
