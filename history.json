@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm": 1797433252.1073885,
-    "https://breakingdefense.com/?p=104004": 1797433252.1073885,
-    "title:Nuclear threats justify further investment in the Sentinel ICBM": 1797433252.1073885,
-    "https://www.twreporter.org/a/data-reporter-urban-trees-issue": 1797436858.1675413,
-    "title:都市樹蔭流失中？衛星影像下的台北、台中、高雄都會區樹冠覆蓋率": 1797436858.1675413,
-    "https://www.twreporter.org/a/urban-trees-issue-planting": 1797436858.1676118,
-    "title:前人種樹，後人未必乘涼？都市造林如何避免種下未來風險": 1797436858.1676118,
-    "https://www.twreporter.org/a/urban-trees-issue-pruning-and-cutting-down": 1797436858.167666,
-    "title:砍樹爭議頻傳：在市民安全與老樹保存間，風險評估與公民溝通的未竟之處": 1797436858.167666,
-    "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election": 1797436858.4547148,
-    "title:New Caledonia: the Pacific territory waits on a French election": 1797436858.4547148,
     "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition": 1797438037.5533402,
     "https://news.usni.org/?p=127109": 1797438037.5533402,
     "title:GAO Report on Weapon Systems Acquisition": 1797438037.5533402,
@@ -1820,13 +1809,15 @@
     "title:Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue": 1797691235.156353,
     "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society": 1797691235.156422,
     "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society/": 1797691235.156422,
-    "title:Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society": 1797691235.156422
+    "title:Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society": 1797691235.156422,
+    "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-3": 1797696056.5474143,
+    "title:從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡": 1797696056.5474143,
+    "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-2": 1797696056.5475087,
+    "title:以正向支持陪孩子走過情緒風暴：「情支教師」如何與親師合作、接住學生？": 1797696056.5475087,
+    "https://www.lowyinstitute.org/the-interpreter/when-politics-fails-south-asians-still-turn-up-the-music": 1797696057.2122946,
+    "title:When politics fails, South Asians still turn up the music": 1797696057.2122946
   },
   "events": [
-    {
-      "key": "哨兵洲際導彈投資",
-      "timestamp": 1797433291.6376712
-    },
     {
       "key": "中國外交部發言人調整",
       "timestamp": 1797438044.3627002
