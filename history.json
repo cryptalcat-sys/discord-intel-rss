@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/watch": 1797459634.5064814,
-    "yt:video:ZS-j9yQcl5I": 1797459634.5064814,
-    "title:US Moves All Three Typhon Missile Batteries to Pacific Command — and China Plays It Down | EP991": 1797459634.5064814,
-    "https://www.youtube.com/shorts/LNmHcTmg-yM": 1797459647.0376084,
-    "yt:video:LNmHcTmg-yM": 1797459647.0376084,
-    "title:The Deadliest Day In Naval Special Warfare History": 1797459647.0376084,
-    "https://www.youtube.com/shorts/fry41inv8ts": 1797459647.0376997,
-    "yt:video:fry41inv8ts": 1797459647.0376997,
-    "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1797459647.0376997,
-    "https://www.youtube.com/shorts/LZGs4u0YllI": 1797459647.037804,
-    "yt:video:LZGs4u0YllI": 1797459647.037804,
-    "title:A Bird Drone Evaded Air Force Detection": 1797459647.037804,
-    "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight": 1797459656.5118463,
-    "https://www.twz.com/?p=6614121": 1797459656.5118463,
-    "title:X-BAT VTOL “Fighter” Drone Nears First Flight": 1797459656.5118463,
     "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit": 1797460830.5780833,
     "https://warontherocks.com/?p=48787": 1797460830.5780833,
     "title:Winners and Losers from the Shenzhen Summit": 1797460830.5780833,
@@ -1750,13 +1735,26 @@
     "title:How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia": 1797717660.8637571,
     "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1797717660.8647437,
     "https://www.atlanticcouncil.org/?p=965871": 1797717660.8647437,
-    "title:How Colombia can keep drone warfare expertise out of cartel hands": 1797717660.8647437
+    "title:How Colombia can keep drone warfare expertise out of cartel hands": 1797717660.8647437,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs": 1797718855.1958358,
+    "https://www.atlanticcouncil.org/?p=966563": 1797718855.1958358,
+    "title:A practical agenda for US-Brazil trade and investment—beyond tariffs": 1797718855.1958358,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/insights-and-outcomes-from-the-first-island-chain-defense-and-economic-security-dialogue": 1797718855.1961195,
+    "https://www.atlanticcouncil.org/?p=965372": 1797718855.1961195,
+    "title:Insights and outcomes from the first island chain defense and economic security dialogue": 1797718855.1961195,
+    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1797718855.3092372,
+    "https://warontherocks.com/?p=48915": 1797718855.3092372,
+    "title:Bridges, Blockades, and (Political) Banishment": 1797718855.3092372,
+    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1797718855.3096232,
+    "https://warontherocks.com/?p=48808": 1797718855.3096232,
+    "title:Britain’s Balancing Act Between Washington and Brussels": 1797718855.3096232,
+    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1797718855.3096848,
+    "https://warontherocks.com/?p=48796": 1797718855.3096848,
+    "title:Does Congress Really Want Its War Powers Back?": 1797718855.3096848,
+    "https://www.lowyinstitute.org/the-interpreter/india-2036-the-hype-the-hubris-and-the-hard-work-ahead": 1797718858.0976999,
+    "title:India 2036: the hype, the hubris and the hard work ahead": 1797718858.0976999
   },
   "events": [
-    {
-      "key": "美軍提豐飛彈轉移",
-      "timestamp": 1797459637.219548
-    },
     {
       "key": "吉里巴斯斷交法案",
       "timestamp": 1797474047.8894637
