@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test": 1797447666.5636077,
-    "https://www.twz.com/?p=6616944": 1797447666.5636077,
-    "title:Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test": 1797447666.5636077,
     "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says": 1797450039.1974072,
     "https://breakingdefense.com/?p=103729": 1797450039.1974072,
     "title:Oshkosh Defense tapped as second JLTV supplier for Marine Corps, firm says": 1797450039.1974072,
@@ -1782,13 +1779,12 @@
     "title:CNO Caudle Announces Creation of U.S. 9th Fleet": 1797704478.6102862,
     "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella": 1797705646.0086105,
     "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella/": 1797705646.0086105,
-    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1797705646.0086105
+    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1797705646.0086105,
+    "https://www.atlanticcouncil.org/blogs/menasource/the-middle-easts-hidden-cancer-epidemic-is-a-gendered-crisis": 1797708042.8893414,
+    "https://www.atlanticcouncil.org/?p=964096": 1797708042.8893414,
+    "title:The Middle East’s hidden cancer epidemic is a gendered crisis": 1797708042.8893414
   },
   "events": [
-    {
-      "key": "Ursa Major 高機動飛彈試射",
-      "timestamp": 1797447709.7681544
-    },
     {
       "key": "美軍戰機妥善率下滑",
       "timestamp": 1797451253.0518825
