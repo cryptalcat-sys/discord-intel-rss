@@ -1,27 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year": 1797386463.3820841,
-    "title:China claims it can build 100,000 attack drones a year": 1797386463.3820841,
-    "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1797387638.7475295,
-    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1797387638.7475295,
-    "https://www.atlanticcouncil.org/content-series/fastthinking/eisenkot-is-on-the-verge-of-becoming-israels-next-prime-minister-now-what": 1797388839.255245,
-    "https://www.atlanticcouncil.org/?p=964872": 1797388839.255245,
-    "title:Eisenkot is on the verge of becoming Israel’s next prime minister. Now what?": 1797388839.255245,
-    "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran": 1797388839.257008,
-    "https://www.atlanticcouncil.org/?p=963244": 1797388839.257008,
-    "title:What Trump should do next about Iran": 1797388839.257008,
-    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1797388847.121219,
-    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1797388847.121219,
-    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1797388847.121219,
-    "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program": 1797388847.68031,
-    "https://news.usni.org/?p=127024": 1797388847.68031,
-    "title:American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program": 1797388847.68031,
-    "https://www.cna.com.tw/news/acn/202612160037.aspx": 1797390055.125648,
-    "CNA/2026-12-16/202612160037": 1797390055.125648,
-    "title:川普：曾與習近平提到黃仁勳風波 指此事已傷害美國經濟": 1797390055.125648,
-    "https://www.cna.com.tw/news/acn/202612150321.aspx": 1797390064.761289,
-    "CNA/2026-12-15/202612150321": 1797390064.761289,
-    "title:雙城論壇歡迎晚宴 蔣萬安以暗戀桃花源喻彼此理解": 1797390064.761289,
     "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1797391255.325123,
     "title:Beyond the perimeter: The missing dimension of mineral security": 1797391255.325123,
     "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1797391255.3253002,
@@ -1898,17 +1876,12 @@
     "title:Tianwen-2: China’s asteroid sample is only the first step": 1797642060.318624,
     "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater": 1797644447.2559357,
     "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/": 1797644447.2559357,
-    "title:Missile Defense Lessons From the Iran War for the Pacific Theater": 1797644447.2559357
+    "title:Missile Defense Lessons From the Iran War for the Pacific Theater": 1797644447.2559357,
+    "https://www.cna.com.tw/news/ait/202612170068.aspx": 1797650444.1692603,
+    "CNA/2026-12-17/202612170068": 1797650444.1692603,
+    "title:清大攜國際團隊 「超高速攝影機」捕捉分子變化": 1797650444.1692603
   },
   "events": [
-    {
-      "key": "川普習近平黃仁勳風波",
-      "timestamp": 1797390056.7605734
-    },
-    {
-      "key": "雙城論壇兩岸交流",
-      "timestamp": 1797390066.0252037
-    },
     {
       "key": "廈金空中運行協調",
       "timestamp": 1797398442.8720586
