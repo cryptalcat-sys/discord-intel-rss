@@ -1,30 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612160113.aspx": 1797398433.4956481,
-    "CNA/2026-12-16/202612160113": 1797398433.4956481,
-    "title:雙城論壇台北召開 上海學者：對話交流加強理解": 1797398433.4956481,
-    "https://www.cna.com.tw/news/acn/202612160112.aspx": 1797398438.1243715,
-    "CNA/2026-12-16/202612160112": 1797398438.1243715,
-    "title:廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制": 1797398438.1243715,
-    "https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy": 1797399641.392337,
-    "title:Trade openness means little without predictable policy": 1797399641.392337,
-    "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1797399641.3929048,
-    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1797399641.3929048,
-    "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1797399641.3931088,
-    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1797399641.3931088,
-    "https://www.lowyinstitute.org/the-interpreter/asking-who-will-be-the-next-un-secretary-general-is-the-wrong-question": 1797399641.3934903,
-    "title:Asking “who will be the next UN Secretary-General” is the wrong question": 1797399641.3934903,
-    "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington": 1797399641.393677,
-    "title:Kim’s great power plays, from Beijing to Washington": 1797399641.393677,
-    "https://www.cna.com.tw/news/aopl/202612140108.aspx": 1797399643.8242497,
-    "CNA/2026-12-14/202612140108": 1797399643.8242497,
-    "title:Meta旗下4服務在美故障 逾3.2萬用戶通報IG異常": 1797399643.8242497,
-    "https://www.cna.com.tw/news/acn/202612160130.aspx": 1797402044.2948272,
-    "CNA/2026-12-16/202612160130": 1797402044.2948272,
-    "title:甘肅會寧地震 國台辦：目前沒有台灣人傷亡": 1797402044.2948272,
-    "https://www.cna.com.tw/news/acn/202612160128.aspx": 1797402054.9294798,
-    "CNA/2026-12-16/202612160128": 1797402054.9294798,
-    "title:海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調": 1797402054.9294798,
     "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above": 1797404455.366469,
     "title:On AI, Australia must punch up, not just above": 1797404455.366469,
     "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract": 1797405641.7832415,
@@ -1884,21 +1859,12 @@
     "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1797652870.363124,
     "title:As billions flow to deterrence, conflict prevention waits its turn": 1797652870.363124,
     "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1797652870.3632371,
-    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1797652870.3632371
+    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1797652870.3632371,
+    "https://www.cna.com.tw/news/acn/202612190074.aspx": 1797661243.1685297,
+    "CNA/2026-12-19/202612190074": 1797661243.1685297,
+    "title:高通全球裁員 中國區7%員工恐受波及": 1797661243.1685297
   },
   "events": [
-    {
-      "key": "廈金空中運行協調",
-      "timestamp": 1797398442.8720586
-    },
-    {
-      "key": "甘肅會寧地震台胞安全",
-      "timestamp": 1797402046.9291406
-    },
-    {
-      "key": "海基會人員赴陸受阻",
-      "timestamp": 1797402056.676724
-    },
     {
       "key": "澳洲AI外交戰略",
       "timestamp": 1797404458.3894162
@@ -2342,6 +2308,10 @@
     {
       "key": "伊朗戰事飛彈防禦啟示",
       "timestamp": 1797644448.6875196
+    },
+    {
+      "key": "高通中國裁員潮",
+      "timestamp": 1797661245.3016717
     }
   ]
 }
