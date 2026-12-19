@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612140021.aspx": 1797385238.1633577,
-    "CNA/2026-12-14/202612140021": 1797385238.1633577,
-    "title:澳洲企業接連遭遇網攻 總理籲確保人類掌控AI": 1797385238.1633577,
     "https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year": 1797386463.3820841,
     "title:China claims it can build 100,000 attack drones a year": 1797386463.3820841,
     "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1797387638.7475295,
@@ -1898,7 +1895,10 @@
     "https://www.twz.com/?p=6617188": 1797640846.167542,
     "title:Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators": 1797640846.167542,
     "https://www.lowyinstitute.org/the-interpreter/tianwen-2-china-s-asteroid-sample-is-only-the-first-step": 1797642060.318624,
-    "title:Tianwen-2: China’s asteroid sample is only the first step": 1797642060.318624
+    "title:Tianwen-2: China’s asteroid sample is only the first step": 1797642060.318624,
+    "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater": 1797644447.2559357,
+    "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/": 1797644447.2559357,
+    "title:Missile Defense Lessons From the Iran War for the Pacific Theater": 1797644447.2559357
   },
   "events": [
     {
@@ -2360,6 +2360,10 @@
     {
       "key": "美軍加勒比海航艦部署與行動",
       "timestamp": 1797634164.5280437
+    },
+    {
+      "key": "伊朗戰事飛彈防禦啟示",
+      "timestamp": 1797644448.6875196
     }
   ]
 }
