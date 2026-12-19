@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/fMH3RT-CC5A": 1797411654.5612464,
-    "yt:video:fMH3RT-CC5A": 1797411654.5612464,
-    "title:Does the ‘Gray Zone’ Label Give China a Free Pass? | Taiwan Talks #shorts": 1797411654.5612464,
-    "https://www.navalnews.com/naval-news/2026/12/lockheed-martin-himars-flight-test-prsm-increment-4": 1797411655.7065277,
-    "https://www.navalnews.com/?p=95002": 1797411655.7065277,
-    "title:Lockheed Martin Conducts First HIMARS Flight Test of 1,000-km PrSM Increment 4": 1797411655.7065277,
-    "https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence": 1797411671.138629,
-    "1135958": 1797411671.138629,
-    "title:Trump’s Hollow Sphere of Influence": 1797411671.138629,
-    "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines": 1797411671.6344311,
-    "https://warontherocks.com/?p=49035": 1797411671.6344311,
-    "title:“Thirty Days, Not Years”: Shortening Workforce Training Pipelines": 1797411671.6344311,
     "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1797411680.8995042,
     "https://warontherocks.com/?p=49023": 1797411680.8995042,
     "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797411680.8995042,
@@ -1856,17 +1844,27 @@
     "yt:video:ibZyBfZRgwo": 1797669637.9734647,
     "title:比賽竟要諜對諜? 靠第三方抓AI痕跡｜ 公共電視 - 尖鋒對話": 1797669637.9734647,
     "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above": 1797669639.5106452,
-    "title:On AI, Australia must punch up, not just above": 1797669639.5106452
+    "title:On AI, Australia must punch up, not just above": 1797669639.5106452,
+    "https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa": 1797670854.6233444,
+    "1135966": 1797670854.6233444,
+    "title:An Even Bigger War in the Horn of Africa": 1797670854.6233444,
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship": 1797670855.6113613,
+    "https://www.navalnews.com/?p=95165": 1797670855.6113613,
+    "title:Fincantieri-Leonardo JV to Build New Italian Navy AGS SIGINT Ship": 1797670855.6113613,
+    "https://www.youtube.com/shorts/_KbBQqixqXM": 1797670872.2367923,
+    "yt:video:_KbBQqixqXM": 1797670872.2367923,
+    "title:BrahMos Deal: Did China Fail To Intimidate the Philippines? | Taiwan Talks #shorts": 1797670872.2367923,
+    "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure": 1797670872.5703871,
+    "https://warontherocks.com/?p=49104": 1797670872.5703871,
+    "title:Military Readiness in an Age of Contractor-Managed Infrastructure": 1797670872.5703871,
+    "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed": 1797670872.5708368,
+    "https://warontherocks.com/?p=49014": 1797670872.5708368,
+    "title:AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed": 1797670872.5708368,
+    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain": 1797670875.8013387,
+    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/": 1797670875.8013387,
+    "title:India Reforms the Agnipath Military Recruitment Scheme, But Questions Remain": 1797670875.8013387
   },
   "events": [
-    {
-      "key": "海馬士遠程飛彈飛行測試",
-      "timestamp": 1797411657.7669497
-    },
-    {
-      "key": "美軍造船勞動力轉型",
-      "timestamp": 1797411672.8934708
-    },
     {
       "key": "生命末期善終自主權拔河",
       "timestamp": 1797412843.8300667
@@ -2298,6 +2296,10 @@
     {
       "key": "高通中國裁員潮",
       "timestamp": 1797661245.3016717
+    },
+    {
+      "key": "義國產製AGS間諜船",
+      "timestamp": 1797670861.8476398
     }
   ]
 }
