@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition": 1797438037.5533402,
-    "https://news.usni.org/?p=127109": 1797438037.5533402,
-    "title:GAO Report on Weapon Systems Acquisition": 1797438037.5533402,
-    "https://www.cna.com.tw/news/acn/202612160374.aspx": 1797438041.2061825,
-    "CNA/2026-12-16/202612160374": 1797438041.2061825,
-    "title:中國國務院宣布 副外長華春瑩再出任外交部發言人": 1797438041.2061825,
-    "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding": 1797438054.8696795,
-    "title:Beijing shouldn’t bet on American restraint holding": 1797438054.8696795,
-    "https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque": 1797438056.2575996,
-    "https://www.navalnews.com/?p=95046": 1797438056.2575996,
-    "title:Brazilian Navy Commissions Former HMS Bulwark LPD as NDM Oiapoque": 1797438056.2575996,
     "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right": 1797438090.6829405,
     "https://www.atlanticcouncil.org/?p=965762": 1797438090.6829405,
     "title:AI safety must start with getting ‘safe adoption’ fundamentals right": 1797438090.6829405,
@@ -1815,13 +1804,17 @@
     "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-2": 1797696056.5475087,
     "title:以正向支持陪孩子走過情緒風暴：「情支教師」如何與親師合作、接住學生？": 1797696056.5475087,
     "https://www.lowyinstitute.org/the-interpreter/when-politics-fails-south-asians-still-turn-up-the-music": 1797696057.2122946,
-    "title:When politics fails, South Asians still turn up the music": 1797696057.2122946
+    "title:When politics fails, South Asians still turn up the music": 1797696057.2122946,
+    "https://www.twreporter.org/a/urban-trees-issue-pruning-and-cutting-down": 1797697262.1304715,
+    "title:砍樹爭議頻傳：在市民安全與老樹保存間，風險評估與公民溝通的未竟之處": 1797697262.1304715,
+    "https://www.twreporter.org/a/data-reporter-urban-trees-issue": 1797697262.1305072,
+    "title:都市樹蔭流失中？衛星影像下的台北、台中、高雄都會區樹冠覆蓋率": 1797697262.1305072,
+    "https://www.twreporter.org/a/urban-trees-issue-planting": 1797697262.1305413,
+    "title:前人種樹，後人未必乘涼？都市造林如何避免種下未來風險": 1797697262.1305413,
+    "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election": 1797697266.9454799,
+    "title:New Caledonia: the Pacific territory waits on a French election": 1797697266.9454799
   },
   "events": [
-    {
-      "key": "中國外交部發言人調整",
-      "timestamp": 1797438044.3627002
-    },
     {
       "key": "巴西接收英製LPD",
       "timestamp": 1797438082.4900389
