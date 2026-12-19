@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission": 1797430861.4738762,
-    "https://www.navalnews.com/?p=95014": 1797430861.4738762,
-    "title:Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army": 1797430861.4738762,
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm": 1797433252.1073885,
     "https://breakingdefense.com/?p=104004": 1797433252.1073885,
     "title:Nuclear threats justify further investment in the Sentinel ICBM": 1797433252.1073885,
@@ -1790,7 +1787,34 @@
     "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797688852.8012424,
     "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean": 1797688854.431701,
     "https://www.atlanticcouncil.org/?p=965981": 1797688854.431701,
-    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797688854.431701
+    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797688854.431701,
+    "https://www.cna.com.tw/news/afe/202612160312.aspx": 1797690039.1329064,
+    "CNA/2026-12-16/202612160312": 1797690039.1329064,
+    "title:鴻海擴充在台算力 亞灣超算砸273億取得設備": 1797690039.1329064,
+    "https://www.cna.com.tw/news/acn/202612190177.aspx": 1797690041.3012996,
+    "CNA/2026-12-19/202612190177": 1797690041.3012996,
+    "title:中國倡議成立 世界人工智慧合作組織投入運作": 1797690041.3012996,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797690051.247986,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797690051.247986,
+    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797690051.247986,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1797690051.2480447,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1797690051.2480447,
+    "title:Ode to joining: The geoeconomic case for a bigger EU": 1797690051.2480447,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1797690051.2482486,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1797690051.2482486,
+    "title:How the EU can get enlargement right": 1797690051.2482486,
+    "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver": 1797690053.9863577,
+    "https://www.navalnews.com/?p=95256": 1797690053.9863577,
+    "title:Canada Names Second Joint Support Ship, Future HMCS Preserver": 1797690053.9863577,
+    "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai": 1797690063.7895334,
+    "https://warontherocks.com/?p=48839": 1797690063.7895334,
+    "title:How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI": 1797690063.7895334,
+    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1797690063.7898166,
+    "https://warontherocks.com/?p=48764": 1797690063.7898166,
+    "title:Where Soldiers Enjoyed Thanksgiving": 1797690063.7898166,
+    "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age": 1797690066.1357944,
+    "https://www.atlanticcouncil.org/?p=966464": 1797690066.1357944,
+    "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1797690066.1357944
   },
   "events": [
     {
@@ -2208,6 +2232,14 @@
     {
       "key": "康定級艦華陽垂直發射系統",
       "timestamp": 1797674515.426504
+    },
+    {
+      "key": "中國成立AI合作組織",
+      "timestamp": 1797690042.6141958
+    },
+    {
+      "key": "加拿大命名第二艘聯合支援艦",
+      "timestamp": 1797690055.4460442
     }
   ]
 }
