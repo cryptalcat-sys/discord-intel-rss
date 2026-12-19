@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612160279.aspx": 1797415251.1043415,
-    "CNA/2026-12-16/202612160279": 1797415251.1043415,
-    "title:中日元首G20峰會場邊短暫交談 中國外交部未多說明": 1797415251.1043415,
-    "https://www.cna.com.tw/news/acn/202612160243.aspx": 1797415265.1210234,
-    "CNA/2026-12-16/202612160243": 1797415265.1210234,
-    "title:評價雙城論壇 陸委會：中共未停止對台武力威嚇": 1797415265.1210234,
-    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1797415270.3004386,
-    "https://warontherocks.com/?p=48924": 1797415270.3004386,
-    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1797415270.3004386,
-    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1797415270.3006215,
-    "https://warontherocks.com/?p=48860": 1797415270.3006215,
-    "title:The Cyber Conflict We See and the One We Miss": 1797415270.3006215,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu": 1797416435.4013307,
     "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/": 1797416435.4013307,
     "title:The new right’s vision for Europe": 1797416435.4013307,
@@ -1859,17 +1847,15 @@
     "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797673258.3411849,
     "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797673258.341246,
     "https://warontherocks.com/?p=48989": 1797673258.341246,
-    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797673258.341246
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797673258.341246,
+    "https://www.cna.com.tw/news/acn/202612190134.aspx": 1797674462.26728,
+    "CNA/2026-12-19/202612190134": 1797674462.26728,
+    "title:沙丘3中國首映取消 中共官媒：涉達賴喇嘛越過紅線": 1797674462.26728,
+    "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls": 1797674513.8126693,
+    "https://www.navalnews.com/?p=95184": 1797674513.8126693,
+    "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797674513.8126693
   },
   "events": [
-    {
-      "key": "丹麥延緩護衛艦採購",
-      "timestamp": 1797414059.8319495
-    },
-    {
-      "key": "中日元首峰會交談",
-      "timestamp": 1797415257.1206427
-    },
     {
       "key": "川習會台海現狀",
       "timestamp": 1797422491.9982433
@@ -2293,6 +2279,14 @@
     {
       "key": "義國產製AGS間諜船",
       "timestamp": 1797670861.8476398
+    },
+    {
+      "key": "沙丘3中國禁映",
+      "timestamp": 1797674502.250333
+    },
+    {
+      "key": "康定級艦華陽垂直發射系統",
+      "timestamp": 1797674515.426504
     }
   ]
 }
