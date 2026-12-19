@@ -1,42 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right": 1797438090.6829405,
-    "https://www.atlanticcouncil.org/?p=965762": 1797438090.6829405,
-    "title:AI safety must start with getting ‘safe adoption’ fundamentals right": 1797438090.6829405,
-    "https://www.atlanticcouncil.org/dispatches/not-quite-mercenaries-are-russias-foreign-fighters-mercenaries-combatants-or-trafficking-victims": 1797438090.6834102,
-    "https://www.atlanticcouncil.org/?p=965090": 1797438090.6834102,
-    "title:Not quite mercenaries: Are Russia’s foreign fighters mercenaries, combatants, or trafficking victims?": 1797438090.6834102,
-    "https://www.atlanticcouncil.org/dispatches/what-i-saw-in-kyiv-and-how-ukrainians-want-the-war-to-end": 1797438090.6838567,
-    "https://www.atlanticcouncil.org/?p=965178": 1797438090.6838567,
-    "title:What I saw in Kyiv—and how Ukrainians want the war to end": 1797438090.6838567,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power": 1797438090.6839943,
-    "https://www.atlanticcouncil.org/?p=964446": 1797438090.6839943,
-    "title:China’s influence stack: Narrative infrastructure and the contest for global information power": 1797438090.6839943,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court": 1797438090.6842246,
-    "https://www.atlanticcouncil.org/?p=964413": 1797438090.6842246,
-    "title:De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court": 1797438090.6842246,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/unlocking-the-economic-benefits-of-health-investment-in-latin-america-and-the-caribbean": 1797438090.6846123,
-    "https://www.atlanticcouncil.org/?p=963503": 1797438090.6846123,
-    "title:Unlocking the economic benefits of health investment in Latin America and the Caribbean": 1797438090.6846123,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe": 1797438090.684831,
-    "https://www.atlanticcouncil.org/?p=963330": 1797438090.684831,
-    "title:As Russia stalls in Ukraine, Putin escalates against Europe": 1797438090.684831,
-    "https://www.twreporter.org/a/photo-2026-back-to-the-ritual-site-with-songs-of-pastaay": 1797438091.3736,
-    "title:祭歌未歇──賽夏族paSta'ay十年大祭": 1797438091.3736,
-    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france": 1797438094.6099875,
-    "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/": 1797438094.6099875,
-    "title:Lost in ratification: How to build support for EU enlargement in France": 1797438094.6099875,
-    "https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now": 1797439246.9443798,
-    "title:Cryptocalypse now?": 1797439246.9443798,
-    "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment": 1797439248.3919082,
-    "https://news.usni.org/?p=127309": 1797439248.3919082,
-    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797439248.3919082,
-    "https://www.atlanticcouncil.org/blogs/africasource/the-us-drc-minerals-partnership-needs-a-new-definition-of-success": 1797439262.980319,
-    "https://www.atlanticcouncil.org/?p=963603": 1797439262.980319,
-    "title:The US-DRC minerals partnership needs a new definition of success": 1797439262.980319,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/wieslander-on-swedish-tv-2": 1797439262.981656,
-    "https://www.atlanticcouncil.org/?p=965841": 1797439262.981656,
-    "title:Wieslander on Swedish TV": 1797439262.981656,
     "https://www.atlanticcouncil.org/content-series/atlantic-debrief/atlanticdebrief-what-is-europes-new-playbook-for-the-mediterranean-a-debrief-from-commissioner-dubravka-suica": 1797440456.6035202,
     "https://www.atlanticcouncil.org/?p=965358": 1797440456.6035202,
     "title:#AtlanticDebrief – What is Europe’s new playbook for the Mediterranean? | A Debrief from Commissioner Dubravka Šuica": 1797440456.6035202,
@@ -1812,17 +1775,11 @@
     "https://www.twreporter.org/a/urban-trees-issue-planting": 1797697262.1305413,
     "title:前人種樹，後人未必乘涼？都市造林如何避免種下未來風險": 1797697262.1305413,
     "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election": 1797697266.9454799,
-    "title:New Caledonia: the Pacific territory waits on a French election": 1797697266.9454799
+    "title:New Caledonia: the Pacific territory waits on a French election": 1797697266.9454799,
+    "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding": 1797698461.8665943,
+    "title:Beijing shouldn’t bet on American restraint holding": 1797698461.8665943
   },
   "events": [
-    {
-      "key": "巴西接收英製LPD",
-      "timestamp": 1797438082.4900389
-    },
-    {
-      "key": "美軍油輪中東部署",
-      "timestamp": 1797439254.579202
-    },
     {
       "key": "MQ-9死神無人機復產",
       "timestamp": 1797441655.8296402
