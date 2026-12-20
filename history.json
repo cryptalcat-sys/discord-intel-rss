@@ -1,15 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/a-reckoning-could-be-coming-for-defense-startups-in-2027": 1797523257.672503,
-    "https://breakingdefense.com/?p=103796": 1797523257.672503,
-    "title:A reckoning could be coming for defense startups in 2027": 1797523257.672503,
-    "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories": 1797523261.3690927,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/": 1797523261.3690927,
-    "title:Hegseth announces expansion of Drone Dominance program to 8 categories": 1797523261.3690927,
-    "https://www.twreporter.org/a/hello-world-2026-12-16": 1797523272.1570387,
-    "title:困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義": 1797523272.1570387,
-    "https://www.lowyinstitute.org/the-interpreter/the-customs-clue-to-china-s-opaque-foreign-aid-delivery": 1797523273.1034856,
-    "title:The customs clue to China’s opaque foreign aid delivery": 1797523273.1034856,
     "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement": 1797523273.7045414,
     "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/": 1797523273.7045414,
     "title:Licence to trade: Why bureaucracy could hobble the EU-India agreement": 1797523273.7045414,
@@ -1769,7 +1759,24 @@
     "title:Chhangani cited in Bruegel on the digital renminbi and the understanding that other countries will use it in their markets": 1797781258.0996096,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce": 1797781258.0996437,
     "https://www.atlanticcouncil.org/?p=967226": 1797781258.0996437,
-    "title:Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce": 1797781258.0996437
+    "title:Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce": 1797781258.0996437,
+    "https://www.twreporter.org/a/saturday-features-legal-profession-drama-until-we-meet-again-1987": 1797782451.6261246,
+    "title:林孟皇／跨海而來的紙青蛙：從《再見1987》看台韓威權連動、去殖民正義與「處理過去」的法治借鏡": 1797782451.6261246,
+    "https://www.cna.com.tw/news/acn/202612200165.aspx": 1797782455.9086246,
+    "CNA/2026-12-20/202612200165": 1797782455.9086246,
+    "title:中國大學推出「官方翻牆」 實名看Google學術、維基": 1797782455.9086246,
+    "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command": 1797782468.9707441,
+    "https://news.usni.org/?p=127277": 1797782468.9707441,
+    "title:Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Command": 1797782468.9707441,
+    "https://www.youtube.com/shorts/fLIzZWapgeA": 1797782469.5231943,
+    "yt:video:fLIzZWapgeA": 1797782469.5231943,
+    "title:The Cost of Going It Alone in Iran | The High Top": 1797782469.5231943,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine": 1797782473.1433635,
+    "https://www.atlanticcouncil.org/?p=966817": 1797782473.1433635,
+    "title:Western leaders must overcome their fear of Russian defeat in Ukraine": 1797782473.1433635,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu": 1797782473.1438448,
+    "https://www.atlanticcouncil.org/?p=966449": 1797782473.1438448,
+    "title:Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu": 1797782473.1438448
   },
   "events": [
     {
@@ -2071,6 +2078,10 @@
     {
       "key": "中國文旅系統反腐",
       "timestamp": 1797775258.0354462
+    },
+    {
+      "key": "中國高校官方解禁翻牆",
+      "timestamp": 1797782460.3206723
     }
   ]
 }
