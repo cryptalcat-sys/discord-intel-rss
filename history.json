@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/W0JO8aOsNb0": 1797507638.8499842,
-    "yt:video:W0JO8aOsNb0": 1797507638.8499842,
-    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797507638.8499842,
     "https://www.cna.com.tw/news/acn/202612170307.aspx": 1797508852.0376344,
     "CNA/2026-12-17/202612170307": 1797508852.0376344,
     "title:川習四會 陸委會：新華社通稿是曲解": 1797508852.0376344,
@@ -1687,13 +1684,15 @@
     "title:The New MAD": 1797764466.2433271,
     "https://www.cna.com.tw/news/ait/202612150283.aspx": 1797765646.5295222,
     "CNA/2026-12-15/202612150283": 1797765646.5295222,
-    "title:韓國3企業「全民AI」上線 李在明：重要里程碑": 1797765646.5295222
+    "title:韓國3企業「全民AI」上線 李在明：重要里程碑": 1797765646.5295222,
+    "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production": 1797766844.0816376,
+    "https://one.sightlinemg.com/defensenews/?p=89047": 1797766844.0816376,
+    "title:After Serbian explosives plant blast, Europe rushes to expand TNT production": 1797766844.0816376,
+    "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power": 1797766844.7774365,
+    "https://www.atlanticcouncil.org/?p=966160": 1797766844.7774365,
+    "title:Algeria, the reluctant middle power": 1797766844.7774365
   },
   "events": [
-    {
-      "key": "美中台高層互動",
-      "timestamp": 1797507641.0608997
-    },
     {
       "key": "川習會後涉台表述",
       "timestamp": 1797508879.0777497
