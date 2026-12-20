@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning": 1797488446.5356112,
-    "https://www.navalnews.com/?p=95113": 1797488446.5356112,
-    "title:Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates": 1797488446.5356112,
     "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1797489636.1819556,
     "title:A narrow G20 agenda needs its own Plaza Accord": 1797489636.1819556,
     "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1797489637.0044837,
@@ -1699,13 +1696,18 @@
     "title:Handshakes Without Headway": 1797746475.5964835,
     "https://warontherocks.com/taiwans-political-and-security-future": 1797746475.59671,
     "https://warontherocks.com/?p=48633": 1797746475.59671,
-    "title:Taiwan’s Political and Security Future": 1797746475.59671
+    "title:Taiwan’s Political and Security Future": 1797746475.59671,
+    "https://www.cna.com.tw/news/ait/202612180153.aspx": 1797747641.2568405,
+    "CNA/2026-12-18/202612180153": 1797747641.2568405,
+    "title:Anthropic提出AI生物學假說 砸1億美元邀科學家驗證": 1797747641.2568405,
+    "https://www.cna.com.tw/news/aopl/202612180152.aspx": 1797747641.2568786,
+    "CNA/2026-12-18/202612180152": 1797747641.2568786,
+    "title:Meta執行長祖克柏喜迎第4胎 繼3千金後首度得子": 1797747641.2568786,
+    "https://www.youtube.com/shorts/F9AR3t1jKBc": 1797747642.150581,
+    "yt:video:F9AR3t1jKBc": 1797747642.150581,
+    "title:How Japan and Australia Could Help the Philippines Keep Watch at Sea | Taiwan Talks #shorts": 1797747642.150581
   },
   "events": [
-    {
-      "key": "澳造最上級匿蹤巡防艦",
-      "timestamp": 1797488448.1016185
-    },
     {
       "key": "台積電三星赴美設廠",
       "timestamp": 1797489646.5541208
