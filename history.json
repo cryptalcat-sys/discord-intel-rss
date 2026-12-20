@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion": 1797526851.6804893,
-    "https://www.navalnews.com/?p=94943": 1797526851.6804893,
-    "title:Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year": 1797526851.6804893,
     "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway": 1797528040.4330735,
     "https://news.usni.org/?p=127226": 1797528040.4330735,
     "title:Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway": 1797528040.4330735,
@@ -1757,13 +1754,15 @@
     "title:Licence to trade: Why bureaucracy could hobble the EU-India agreement": 1797784856.2477837,
     "https://www.twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator": 1797784862.8778956,
     "https://www.twz.com/?p=6615904": 1797784862.8778956,
-    "title:The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator": 1797784862.8778956
+    "title:The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator": 1797784862.8778956,
+    "https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons": 1797786068.7443,
+    "https://www.twz.com/?p=6616811": 1797786068.7443,
+    "title:Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons": 1797786068.7443,
+    "https://www.atlanticcouncil.org/blogs/menasource/can-lebanons-government-disarm-hezbollah-street-clashes-show-it-wont-be-easy": 1797786072.1833856,
+    "https://www.atlanticcouncil.org/?p=966829": 1797786072.1833856,
+    "title:Can Lebanon’s government disarm Hezbollah? Street clashes show it won’t be easy.": 1797786072.1833856
   },
   "events": [
-    {
-      "key": "希臘接收FDI防空巡防艦",
-      "timestamp": 1797526859.9378917
-    },
     {
       "key": "美軍重啟F-35戰鬥機中隊",
       "timestamp": 1797531646.40942
