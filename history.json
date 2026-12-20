@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1797489636.1819556,
-    "title:A narrow G20 agenda needs its own Plaza Accord": 1797489636.1819556,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force": 1797489637.0044837,
-    "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1797489637.0044837,
-    "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1797489637.0044837,
-    "https://www.cna.com.tw/news/ait/202612170139.aspx": 1797489642.572352,
-    "CNA/2026-12-17/202612170139": 1797489642.572352,
-    "title:台積電、三星電子齊加碼德州 打造美國半導體製造重鎮": 1797489642.572352,
-    "https://www.cna.com.tw/news/ait/202612150157.aspx": 1797489654.5552866,
-    "CNA/2026-12-15/202612150157": 1797489654.5552866,
-    "title:昔核試基地成無人機實驗室 衛星照揭中國空戰布局": 1797489654.5552866,
     "https://www.cna.com.tw/news/acn/202612170140.aspx": 1797492047.3184495,
     "CNA/2026-12-17/202612170140": 1797492047.3184495,
     "title:中國企業新招規避美國AI算力管制 微信赫見有人兜售輝達晶片": 1797492047.3184495,
@@ -1705,13 +1694,12 @@
     "title:Meta執行長祖克柏喜迎第4胎 繼3千金後首度得子": 1797747641.2568786,
     "https://www.youtube.com/shorts/F9AR3t1jKBc": 1797747642.150581,
     "yt:video:F9AR3t1jKBc": 1797747642.150581,
-    "title:How Japan and Australia Could Help the Philippines Keep Watch at Sea | Taiwan Talks #shorts": 1797747642.150581
+    "title:How Japan and Australia Could Help the Philippines Keep Watch at Sea | Taiwan Talks #shorts": 1797747642.150581,
+    "https://www.cna.com.tw/news/acn/202612200080.aspx": 1797750061.320347,
+    "CNA/2026-12-20/202612200080": 1797750061.320347,
+    "title:中國官員：大學畢業生增加但招聘需求不足": 1797750061.320347
   },
   "events": [
-    {
-      "key": "台積電三星赴美設廠",
-      "timestamp": 1797489646.5541208
-    },
     {
       "key": "美中AI晶片博弈",
       "timestamp": 1797492048.7083538
@@ -2051,6 +2039,10 @@
     {
       "key": "澳門主權移交週年國安政策",
       "timestamp": 1797746461.3451812
+    },
+    {
+      "key": "中國青年就業危機",
+      "timestamp": 1797750064.904394
     }
   ]
 }
