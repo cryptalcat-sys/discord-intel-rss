@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron": 1797493232.72731,
-    "https://www.navalnews.com/?p=95044": 1797493232.72731,
-    "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797493232.72731,
     "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation": 1797496843.8583817,
     "https://warontherocks.com/?p=49065": 1797496843.8583817,
     "title:Europe’s Glue: NATO 3.0 and the Risk of Fragmentation": 1797496843.8583817,
@@ -1705,13 +1702,12 @@
     "https://thediplomat.com/2026/11/what-the-faaz-missile-means-for-pakistans-air-force/": 1797751252.5490716,
     "title:What the Fa’az Missile Means for Pakistan’s Air Force": 1797751252.5490716,
     "https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord": 1797751252.956214,
-    "title:A narrow G20 agenda needs its own Plaza Accord": 1797751252.956214
+    "title:A narrow G20 agenda needs its own Plaza Accord": 1797751252.956214,
+    "https://www.cna.com.tw/news/ait/202612180192.aspx": 1797753655.0177307,
+    "CNA/2026-12-18/202612180192": 1797753655.0177307,
+    "title:路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅": 1797753655.0177307
   },
   "events": [
-    {
-      "key": "法軍成立首支無人機中隊",
-      "timestamp": 1797493237.531283
-    },
     {
       "key": "歐洲北約防衛自主與戰略轉型",
       "timestamp": 1797496847.0009747
