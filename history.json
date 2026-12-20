@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates": 1797514839.9550335,
-    "https://www.navalnews.com/?p=95137": 1797514839.9550335,
-    "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797514839.9550335,
     "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit": 1797517239.8761668,
     "title:Without AI Boom a Much Smaller Trade Deficit": 1797517239.8761668,
     "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain": 1797517239.945393,
@@ -1678,13 +1675,12 @@
     "title:Battlefield Power Is Running Short": 1797772840.6905558,
     "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1797772840.6906037,
     "https://warontherocks.com/?p=48759": 1797772840.6906037,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797772840.6906037
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797772840.6906037,
+    "https://www.cna.com.tw/news/aopl/202612150319.aspx": 1797774061.2848141,
+    "CNA/2026-12-15/202612150319": 1797774061.2848141,
+    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797774061.2848141
   },
   "events": [
-    {
-      "key": "瑞典新級巡防艦艦砲合約",
-      "timestamp": 1797514842.0328562
-    },
     {
       "key": "英皇家空軍教練機競標",
       "timestamp": 1797517242.7896342
