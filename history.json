@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group": 1797512508.1587808,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/": 1797512508.1587808,
-    "title:Pentagon seeks ‘elite engineers’ for new weapons development group": 1797512508.1587808,
-    "https://www.cna.com.tw/news/aopl/202612150319.aspx": 1797512534.173998,
-    "CNA/2026-12-15/202612150319": 1797512534.173998,
-    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797512534.173998,
     "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates": 1797514839.9550335,
     "https://www.navalnews.com/?p=95137": 1797514839.9550335,
     "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797514839.9550335,
@@ -1678,17 +1672,15 @@
     "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797768077.5782695,
     "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft": 1797771660.2027757,
     "https://www.navalnews.com/?p=95250": 1797771660.2027757,
-    "title:Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft": 1797771660.2027757
+    "title:Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft": 1797771660.2027757,
+    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1797772840.6905558,
+    "https://warontherocks.com/?p=48709": 1797772840.6905558,
+    "title:Battlefield Power Is Running Short": 1797772840.6905558,
+    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1797772840.6906037,
+    "https://warontherocks.com/?p=48759": 1797772840.6906037,
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797772840.6906037
   },
   "events": [
-    {
-      "key": "德軍採購陶式飛彈",
-      "timestamp": 1797512500.1584418
-    },
-    {
-      "key": "五角大樓技術投資",
-      "timestamp": 1797512522.3973167
-    },
     {
       "key": "瑞典新級巡防艦艦砲合約",
       "timestamp": 1797514842.0328562
