@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development": 1797531636.0633843,
-    "https://www.twz.com/?p=6616443": 1797531636.0633843,
-    "title:MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development": 1797531636.0633843,
-    "https://www.piie.com/blogs/realtime-economics/2026/ai-and-jobs-so-far-narrow-shock": 1797531638.7825637,
-    "title:AI and Jobs So Far: A Narrow Shock": 1797531638.7825637,
-    "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training": 1797531644.6598196,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/": 1797531644.6598196,
-    "title:First squadron to shoot down Japanese plane in WWII resurrected for F-35 training": 1797531644.6598196,
-    "https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules": 1797531655.1720302,
-    "https://www.atlanticcouncil.org/?p=966268": 1797531655.1720302,
-    "title:Europe’s cloud sovereignty ambitions are colliding with its data protection rules": 1797531655.1720302,
-    "https://www.atlanticcouncil.org/dispatches/the-next-congress-will-inherit-three-big-foreign-policy-funding-decisions": 1797532015.5392616,
-    "https://www.atlanticcouncil.org/?p=967406": 1797532015.5392616,
-    "title:The next Congress will inherit three big foreign policy funding decisions": 1797532015.5392616,
-    "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push": 1797532843.4387262,
-    "https://breakingdefense.com/?p=104165": 1797532843.4387262,
-    "title:Rocket Lab wraps up Iridium buy, solidifying vertical integration push": 1797532843.4387262,
     "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain": 1797532864.1547458,
     "https://warontherocks.com/?p=49075": 1797532864.1547458,
     "title:Stretched Thin: Iran, Readiness, and the First Island Chain": 1797532864.1547458,
@@ -1735,21 +1718,34 @@
     "title:Ukraine unveils rifle sight that lets soldiers see around corners": 1797789674.2432158,
     "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show": 1797789674.429536,
     "https://news.usni.org/?p=127185": 1797789674.429536,
-    "title:PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show": 1797789674.429536
+    "title:PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show": 1797789674.429536,
+    "https://www.atlanticcouncil.org/dispatches/sports-teams-are-becoming-venture-capitalists-and-reshaping-sports-diplomacy": 1797792054.4264297,
+    "https://www.atlanticcouncil.org/?p=966241": 1797792054.4264297,
+    "title:Sports teams are becoming venture capitalists and reshaping sports diplomacy": 1797792054.4264297,
+    "https://www.atlanticcouncil.org/commentary/braw-in-the-irish-times-on-irelands-vulnerability-to-undersea-war": 1797792054.4270096,
+    "https://www.atlanticcouncil.org/?p=966569": 1797792054.4270096,
+    "title:Braw in The Irish Times on Ireland’s vulnerability to undersea war": 1797792054.4270096,
+    "https://www.atlanticcouncil.org/commentary/braw-in-the-scotsman-on-scotlands-undersea-defenses": 1797792054.4271538,
+    "https://www.atlanticcouncil.org/?p=966570": 1797792054.4271538,
+    "title:Braw in The Scotsman on Scotland’s undersea defenses": 1797792054.4271538,
+    "https://www.atlanticcouncil.org/news/transcripts/us-senator-chris-coons-fixing-trade-relationships-with-allies-is-the-first-job-for-the-new-congress": 1797792054.427185,
+    "https://www.atlanticcouncil.org/?p=966153": 1797792054.427185,
+    "title:US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress": 1797792054.427185,
+    "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence": 1797792057.4900045,
+    "https://www.twz.com/?p=6615569": 1797792057.4900045,
+    "title:Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence": 1797792057.4900045,
+    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1797792058.7659907,
+    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1797792058.7659907,
+    "title:China Wants to Build the JF-17 of the Stealth Age": 1797792058.7659907,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami": 1797792059.329613,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/": 1797792059.329613,
+    "title:Shock treatment: What Europeans should tell Xi in Miami": 1797792059.329613,
+    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1797792061.547514,
+    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1797792061.547514,
+    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1797792061.5476665,
+    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1797792061.5476665
   },
   "events": [
-    {
-      "key": "美軍重啟F-35戰鬥機中隊",
-      "timestamp": 1797531646.40942
-    },
-    {
-      "key": "美國國會外交撥款",
-      "timestamp": 1797532022.866325
-    },
-    {
-      "key": "火箭實驗室收購銥星",
-      "timestamp": 1797532853.7214675
-    },
     {
       "key": "歐盟防務研發投入前瞻武器",
       "timestamp": 1797534064.8239553
