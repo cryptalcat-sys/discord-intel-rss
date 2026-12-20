@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612170299.aspx": 1797508887.078115,
-    "CNA/2026-12-17/202612170299": 1797508887.078115,
-    "title:吳克群出席中國文聯 梁文傑：加入就是向中共效忠": 1797508887.078115,
-    "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-names-robert-peters-vice-president-and-senior-director-of-scowcroft-center": 1797510038.6253204,
-    "https://www.atlanticcouncil.org/?p=965079": 1797510038.6253204,
-    "title:Atlantic Council names Robert Peters vice president and senior director of Scowcroft Center for Strategy and Security": 1797510038.6253204,
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1797510039.2114801,
-    "https://warontherocks.com/?p=48709": 1797510039.2114801,
-    "title:Battlefield Power Is Running Short": 1797510039.2114801,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1797510039.2115219,
-    "https://warontherocks.com/?p=48759": 1797510039.2115219,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797510039.2115219,
-    "https://www.piie.com/publications/working-papers/2026/ratings-debt-and-deficits-exploration": 1797511239.417641,
-    "title:Ratings, debt, and deficits: An exploration": 1797511239.417641,
-    "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks": 1797512460.4230733,
-    "https://one.sightlinemg.com/defensenews/?p=88994": 1797512460.4230733,
-    "title:Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks": 1797512460.4230733,
     "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group": 1797512508.1587808,
     "https://one.sightlinemg.com/defensenews/news/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/": 1797512508.1587808,
     "title:Pentagon seeks ‘elite engineers’ for new weapons development group": 1797512508.1587808,
@@ -1692,13 +1675,12 @@
     "title:Are the Fed and the ECB diverging in worrisome ways?": 1797768076.6916852,
     "https://www.youtube.com/shorts/W0JO8aOsNb0": 1797768077.5782695,
     "yt:video:W0JO8aOsNb0": 1797768077.5782695,
-    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797768077.5782695
+    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797768077.5782695,
+    "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft": 1797771660.2027757,
+    "https://www.navalnews.com/?p=95250": 1797771660.2027757,
+    "title:Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft": 1797771660.2027757
   },
   "events": [
-    {
-      "key": "藝人赴中政治效忠",
-      "timestamp": 1797508888.9088197
-    },
     {
       "key": "德軍採購陶式飛彈",
       "timestamp": 1797512500.1584418
@@ -2018,6 +2000,10 @@
     {
       "key": "港澳特首北京述職",
       "timestamp": 1797754857.1808274
+    },
+    {
+      "key": "印度海軍服役反潛與潛水支援艦",
+      "timestamp": 1797771661.630098
     }
   ]
 }
