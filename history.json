@@ -1708,7 +1708,10 @@
     "title:路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅": 1797753655.0177307,
     "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron": 1797754606.0048523,
     "https://www.navalnews.com/?p=95044": 1797754606.0048523,
-    "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797754606.0048523
+    "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797754606.0048523,
+    "https://www.cna.com.tw/news/acn/202612200089.aspx": 1797754854.8843982,
+    "CNA/2026-12-20/202612200089": 1797754854.8843982,
+    "title:澳門主權移交27年 港澳特首同日赴北京述職": 1797754854.8843982
   },
   "events": [
     {
@@ -2046,6 +2049,10 @@
     {
       "key": "中國青年就業危機",
       "timestamp": 1797750064.904394
+    },
+    {
+      "key": "港澳特首北京述職",
+      "timestamp": 1797754857.1808274
     }
   ]
 }
