@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit": 1797517239.8761668,
-    "title:Without AI Boom a Much Smaller Trade Deficit": 1797517239.8761668,
-    "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain": 1797517239.945393,
-    "https://one.sightlinemg.com/defensenews/?p=89005": 1797517239.945393,
-    "title:Leonardo teams with Babcock to propose M-346 jet trainer for Britain": 1797517239.945393,
     "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization": 1797518433.9411442,
     "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/": 1797518433.9411442,
     "title:China’s Test an Escalation in Space Weaponization": 1797518433.9411442,
@@ -1687,13 +1682,15 @@
     "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797775255.11919,
     "https://www.cna.com.tw/news/acn/202612200145.aspx": 1797775255.437052,
     "CNA/2026-12-20/202612200145": 1797775255.437052,
-    "title:中國國家文物局前副局長胡冰被調查 卸任已4年半": 1797775255.437052
+    "title:中國國家文物局前副局長胡冰被調查 卸任已4年半": 1797775255.437052,
+    "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal": 1797776435.6977298,
+    "https://breakingdefense.com/?p=104287": 1797776435.6977298,
+    "title:Brazil to buy 16 more Gripens in $2.1B deal": 1797776435.6977298,
+    "https://www.youtube.com/shorts/aZ9tZTvy-jw": 1797776438.4673364,
+    "yt:video:aZ9tZTvy-jw": 1797776438.4673364,
+    "title:Is South Korea Resilient to Adversarial Capital?": 1797776438.4673364
   },
   "events": [
-    {
-      "key": "英皇家空軍教練機競標",
-      "timestamp": 1797517242.7896342
-    },
     {
       "key": "土羅黑海防務夥伴",
       "timestamp": 1797518444.4093165
