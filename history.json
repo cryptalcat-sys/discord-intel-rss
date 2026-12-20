@@ -1678,7 +1678,16 @@
     "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797772840.6906037,
     "https://www.cna.com.tw/news/aopl/202612150319.aspx": 1797774061.2848141,
     "CNA/2026-12-15/202612150319": 1797774061.2848141,
-    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797774061.2848141
+    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797774061.2848141,
+    "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program": 1797775254.0838275,
+    "https://breakingdefense.com/?p=104280": 1797775254.0838275,
+    "title:TOTE Services taps Fincantieri as lead shipyard for LSM program": 1797775254.0838275,
+    "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates": 1797775255.11919,
+    "https://www.navalnews.com/?p=95137": 1797775255.11919,
+    "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797775255.11919,
+    "https://www.cna.com.tw/news/acn/202612200145.aspx": 1797775255.437052,
+    "CNA/2026-12-20/202612200145": 1797775255.437052,
+    "title:中國國家文物局前副局長胡冰被調查 卸任已4年半": 1797775255.437052
   },
   "events": [
     {
@@ -1992,6 +2001,10 @@
     {
       "key": "印度海軍服役反潛與潛水支援艦",
       "timestamp": 1797771661.630098
+    },
+    {
+      "key": "中國文旅系統反腐",
+      "timestamp": 1797775258.0354462
     }
   ]
 }
