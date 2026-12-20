@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine": 1797520849.5837684,
-    "https://www.atlanticcouncil.org/?p=966817": 1797520849.5837684,
-    "title:Western leaders must overcome their fear of Russian defeat in Ukraine": 1797520849.5837684,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu": 1797520849.5842512,
-    "https://www.atlanticcouncil.org/?p=966449": 1797520849.5842512,
-    "title:Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu": 1797520849.5842512,
-    "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command": 1797520849.8744311,
-    "https://news.usni.org/?p=127277": 1797520849.8744311,
-    "title:Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Force Command": 1797520849.8744311,
     "https://breakingdefense.com/2026/12/a-reckoning-could-be-coming-for-defense-startups-in-2027": 1797523257.672503,
     "https://breakingdefense.com/?p=103796": 1797523257.672503,
     "title:A reckoning could be coming for defense startups in 2027": 1797523257.672503,
@@ -1751,13 +1742,36 @@
     "title:Mightier than the sword: The EU’s legal armoury against US tech coercion": 1797780041.336793,
     "https://www.cna.com.tw/news/acn/202612180346.aspx": 1797780041.4528546,
     "CNA/2026-12-18/202612180346": 1797780041.4528546,
-    "title:沙丘3電影服裝靈感來自達賴喇嘛 中國試映場取消": 1797780041.4528546
+    "title:沙丘3電影服裝靈感來自達賴喇嘛 中國試映場取消": 1797780041.4528546,
+    "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space": 1797781257.649147,
+    "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/": 1797781257.649147,
+    "title:In a Taiwan War, Would China Strike First in Space?": 1797781257.649147,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-chhangani-quoted-in-mid-day-on-the-language-that-disappeared-in-the-doral-declaration": 1797781258.0992894,
+    "https://www.atlanticcouncil.org/?p=967610": 1797781258.0992894,
+    "title:Lipsky and Chhangani quoted in Mid-day on the language that disappeared in the Doral Declaration": 1797781258.0992894,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-us-south-korean-civil-nuclear-alliance": 1797781258.0993264,
+    "https://www.atlanticcouncil.org/?p=966927": 1797781258.0993264,
+    "title:The US-South Korean civil nuclear alliance": 1797781258.0993264,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-joined-bfm-89-9-on-the-proposed-changes-in-the-g20-joint-declaration-on-trade-ai-and-dollar-dominance": 1797781258.0994215,
+    "https://www.atlanticcouncil.org/?p=967494": 1797781258.0994215,
+    "title:Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance": 1797781258.0994215,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-international-on-the-g20-surviving-despite-considerable-tensions": 1797781258.0994537,
+    "https://www.atlanticcouncil.org/?p=967492": 1797781258.0994537,
+    "title:Chhangani quoted in Valor International on the G20 surviving despite considerable tensions": 1797781258.0994537,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-source-of-chinas-global-trade-imbalance": 1797781258.099544,
+    "https://www.atlanticcouncil.org/?p=967484": 1797781258.099544,
+    "title:Lipsky quoted in New York Times on the source of China’s global trade imbalance": 1797781258.099544,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-cited-by-acams-on-hezbollahs-financial-footprint-in-venezuela": 1797781258.0995774,
+    "https://www.atlanticcouncil.org/?p=967485": 1797781258.0995774,
+    "title:Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela": 1797781258.0995774,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-bruegel-on-the-digital-renminbi-and-the-understanding-that-other-countries-will-use-it-in-their-markets": 1797781258.0996096,
+    "https://www.atlanticcouncil.org/?p=967230": 1797781258.0996096,
+    "title:Chhangani cited in Bruegel on the digital renminbi and the understanding that other countries will use it in their markets": 1797781258.0996096,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce": 1797781258.0996437,
+    "https://www.atlanticcouncil.org/?p=967226": 1797781258.0996437,
+    "title:Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce": 1797781258.0996437
   },
   "events": [
-    {
-      "key": "美太空司令部換將",
-      "timestamp": 1797520890.2879975
-    },
     {
       "key": "希臘接收FDI防空巡防艦",
       "timestamp": 1797526859.9378917
