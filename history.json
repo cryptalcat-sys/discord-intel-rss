@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026": 1797619236.8709798,
-    "https://www.atlanticcouncil.org/?p=966863": 1797619236.8709798,
-    "title:Strategic Litigation Quarterly Newsletter: A look back at 2026": 1797619236.8709798,
-    "https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills": 1797619240.4278002,
-    "https://www.twz.com/?p=6615209": 1797619240.4278002,
-    "title:Trump Class Battleship Faces New Hurdles In Dueling Defense Policy Bills": 1797619240.4278002,
-    "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy": 1797620480.2065587,
-    "https://news.usni.org/?p=127415": 1797620480.2065587,
-    "title:Attack Boat Arkansas Delivers to the U.S. Navy": 1797620480.2065587,
-    "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan": 1797620508.649808,
-    "https://www.twz.com/?p=6617719": 1797620508.649808,
-    "title:German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan": 1797620508.649808,
-    "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day": 1797620522.2353113,
-    "https://www.atlanticcouncil.org/?p=967246": 1797620522.2353113,
-    "title:The G20 lives to fight another day": 1797620522.2353113,
     "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge": 1797621641.094565,
     "https://www.twz.com/?p=6616419": 1797621641.094565,
     "title:Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge": 1797621641.094565,
@@ -1768,17 +1753,12 @@
     "title:USS John Finn Returns to Japan After 11 Months": 1797877286.4014955,
     "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall": 1797877286.6057327,
     "https://www.twz.com/?p=6618434": 1797877286.6057327,
-    "title:B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall": 1797877286.6057327
+    "title:B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall": 1797877286.6057327,
+    "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol": 1797879666.4485126,
+    "https://news.usni.org/?p=127453": 1797879666.4485126,
+    "title:Chinese Carrier Liaoning Wraps Record-Breaking Patrol": 1797879666.4485126
   },
   "events": [
-    {
-      "key": "維吉尼亞級潛艦交付",
-      "timestamp": 1797620495.1466136
-    },
-    {
-      "key": "德製巡防艦爭取美海軍標案",
-      "timestamp": 1797620513.6230445
-    },
     {
       "key": "美巴雙邊經貿關係",
       "timestamp": 1797621647.3984017
@@ -1954,6 +1934,10 @@
     {
       "key": "B21轟炸機戰略定位",
       "timestamp": 1797877296.9334192
+    },
+    {
+      "key": "遼寧艦遠海演訓",
+      "timestamp": 1797879723.3071754
     }
   ]
 }
