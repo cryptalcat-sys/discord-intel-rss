@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/INC1Z4plQVU": 1797586838.6027367,
-    "yt:video:INC1Z4plQVU": 1797586838.6027367,
-    "title:川習觸及對台軍售？ 學者：美維持既定立場｜ 公共電視 - 尖鋒對話": 1797586838.6027367,
-    "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world": 1797586841.0544064,
-    "1135949": 1797586841.0544064,
-    "title:A U.S. Foreign Policy for a Multipolar World": 1797586841.0544064,
-    "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats": 1797586841.05447,
-    "1135943": 1797586841.05447,
-    "title:America’s Vanishing Diplomats": 1797586841.05447,
-    "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology": 1797586843.1946487,
-    "https://warontherocks.com/?p=48971": 1797586843.1946487,
-    "title:How the Pentagon Opened Its Doors to Commercial Technology": 1797586843.1946487,
-    "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1797586843.1948318,
-    "https://warontherocks.com/?p=48932": 1797586843.1948318,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1797586843.1948318,
     "https://ecfr.eu/podcasts/episode/indias-turn-to-europe": 1797589238.4420621,
     "https://ecfr.eu/podcasts/episode/indias-turn-to-europe/": 1797589238.4420621,
     "title:India’s turn to Europe": 1797589238.4420621,
@@ -1712,7 +1697,18 @@
     "title:Only AI Can Govern AI": 1797844862.1695945,
     "https://www.youtube.com/shorts/ycxmzcjuMQ8": 1797844867.1006958,
     "yt:video:ycxmzcjuMQ8": 1797844867.1006958,
-    "title:歐領袖當面嗆蒲亭 停止殺戮只在一念｜ 公共電視 - 尖鋒對話": 1797844867.1006958
+    "title:歐領袖當面嗆蒲亭 停止殺戮只在一念｜ 公共電視 - 尖鋒對話": 1797844867.1006958,
+    "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1797846048.0530624,
+    "https://warontherocks.com/?p=48977": 1797846048.0530624,
+    "title:The 2026 War on the Rocks Holiday Reading List": 1797846048.0530624,
+    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1797846048.9505737,
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1797846048.9505737,
+    "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery": 1797846051.2630517,
+    "https://www.navalnews.com/?p=95197": 1797846051.2630517,
+    "title:Finland Orders ATMOS Self-Propelled Guns for Coastal Defence": 1797846051.2630517,
+    "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut": 1797846097.607009,
+    "https://www.navalnews.com/?p=95163": 1797846097.607009,
+    "title:Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target": 1797846097.607009
   },
   "events": [
     {
@@ -1950,6 +1946,10 @@
     {
       "key": "沙丘3中共紅線",
       "timestamp": 1797832907.5413733
+    },
+    {
+      "key": "芬蘭ATMOS自走砲",
+      "timestamp": 1797846089.6064103
     }
   ]
 }
