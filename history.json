@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026": 1797615737.9780965,
-    "https://news.usni.org/?p=127393": 1797615737.9780965,
-    "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1797615737.9780965,
-    "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1797616879.1143358,
-    "https://news.usni.org/?p=127296": 1797616879.1143358,
-    "title:USS John Finn Returns to Japan After 11 Months": 1797616879.1143358,
     "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1797618055.9061766,
     "https://www.twz.com/?p=6614714": 1797618055.9061766,
     "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1797618055.9061766,
@@ -1756,17 +1750,18 @@
     "title:30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet": 1797874904.6818185,
     "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1797874904.9331632,
     "https://warontherocks.com/?p=48893": 1797874904.9331632,
-    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797874904.9331632
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1797874904.9331632,
+    "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat": 1797876065.4168725,
+    "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/": 1797876065.4168725,
+    "title:North Korea’s Looming Undersea Threat": 1797876065.4168725,
+    "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian": 1797876067.2137675,
+    "1135971": 1797876067.2137675,
+    "title:為科技社群主義一辯": 1797876067.2137675,
+    "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026": 1797876070.476117,
+    "https://news.usni.org/?p=127438": 1797876070.476117,
+    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1797876070.476117
   },
   "events": [
-    {
-      "key": "美國AI基建公投",
-      "timestamp": 1797615729.652402
-    },
-    {
-      "key": "美艦返航橫須賀部署",
-      "timestamp": 1797615741.7496104
-    },
     {
       "key": "維吉尼亞級潛艦交付",
       "timestamp": 1797620495.1466136
@@ -1938,6 +1933,10 @@
     {
       "key": "美軍跑道修復演訓",
       "timestamp": 1797874893.3942947
+    },
+    {
+      "key": "美軍艦隊全球部署",
+      "timestamp": 1797876078.183822
     }
   ]
 }
