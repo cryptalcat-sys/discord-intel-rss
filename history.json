@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1797604842.8938599,
-    "https://www.atlanticcouncil.org/?p=966391": 1797604842.8938599,
-    "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1797604842.8938599,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-nbc-news-article-quoting-governor-christopher-waller": 1797604852.1773362,
-    "https://www.atlanticcouncil.org/?p=966345": 1797604852.1773362,
-    "title:Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller": 1797604852.1773362,
     "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china": 1797606074.1981194,
     "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/": 1797606074.1981194,
     "title:When hedging fails: How the Iran war weakened Gulf states’ ties with China": 1797606074.1981194,
@@ -1744,13 +1738,24 @@
     "title:Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss": 1797862837.6055715,
     "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review": 1797862851.0660048,
     "https://breakingdefense.com/?p=102669": 1797862851.0660048,
-    "title:Five stories that shaped naval discourse: 2026 in review": 1797862851.0660048
+    "title:Five stories that shaped naval discourse: 2026 in review": 1797862851.0660048,
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china": 1797864044.9471667,
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": 1797864044.9471667,
+    "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1797864044.9471667,
+    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797864044.9474082,
+    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797864044.9474082,
+    "title:Where does the AfD go next?": 1797864044.9474082,
+    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797864045.3941877,
+    "https://warontherocks.com/?p=48614": 1797864045.3941877,
+    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797864045.3941877,
+    "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines": 1797864045.6027412,
+    "https://one.sightlinemg.com/defensenews/?p=89095": 1797864045.6027412,
+    "title:Pentagon investigates housing concerns | MOAA Headlines": 1797864045.6027412,
+    "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26": 1797864055.032687,
+    "https://one.sightlinemg.com/defensenews/?p=89091": 1797864055.032687,
+    "title:A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26": 1797864055.032687
   },
   "events": [
-    {
-      "key": "大西洋理事會輿論提及",
-      "timestamp": 1797604844.1769228
-    },
     {
       "key": "美歐央行對話",
       "timestamp": 1797604891.3830543
@@ -1978,6 +1983,14 @@
     {
       "key": "2026海軍戰略回顧",
       "timestamp": 1797862857.634206
+    },
+    {
+      "key": "美軍營舍維護與法律訴訟",
+      "timestamp": 1797864047.0320039
+    },
+    {
+      "key": "美軍無人機研發",
+      "timestamp": 1797864063.8136985
     }
   ]
 }
