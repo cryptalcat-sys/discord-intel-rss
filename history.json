@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north": 1797598854.8822188,
-    "https://one.sightlinemg.com/defensenews/?p=89058": 1797598854.8822188,
-    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797598854.8822188,
     "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam": 1797601258.3103662,
     "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1797601258.3103662,
     "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1797601273.967647,
@@ -1741,13 +1738,12 @@
     "title:A scorecard for the neighbourhood": 1797856842.4067826,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry": 1797856842.4068081,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry/": 1797856842.4068081,
-    "title:Benefit 4: A sturdier industrial base": 1797856842.4068081
+    "title:Benefit 4: A sturdier industrial base": 1797856842.4068081,
+    "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear": 1797858064.8501039,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/": 1797858064.8501039,
+    "title:Pentagon embraces generative AI but results remain unclear, review says": 1797858064.8501039
   },
   "events": [
-    {
-      "key": "韓軍無人化武裝",
-      "timestamp": 1797598911.8484375
-    },
     {
       "key": "美國關稅與憲政權力",
       "timestamp": 1797601259.7812984
@@ -1975,6 +1971,10 @@
     {
       "key": "芬蘭ATMOS自走砲",
       "timestamp": 1797846089.6064103
+    },
+    {
+      "key": "五角大廈生成式AI評估",
+      "timestamp": 1797858104.55456
     }
   ]
 }
