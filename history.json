@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-the-washington-sun-on-the-g20-summit-revolving-around-trump": 1797606094.060995,
-    "https://www.atlanticcouncil.org/?p=966742": 1797606094.060995,
-    "title:Chhangani quoted in The Washington Sun on the G20 summit revolving around Trump": 1797606094.060995,
-    "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command": 1797606122.1950548,
-    "https://news.usni.org/?p=127154": 1797606122.1950548,
-    "title:Report to Congress on U.S. Southern Command": 1797606122.1950548,
-    "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2": 1797606122.1953719,
-    "https://news.usni.org/?p=127150": 1797606122.1953719,
-    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797606122.1953719,
-    "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help": 1797607236.1044936,
-    "https://breakingdefense.com/?p=104062": 1797607236.1044936,
-    "title:The Pentagon’s acquisition overhaul is stalling. America’s allies can help.": 1797607236.1044936,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-washington-sun-on-the-shift-from-the-precautionary-models-at-previous-summits-on-ai-to-security-and-oversight": 1797607259.7668607,
-    "https://www.atlanticcouncil.org/?p=967216": 1797607259.7668607,
-    "title:Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight": 1797607259.7668607,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-house-quoted-in-washington-post-on-potential-ai-outcomes-from-the-g20": 1797607276.4852517,
     "https://www.atlanticcouncil.org/?p=967199": 1797607276.4852517,
     "title:Lipsky and House quoted in Washington Post on potential AI outcomes from the G20": 1797607276.4852517,
@@ -1751,21 +1736,17 @@
     "title:Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller": 1797865276.694926,
     "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review": 1797865276.9235544,
     "https://breakingdefense.com/?p=103712": 1797865276.9235544,
-    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797865276.9235544
+    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797865276.9235544,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-al-jazeera-on-the-g20-summit-and-the-future-of-us-china-relations": 1797866453.8496284,
+    "https://www.atlanticcouncil.org/?p=966827": 1797866453.8496284,
+    "title:Lichfield interviewed on Al Jazeera on the G20 summit and the future of US-China relations": 1797866453.8496284,
+    "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797866459.8867419,
+    "title:Are the Fed and the ECB drifting apart?": 1797866459.8867419,
+    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china": 1797866460.7273164,
+    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/": 1797866460.7273164,
+    "title:When hedging fails: How the Iran war weakened Gulf states’ ties with China": 1797866460.7273164
   },
   "events": [
-    {
-      "key": "G20峰會與美中關係",
-      "timestamp": 1797606086.0606296
-    },
-    {
-      "key": "G20峰會川普效應",
-      "timestamp": 1797606114.031247
-    },
-    {
-      "key": "美防務採購改革",
-      "timestamp": 1797607242.9970253
-    },
     {
       "key": "全球AI安全監管轉型",
       "timestamp": 1797607268.484945
