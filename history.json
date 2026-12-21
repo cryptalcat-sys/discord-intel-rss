@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": 1797584454.7276337,
-    "1135962": 1797584454.7276337,
-    "title:Only AI Can Govern AI": 1797584454.7276337,
-    "https://www.youtube.com/shorts/ycxmzcjuMQ8": 1797584455.546617,
-    "yt:video:ycxmzcjuMQ8": 1797584455.546617,
-    "title:歐領袖當面嗆蒲亭 停止殺戮只在一念｜ 公共電視 - 尖鋒對話": 1797584455.546617,
-    "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1797584461.6813703,
-    "https://warontherocks.com/?p=49028": 1797584461.6813703,
-    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1797584461.6813703,
-    "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut": 1797584462.8117976,
-    "https://www.navalnews.com/?p=95163": 1797584462.8117976,
-    "title:Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target": 1797584462.8117976,
     "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1797585640.8040416,
     "https://warontherocks.com/?p=48977": 1797585640.8040416,
     "title:The 2026 War on the Rocks Holiday Reading List": 1797585640.8040416,
@@ -1712,13 +1700,15 @@
     "title:Expert: India May Seek to Counter China-Pakistan Ties by Backing Manila | Taiwan Talks #shorts": 1797840059.2867198,
     "https://www.cna.com.tw/news/aopl/202612190125.aspx": 1797842447.827737,
     "CNA/2026-12-19/202612190125": 1797842447.827737,
-    "title:微軟加速導入後量子加密技術 因應AI威脅": 1797842447.827737
+    "title:微軟加速導入後量子加密技術 因應AI威脅": 1797842447.827737,
+    "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle": 1797843675.6159213,
+    "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle/": 1797843675.6159213,
+    "title:European Commission: The enlargement soufflé": 1797843675.6159213,
+    "https://warontherocks.com/how-sudans-conflict-explains-the-world": 1797843684.563947,
+    "https://warontherocks.com/?p=49040": 1797843684.563947,
+    "title:How Sudan’s Conflict Explains the World": 1797843684.563947
   },
   "events": [
-    {
-      "key": "日本造艦計畫與核動力潛艦",
-      "timestamp": 1797584467.4564774
-    },
     {
       "key": "日安保文書核潛艇",
       "timestamp": 1797590483.7547019
