@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat": 1797618055.9061766,
-    "https://www.twz.com/?p=6614714": 1797618055.9061766,
-    "title:Germany Revives Army Air Defense Force To Counter Drone Threat": 1797618055.9061766,
     "https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026": 1797619236.8709798,
     "https://www.atlanticcouncil.org/?p=966863": 1797619236.8709798,
     "title:Strategic Litigation Quarterly Newsletter: A look back at 2026": 1797619236.8709798,
@@ -1759,7 +1756,19 @@
     "title:為科技社群主義一辯": 1797876067.2137675,
     "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026": 1797876070.476117,
     "https://news.usni.org/?p=127438": 1797876070.476117,
-    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1797876070.476117
+    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1797876070.476117,
+    "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight": 1797877259.5956082,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/": 1797877259.5956082,
+    "title:US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight": 1797877259.5956082,
+    "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026": 1797877286.4011197,
+    "https://news.usni.org/?p=127393": 1797877286.4011197,
+    "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1797877286.4011197,
+    "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1797877286.4014955,
+    "https://news.usni.org/?p=127296": 1797877286.4014955,
+    "title:USS John Finn Returns to Japan After 11 Months": 1797877286.4014955,
+    "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall": 1797877286.6057327,
+    "https://www.twz.com/?p=6618434": 1797877286.6057327,
+    "title:B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall": 1797877286.6057327
   },
   "events": [
     {
@@ -1937,6 +1946,14 @@
     {
       "key": "美軍艦隊全球部署",
       "timestamp": 1797876078.183822
+    },
+    {
+      "key": "MQ25艦載無人機首飛",
+      "timestamp": 1797877269.4084585
+    },
+    {
+      "key": "B21轟炸機戰略定位",
+      "timestamp": 1797877296.9334192
     }
   ]
 }
