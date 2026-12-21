@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797602513.5979762,
-    "https://warontherocks.com/?p=48614": 1797602513.5979762,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797602513.5979762,
-    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china": 1797602517.3840744,
-    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": 1797602517.3840744,
-    "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1797602517.3840744,
-    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797602517.384438,
-    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797602517.384438,
-    "title:Where does the AfD go next?": 1797602517.384438,
-    "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review": 1797603593.295095,
-    "https://breakingdefense.com/?p=103712": 1797603593.295095,
-    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797603593.295095,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1797604842.8938599,
     "https://www.atlanticcouncil.org/?p=966391": 1797604842.8938599,
     "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1797604842.8938599,
@@ -1745,17 +1733,20 @@
     "title:Kraken Opens First U.S. Manufacturing Facility for USV Production": 1797861669.3225188,
     "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797861689.3834798,
     "1135942": 1797861689.3834798,
-    "title:China’s Hidden Cyber Risk": 1797861689.3834798
+    "title:China’s Hidden Cyber Risk": 1797861689.3834798,
+    "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1797862837.3903108,
+    "https://news.usni.org/?p=127378": 1797862837.3903108,
+    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1797862837.3903108,
+    "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam": 1797862837.4914198,
+    "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1797862837.4914198,
+    "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss": 1797862837.6055715,
+    "https://breakingdefense.com/?p=104194": 1797862837.6055715,
+    "title:Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss": 1797862837.6055715,
+    "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review": 1797862851.0660048,
+    "https://breakingdefense.com/?p=102669": 1797862851.0660048,
+    "title:Five stories that shaped naval discourse: 2026 in review": 1797862851.0660048
   },
   "events": [
-    {
-      "key": "美軍GMF140護衛艦建廠",
-      "timestamp": 1797602502.8963537
-    },
-    {
-      "key": "美墨邊境武器測試",
-      "timestamp": 1797603604.3503292
-    },
     {
       "key": "大西洋理事會輿論提及",
       "timestamp": 1797604844.1769228
@@ -1979,6 +1970,14 @@
     {
       "key": "美無人艇產能擴充",
       "timestamp": 1797861676.4713643
+    },
+    {
+      "key": "美參議院批准高階防務人事",
+      "timestamp": 1797862843.065632
+    },
+    {
+      "key": "2026海軍戰略回顧",
+      "timestamp": 1797862857.634206
     }
   ]
 }
