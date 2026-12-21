@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam": 1797601258.3103662,
-    "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1797601258.3103662,
-    "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1797601273.967647,
-    "https://news.usni.org/?p=127378": 1797601273.967647,
-    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1797601273.967647,
-    "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard": 1797602463.9290018,
-    "https://www.navalnews.com/?p=95189": 1797602463.9290018,
-    "title:American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard": 1797602463.9290018,
     "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797602513.5979762,
     "https://warontherocks.com/?p=48614": 1797602513.5979762,
     "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797602513.5979762,
@@ -1744,17 +1736,18 @@
     "title:Pentagon embraces generative AI but results remain unclear, review says": 1797858064.8501039,
     "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north": 1797859261.6012661,
     "https://one.sightlinemg.com/defensenews/?p=89058": 1797859261.6012661,
-    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797859261.6012661
+    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797859261.6012661,
+    "https://www.cna.com.tw/news/acn/202612210289.aspx": 1797861656.777623,
+    "CNA/2026-12-21/202612210289": 1797861656.777623,
+    "title:中國稀土磁鐵11月出口 對美月增2成、對日大減3成": 1797861656.777623,
+    "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida": 1797861669.3225188,
+    "https://www.navalnews.com/?p=95158": 1797861669.3225188,
+    "title:Kraken Opens First U.S. Manufacturing Facility for USV Production": 1797861669.3225188,
+    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797861689.3834798,
+    "1135942": 1797861689.3834798,
+    "title:China’s Hidden Cyber Risk": 1797861689.3834798
   },
   "events": [
-    {
-      "key": "美國關稅與憲政權力",
-      "timestamp": 1797601259.7812984
-    },
-    {
-      "key": "美軍採購中型登陸艦",
-      "timestamp": 1797601276.0920634
-    },
     {
       "key": "美軍GMF140護衛艦建廠",
       "timestamp": 1797602502.8963537
@@ -1978,6 +1971,14 @@
     {
       "key": "五角大廈生成式AI評估",
       "timestamp": 1797858104.55456
+    },
+    {
+      "key": "中美日稀土出口博弈",
+      "timestamp": 1797861658.9142618
+    },
+    {
+      "key": "美無人艇產能擴充",
+      "timestamp": 1797861676.4713643
     }
   ]
 }
