@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-bloomberg-article-on-key-countries-missing-from-the-g20-summit": 1797610872.2193015,
-    "https://www.atlanticcouncil.org/?p=966692": 1797610872.2193015,
-    "title:Lipsky quoted in Bloomberg article on key countries missing from the G20 summit": 1797610872.2193015,
-    "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components": 1797610887.1755083,
-    "https://one.sightlinemg.com/defensenews/?p=89068": 1797610887.1755083,
-    "title:RTX awards subcontract to GM for Tomahawk missile components": 1797610887.1755083,
-    "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon": 1797612034.311997,
-    "https://breakingdefense.com/?p=104305": 1797612034.311997,
-    "title:GM Defense to make Tomahawk missile parts in new deal with Raytheon": 1797612034.311997,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-economico-on-trumps-tone-ahead-of-the-g20-summit": 1797612036.2824993,
-    "https://www.atlanticcouncil.org/?p=966687": 1797612036.2824993,
-    "title:Chhangani quoted in Valor Econômico on Trump’s tone ahead of the G20 summit": 1797612036.2824993,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-interviewed-by-bloomberg-at-the-transatlantic-forum-on-the-g20-summit": 1797612037.3886137,
-    "https://www.atlanticcouncil.org/?p=966679": 1797612037.3886137,
-    "title:Tannebaum interviewed by Bloomberg at the Transatlantic Forum on the G20 summit": 1797612037.3886137,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/governor-christopher-waller-quoted-in-bloomberg-podcasts-at-the-transatlantic-forum": 1797612086.386661,
     "https://www.atlanticcouncil.org/?p=966670": 1797612086.386661,
     "title:Governor Christopher Waller quoted in Bloomberg Podcasts at the Transatlantic Forum": 1797612086.386661,
@@ -1768,17 +1753,15 @@
     "https://www.lowyinstitute.org/the-interpreter/your-top-10-most-read-articles-on-the-interpreter-2026": 1797870054.1143496,
     "title:Your top 10 most-read articles on The Interpreter, 2026": 1797870054.1143496,
     "https://www.twreporter.org/a/opinion-school-discipline-and-overmedicalization": 1797870055.7815661,
-    "title:【投書】診斷是釐清原因，而非放棄規範：兒童精神科醫師看「校園管教與過度醫療化」迷思": 1797870055.7815661
+    "title:【投書】診斷是釐清原因，而非放棄規範：兒童精神科醫師看「校園管教與過度醫療化」迷思": 1797870055.7815661,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-scripps-news-on-expectations-ahead-of-the-g20-summit": 1797871239.5538607,
+    "https://www.atlanticcouncil.org/?p=966717": 1797871239.5538607,
+    "title:Lipsky interviewed on Scripps News on expectations ahead of the G20 summit": 1797871239.5538607,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-article-on-including-russia-and-excluding-ukraine-at-the-g20-summit": 1797871239.5539684,
+    "https://www.atlanticcouncil.org/?p=966697": 1797871239.5539684,
+    "title:Lipsky quoted in Reuters article on including Russia and excluding Ukraine at the G20 summit": 1797871239.5539684
   },
   "events": [
-    {
-      "key": "G20峰會俄烏爭議",
-      "timestamp": 1797610864.218969
-    },
-    {
-      "key": "G20峰會缺席危機",
-      "timestamp": 1797610878.873205
-    },
     {
       "key": "G20跨大西洋論壇",
       "timestamp": 1797612078.3863463
