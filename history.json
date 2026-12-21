@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command": 1797608502.9475458,
-    "https://news.usni.org/?p=127237": 1797608502.9475458,
-    "title:Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command": 1797608502.9475458,
-    "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns": 1797609657.1035714,
-    "https://breakingdefense.com/?p=104297": 1797609657.1035714,
-    "title:Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns": 1797609657.1035714,
     "https://www.lowyinstitute.org/the-interpreter/your-top-10-most-read-articles-on-the-interpreter-2026": 1797609722.2512414,
     "title:Your top 10 most-read articles on The Interpreter, 2026": 1797609722.2512414,
     "https://www.twreporter.org/a/opinion-school-discipline-and-overmedicalization": 1797609728.4147348,
@@ -1741,7 +1735,36 @@
     "title:Marcurius Wins $28M Award to Build Production USVs for USSOCOM": 1797867647.6662266,
     "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy": 1797867662.2025824,
     "https://www.navalnews.com/?p=95092": 1797867662.2025824,
-    "title:Leidos to Supply More Than 40 Sea Dart UUVs to US Navy": 1797867662.2025824
+    "title:Leidos to Supply More Than 40 Sea Dart UUVs to US Navy": 1797867662.2025824,
+    "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership": 1797868864.8942554,
+    "https://breakingdefense.com/?p=104342": 1797868864.8942554,
+    "title:American Rheinmetall, Port Tampa Bay unveil frigate shipyard partnership": 1797868864.8942554,
+    "https://www.twreporter.org/a/migrant-caregivers-and-employer-groups-rally": 1797868881.7406185,
+    "title:外籍看護、雇主團體北車隔街抗議，政府該如何改善雙方矛盾困境？": 1797868881.7406185,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/mark-joined-kqed-on-the-global-memory-chip-storage-due-to-ai": 1797868882.1229875,
+    "https://www.atlanticcouncil.org/?p=967505": 1797868882.1229875,
+    "title:Mark joined KQED on the global memory chip storage due to AI": 1797868882.1229875,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls": 1797868882.123061,
+    "https://www.atlanticcouncil.org/?p=967497": 1797868882.123061,
+    "title:Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls": 1797868882.123061,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-by-bill-oreilly-on-trumps-strategy-and-the-aftermath-of-the-g20-summit": 1797868882.1232324,
+    "https://www.atlanticcouncil.org/?p=967489": 1797868882.1232324,
+    "title:Lipsky interviewed by Bill O’Reilly on Trump’s Strategy and the aftermath of the G20 summit": 1797868882.1232324,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/senator-coons-at-the-transatlantic-forum-cited-in-wall-street-journal-on-the-bipartisan-consensus-needed-to-rein-in-tariffs": 1797868882.123297,
+    "https://www.atlanticcouncil.org/?p=967487": 1797868882.123297,
+    "title:Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs": 1797868882.123297,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-house-quoted-in-washington-post-on-potential-ai-outcomes-from-the-g20": 1797868882.1236255,
+    "https://www.atlanticcouncil.org/?p=967199": 1797868882.1236255,
+    "title:Lipsky and House quoted in Washington Post on potential AI outcomes from the G20": 1797868882.1236255,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-on-bloomberg-about-leaders-working-around-trump-at-the-g20-summit": 1797868882.123689,
+    "https://www.atlanticcouncil.org/?p=967194": 1797868882.123689,
+    "title:Lichfield quoted on Bloomberg about leaders working around Trump at the G20 summit": 1797868882.123689,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-the-hill-on-the-g20-summit-in-miami": 1797868882.123823,
+    "https://www.atlanticcouncil.org/?p=967039": 1797868882.123823,
+    "title:Chhangani interviewed on The Hill on the G20 summit in Miami": 1797868882.123823,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/tuteja-interviewed-on-bloomberg-podcasts-on-ai-dominating-conversations-at-the-g20-summit": 1797868882.123939,
+    "https://www.atlanticcouncil.org/?p=966988": 1797868882.123939,
+    "title:Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit": 1797868882.123939
   },
   "events": [
     {
@@ -1955,6 +1978,10 @@
     {
       "key": "美海軍無人潛航器採購",
       "timestamp": 1797867686.51543
+    },
+    {
+      "key": "美德護衛艦船廠合作",
+      "timestamp": 1797868873.5037808
     }
   ]
 }
