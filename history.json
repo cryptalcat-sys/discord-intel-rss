@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/econographics/why-congress-should-approve-the-imf-quota-increase": 1797625253.4163792,
-    "https://www.atlanticcouncil.org/?p=967879": 1797625253.4163792,
-    "title:Why Congress should approve the IMF quota increase": 1797625253.4163792,
     "https://www.twz.com/sea/navys-electromagnetic-catapult-review-wont-affect-existing-ford-class-carriers-cno-confirms": 1797625263.2830105,
     "https://www.twz.com/?p=6614565": 1797625263.2830105,
     "title:Navy’s Electromagnetic Catapult Review Won’t Affect Existing Ford-Class Carriers, CNO Confirms": 1797625263.2830105,
@@ -1771,13 +1768,12 @@
     "title:Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge": 1797882038.5111477,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/g20-digital-assets-task-force-report": 1797883284.0120635,
     "https://www.atlanticcouncil.org/?p=965674": 1797883284.0120635,
-    "title:G20 Digital Assets Task Force report": 1797883284.0120635
+    "title:G20 Digital Assets Task Force report": 1797883284.0120635,
+    "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review": 1797884449.9107347,
+    "https://breakingdefense.com/?p=102206": 1797884449.9107347,
+    "title:Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review": 1797884449.9107347
   },
   "events": [
-    {
-      "key": "美國國會IMF配額增資",
-      "timestamp": 1797625254.853531
-    },
     {
       "key": "美陸軍戰略轉型與人事變革",
       "timestamp": 1797625273.7215207
@@ -1953,6 +1949,10 @@
     {
       "key": "匈牙利民主化轉型",
       "timestamp": 1797880853.814916
+    },
+    {
+      "key": "五角大廈網路作戰演進",
+      "timestamp": 1797884453.1428373
     }
   ]
 }
