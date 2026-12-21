@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods": 1797564049.0513518,
-    "https://www.twz.com/?p=6614472": 1797564049.0513518,
-    "title:New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods": 1797564049.0513518,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes": 1797565232.7131813,
-    "https://www.atlanticcouncil.org/?p=964861": 1797565232.7131813,
-    "title:As Putin tries to freeze Ukraine, Russians also face winter woes": 1797565232.7131813,
     "https://www.cna.com.tw/news/acn/202612180058.aspx": 1797566462.049899,
     "CNA/2026-12-18/202612180058": 1797566462.049899,
     "title:兩岸就翔安機場簽署協議 沈有忠：不可能完全沒有往來": 1797566462.049899,
@@ -1708,7 +1702,26 @@
     "title:ICJ ruling on Rohingya puts ASEAN’s relevance at stake": 1797820855.547404,
     "https://www.cna.com.tw/news/acn/202612190041.aspx": 1797823244.4795072,
     "CNA/2026-12-19/202612190041": 1797823244.4795072,
-    "title:溫州天主教徒組團赴歐朝聖 3神職領隊遭判刑": 1797823244.4795072
+    "title:溫州天主教徒組團赴歐朝聖 3神職領隊遭判刑": 1797823244.4795072,
+    "https://www.lowyinstitute.org/the-interpreter/afghanistan-a-remittance-economy-on-the-brink": 1797824446.9249113,
+    "title:Afghanistan: a remittance economy on the brink": 1797824446.9249113,
+    "https://www.lowyinstitute.org/the-interpreter/india-uk-ceta-new-delhi-has-london-over-a-barrel-on-scotch-whisky": 1797824446.9257042,
+    "title:India–UK CETA: New Delhi has London over a barrel on Scotch whisky": 1797824446.9257042,
+    "https://www.lowyinstitute.org/the-interpreter/china-s-small-spacecraft-offer-a-bigger-opening-for-science-diplomacy": 1797824446.9262393,
+    "title:China’s small spacecraft offer a bigger opening for science diplomacy": 1797824446.9262393,
+    "https://www.lowyinstitute.org/the-interpreter/indonesia-s-fiscal-credibility-can-t-afford-to-hinge-on-one-minister": 1797824446.9264812,
+    "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1797824446.9264812,
+    "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1797824446.9266155,
+    "title:Challenging the Blob, Down Under": 1797824446.9266155,
+    "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol": 1797824447.3251398,
+    "https://news.usni.org/?p=127210": 1797824447.3251398,
+    "title:USS George Washington Returns to Japan After Nearly 7-month Patrol": 1797824447.3251398,
+    "https://www.cna.com.tw/news/acn/202612210061.aspx": 1797824449.5658317,
+    "CNA/2026-12-21/202612210061": 1797824449.5658317,
+    "title:中國商務部：2027年促消費 加速培育銀髮經濟、旅遊等產業": 1797824449.5658317,
+    "https://www.cna.com.tw/news/acn/202612210034.aspx": 1797824461.4349651,
+    "CNA/2026-12-21/202612210034": 1797824461.4349651,
+    "title:黨媒聲稱中國「站在世界舞台中央」 港媒：自認已成為大國": 1797824461.4349651
   },
   "events": [
     {
@@ -1954,6 +1967,14 @@
     {
       "key": "中國高校官方解禁翻牆",
       "timestamp": 1797782460.3206723
+    },
+    {
+      "key": "中國商務部促消費政策",
+      "timestamp": 1797824453.434147
+    },
+    {
+      "key": "中共大國定位",
+      "timestamp": 1797824467.9250474
     }
   ]
 }
