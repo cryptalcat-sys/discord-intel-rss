@@ -1,18 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/your-top-10-most-read-articles-on-the-interpreter-2026": 1797609722.2512414,
-    "title:Your top 10 most-read articles on The Interpreter, 2026": 1797609722.2512414,
-    "https://www.twreporter.org/a/opinion-school-discipline-and-overmedicalization": 1797609728.4147348,
-    "title:【投書】診斷是釐清原因，而非放棄規範：兒童精神科醫師看「校園管教與過度醫療化」迷思": 1797609728.4147348,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-cnn-on-russia-at-the-g20-summit-and-the-coordinated-response-from-european-leaders": 1797609730.2761402,
-    "https://www.atlanticcouncil.org/?p=966970": 1797609730.2761402,
-    "title:Lipsky interviewed on CNN on Russia at the G20 summit and the coordinated response from European leaders": 1797609730.2761402,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-the-diplomat-on-the-new-congress-continuing-the-washington-consensus-on-china": 1797609769.0293078,
-    "https://www.atlanticcouncil.org/?p=966730": 1797609769.0293078,
-    "title:De Kruijf cited in The Diplomat on the new congress continuing the Washington Consensus on China": 1797609769.0293078,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-the-block-quoting-governor-christopher-waller-on-future-of-ai": 1797609784.9402015,
-    "https://www.atlanticcouncil.org/?p=966725": 1797609784.9402015,
-    "title:Transatlantic Forum mentioned in The Block quoting Governor Christopher Waller on future of AI": 1797609784.9402015,
     "https://www.twreporter.org/a/opinion-goodbye-punch": 1797610840.364741,
     "title:【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣": 1797610840.364741,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-scripps-news-on-expectations-ahead-of-the-g20-summit": 1797610840.606299,
@@ -1764,21 +1751,21 @@
     "title:Chhangani interviewed on The Hill on the G20 summit in Miami": 1797868882.123823,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/tuteja-interviewed-on-bloomberg-podcasts-on-ai-dominating-conversations-at-the-g20-summit": 1797868882.123939,
     "https://www.atlanticcouncil.org/?p=966988": 1797868882.123939,
-    "title:Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit": 1797868882.123939
+    "title:Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit": 1797868882.123939,
+    "https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command": 1797869461.4079208,
+    "https://news.usni.org/?p=127237": 1797869461.4079208,
+    "title:Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command": 1797869461.4079208,
+    "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns": 1797869463.4353335,
+    "https://breakingdefense.com/?p=104297": 1797869463.4353335,
+    "title:Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns": 1797869463.4353335,
+    "https://www.cna.com.tw/news/afe/202612210304.aspx": 1797869468.278957,
+    "CNA/2026-12-21/202612210304": 1797869468.278957,
+    "title:鴻海子公司砸13.28億元 取得中國阿爾特汽車5%股權": 1797869468.278957,
+    "https://www.cna.com.tw/news/acn/202612210303.aspx": 1797869486.4626913,
+    "CNA/2026-12-21/202612210303": 1797869486.4626913,
+    "title:前浙江書記易煉紅被雙開 涉受賄、助統計造假": 1797869486.4626913
   },
   "events": [
-    {
-      "key": "芬蘭海軍換裝ATMOS",
-      "timestamp": 1797609713.589871
-    },
-    {
-      "key": "美中戰略共識延續",
-      "timestamp": 1797609776.9398744
-    },
-    {
-      "key": "跨大西洋AI治理",
-      "timestamp": 1797609787.018903
-    },
     {
       "key": "G20峰會俄烏爭議",
       "timestamp": 1797610864.218969
@@ -1982,6 +1969,14 @@
     {
       "key": "美德護衛艦船廠合作",
       "timestamp": 1797868873.5037808
+    },
+    {
+      "key": "鴻海投資中國車企",
+      "timestamp": 1797869478.4623218
+    },
+    {
+      "key": "中共高官貪腐整肅",
+      "timestamp": 1797869489.2537394
     }
   ]
 }
