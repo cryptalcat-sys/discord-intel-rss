@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge": 1797621641.094565,
-    "https://www.twz.com/?p=6616419": 1797621641.094565,
-    "title:Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge": 1797621641.094565,
-    "https://www.atlanticcouncil.org/dispatches/us-brazil-trade-has-more-potential-than-tariffs-suggest": 1797621641.3151574,
-    "https://www.atlanticcouncil.org/?p=967745": 1797621641.3151574,
-    "title:US-Brazil trade has more potential than tariffs suggest": 1797621641.3151574,
-    "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines": 1797621658.2185016,
-    "https://breakingdefense.com/?p=104310": 1797621658.2185016,
-    "title:To build drones for the front lines, you have to go to the front lines": 1797621658.2185016,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/g20-digital-assets-task-force-report": 1797622839.5231926,
     "https://www.atlanticcouncil.org/?p=965674": 1797622839.5231926,
     "title:G20 Digital Assets Task Force report": 1797622839.5231926,
@@ -1756,13 +1747,24 @@
     "title:B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall": 1797877286.6057327,
     "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol": 1797879666.4485126,
     "https://news.usni.org/?p=127453": 1797879666.4485126,
-    "title:Chinese Carrier Liaoning Wraps Record-Breaking Patrol": 1797879666.4485126
+    "title:Chinese Carrier Liaoning Wraps Record-Breaking Patrol": 1797879666.4485126,
+    "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy": 1797880837.3794074,
+    "https://news.usni.org/?p=127415": 1797880837.3794074,
+    "title:Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails": 1797880837.3794074,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary": 1797880845.551659,
+    "https://www.atlanticcouncil.org/?p=967182": 1797880845.551659,
+    "title:The road back to democracy in Hungary": 1797880845.551659,
+    "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day": 1797880861.8177574,
+    "https://www.atlanticcouncil.org/?p=967246": 1797880861.8177574,
+    "title:The G20 lives to fight another day": 1797880861.8177574,
+    "https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026": 1797880861.8177903,
+    "https://www.atlanticcouncil.org/?p=966863": 1797880861.8177903,
+    "title:Strategic Litigation Quarterly Newsletter: A look back at 2026": 1797880861.8177903,
+    "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan": 1797880862.043349,
+    "https://www.twz.com/?p=6617719": 1797880862.043349,
+    "title:German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan": 1797880862.043349
   },
   "events": [
-    {
-      "key": "美巴雙邊經貿關係",
-      "timestamp": 1797621647.3984017
-    },
     {
       "key": "美國國會IMF配額增資",
       "timestamp": 1797625254.853531
@@ -1938,6 +1940,10 @@
     {
       "key": "遼寧艦遠海演訓",
       "timestamp": 1797879723.3071754
+    },
+    {
+      "key": "匈牙利民主化轉型",
+      "timestamp": 1797880853.814916
     }
   ]
 }
