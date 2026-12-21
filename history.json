@@ -1762,7 +1762,19 @@
     "title:U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test": 1797886857.922915,
     "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review": 1797886863.2326725,
     "https://breakingdefense.com/?p=101985": 1797886863.2326725,
-    "title:From the departure of two top Army leaders to a new campaign plan: 2026 in review": 1797886863.2326725
+    "title:From the departure of two top Army leaders to a new campaign plan: 2026 in review": 1797886863.2326725,
+    "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia": 1797888066.6349893,
+    "https://warontherocks.com/?p=49005": 1797888066.6349893,
+    "title:A Conversation with President Edgars Rinkēvičs of Latvia": 1797888066.6349893,
+    "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended": 1797888069.9232697,
+    "https://www.twz.com/?p=6618344": 1797888069.9232697,
+    "title:Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended": 1797888069.9232697,
+    "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones": 1797888090.033574,
+    "https://news.usni.org/?p=127157": 1797888090.033574,
+    "title:Taiwan’s Air Force Commissions First Batch of MQ-9 Drones": 1797888090.033574,
+    "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability": 1797888090.759634,
+    "https://www.navalnews.com/?p=95333": 1797888090.759634,
+    "title:Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability": 1797888090.759634
   },
   "events": [
     {
@@ -1932,6 +1944,14 @@
     {
       "key": "五角大廈網路作戰演進",
       "timestamp": 1797884453.1428373
+    },
+    {
+      "key": "美航母中東戰鬥部署延長",
+      "timestamp": 1797888080.867468
+    },
+    {
+      "key": "英美造船工業防務合作",
+      "timestamp": 1797888093.089456
     }
   ]
 }
