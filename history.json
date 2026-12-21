@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china": 1797606074.1981194,
-    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/": 1797606074.1981194,
-    "title:When hedging fails: How the Iran war weakened Gulf states’ ties with China": 1797606074.1981194,
-    "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797606074.4263327,
-    "title:Are the Fed and the ECB drifting apart?": 1797606074.4263327,
-    "https://www.twz.com/sea/general-atomics-enthusiastic-about-railgun-renaissance-that-goes-beyond-the-united-states": 1797606076.600689,
-    "https://www.twz.com/?p=6614194": 1797606076.600689,
-    "title:General Atomics “Enthusiastic” About Railgun Renaissance That Goes Beyond The United States": 1797606076.600689,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-al-jazeera-on-the-g20-summit-and-the-future-of-us-china-relations": 1797606078.6472871,
-    "https://www.atlanticcouncil.org/?p=966827": 1797606078.6472871,
-    "title:Lichfield interviewed on Al Jazeera on the G20 summit and the future of US-China relations": 1797606078.6472871,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-the-washington-sun-on-the-g20-summit-revolving-around-trump": 1797606094.060995,
     "https://www.atlanticcouncil.org/?p=966742": 1797606094.060995,
     "title:Chhangani quoted in The Washington Sun on the G20 summit revolving around Trump": 1797606094.060995,
@@ -1753,13 +1742,18 @@
     "title:Pentagon investigates housing concerns | MOAA Headlines": 1797864045.6027412,
     "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26": 1797864055.032687,
     "https://one.sightlinemg.com/defensenews/?p=89091": 1797864055.032687,
-    "title:A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26": 1797864055.032687
+    "title:A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26": 1797864055.032687,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1797865276.6948671,
+    "https://www.atlanticcouncil.org/?p=966391": 1797865276.6948671,
+    "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1797865276.6948671,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-nbc-news-article-quoting-governor-christopher-waller": 1797865276.694926,
+    "https://www.atlanticcouncil.org/?p=966345": 1797865276.694926,
+    "title:Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller": 1797865276.694926,
+    "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review": 1797865276.9235544,
+    "https://breakingdefense.com/?p=103712": 1797865276.9235544,
+    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797865276.9235544
   },
   "events": [
-    {
-      "key": "美歐央行對話",
-      "timestamp": 1797604891.3830543
-    },
     {
       "key": "G20峰會與美中關係",
       "timestamp": 1797606086.0606296
