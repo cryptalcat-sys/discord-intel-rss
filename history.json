@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue": 1797691235.156353,
-    "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/": 1797691235.156353,
-    "title:Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue": 1797691235.156353,
-    "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society": 1797691235.156422,
-    "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society/": 1797691235.156422,
-    "title:Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society": 1797691235.156422,
     "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-3": 1797696056.5474143,
     "title:從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡": 1797696056.5474143,
     "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-2": 1797696056.5475087,
@@ -1759,7 +1753,34 @@
     "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797949256.958239,
     "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean": 1797949258.479906,
     "https://www.atlanticcouncil.org/?p=965981": 1797949258.479906,
-    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797949258.479906
+    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797949258.479906,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797950443.008463,
+    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797950443.008463,
+    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797950443.008463,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1797950443.008496,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1797950443.008496,
+    "title:Ode to joining: The geoeconomic case for a bigger EU": 1797950443.008496,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1797950443.0086114,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1797950443.0086114,
+    "title:How the EU can get enlargement right": 1797950443.0086114,
+    "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age": 1797950447.8238509,
+    "https://www.atlanticcouncil.org/?p=966464": 1797950447.8238509,
+    "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1797950447.8238509,
+    "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction": 1797950448.3999434,
+    "https://news.usni.org/?p=127462": 1797950448.3999434,
+    "title:GAO Report on Navy Submarine Construction": 1797950448.3999434,
+    "https://www.cna.com.tw/news/afe/202612160312.aspx": 1797950464.8112168,
+    "CNA/2026-12-16/202612160312": 1797950464.8112168,
+    "title:鴻海擴充在台算力 亞灣超算砸273億取得設備": 1797950464.8112168,
+    "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver": 1797950470.3895512,
+    "https://www.navalnews.com/?p=95256": 1797950470.3895512,
+    "title:Canada Names Second Joint Support Ship, Future HMCS Preserver": 1797950470.3895512,
+    "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai": 1797950471.9357874,
+    "https://warontherocks.com/?p=48839": 1797950471.9357874,
+    "title:How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI": 1797950471.9357874,
+    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1797950471.9359326,
+    "https://warontherocks.com/?p=48764": 1797950471.9359326,
+    "title:Where Soldiers Enjoyed Thanksgiving": 1797950471.9359326
   },
   "events": [
     {
@@ -1933,6 +1954,10 @@
     {
       "key": "中國衛星軌道武器測試",
       "timestamp": 1797948106.4613674
+    },
+    {
+      "key": "美潛艦造艦延宕",
+      "timestamp": 1797950456.6764324
     }
   ]
 }
