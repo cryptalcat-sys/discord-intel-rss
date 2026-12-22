@@ -1780,7 +1780,10 @@
     "title:The Cyber Conflict We See and the One We Miss": 1797936046.7969682,
     "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls": 1797936050.335769,
     "https://www.navalnews.com/?p=95184": 1797936050.335769,
-    "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797936050.335769
+    "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797936050.335769,
+    "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027": 1797943248.6857715,
+    "https://www.navalnews.com/?p=94929": 1797943248.6857715,
+    "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1797943248.6857715
   },
   "events": [
     {
@@ -1954,6 +1957,10 @@
     {
       "key": "美日半導體出口管制",
       "timestamp": 1797934844.9853191
+    },
+    {
+      "key": "SPY-6雷達初期作戰能力",
+      "timestamp": 1797943250.453574
     }
   ]
 }
