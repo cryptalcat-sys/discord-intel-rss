@@ -1,28 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/fMH3RT-CC5A": 1797672043.6513894,
-    "yt:video:fMH3RT-CC5A": 1797672043.6513894,
-    "title:Does the ‘Gray Zone’ Label Give China a Free Pass? | Taiwan Talks #shorts": 1797672043.6513894,
-    "https://www.twreporter.org/a/podcast-2026-12-16": 1797673252.3656335,
-    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797673252.3656335,
-    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797673252.5750175,
-    "1135952": 1797673252.5750175,
-    "title:Israel’s New Foreign Policy Should Start in Syria": 1797673252.5750175,
-    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797673252.5750659,
-    "1135946": 1797673252.5750659,
-    "title:What’s Really Wrong With Europe’s Economy": 1797673252.5750659,
-    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797673252.5751019,
-    "1135951": 1797673252.5751019,
-    "title:How Ukraine Gained the Advantage": 1797673252.5751019,
-    "https://www.youtube.com/shorts/vVfN2BFOO-g": 1797673254.0153418,
-    "yt:video:vVfN2BFOO-g": 1797673254.0153418,
-    "title:Expert: Taiwan, Japan and Philippines Share Same Security Destiny | Taiwan Talks #shorts": 1797673254.0153418,
-    "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1797673258.3411849,
-    "https://warontherocks.com/?p=49023": 1797673258.3411849,
-    "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797673258.3411849,
-    "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797673258.341246,
-    "https://warontherocks.com/?p=48989": 1797673258.341246,
-    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797673258.341246,
     "https://www.cna.com.tw/news/acn/202612190134.aspx": 1797674462.26728,
     "CNA/2026-12-19/202612190134": 1797674462.26728,
     "title:沙丘3中國首映取消 中共官媒：涉達賴喇嘛越過紅線": 1797674462.26728,
@@ -1765,7 +1742,25 @@
     "title:An Even Bigger War in the Horn of Africa": 1797931236.0114124,
     "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship": 1797931239.0120509,
     "https://www.navalnews.com/?p=95165": 1797931239.0120509,
-    "title:Fincantieri-Leonardo JV to Build New Italian Navy AGS SIGINT Ship": 1797931239.0120509
+    "title:Fincantieri-Leonardo JV to Build New Italian Navy AGS SIGINT Ship": 1797931239.0120509,
+    "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure": 1797932436.1388721,
+    "https://warontherocks.com/?p=49104": 1797932436.1388721,
+    "title:Military Readiness in an Age of Contractor-Managed Infrastructure": 1797932436.1388721,
+    "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines": 1797932436.1389928,
+    "https://warontherocks.com/?p=49035": 1797932436.1389928,
+    "title:“Thirty Days, Not Years”: Shortening Workforce Training Pipelines": 1797932436.1389928,
+    "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed": 1797932436.139376,
+    "https://warontherocks.com/?p=49014": 1797932436.139376,
+    "title:AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed": 1797932436.139376,
+    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain": 1797932440.6042242,
+    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/": 1797932440.6042242,
+    "title:India Reforms the Agnipath Military Recruitment Scheme, But Questions Remain": 1797932440.6042242,
+    "https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence": 1797932441.05446,
+    "1135958": 1797932441.05446,
+    "title:Trump’s Hollow Sphere of Influence": 1797932441.05446,
+    "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026": 1797932444.571492,
+    "https://www.navalnews.com/?p=95286": 1797932444.571492,
+    "title:Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026": 1797932444.571492
   },
   "events": [
     {
@@ -1935,6 +1930,10 @@
     {
       "key": "美中AI晶片出口管制",
       "timestamp": 1797921670.6407604
+    },
+    {
+      "key": "越南反潛護衛艦展示",
+      "timestamp": 1797932452.994684
     }
   ]
 }
