@@ -1,25 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims": 1797637252.99014,
-    "https://www.twz.com/?p=6616290": 1797637252.99014,
-    "title:Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims": 1797637252.99014,
-    "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work": 1797637258.7296572,
-    "https://news.usni.org/?p=127168": 1797637258.7296572,
-    "title:House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work": 1797637258.7296572,
-    "https://www.atlanticcouncil.org/blogs/menasource/israel-is-not-going-to-stop-pursuing-regime-change-in-iran": 1797638464.8933547,
-    "https://www.atlanticcouncil.org/?p=965962": 1797638464.8933547,
-    "title:Israel is not going to stop pursuing regime change in Iran": 1797638464.8933547,
-    "https://www.atlanticcouncil.org/dispatches/what-israels-new-eisenkot-government-means-for-the-region-and-the-world": 1797639641.1355712,
-    "https://www.atlanticcouncil.org/?p=966050": 1797639641.1355712,
-    "title:What Israel’s new Eisenkot government means for the region and the world": 1797639641.1355712,
-    "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators": 1797640846.167542,
-    "https://www.twz.com/?p=6617188": 1797640846.167542,
-    "title:Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators": 1797640846.167542,
-    "https://www.lowyinstitute.org/the-interpreter/tianwen-2-china-s-asteroid-sample-is-only-the-first-step": 1797642060.318624,
-    "title:Tianwen-2: China’s asteroid sample is only the first step": 1797642060.318624,
-    "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater": 1797644447.2559357,
-    "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/": 1797644447.2559357,
-    "title:Missile Defense Lessons From the Iran War for the Pacific Theater": 1797644447.2559357,
     "https://www.cna.com.tw/news/ait/202612170068.aspx": 1797650444.1692603,
     "CNA/2026-12-17/202612170068": 1797650444.1692603,
     "title:清大攜國際團隊 「超高速攝影機」捕捉分子變化": 1797650444.1692603,
@@ -1774,13 +1754,12 @@
     "title:‘Fulfill the Demands of Our Country’": 1797896452.0851574,
     "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint": 1797896452.0857332,
     "https://news.usni.org/?p=127304": 1797896452.0857332,
-    "title:U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint": 1797896452.0857332
+    "title:U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint": 1797896452.0857332,
+    "https://www.cna.com.tw/news/ait/202612220025.aspx": 1797904882.014059,
+    "CNA/2026-12-22/202612220025": 1797904882.014059,
+    "title:OpenAI推頂尖AI模型計畫 限超微等特定企業搶先用": 1797904882.014059
   },
   "events": [
-    {
-      "key": "伊朗戰事飛彈防禦啟示",
-      "timestamp": 1797644448.6875196
-    },
     {
       "key": "高通中國裁員潮",
       "timestamp": 1797661245.3016717
@@ -1944,6 +1923,10 @@
     {
       "key": "美軍海軍副作戰部長就職",
       "timestamp": 1797895242.0785875
+    },
+    {
+      "key": "OpenAI推出航行者計畫",
+      "timestamp": 1797904884.4612765
     }
   ]
 }
