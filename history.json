@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612190074.aspx": 1797661243.1685297,
-    "CNA/2026-12-19/202612190074": 1797661243.1685297,
-    "title:高通全球裁員 中國區7%員工恐受波及": 1797661243.1685297,
-    "https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy": 1797662444.7491832,
-    "title:Trade openness means little without predictable policy": 1797662444.7491832,
-    "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1797662444.7495344,
-    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1797662444.7495344,
-    "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1797662444.749635,
-    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1797662444.749635,
     "https://www.youtube.com/shorts/p8UP0cRFbZY": 1797668456.2901428,
     "yt:video:p8UP0cRFbZY": 1797668456.2901428,
     "title:川普涉台措辭轉彎? 中媒報導.白宮未證實｜ 公共電視 - 尖鋒對話": 1797668456.2901428,
@@ -1783,13 +1774,15 @@
     "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1797915661.2452528,
     "https://www.cna.com.tw/news/acn/202612220068.aspx": 1797915661.6549773,
     "CNA/2026-12-22/202612220068": 1797915661.6549773,
-    "title:時隔3年半 川習三會後中國恢復鎵金屬輸美": 1797915661.6549773
+    "title:時隔3年半 川習三會後中國恢復鎵金屬輸美": 1797915661.6549773,
+    "https://www.cna.com.tw/news/acn/202612220134.aspx": 1797921663.5773923,
+    "CNA/2026-12-22/202612220134": 1797921663.5773923,
+    "title:美國會通過AI晶片出口管制法案 中國商務部：將採取反制措施": 1797921663.5773923,
+    "https://www.cna.com.tw/news/acn/202612220107.aspx": 1797921678.641087,
+    "CNA/2026-12-22/202612220107": 1797921678.641087,
+    "title:路透：國際精品在中國市場面臨本土品牌挑戰壓力": 1797921678.641087
   },
   "events": [
-    {
-      "key": "高通中國裁員潮",
-      "timestamp": 1797661245.3016717
-    },
     {
       "key": "義國產製AGS間諜船",
       "timestamp": 1797670861.8476398
@@ -1957,6 +1950,10 @@
     {
       "key": "中美稀有金屬貿易",
       "timestamp": 1797915667.6679676
+    },
+    {
+      "key": "美中AI晶片出口管制",
+      "timestamp": 1797921670.6407604
     }
   ]
 }
