@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners": 1797688852.8012424,
-    "https://www.twz.com/?p=6617207": 1797688852.8012424,
-    "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797688852.8012424,
-    "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean": 1797688854.431701,
-    "https://www.atlanticcouncil.org/?p=965981": 1797688854.431701,
-    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797688854.431701,
     "https://www.cna.com.tw/news/afe/202612160312.aspx": 1797690039.1329064,
     "CNA/2026-12-16/202612160312": 1797690039.1329064,
     "title:鴻海擴充在台算力 亞灣超算砸273億取得設備": 1797690039.1329064,
@@ -1783,7 +1777,10 @@
     "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797936050.335769,
     "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027": 1797943248.6857715,
     "https://www.navalnews.com/?p=94929": 1797943248.6857715,
-    "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1797943248.6857715
+    "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1797943248.6857715,
+    "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race": 1797948063.8090012,
+    "https://one.sightlinemg.com/defensenews/?p=89179": 1797948063.8090012,
+    "title:Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race": 1797948063.8090012
   },
   "events": [
     {
@@ -1961,6 +1958,10 @@
     {
       "key": "SPY-6雷達初期作戰能力",
       "timestamp": 1797943250.453574
+    },
+    {
+      "key": "中國衛星軌道武器測試",
+      "timestamp": 1797948106.4613674
     }
   ]
 }
