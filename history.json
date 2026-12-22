@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls": 1797674513.8126693,
-    "https://www.navalnews.com/?p=95184": 1797674513.8126693,
-    "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797674513.8126693,
-    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1797675631.8480172,
-    "https://warontherocks.com/?p=48924": 1797675631.8480172,
-    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1797675631.8480172,
-    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1797675631.848189,
-    "https://warontherocks.com/?p=48860": 1797675631.848189,
-    "title:The Cyber Conflict We See and the One We Miss": 1797675631.848189,
     "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners": 1797688852.8012424,
     "https://www.twz.com/?p=6617207": 1797688852.8012424,
     "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797688852.8012424,
@@ -1777,13 +1768,12 @@
     "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797933657.883528,
     "https://www.cna.com.tw/news/acn/202612220197.aspx": 1797933665.2925801,
     "CNA/2026-12-22/202612220197": 1797933665.2925801,
-    "title:中共政治局常委會召開會議 研究甘肅會寧抗震救災工作": 1797933665.2925801
+    "title:中共政治局常委會召開會議 研究甘肅會寧抗震救災工作": 1797933665.2925801,
+    "https://www.cna.com.tw/news/ait/202612220199.aspx": 1797934842.7989383,
+    "CNA/2026-12-22/202612220199": 1797934842.7989383,
+    "title:美國會通過晶片出口管制法案 東京威力科創、尼康恐受波及": 1797934842.7989383
   },
   "events": [
-    {
-      "key": "康定級艦華陽垂直發射系統",
-      "timestamp": 1797674515.426504
-    },
     {
       "key": "中國成立AI合作組織",
       "timestamp": 1797690042.6141958
@@ -1951,6 +1941,10 @@
     {
       "key": "中共抗震救災部署",
       "timestamp": 1797933704.4469912
+    },
+    {
+      "key": "美日半導體出口管制",
+      "timestamp": 1797934844.9853191
     }
   ]
 }
