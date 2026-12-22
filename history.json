@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs": 1797704478.6096716,
-    "https://news.usni.org/?p=127353": 1797704478.6096716,
-    "title:MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs": 1797704478.6096716,
-    "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet": 1797704478.6102862,
-    "https://news.usni.org/?p=127173": 1797704478.6102862,
-    "title:CNO Caudle Announces Creation of U.S. 9th Fleet": 1797704478.6102862,
-    "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella": 1797705646.0086105,
-    "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella/": 1797705646.0086105,
-    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1797705646.0086105,
     "https://www.atlanticcouncil.org/blogs/menasource/the-middle-easts-hidden-cancer-epidemic-is-a-gendered-crisis": 1797708042.8893414,
     "https://www.atlanticcouncil.org/?p=964096": 1797708042.8893414,
     "title:The Middle East’s hidden cancer epidemic is a gendered crisis": 1797708042.8893414,
@@ -1790,13 +1781,22 @@
     "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797960062.416694,
     "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system": 1797963651.5828311,
     "https://news.usni.org/?p=127469": 1797963651.5828311,
-    "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1797963651.5828311
+    "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1797963651.5828311,
+    "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence": 1797964841.3455768,
+    "https://www.twz.com/?p=6618650": 1797964841.3455768,
+    "title:Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence": 1797964841.3455768,
+    "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair": 1797964855.5876133,
+    "https://www.twz.com/?p=6617939": 1797964855.5876133,
+    "title:Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair": 1797964855.5876133,
+    "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion": 1797964855.8822088,
+    "https://www.atlanticcouncil.org/?p=966455": 1797964855.8822088,
+    "title:Experts react: Why officials aren’t ruling out ‘sabotage’ after Serbia’s explosion": 1797964855.8822088,
+    "https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus": 1797964861.707368,
+    "title:Drones give Australia a stronger hand in AUKUS": 1797964861.707368,
+    "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option": 1797964861.708009,
+    "title:Moscow’s scorched-orbit option": 1797964861.708009
   },
   "events": [
-    {
-      "key": "哨兵洲際飛彈成本審查",
-      "timestamp": 1797704469.5635734
-    },
     {
       "key": "澳門主權移交週年國安政策",
       "timestamp": 1797746461.3451812
@@ -1988,6 +1988,10 @@
     {
       "key": "台艦裝備國產垂直發射系統",
       "timestamp": 1797963658.3551474
+    },
+    {
+      "key": "烏軍FP7彈道飛彈實戰",
+      "timestamp": 1797964847.5853233
     }
   ]
 }
