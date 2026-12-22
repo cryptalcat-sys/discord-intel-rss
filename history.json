@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs": 1797718855.1958358,
-    "https://www.atlanticcouncil.org/?p=966563": 1797718855.1958358,
-    "title:A practical agenda for US-Brazil trade and investment—beyond tariffs": 1797718855.1958358,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/insights-and-outcomes-from-the-first-island-chain-defense-and-economic-security-dialogue": 1797718855.1961195,
-    "https://www.atlanticcouncil.org/?p=965372": 1797718855.1961195,
-    "title:Insights and outcomes from the first island chain defense and economic security dialogue": 1797718855.1961195,
-    "https://warontherocks.com/bridges-blockades-and-political-banishment": 1797718855.3092372,
-    "https://warontherocks.com/?p=48915": 1797718855.3092372,
-    "title:Bridges, Blockades, and (Political) Banishment": 1797718855.3092372,
-    "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels": 1797718855.3096232,
-    "https://warontherocks.com/?p=48808": 1797718855.3096232,
-    "title:Britain’s Balancing Act Between Washington and Brussels": 1797718855.3096232,
-    "https://warontherocks.com/does-congress-really-want-its-war-powers-back": 1797718855.3096848,
-    "https://warontherocks.com/?p=48796": 1797718855.3096848,
-    "title:Does Congress Really Want Its War Powers Back?": 1797718855.3096848,
-    "https://www.lowyinstitute.org/the-interpreter/india-2036-the-hype-the-hubris-and-the-hard-work-ahead": 1797718858.0976999,
-    "title:India 2036: the hype, the hubris and the hard work ahead": 1797718858.0976999,
     "https://www.youtube.com/watch": 1797720041.9767067,
     "yt:video:37hcyuWN58I": 1797720041.9767067,
     "title:藝人首度主持雙城論壇，也首度無滬台辦高層獲准入境｜公共電視 - 尖鋒對話": 1797720041.9767067,
@@ -1782,7 +1765,25 @@
     "title:As Russia probes NATO airspace, Europe debates defending Ukraine’s skies": 1797976871.9475143,
     "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons": 1797976913.5140395,
     "https://www.atlanticcouncil.org/?p=967589": 1797976913.5140395,
-    "title:Ukraine’s innovative defense of critical infrastructure offers important lessons": 1797976913.5140395
+    "title:Ukraine’s innovative defense of critical infrastructure offers important lessons": 1797976913.5140395,
+    "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature": 1797978044.729284,
+    "https://www.twz.com/?p=6618734": 1797978044.729284,
+    "title:X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature": 1797978044.729284,
+    "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost": 1797978055.4491708,
+    "https://www.twz.com/?p=6616820": 1797978055.4491708,
+    "title:Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost": 1797978055.4491708,
+    "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice": 1797978055.4494274,
+    "https://www.twz.com/?p=6616037": 1797978055.4494274,
+    "title:Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice": 1797978055.4494274,
+    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1797978058.4494956,
+    "https://warontherocks.com/?p=48958": 1797978058.4494956,
+    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1797978058.4494956,
+    "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest": 1797978060.2006865,
+    "https://www.atlanticcouncil.org/?p=967529": 1797978060.2006865,
+    "title:Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest.": 1797978060.2006865,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia": 1797978060.2009103,
+    "https://www.atlanticcouncil.org/?p=966777": 1797978060.2009103,
+    "title:How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia": 1797978060.2009103
   },
   "events": [
     {
@@ -1992,6 +1993,10 @@
     {
       "key": "歐洲防空部署",
       "timestamp": 1797976905.5078063
+    },
+    {
+      "key": "X-BAT垂直起降隱形無人機",
+      "timestamp": 1797978047.4473293
     }
   ]
 }
