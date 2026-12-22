@@ -1806,7 +1806,10 @@
     "title:The Middle East’s hidden cancer epidemic is a gendered crisis": 1797968460.497959,
     "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test": 1797969657.7344043,
     "https://www.twz.com/?p=6616944": 1797969657.7344043,
-    "title:Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test": 1797969657.7344043
+    "title:Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test": 1797969657.7344043,
+    "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review": 1797970849.6691966,
+    "https://breakingdefense.com/?p=103121": 1797970849.6691966,
+    "title:AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review": 1797970849.6691966
   },
   "events": [
     {
@@ -2008,6 +2011,10 @@
     {
       "key": "美對沙加英軍售案",
       "timestamp": 1797967246.2250385
+    },
+    {
+      "key": "美軍AI實戰化應用回顧",
+      "timestamp": 1797970857.314949
     }
   ]
 }
