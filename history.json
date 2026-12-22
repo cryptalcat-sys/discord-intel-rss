@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612190134.aspx": 1797674462.26728,
-    "CNA/2026-12-19/202612190134": 1797674462.26728,
-    "title:沙丘3中國首映取消 中共官媒：涉達賴喇嘛越過紅線": 1797674462.26728,
     "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls": 1797674513.8126693,
     "https://www.navalnews.com/?p=95184": 1797674513.8126693,
     "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797674513.8126693,
@@ -1760,13 +1757,29 @@
     "title:Trump’s Hollow Sphere of Influence": 1797932441.05446,
     "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026": 1797932444.571492,
     "https://www.navalnews.com/?p=95286": 1797932444.571492,
-    "title:Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026": 1797932444.571492
+    "title:Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026": 1797932444.571492,
+    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797933654.0126777,
+    "1135952": 1797933654.0126777,
+    "title:Israel’s New Foreign Policy Should Start in Syria": 1797933654.0126777,
+    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797933654.0127103,
+    "1135946": 1797933654.0127103,
+    "title:What’s Really Wrong With Europe’s Economy": 1797933654.0127103,
+    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797933654.0127428,
+    "1135951": 1797933654.0127428,
+    "title:How Ukraine Gained the Advantage": 1797933654.0127428,
+    "https://www.twreporter.org/a/podcast-2026-12-16": 1797933656.3365726,
+    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797933656.3365726,
+    "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1797933657.8834724,
+    "https://warontherocks.com/?p=49023": 1797933657.8834724,
+    "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797933657.8834724,
+    "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797933657.883528,
+    "https://warontherocks.com/?p=48989": 1797933657.883528,
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797933657.883528,
+    "https://www.cna.com.tw/news/acn/202612220197.aspx": 1797933665.2925801,
+    "CNA/2026-12-22/202612220197": 1797933665.2925801,
+    "title:中共政治局常委會召開會議 研究甘肅會寧抗震救災工作": 1797933665.2925801
   },
   "events": [
-    {
-      "key": "沙丘3中國禁映",
-      "timestamp": 1797674502.250333
-    },
     {
       "key": "康定級艦華陽垂直發射系統",
       "timestamp": 1797674515.426504
@@ -1934,6 +1947,10 @@
     {
       "key": "越南反潛護衛艦展示",
       "timestamp": 1797932452.994684
+    },
+    {
+      "key": "中共抗震救災部署",
+      "timestamp": 1797933704.4469912
     }
   ]
 }
