@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal": 1797716449.5889168,
-    "https://warontherocks.com/?p=48958": 1797716449.5889168,
-    "title:Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal": 1797716449.5889168,
-    "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost": 1797716454.49421,
-    "https://www.twz.com/?p=6616820": 1797716454.49421,
-    "title:Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost": 1797716454.49421,
-    "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice": 1797716454.4944732,
-    "https://www.twz.com/?p=6616037": 1797716454.4944732,
-    "title:Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice": 1797716454.4944732,
-    "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns": 1797716454.4946349,
-    "https://www.twz.com/?p=6615797": 1797716454.4946349,
-    "title:Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns": 1797716454.4946349,
-    "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest": 1797717660.863478,
-    "https://www.atlanticcouncil.org/?p=967529": 1797717660.863478,
-    "title:Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest.": 1797717660.863478,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia": 1797717660.8637571,
-    "https://www.atlanticcouncil.org/?p=966777": 1797717660.8637571,
-    "title:How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia": 1797717660.8637571,
-    "https://www.atlanticcouncil.org/dispatches/how-colombia-can-keep-drone-warfare-expertise-out-of-cartel-hands": 1797717660.8647437,
-    "https://www.atlanticcouncil.org/?p=965871": 1797717660.8647437,
-    "title:How Colombia can keep drone warfare expertise out of cartel hands": 1797717660.8647437,
     "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs": 1797718855.1958358,
     "https://www.atlanticcouncil.org/?p=966563": 1797718855.1958358,
     "title:A practical agenda for US-Brazil trade and investment—beyond tariffs": 1797718855.1958358,
@@ -1797,7 +1776,13 @@
     "title:The West must (again) reject Putin’s demands for a new European security order": 1797975645.248845,
     "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf": 1797975646.928116,
     "https://www.twz.com/?p=6616941": 1797975646.928116,
-    "title:Oil Tankers Face New Threat In Northern Persian Gulf": 1797975646.928116
+    "title:Oil Tankers Face New Threat In Northern Persian Gulf": 1797975646.928116,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies": 1797976871.9475143,
+    "https://www.atlanticcouncil.org/?p=968340": 1797976871.9475143,
+    "title:As Russia probes NATO airspace, Europe debates defending Ukraine’s skies": 1797976871.9475143,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons": 1797976913.5140395,
+    "https://www.atlanticcouncil.org/?p=967589": 1797976913.5140395,
+    "title:Ukraine’s innovative defense of critical infrastructure offers important lessons": 1797976913.5140395
   },
   "events": [
     {
@@ -2003,6 +1988,10 @@
     {
       "key": "美軍AI實戰化應用回顧",
       "timestamp": 1797970857.314949
+    },
+    {
+      "key": "歐洲防空部署",
+      "timestamp": 1797976905.5078063
     }
   ]
 }
