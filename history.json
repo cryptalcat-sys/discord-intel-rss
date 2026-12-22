@@ -1,32 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/afe/202612160312.aspx": 1797690039.1329064,
-    "CNA/2026-12-16/202612160312": 1797690039.1329064,
-    "title:鴻海擴充在台算力 亞灣超算砸273億取得設備": 1797690039.1329064,
-    "https://www.cna.com.tw/news/acn/202612190177.aspx": 1797690041.3012996,
-    "CNA/2026-12-19/202612190177": 1797690041.3012996,
-    "title:中國倡議成立 世界人工智慧合作組織投入運作": 1797690041.3012996,
-    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797690051.247986,
-    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797690051.247986,
-    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797690051.247986,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1797690051.2480447,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1797690051.2480447,
-    "title:Ode to joining: The geoeconomic case for a bigger EU": 1797690051.2480447,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1797690051.2482486,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1797690051.2482486,
-    "title:How the EU can get enlargement right": 1797690051.2482486,
-    "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver": 1797690053.9863577,
-    "https://www.navalnews.com/?p=95256": 1797690053.9863577,
-    "title:Canada Names Second Joint Support Ship, Future HMCS Preserver": 1797690053.9863577,
-    "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai": 1797690063.7895334,
-    "https://warontherocks.com/?p=48839": 1797690063.7895334,
-    "title:How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI": 1797690063.7895334,
-    "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving": 1797690063.7898166,
-    "https://warontherocks.com/?p=48764": 1797690063.7898166,
-    "title:Where Soldiers Enjoyed Thanksgiving": 1797690063.7898166,
-    "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age": 1797690066.1357944,
-    "https://www.atlanticcouncil.org/?p=966464": 1797690066.1357944,
-    "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1797690066.1357944,
     "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue": 1797691235.156353,
     "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/": 1797691235.156353,
     "title:Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue": 1797691235.156353,
@@ -1780,17 +1753,15 @@
     "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1797943248.6857715,
     "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race": 1797948063.8090012,
     "https://one.sightlinemg.com/defensenews/?p=89179": 1797948063.8090012,
-    "title:Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race": 1797948063.8090012
+    "title:Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race": 1797948063.8090012,
+    "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners": 1797949256.958239,
+    "https://www.twz.com/?p=6617207": 1797949256.958239,
+    "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797949256.958239,
+    "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean": 1797949258.479906,
+    "https://www.atlanticcouncil.org/?p=965981": 1797949258.479906,
+    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797949258.479906
   },
   "events": [
-    {
-      "key": "中國成立AI合作組織",
-      "timestamp": 1797690042.6141958
-    },
-    {
-      "key": "加拿大命名第二艘聯合支援艦",
-      "timestamp": 1797690055.4460442
-    },
     {
       "key": "哨兵洲際飛彈成本審查",
       "timestamp": 1797704469.5635734
