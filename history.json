@@ -1,21 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027": 1797703273.620939,
-    "https://breakingdefense.com/?p=104202": 1797703273.620939,
-    "title:Congress leaves a long defense to-do list heading into 2027": 1797703273.620939,
-    "https://www.youtube.com/shorts/ocExS2AsmKY": 1797703275.634869,
-    "yt:video:ocExS2AsmKY": 1797703275.634869,
-    "title:Why the Stronger Army Doesn’t Always Win | The High Top": 1797703275.634869,
-    "https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus": 1797704459.6346667,
-    "title:Drones give Australia a stronger hand in AUKUS": 1797704459.6346667,
-    "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option": 1797704459.6351295,
-    "title:Moscow’s scorched-orbit option": 1797704459.6351295,
-    "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion": 1797704466.051516,
-    "https://www.atlanticcouncil.org/?p=966455": 1797704466.051516,
-    "title:Experts react: Why officials aren’t ruling out ‘sabotage’ after Serbia’s explosion": 1797704466.051516,
-    "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair": 1797704466.673049,
-    "https://www.twz.com/?p=6617939": 1797704466.673049,
-    "title:Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair": 1797704466.673049,
     "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs": 1797704478.6096716,
     "https://news.usni.org/?p=127353": 1797704478.6096716,
     "title:MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs": 1797704478.6096716,
@@ -1803,7 +1787,10 @@
     "title:Seven Killed in Three U.S. Strikes on Alleged Drug Boats": 1797960044.094469,
     "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment": 1797960062.416694,
     "https://news.usni.org/?p=127309": 1797960062.416694,
-    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797960062.416694
+    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797960062.416694,
+    "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system": 1797963651.5828311,
+    "https://news.usni.org/?p=127469": 1797963651.5828311,
+    "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1797963651.5828311
   },
   "events": [
     {
@@ -1997,6 +1984,10 @@
     {
       "key": "美軍加勒比海緝毒打擊",
       "timestamp": 1797960054.4158444
+    },
+    {
+      "key": "台艦裝備國產垂直發射系統",
+      "timestamp": 1797963658.3551474
     }
   ]
 }
