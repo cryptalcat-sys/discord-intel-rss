@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/menasource/the-middle-easts-hidden-cancer-epidemic-is-a-gendered-crisis": 1797708042.8893414,
-    "https://www.atlanticcouncil.org/?p=964096": 1797708042.8893414,
-    "title:The Middle East’s hidden cancer epidemic is a gendered crisis": 1797708042.8893414,
     "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test": 1797709237.465999,
     "https://www.twz.com/?p=6616944": 1797709237.465999,
     "title:Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test": 1797709237.465999,
@@ -1806,7 +1803,10 @@
     "title:MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs": 1797966060.168114,
     "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet": 1797966060.1685832,
     "https://news.usni.org/?p=127173": 1797966060.1685832,
-    "title:CNO Caudle Announces Creation of U.S. 9th Fleet": 1797966060.1685832
+    "title:CNO Caudle Announces Creation of U.S. 9th Fleet": 1797966060.1685832,
+    "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk": 1797967243.673146,
+    "https://breakingdefense.com/?p=104386": 1797967243.673146,
+    "title:State clears potential arms sales for Saudi Arabia, Canada, UK": 1797967243.673146
   },
   "events": [
     {
@@ -2004,6 +2004,10 @@
     {
       "key": "烏軍FP7彈道飛彈實戰",
       "timestamp": 1797964847.5853233
+    },
+    {
+      "key": "美對沙加英軍售案",
+      "timestamp": 1797967246.2250385
     }
   ]
 }
