@@ -1,15 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/urban-trees-issue-pruning-and-cutting-down": 1797697262.1304715,
-    "title:砍樹爭議頻傳：在市民安全與老樹保存間，風險評估與公民溝通的未竟之處": 1797697262.1304715,
-    "https://www.twreporter.org/a/data-reporter-urban-trees-issue": 1797697262.1305072,
-    "title:都市樹蔭流失中？衛星影像下的台北、台中、高雄都會區樹冠覆蓋率": 1797697262.1305072,
-    "https://www.twreporter.org/a/urban-trees-issue-planting": 1797697262.1305413,
-    "title:前人種樹，後人未必乘涼？都市造林如何避免種下未來風險": 1797697262.1305413,
-    "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election": 1797697266.9454799,
-    "title:New Caledonia: the Pacific territory waits on a French election": 1797697266.9454799,
-    "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding": 1797698461.8665943,
-    "title:Beijing shouldn’t bet on American restraint holding": 1797698461.8665943,
     "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment": 1797699657.0382369,
     "https://news.usni.org/?p=127309": 1797699657.0382369,
     "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797699657.0382369,
@@ -1803,7 +1793,10 @@
     "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-3": 1797956439.340352,
     "title:從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡": 1797956439.340352,
     "https://www.lowyinstitute.org/the-interpreter/when-politics-fails-south-asians-still-turn-up-the-music": 1797956442.840478,
-    "title:When politics fails, South Asians still turn up the music": 1797956442.840478
+    "title:When politics fails, South Asians still turn up the music": 1797956442.840478,
+    "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong": 1797957646.826889,
+    "https://www.navalnews.com/?p=95338": 1797957646.826889,
+    "title:South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer": 1797957646.826889
   },
   "events": [
     {
@@ -1989,6 +1982,10 @@
     {
       "key": "美俄地緣戰略博弈",
       "timestamp": 1797952859.7856517
+    },
+    {
+      "key": "韓接收第二艘神盾艦",
+      "timestamp": 1797957649.4800258
     }
   ]
 }
