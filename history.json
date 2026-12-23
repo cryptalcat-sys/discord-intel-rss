@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft": 1797771660.2027757,
-    "https://www.navalnews.com/?p=95250": 1797771660.2027757,
-    "title:Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft": 1797771660.2027757,
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1797772840.6905558,
-    "https://warontherocks.com/?p=48709": 1797772840.6905558,
-    "title:Battlefield Power Is Running Short": 1797772840.6905558,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1797772840.6906037,
-    "https://warontherocks.com/?p=48759": 1797772840.6906037,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1797772840.6906037,
-    "https://www.cna.com.tw/news/aopl/202612150319.aspx": 1797774061.2848141,
-    "CNA/2026-12-15/202612150319": 1797774061.2848141,
-    "title:西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響": 1797774061.2848141,
     "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program": 1797775254.0838275,
     "https://breakingdefense.com/?p=104280": 1797775254.0838275,
     "title:TOTE Services taps Fincantieri as lead shipyard for LSM program": 1797775254.0838275,
@@ -1807,13 +1795,11 @@
     "yt:video:W0JO8aOsNb0": 1798029658.1781788,
     "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1798029658.1781788,
     "https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways": 1798029661.255501,
-    "title:Are the Fed and the ECB diverging in worrisome ways?": 1798029661.255501
+    "title:Are the Fed and the ECB diverging in worrisome ways?": 1798029661.255501,
+    "https://www.piie.com/blogs/realtime-economics/2026/piies-most-read-pieces-2026": 1798033237.3664982,
+    "title:PIIE's most read pieces of 2026": 1798033237.3664982
   },
   "events": [
-    {
-      "key": "印度海軍服役反潛與潛水支援艦",
-      "timestamp": 1797771661.630098
-    },
     {
       "key": "中國文旅系統反腐",
       "timestamp": 1797775258.0354462
@@ -2069,6 +2055,10 @@
     {
       "key": "北京平潭免稅政策",
       "timestamp": 1798028478.4666903
+    },
+    {
+      "key": "PIIE年度經濟洞察",
+      "timestamp": 1798033276.4638515
     }
   ]
 }
