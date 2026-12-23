@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons": 1797786068.7443,
-    "https://www.twz.com/?p=6616811": 1797786068.7443,
-    "title:Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons": 1797786068.7443,
-    "https://www.atlanticcouncil.org/blogs/menasource/can-lebanons-government-disarm-hezbollah-street-clashes-show-it-wont-be-easy": 1797786072.1833856,
-    "https://www.atlanticcouncil.org/?p=966829": 1797786072.1833856,
-    "title:Can Lebanon’s government disarm Hezbollah? Street clashes show it won’t be easy.": 1797786072.1833856,
     "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion": 1797787244.4497454,
     "https://www.navalnews.com/?p=94943": 1797787244.4497454,
     "title:Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year": 1797787244.4497454,
@@ -1790,7 +1784,13 @@
     "title:The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator": 1798044178.668872,
     "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement": 1798044181.6798348,
     "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/": 1798044181.6798348,
-    "title:Licence to trade: Why bureaucracy could hobble the EU-India agreement": 1798044181.6798348
+    "title:Licence to trade: Why bureaucracy could hobble the EU-India agreement": 1798044181.6798348,
+    "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review": 1798045260.8979392,
+    "https://breakingdefense.com/?p=103528": 1798045260.8979392,
+    "title:A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review": 1798045260.8979392,
+    "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review": 1798045283.7985694,
+    "https://breakingdefense.com/?p=102456": 1798045283.7985694,
+    "title:Sabotage, drones and Europe’s changing defense posture: 2026 in review": 1798045283.7985694
   },
   "events": [
     {
@@ -2084,6 +2084,10 @@
     {
       "key": "美中秩序博弈",
       "timestamp": 1798044064.8996696
+    },
+    {
+      "key": "FCAS戰機計畫終止",
+      "timestamp": 1798045275.7957406
     }
   ]
 }
