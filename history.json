@@ -1,29 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-bloomberg-on-g20-expectations-and-the-outlook-for-the-us-china-trade-truce": 1797780040.9458554,
-    "https://www.atlanticcouncil.org/?p=967190": 1797780040.9458554,
-    "title:Lipsky interviewed on Bloomberg on G20 expectations and the outlook for the US-China trade truce": 1797780040.9458554,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-us-china-trade-truce-and-if-they-can-push-it-past-early-winter": 1797780040.9459262,
-    "https://www.atlanticcouncil.org/?p=967020": 1797780040.9459262,
-    "title:Lipsky quoted in Reuters on the US-China trade truce and if they can push it past early winter": 1797780040.9459262,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-the-schwab-network-on-the-why-the-g20-is-a-wake-up-call": 1797780040.9459944,
-    "https://www.atlanticcouncil.org/?p=966986": 1797780040.9459944,
-    "title:Chhangani interviewed on the Schwab Network on the why the G20 is a wake-up call": 1797780040.9459944,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-in-al-jazeera-on-chinas-economic-leverage-over-the-us-through-export-controls": 1797780040.946037,
-    "https://www.atlanticcouncil.org/?p=966984": 1797780040.946037,
-    "title:Lichfield quoted in Al Jazeera on China’s economic leverage over the US through export controls": 1797780040.946037,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-wall-street-journal-on-the-waning-power-left-in-trumps-presidency": 1797780040.946075,
-    "https://www.atlanticcouncil.org/?p=966976": 1797780040.946075,
-    "title:Lipsky quoted in Wall Street Journal on the waning power left in Trump’s presidency": 1797780040.946075,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-wall-street-journal-on-world-leaders-pushing-back-against-trump-tariffs": 1797780040.9461107,
-    "https://www.atlanticcouncil.org/?p=966972": 1797780040.9461107,
-    "title:Lipsky quoted in Wall Street Journal on world leaders pushing back against Trump tariffs": 1797780040.9461107,
-    "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion": 1797780041.336793,
-    "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/": 1797780041.336793,
-    "title:Mightier than the sword: The EU’s legal armoury against US tech coercion": 1797780041.336793,
-    "https://www.cna.com.tw/news/acn/202612180346.aspx": 1797780041.4528546,
-    "CNA/2026-12-18/202612180346": 1797780041.4528546,
-    "title:沙丘3電影服裝靈感來自達賴喇嘛 中國試映場取消": 1797780041.4528546,
     "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space": 1797781257.649147,
     "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/": 1797781257.649147,
     "title:In a Taiwan War, Would China Strike First in Space?": 1797781257.649147,
@@ -1762,7 +1738,16 @@
     "title:Trick’s fellowship announcement highlighted in Politico’s Jobs Report": 1798038157.034374,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-voice-of-america-about-russias-military-economy-and-budget": 1798038157.034571,
     "https://www.atlanticcouncil.org/?p=964726": 1798038157.034571,
-    "title:Lichfield interviewed on Voice of America about Russia’s military economy and budget": 1798038157.034571
+    "title:Lichfield interviewed on Voice of America about Russia’s military economy and budget": 1798038157.034571,
+    "https://www.cna.com.tw/news/acn/202612230362.aspx": 1798039236.8691785,
+    "CNA/2026-12-23/202612230362": 1798039236.8691785,
+    "title:中共高官接連被雙開 私看有嚴重政治問題書籍引熱議": 1798039236.8691785,
+    "https://www.cna.com.tw/news/acn/202612230355.aspx": 1798039255.0815554,
+    "CNA/2026-12-23/202612230355": 1798039255.0815554,
+    "title:國台辦聲稱中華民國已被取代 陸委會：不存在取代或繼承關係": 1798039255.0815554,
+    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization": 1798039274.190004,
+    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/": 1798039274.190004,
+    "title:China’s Test an Escalation in Space Weaponization": 1798039274.190004
   },
   "events": [
     {
@@ -2044,6 +2029,14 @@
     {
       "key": "芬坎蒂尼數位造船",
       "timestamp": 1798038148.0319953
+    },
+    {
+      "key": "中共高官雙開整肅",
+      "timestamp": 1798039247.0810065
+    },
+    {
+      "key": "兩岸政權主權爭端",
+      "timestamp": 1798039265.9490776
     }
   ]
 }
