@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway": 1797788436.3448486,
-    "https://news.usni.org/?p=127226": 1797788436.3448486,
-    "title:Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway": 1797788436.3448486,
-    "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span": 1797788437.8647234,
-    "https://www.twz.com/?p=6617712": 1797788437.8647234,
-    "title:Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span": 1797788437.8647234,
-    "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator": 1797788441.1908526,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/": 1797788441.1908526,
-    "title:President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator": 1797788441.1908526,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/bolivias-prosperity-proved-fragile": 1797789671.6299646,
-    "https://www.atlanticcouncil.org/?p=966653": 1797789671.6299646,
-    "title:Bolivia’s prosperity proved fragile": 1797789671.6299646,
-    "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners": 1797789674.2432158,
-    "https://one.sightlinemg.com/defensenews/?p=89096": 1797789674.2432158,
-    "title:Ukraine unveils rifle sight that lets soldiers see around corners": 1797789674.2432158,
-    "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show": 1797789674.429536,
-    "https://news.usni.org/?p=127185": 1797789674.429536,
-    "title:PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show": 1797789674.429536,
     "https://www.atlanticcouncil.org/dispatches/sports-teams-are-becoming-venture-capitalists-and-reshaping-sports-diplomacy": 1797792054.4264297,
     "https://www.atlanticcouncil.org/?p=966241": 1797792054.4264297,
     "title:Sports teams are becoming venture capitalists and reshaping sports diplomacy": 1797792054.4264297,
@@ -1793,7 +1775,10 @@
     "title:Can Lebanon’s government disarm Hezbollah? Street clashes show it won’t be easy.": 1798046447.7315843,
     "https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons": 1798046448.2613826,
     "https://www.twz.com/?p=6616811": 1798046448.2613826,
-    "title:Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons": 1798046448.2613826
+    "title:Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons": 1798046448.2613826,
+    "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights": 1798048866.28738,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/": 1798048866.28738,
+    "title:The US military just released a new counter-drone handbook. Here are the highlights.": 1798048866.28738
   },
   "events": [
     {
@@ -2091,6 +2076,10 @@
     {
       "key": "FCAS戰機計畫終止",
       "timestamp": 1798045275.7957406
+    },
+    {
+      "key": "美軍反無人機手冊",
+      "timestamp": 1798048909.7988722
     }
   ]
 }
