@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war": 1797756054.2009575,
-    "https://warontherocks.com/?p=49092": 1797756054.2009575,
-    "title:North Korea’s Emerging Drone-Enabled Way of War": 1797756054.2009575,
-    "https://www.youtube.com/shorts/aA04_Al6dv4": 1797756055.9680555,
-    "yt:video:aA04_Al6dv4": 1797756055.9680555,
-    "title:護理人員薪資差 給留任獎金仍照走?!｜ 公共電視 - 尖鋒對話": 1797756055.9680555,
-    "https://www.youtube.com/shorts/PKePDCS3PFY": 1797757252.533607,
-    "yt:video:PKePDCS3PFY": 1797757252.533607,
-    "title:白色巨塔護理師血汗 逾五成萌離職念頭｜ 公共電視 - 尖鋒對話": 1797757252.533607,
-    "https://www.youtube.com/shorts/up5YNxijk9A": 1797757254.8691316,
-    "yt:video:up5YNxijk9A": 1797757254.8691316,
-    "title:Has China’s Philippine Strategy Failed? | Taiwan Talks #shorts": 1797757254.8691316,
-    "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation": 1797757255.3523233,
-    "https://warontherocks.com/?p=49065": 1797757255.3523233,
-    "title:Europe’s Glue: NATO 3.0 and the Risk of Fragmentation": 1797757255.3523233,
     "https://www.youtube.com/shorts/h4Nk8rK08KQ": 1797763244.3134706,
     "yt:video:h4Nk8rK08KQ": 1797763244.3134706,
     "title:Japanese Scholar: Type 25 Missiles Meant to Defend Taiwan | Taiwan Talks #shorts": 1797763244.3134706,
@@ -1788,7 +1773,16 @@
     "title:2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters": 1798015240.7041724,
     "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint": 1798015240.7074804,
     "https://warontherocks.com/?p=49101": 1798015240.7074804,
-    "title:An Assessment of the U.S. Army’s New Warfighting Blueprint": 1798015240.7074804
+    "title:An Assessment of the U.S. Army’s New Warfighting Blueprint": 1798015240.7074804,
+    "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine": 1798016458.951366,
+    "1135973": 1798016458.951366,
+    "title:What If Europe Abandons Ukraine?": 1798016458.951366,
+    "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together": 1798016459.1844282,
+    "https://warontherocks.com/?p=49148": 1798016459.1844282,
+    "title:The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?": 1798016459.1844282,
+    "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter": 1798016461.3231184,
+    "https://www.navalnews.com/?p=95410": 1798016461.3231184,
+    "title:Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter": 1798016461.3231184
   },
   "events": [
     {
@@ -2018,6 +2012,10 @@
     {
       "key": "華盛頓特倫頓戰役",
       "timestamp": 1798012898.2222004
+    },
+    {
+      "key": "意購第六艘掃雷艦",
+      "timestamp": 1798016475.0178835
     }
   ]
 }
