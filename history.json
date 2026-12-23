@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612200089.aspx": 1797754854.8843982,
-    "CNA/2026-12-20/202612200089": 1797754854.8843982,
-    "title:澳門主權移交27年 港澳特首同日赴北京述職": 1797754854.8843982,
     "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war": 1797756054.2009575,
     "https://warontherocks.com/?p=49092": 1797756054.2009575,
     "title:North Korea’s Emerging Drone-Enabled Way of War": 1797756054.2009575,
@@ -1785,13 +1782,15 @@
     "title:微軟執行長示警AI助長網攻 籲開發低成本資安防護工具": 1798012912.004846,
     "https://www.cna.com.tw/news/ait/202612180192.aspx": 1798014044.0071266,
     "CNA/2026-12-18/202612180192": 1798014044.0071266,
-    "title:路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅": 1798014044.0071266
+    "title:路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅": 1798014044.0071266,
+    "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters": 1798015240.7041724,
+    "https://warontherocks.com/?p=49224": 1798015240.7041724,
+    "title:2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters": 1798015240.7041724,
+    "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint": 1798015240.7074804,
+    "https://warontherocks.com/?p=49101": 1798015240.7074804,
+    "title:An Assessment of the U.S. Army’s New Warfighting Blueprint": 1798015240.7074804
   },
   "events": [
-    {
-      "key": "港澳特首北京述職",
-      "timestamp": 1797754857.1808274
-    },
     {
       "key": "印度海軍服役反潛與潛水支援艦",
       "timestamp": 1797771661.630098
