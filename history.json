@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways": 1797768076.6916852,
-    "title:Are the Fed and the ECB diverging in worrisome ways?": 1797768076.6916852,
-    "https://www.youtube.com/shorts/W0JO8aOsNb0": 1797768077.5782695,
-    "yt:video:W0JO8aOsNb0": 1797768077.5782695,
-    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1797768077.5782695,
     "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft": 1797771660.2027757,
     "https://www.navalnews.com/?p=95250": 1797771660.2027757,
     "title:Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft": 1797771660.2027757,
@@ -1798,7 +1793,16 @@
     "title:What if the AI boom is a bubble and it bursts?": 1798027259.2715278,
     "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power": 1798027264.5112524,
     "https://www.atlanticcouncil.org/?p=966160": 1798027264.5112524,
-    "title:Algeria, the reluctant middle power": 1798027264.5112524
+    "title:Algeria, the reluctant middle power": 1798027264.5112524,
+    "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river": 1798028440.908633,
+    "https://www.navalnews.com/?p=95399": 1798028440.908633,
+    "title:First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River": 1798028440.908633,
+    "https://www.cna.com.tw/news/acn/202612230320.aspx": 1798028463.4200466,
+    "CNA/2026-12-23/202612230320": 1798028463.4200466,
+    "title:持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查": 1798028463.4200466,
+    "https://www.cna.com.tw/news/acn/202612230317.aspx": 1798028473.1019871,
+    "CNA/2026-12-23/202612230317": 1798028473.1019871,
+    "title:北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險": 1798028473.1019871
   },
   "events": [
     {
@@ -2048,6 +2052,18 @@
     {
       "key": "中美稀土反制",
       "timestamp": 1798024894.1733944
+    },
+    {
+      "key": "MQ-25A無人機測試",
+      "timestamp": 1798028451.193461
+    },
+    {
+      "key": "退役軍警赴陸風險",
+      "timestamp": 1798028465.1016462
+    },
+    {
+      "key": "北京平潭免稅政策",
+      "timestamp": 1798028478.4666903
     }
   ]
 }
