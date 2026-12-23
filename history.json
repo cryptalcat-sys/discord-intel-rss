@@ -1833,7 +1833,10 @@
     "title:Anthropic修訂Claude章程 以防範AI代理遭濫用": 1798059660.4612255,
     "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba": 1798059664.6476586,
     "https://www.atlanticcouncil.org/?p=968584": 1798059664.6476586,
-    "title:Why Trump can’t count on a Venezuela model for Cuba": 1798059664.6476586
+    "title:Why Trump can’t count on a Venezuela model for Cuba": 1798059664.6476586,
+    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile": 1798066867.5895252,
+    "https://www.defensenews.com/news/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/": 1798066867.5895252,
+    "title:Ukraine takes out first Russian target with homegrown ballistic missile": 1798066867.5895252
   },
   "events": [
     {
@@ -2151,6 +2154,10 @@
     {
       "key": "川普政府對古巴政策",
       "timestamp": 1798059666.0542428
+    },
+    {
+      "key": "烏軍首用國產彈道飛彈",
+      "timestamp": 1798066869.3875203
     }
   ]
 }
