@@ -1,10 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/saturday-features-legal-profession-drama-until-we-meet-again-1987": 1797782451.6261246,
-    "title:林孟皇／跨海而來的紙青蛙：從《再見1987》看台韓威權連動、去殖民正義與「處理過去」的法治借鏡": 1797782451.6261246,
-    "https://www.cna.com.tw/news/acn/202612200165.aspx": 1797782455.9086246,
-    "CNA/2026-12-20/202612200165": 1797782455.9086246,
-    "title:中國大學推出「官方翻牆」 實名看Google學術、維基": 1797782455.9086246,
     "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command": 1797782468.9707441,
     "https://news.usni.org/?p=127277": 1797782468.9707441,
     "title:Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Command": 1797782468.9707441,
@@ -1764,13 +1759,38 @@
     "title:In targeting European overcapacity, the US sends mixed signals": 1798040458.5740716,
     "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion": 1798040460.7465167,
     "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/": 1798040460.7465167,
-    "title:Mightier than the sword: The EU’s legal armoury against US tech coercion": 1798040460.7465167
+    "title:Mightier than the sword: The EU’s legal armoury against US tech coercion": 1798040460.7465167,
+    "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space": 1798041655.423121,
+    "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/": 1798041655.423121,
+    "title:In a Taiwan War, Would China Strike First in Space?": 1798041655.423121,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-chhangani-quoted-in-mid-day-on-the-language-that-disappeared-in-the-doral-declaration": 1798041656.3060696,
+    "https://www.atlanticcouncil.org/?p=967610": 1798041656.3060696,
+    "title:Lipsky and Chhangani quoted in Mid-day on the language that disappeared in the Doral Declaration": 1798041656.3060696,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-us-south-korean-civil-nuclear-alliance": 1798041656.3061018,
+    "https://www.atlanticcouncil.org/?p=966927": 1798041656.3061018,
+    "title:The US-South Korean civil nuclear alliance": 1798041656.3061018,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-joined-bfm-89-9-on-the-proposed-changes-in-the-g20-joint-declaration-on-trade-ai-and-dollar-dominance": 1798041656.3061833,
+    "https://www.atlanticcouncil.org/?p=967494": 1798041656.3061833,
+    "title:Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance": 1798041656.3061833,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-international-on-the-g20-surviving-despite-considerable-tensions": 1798041656.3062112,
+    "https://www.atlanticcouncil.org/?p=967492": 1798041656.3062112,
+    "title:Chhangani quoted in Valor International on the G20 surviving despite considerable tensions": 1798041656.3062112,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-source-of-chinas-global-trade-imbalance": 1798041656.3062894,
+    "https://www.atlanticcouncil.org/?p=967484": 1798041656.3062894,
+    "title:Lipsky quoted in New York Times on the source of China’s global trade imbalance": 1798041656.3062894,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-cited-by-acams-on-hezbollahs-financial-footprint-in-venezuela": 1798041656.306318,
+    "https://www.atlanticcouncil.org/?p=967485": 1798041656.306318,
+    "title:Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela": 1798041656.306318,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-bruegel-on-the-digital-renminbi-and-the-understanding-that-other-countries-will-use-it-in-their-markets": 1798041656.3063452,
+    "https://www.atlanticcouncil.org/?p=967230": 1798041656.3063452,
+    "title:Chhangani cited in Bruegel on the digital renminbi and the understanding that other countries will use it in their markets": 1798041656.3063452,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce": 1798041656.3063743,
+    "https://www.atlanticcouncil.org/?p=967226": 1798041656.3063743,
+    "title:Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce": 1798041656.3063743,
+    "https://www.twreporter.org/a/bookreview-the-reporter-file-006": 1798041665.09372,
+    "title:直到閃閃發光的那天到來為止": 1798041665.09372
   },
   "events": [
-    {
-      "key": "中國高校官方解禁翻牆",
-      "timestamp": 1797782460.3206723
-    },
     {
       "key": "中國商務部促消費政策",
       "timestamp": 1797824453.434147
