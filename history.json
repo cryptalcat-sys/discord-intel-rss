@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement": 1797784856.2477837,
-    "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/": 1797784856.2477837,
-    "title:Licence to trade: Why bureaucracy could hobble the EU-India agreement": 1797784856.2477837,
-    "https://www.twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator": 1797784862.8778956,
-    "https://www.twz.com/?p=6615904": 1797784862.8778956,
-    "title:The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator": 1797784862.8778956,
     "https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons": 1797786068.7443,
     "https://www.twz.com/?p=6616811": 1797786068.7443,
     "title:Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons": 1797786068.7443,
@@ -1771,7 +1765,26 @@
     "https://www.twreporter.org/a/bookreview-the-reporter-file-006": 1798041665.09372,
     "title:直到閃閃發光的那天到來為止": 1798041665.09372,
     "https://www.twreporter.org/a/saturday-features-legal-profession-drama-until-we-meet-again-1987": 1798042846.8952968,
-    "title:林孟皇／跨海而來的紙青蛙：從《再見1987》看台韓威權連動、去殖民正義與「處理過去」的法治借鏡": 1798042846.8952968
+    "title:林孟皇／跨海而來的紙青蛙：從《再見1987》看台韓威權連動、去殖民正義與「處理過去」的法治借鏡": 1798042846.8952968,
+    "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel": 1798044040.609547,
+    "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/": 1798044040.609547,
+    "title:Hold the applause: How Europeans should approach Eisenkot’s government in Israel": 1798044040.609547,
+    "https://www.lowyinstitute.org/the-interpreter/the-customs-clue-to-china-s-opaque-foreign-aid-delivery": 1798044041.8686635,
+    "title:The customs clue to China’s opaque foreign aid delivery": 1798044041.8686635,
+    "https://www.twreporter.org/a/hello-world-2026-12-16": 1798044042.6220844,
+    "title:困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義": 1798044042.6220844,
+    "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command": 1798044044.8694477,
+    "https://news.usni.org/?p=127277": 1798044044.8694477,
+    "title:Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Command": 1798044044.8694477,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine": 1798044045.2350273,
+    "https://www.atlanticcouncil.org/?p=966817": 1798044045.2350273,
+    "title:Western leaders must overcome their fear of Russian defeat in Ukraine": 1798044045.2350273,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu": 1798044045.2355037,
+    "https://www.atlanticcouncil.org/?p=966449": 1798044045.2355037,
+    "title:Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu": 1798044045.2355037,
+    "https://www.youtube.com/shorts/TJBdtv-oeaI": 1798044045.542194,
+    "yt:video:TJBdtv-oeaI": 1798044045.542194,
+    "title:Why Disorder Suits China | The High Top": 1798044045.542194
   },
   "events": [
     {
@@ -2061,6 +2074,10 @@
     {
       "key": "中俄伊朗地緣博弈",
       "timestamp": 1798040450.5492036
+    },
+    {
+      "key": "美中秩序博弈",
+      "timestamp": 1798044064.8996696
     }
   ]
 }
