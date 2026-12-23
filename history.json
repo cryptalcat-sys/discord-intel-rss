@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612180192.aspx": 1797753655.0177307,
-    "CNA/2026-12-18/202612180192": 1797753655.0177307,
-    "title:路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅": 1797753655.0177307,
     "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron": 1797754606.0048523,
     "https://www.navalnews.com/?p=95044": 1797754606.0048523,
     "title:French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron": 1797754606.0048523,
@@ -1767,7 +1764,28 @@
     "title:The World Is Re-Risking": 1798011646.135783,
     "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing": 1798011646.1358178,
     "1135871": 1798011646.1358178,
-    "title:After Populist Economics": 1798011646.1358178
+    "title:After Populist Economics": 1798011646.1358178,
+    "https://www.youtube.com/shorts/6n7nRP6ok0c": 1798012858.6868424,
+    "yt:video:6n7nRP6ok0c": 1798012858.6868424,
+    "title:Why China Wants to Keep Japan Out of a Taiwan Conflict | Taiwan Talks #shorts": 1798012858.6868424,
+    "https://www.youtube.com/shorts/cOmqWPYKhHc": 1798012858.6868978,
+    "yt:video:cOmqWPYKhHc": 1798012858.6868978,
+    "title:Ex-Pentagon Official: China Is Playing Catch-Up in Space | Taiwan Talks #shorts": 1798012858.6868978,
+    "https://www.youtube.com/shorts/F9AR3t1jKBc": 1798012858.687092,
+    "yt:video:F9AR3t1jKBc": 1798012858.687092,
+    "title:How Japan and Australia Could Help the Philippines Keep Watch at Sea | Taiwan Talks #shorts": 1798012858.687092,
+    "https://www.youtube.com/shorts/y2VlxHzIST8": 1798012858.6872494,
+    "yt:video:y2VlxHzIST8": 1798012858.6872494,
+    "title:Expert: China Pressuring the Philippines on Multiple Fronts | Taiwan Talks #shorts": 1798012858.6872494,
+    "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4": 1798012859.5613017,
+    "https://warontherocks.com/?p=49121": 1798012859.5613017,
+    "title:The First U.S. Army Christmas: Washington and the Hessians": 1798012859.5613017,
+    "https://www.youtube.com/shorts/zmxOd-o5hmg": 1798012908.7389994,
+    "yt:video:zmxOd-o5hmg": 1798012908.7389994,
+    "title:調查小組身分惹議 如何兼顧透明.公平｜ 公共電視 - 尖鋒對話": 1798012908.7389994,
+    "https://www.cna.com.tw/news/ait/202612210172.aspx": 1798012912.004846,
+    "CNA/2026-12-21/202612210172": 1798012912.004846,
+    "title:微軟執行長示警AI助長網攻 籲開發低成本資安防護工具": 1798012912.004846
   },
   "events": [
     {
@@ -1997,6 +2015,10 @@
     {
       "key": "中國科技企業虛假宣傳",
       "timestamp": 1798010470.4209776
+    },
+    {
+      "key": "華盛頓特倫頓戰役",
+      "timestamp": 1798012898.2222004
     }
   ]
 }
