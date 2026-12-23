@@ -1,30 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/dispatches/sports-teams-are-becoming-venture-capitalists-and-reshaping-sports-diplomacy": 1797792054.4264297,
-    "https://www.atlanticcouncil.org/?p=966241": 1797792054.4264297,
-    "title:Sports teams are becoming venture capitalists and reshaping sports diplomacy": 1797792054.4264297,
-    "https://www.atlanticcouncil.org/commentary/braw-in-the-irish-times-on-irelands-vulnerability-to-undersea-war": 1797792054.4270096,
-    "https://www.atlanticcouncil.org/?p=966569": 1797792054.4270096,
-    "title:Braw in The Irish Times on Ireland’s vulnerability to undersea war": 1797792054.4270096,
-    "https://www.atlanticcouncil.org/commentary/braw-in-the-scotsman-on-scotlands-undersea-defenses": 1797792054.4271538,
-    "https://www.atlanticcouncil.org/?p=966570": 1797792054.4271538,
-    "title:Braw in The Scotsman on Scotland’s undersea defenses": 1797792054.4271538,
-    "https://www.atlanticcouncil.org/news/transcripts/us-senator-chris-coons-fixing-trade-relationships-with-allies-is-the-first-job-for-the-new-congress": 1797792054.427185,
-    "https://www.atlanticcouncil.org/?p=966153": 1797792054.427185,
-    "title:US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress": 1797792054.427185,
-    "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence": 1797792057.4900045,
-    "https://www.twz.com/?p=6615569": 1797792057.4900045,
-    "title:Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence": 1797792057.4900045,
-    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1797792058.7659907,
-    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1797792058.7659907,
-    "title:China Wants to Build the JF-17 of the Stealth Age": 1797792058.7659907,
-    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami": 1797792059.329613,
-    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/": 1797792059.329613,
-    "title:Shock treatment: What Europeans should tell Xi in Miami": 1797792059.329613,
-    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1797792061.547514,
-    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1797792061.547514,
-    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1797792061.5476665,
-    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1797792061.5476665,
     "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development": 1797792422.133413,
     "https://www.twz.com/?p=6616443": 1797792422.133413,
     "title:MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development": 1797792422.133413,
@@ -1790,7 +1765,13 @@
     "title:Bolivia’s prosperity proved fragile": 1798050041.343822,
     "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway": 1798050045.7257192,
     "https://news.usni.org/?p=127226": 1798050045.7257192,
-    "title:Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway": 1798050045.7257192
+    "title:Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway": 1798050045.7257192,
+    "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war": 1798051245.3723848,
+    "https://warontherocks.com/?p=49180": 1798051245.3723848,
+    "title:A Conversation with Cameron Stanley on AI and the Next Generation of War": 1798051245.3723848,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans": 1798051247.4631386,
+    "https://www.atlanticcouncil.org/?p=968333": 1798051247.4631386,
+    "title:The next EU budget should bring gradual EU integration to the Western Balkans": 1798051247.4631386
   },
   "events": [
     {
@@ -2092,6 +2073,10 @@
     {
       "key": "美軍反無人機手冊",
       "timestamp": 1798048909.7988722
+    },
+    {
+      "key": "歐盟擴大西巴爾幹",
+      "timestamp": 1798051249.1603212
     }
   ]
 }
