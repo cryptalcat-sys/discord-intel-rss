@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal": 1797776435.6977298,
-    "https://breakingdefense.com/?p=104287": 1797776435.6977298,
-    "title:Brazil to buy 16 more Gripens in $2.1B deal": 1797776435.6977298,
-    "https://www.youtube.com/shorts/aZ9tZTvy-jw": 1797776438.4673364,
-    "yt:video:aZ9tZTvy-jw": 1797776438.4673364,
-    "title:Is South Korea Resilient to Adversarial Capital?": 1797776438.4673364,
     "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit": 1797777381.0983412,
     "title:Without AI Boom a Much Smaller Trade Deficit": 1797777381.0983412,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-voice-of-america-about-russias-military-economy-and-budget": 1797777385.5583534,
@@ -1800,7 +1794,10 @@
     "title:台青冰雪季活動北京登場 聚焦「首來族」": 1798034469.0123343,
     "https://www.youtube.com/shorts/-X9yzJ1PO6I": 1798034489.0741,
     "yt:video:-X9yzJ1PO6I": 1798034489.0741,
-    "title:Is China Winning Without Fighting? | The High Top": 1798034489.0741
+    "title:Is China Winning Without Fighting? | The High Top": 1798034489.0741,
+    "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness": 1798035649.451683,
+    "https://news.usni.org/?p=127432": 1798035649.451683,
+    "title:Report: Assessment of Senior Service College Effectiveness": 1798035649.451683
   },
   "events": [
     {
@@ -2062,6 +2059,10 @@
     {
       "key": "台青北京冰雪季交流",
       "timestamp": 1798034480.7951186
+    },
+    {
+      "key": "美軍高級學院評估",
+      "timestamp": 1798035656.4913092
     }
   ]
 }
