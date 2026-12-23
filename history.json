@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program": 1797775254.0838275,
-    "https://breakingdefense.com/?p=104280": 1797775254.0838275,
-    "title:TOTE Services taps Fincantieri as lead shipyard for LSM program": 1797775254.0838275,
-    "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates": 1797775255.11919,
-    "https://www.navalnews.com/?p=95137": 1797775255.11919,
-    "title:BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates": 1797775255.11919,
-    "https://www.cna.com.tw/news/acn/202612200145.aspx": 1797775255.437052,
-    "CNA/2026-12-20/202612200145": 1797775255.437052,
-    "title:中國國家文物局前副局長胡冰被調查 卸任已4年半": 1797775255.437052,
     "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal": 1797776435.6977298,
     "https://breakingdefense.com/?p=104287": 1797776435.6977298,
     "title:Brazil to buy 16 more Gripens in $2.1B deal": 1797776435.6977298,
@@ -1797,13 +1788,21 @@
     "https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways": 1798029661.255501,
     "title:Are the Fed and the ECB diverging in worrisome ways?": 1798029661.255501,
     "https://www.piie.com/blogs/realtime-economics/2026/piies-most-read-pieces-2026": 1798033237.3664982,
-    "title:PIIE's most read pieces of 2026": 1798033237.3664982
+    "title:PIIE's most read pieces of 2026": 1798033237.3664982,
+    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1798034465.522594,
+    "https://warontherocks.com/?p=48709": 1798034465.522594,
+    "title:Battlefield Power Is Running Short": 1798034465.522594,
+    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1798034465.5226305,
+    "https://warontherocks.com/?p=48759": 1798034465.5226305,
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1798034465.5226305,
+    "https://www.cna.com.tw/news/acn/202612230331.aspx": 1798034469.0123343,
+    "CNA/2026-12-23/202612230331": 1798034469.0123343,
+    "title:台青冰雪季活動北京登場 聚焦「首來族」": 1798034469.0123343,
+    "https://www.youtube.com/shorts/-X9yzJ1PO6I": 1798034489.0741,
+    "yt:video:-X9yzJ1PO6I": 1798034489.0741,
+    "title:Is China Winning Without Fighting? | The High Top": 1798034489.0741
   },
   "events": [
-    {
-      "key": "中國文旅系統反腐",
-      "timestamp": 1797775258.0354462
-    },
     {
       "key": "中國高校官方解禁翻牆",
       "timestamp": 1797782460.3206723
@@ -2059,6 +2058,10 @@
     {
       "key": "PIIE年度經濟洞察",
       "timestamp": 1798033276.4638515
+    },
+    {
+      "key": "台青北京冰雪季交流",
+      "timestamp": 1798034480.7951186
     }
   ]
 }
