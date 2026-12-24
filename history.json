@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china": 1797864044.9471667,
-    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": 1797864044.9471667,
-    "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1797864044.9471667,
-    "https://ecfr.eu/article/where-does-the-afd-go-next": 1797864044.9474082,
-    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1797864044.9474082,
-    "title:Where does the AfD go next?": 1797864044.9474082,
-    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1797864045.3941877,
-    "https://warontherocks.com/?p=48614": 1797864045.3941877,
-    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1797864045.3941877,
-    "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines": 1797864045.6027412,
-    "https://one.sightlinemg.com/defensenews/?p=89095": 1797864045.6027412,
-    "title:Pentagon investigates housing concerns | MOAA Headlines": 1797864045.6027412,
     "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26": 1797864055.032687,
     "https://one.sightlinemg.com/defensenews/?p=89091": 1797864055.032687,
     "title:A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26": 1797864055.032687,
@@ -1767,17 +1755,20 @@
     "title:Benefit 1: Trade that flows more freely": 1798122044.7316442,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals": 1798122044.7317176,
     "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals/": 1798122044.7317176,
-    "title:Benefit 3: Minerals and megawatts Europe can count on": 1798122044.7317176
+    "title:Benefit 3: Minerals and megawatts Europe can count on": 1798122044.7317176,
+    "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss": 1798123239.7709444,
+    "https://breakingdefense.com/?p=104194": 1798123239.7709444,
+    "title:Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss": 1798123239.7709444,
+    "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review": 1798123239.7710006,
+    "https://breakingdefense.com/?p=102669": 1798123239.7710006,
+    "title:Five stories that shaped naval discourse: 2026 in review": 1798123239.7710006,
+    "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam": 1798123240.2413805,
+    "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1798123240.2413805,
+    "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1798123242.6204023,
+    "https://news.usni.org/?p=127378": 1798123242.6204023,
+    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1798123242.6204023
   },
   "events": [
-    {
-      "key": "2026海軍戰略回顧",
-      "timestamp": 1797862857.634206
-    },
-    {
-      "key": "美軍營舍維護與法律訴訟",
-      "timestamp": 1797864047.0320039
-    },
     {
       "key": "美軍無人機研發",
       "timestamp": 1797864063.8136985
