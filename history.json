@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26": 1797864055.032687,
-    "https://one.sightlinemg.com/defensenews/?p=89091": 1797864055.032687,
-    "title:A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26": 1797864055.032687,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1797865276.6948671,
     "https://www.atlanticcouncil.org/?p=966391": 1797865276.6948671,
     "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1797865276.6948671,
@@ -1766,13 +1763,18 @@
     "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1798123240.2413805,
     "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1798123242.6204023,
     "https://news.usni.org/?p=127378": 1798123242.6204023,
-    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1798123242.6204023
+    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1798123242.6204023,
+    "https://warontherocks.com/cogs-of-war/the-contract-was-the-easy-part-how-accelerator-day-put-the-pentagon-on-the-clock": 1798124453.396609,
+    "https://warontherocks.com/?p=48614": 1798124453.396609,
+    "title:The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock": 1798124453.396609,
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china": 1798124460.5054262,
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": 1798124460.5054262,
+    "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1798124460.5054262,
+    "https://ecfr.eu/article/where-does-the-afd-go-next": 1798124460.5056763,
+    "https://ecfr.eu/article/where-does-the-afd-go-next/": 1798124460.5056763,
+    "title:Where does the AfD go next?": 1798124460.5056763
   },
   "events": [
-    {
-      "key": "美軍無人機研發",
-      "timestamp": 1797864063.8136985
-    },
     {
       "key": "美特種部隊無人艇",
       "timestamp": 1797867654.2022345
