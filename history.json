@@ -1,36 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/commentary/speeches-papers/2026/further-reflections-25th-anniversary-chinas-accession-wto": 1797855650.369071,
-    "title:Further reflections on the 25th anniversary of China’s accession to the WTO": 1797855650.369071,
-    "https://www.piie.com/research/piie-charts/2026/chinas-social-safety-net-has-expanded-2010-large-gaps-remain": 1797855650.3691103,
-    "title:China’s social safety net has expanded since 2010, but large gaps remain": 1797855650.3691103,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport": 1797856842.4066775,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport/": 1797856842.4066775,
-    "title:Benefit 2: More resilient transport networks": 1797856842.4066775,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade": 1797856842.406707,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade/": 1797856842.406707,
-    "title:Benefit 1: Trade that flows more freely": 1797856842.406707,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals": 1797856842.4067338,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals/": 1797856842.4067338,
-    "title:Benefit 3: Minerals and megawatts Europe can count on": 1797856842.4067338,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/scorecard": 1797856842.4067826,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/scorecard/": 1797856842.4067826,
-    "title:A scorecard for the neighbourhood": 1797856842.4067826,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry": 1797856842.4068081,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/industry/": 1797856842.4068081,
-    "title:Benefit 4: A sturdier industrial base": 1797856842.4068081,
-    "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear": 1797858064.8501039,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/": 1797858064.8501039,
-    "title:Pentagon embraces generative AI but results remain unclear, review says": 1797858064.8501039,
-    "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north": 1797859261.6012661,
-    "https://one.sightlinemg.com/defensenews/?p=89058": 1797859261.6012661,
-    "title:South Korea bets big on unmanned weaponry in standoff with the North": 1797859261.6012661,
-    "https://www.cna.com.tw/news/acn/202612210289.aspx": 1797861656.777623,
-    "CNA/2026-12-21/202612210289": 1797861656.777623,
-    "title:中國稀土磁鐵11月出口 對美月增2成、對日大減3成": 1797861656.777623,
-    "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida": 1797861669.3225188,
-    "https://www.navalnews.com/?p=95158": 1797861669.3225188,
-    "title:Kraken Opens First U.S. Manufacturing Facility for USV Production": 1797861669.3225188,
     "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797861689.3834798,
     "1135942": 1797861689.3834798,
     "title:China’s Hidden Cyber Risk": 1797861689.3834798,
@@ -1795,17 +1764,12 @@
     "title:Rage bait: How information warfare is undermining peace efforts in Africa": 1798114847.103486,
     "https://ecfr.eu/podcasts/episode/indias-turn-to-europe": 1798114847.103568,
     "https://ecfr.eu/podcasts/episode/indias-turn-to-europe/": 1798114847.103568,
-    "title:India’s turn to Europe": 1798114847.103568
+    "title:India’s turn to Europe": 1798114847.103568,
+    "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review": 1798120865.538812,
+    "https://breakingdefense.com/?p=102125": 1798120865.538812,
+    "title:A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review": 1798120865.538812
   },
   "events": [
-    {
-      "key": "五角大廈生成式AI評估",
-      "timestamp": 1797858104.55456
-    },
-    {
-      "key": "中美日稀土出口博弈",
-      "timestamp": 1797861658.9142618
-    },
     {
       "key": "美無人艇產能擴充",
       "timestamp": 1797861676.4713643
