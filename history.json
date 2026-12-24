@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology": 1797847264.7666757,
-    "https://warontherocks.com/?p=48971": 1797847264.7666757,
-    "title:How the Pentagon Opened Its Doors to Commercial Technology": 1797847264.7666757,
-    "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1797847264.7667487,
-    "https://warontherocks.com/?p=48932": 1797847264.7667487,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1797847264.7667487,
     "https://www.bruegel.org/node/12486": 1797853262.7995982,
     "12486 at https://www.bruegel.org": 1797853262.7995982,
     "title:Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka": 1797853262.7995982,
@@ -1792,7 +1786,13 @@
     "1135962": 1798106455.1005304,
     "title:Only AI Can Govern AI": 1798106455.1005304,
     "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1798106457.21615,
-    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1798106457.21615
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1798106457.21615,
+    "https://www.cna.com.tw/news/acn/202612240265.aspx": 1798107663.6922357,
+    "CNA/2026-12-24/202612240265": 1798107663.6922357,
+    "title:廈門翔安機場將啟用 陸委會：兩邊有需求就會談": 1798107663.6922357,
+    "https://www.cna.com.tw/news/acn/202612240258.aspx": 1798107687.8335562,
+    "CNA/2026-12-24/202612240258": 1798107687.8335562,
+    "title:陸委會：一國兩制是無法兌現的承諾": 1798107687.8335562
   },
   "events": [
     {
@@ -2106,6 +2106,14 @@
     {
       "key": "美日防衛合作升級",
       "timestamp": 1798099258.2600594
+    },
+    {
+      "key": "廈門機場啟用",
+      "timestamp": 1798107679.8331623
+    },
+    {
+      "key": "兩岸統一與一國兩制博弈",
+      "timestamp": 1798107689.4654467
     }
   ]
 }
