@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended": 1797888069.9232697,
-    "https://www.twz.com/?p=6618344": 1797888069.9232697,
-    "title:Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended": 1797888069.9232697,
-    "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones": 1797888090.033574,
-    "https://news.usni.org/?p=127157": 1797888090.033574,
-    "title:Taiwan’s Air Force Commissions First Batch of MQ-9 Drones": 1797888090.033574,
-    "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability": 1797888090.759634,
-    "https://www.navalnews.com/?p=95333": 1797888090.759634,
-    "title:Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability": 1797888090.759634,
-    "https://breakingdefense.com/2026/12/when-high-density-edge-computing-requires-a-different-thermal-management-approach": 1797889237.668385,
-    "https://breakingdefense.com/?p=104315": 1797889237.668385,
-    "title:When high-density edge computing requires a different thermal-management approach": 1797889237.668385,
-    "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase": 1797889243.9171991,
-    "https://www.atlanticcouncil.org/?p=968071": 1797889243.9171991,
-    "title:Europe’s phase-out of Russian gas enters its final and toughest phase": 1797889243.9171991,
     "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment": 1797890461.6622808,
     "https://www.twz.com/?p=6617600": 1797890461.6622808,
     "title:Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment": 1797890461.6622808,
@@ -1767,21 +1752,24 @@
     "title:Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge": 1798142462.467063,
     "https://www.atlanticcouncil.org/commentary/braw-in-foreign-policy-on-a-near-sabotage-attempt-by-the-russian-shadow-fleet": 1798147255.791094,
     "https://www.atlanticcouncil.org/?p=968329": 1798147255.791094,
-    "title:Braw in Foreign Policy on a near sabotage attempt by the Russian shadow fleet": 1798147255.791094
+    "title:Braw in Foreign Policy on a near sabotage attempt by the Russian shadow fleet": 1798147255.791094,
+    "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review": 1798148459.853101,
+    "https://breakingdefense.com/?p=102206": 1798148459.853101,
+    "title:Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review": 1798148459.853101,
+    "https://www.atlanticcouncil.org/blogs/econographics/why-congress-should-approve-the-imf-quota-increase": 1798148460.0247767,
+    "https://www.atlanticcouncil.org/?p=967879": 1798148460.0247767,
+    "title:Why Congress should approve the IMF quota increase": 1798148460.0247767,
+    "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks": 1798148461.0602963,
+    "https://warontherocks.com/?p=49156": 1798148461.0602963,
+    "title:2026 Closes with Summits, Ceasefires, and Risks": 1798148461.0602963,
+    "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia": 1798148461.0607173,
+    "https://warontherocks.com/?p=49005": 1798148461.0607173,
+    "title:A Conversation with President Edgars Rinkēvičs of Latvia": 1798148461.0607173,
+    "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test": 1798148465.3587072,
+    "https://news.usni.org/?p=127387": 1798148465.3587072,
+    "title:U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test": 1798148465.3587072
   },
   "events": [
-    {
-      "key": "美航母中東戰鬥部署延長",
-      "timestamp": 1797888080.867468
-    },
-    {
-      "key": "英美造船工業防務合作",
-      "timestamp": 1797888093.089456
-    },
-    {
-      "key": "歐盟俄氣脫鉤",
-      "timestamp": 1797889250.9458299
-    },
     {
       "key": "美軍海軍副作戰部長就職",
       "timestamp": 1797895242.0785875
