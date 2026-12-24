@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol": 1797879666.4485126,
-    "https://news.usni.org/?p=127453": 1797879666.4485126,
-    "title:Chinese Carrier Liaoning Wraps Record-Breaking Patrol": 1797879666.4485126,
     "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy": 1797880837.3794074,
     "https://news.usni.org/?p=127415": 1797880837.3794074,
     "title:Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails": 1797880837.3794074,
@@ -1782,7 +1779,16 @@
     "title:Old story, new characters: The struggle to strengthen Iraq’s central government": 1798136473.7810524,
     "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026": 1798137643.9124527,
     "https://news.usni.org/?p=127438": 1798137643.9124527,
-    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1798137643.9124527
+    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1798137643.9124527,
+    "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall": 1798138859.5863826,
+    "https://www.twz.com/?p=6618434": 1798138859.5863826,
+    "title:B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall": 1798138859.5863826,
+    "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026": 1798138862.9232275,
+    "https://news.usni.org/?p=127393": 1798138862.9232275,
+    "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1798138862.9232275,
+    "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1798138862.9236073,
+    "https://news.usni.org/?p=127296": 1798138862.9236073,
+    "title:USS John Finn Returns to Japan After 11 Months": 1798138862.9236073
   },
   "events": [
     {
