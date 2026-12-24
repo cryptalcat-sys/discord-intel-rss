@@ -1,19 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk": 1797861689.3834798,
-    "1135942": 1797861689.3834798,
-    "title:China’s Hidden Cyber Risk": 1797861689.3834798,
-    "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal": 1797862837.3903108,
-    "https://news.usni.org/?p=127378": 1797862837.3903108,
-    "title:Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal": 1797862837.3903108,
-    "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam": 1797862837.4914198,
-    "title:The US mid-term election and Trump's \"excess capacity\" tariff scam": 1797862837.4914198,
-    "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss": 1797862837.6055715,
-    "https://breakingdefense.com/?p=104194": 1797862837.6055715,
-    "title:Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss": 1797862837.6055715,
-    "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review": 1797862851.0660048,
-    "https://breakingdefense.com/?p=102669": 1797862851.0660048,
-    "title:Five stories that shaped naval discourse: 2026 in review": 1797862851.0660048,
     "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china": 1797864044.9471667,
     "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": 1797864044.9471667,
     "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1797864044.9471667,
@@ -1767,17 +1753,23 @@
     "title:India’s turn to Europe": 1798114847.103568,
     "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review": 1798120865.538812,
     "https://breakingdefense.com/?p=102125": 1798120865.538812,
-    "title:A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review": 1798120865.538812
+    "title:A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review": 1798120865.538812,
+    "https://www.atlanticcouncil.org/content-series/memo-to/memo-to-south-asia-health-officials-on-the-impacts-of-el-nino": 1798122042.259777,
+    "https://www.atlanticcouncil.org/?p=968026": 1798122042.259777,
+    "title:Memo to South Asia health officials: South Asia must begin with a shared dataset linking climate and maternal health to recover faster from the impacts of El Niño": 1798122042.259777,
+    "https://www.piie.com/research/piie-charts/2026/chinas-social-safety-net-has-expanded-2010-large-gaps-remain": 1798122042.4838998,
+    "title:China’s social safety net has expanded since 2010, but large gaps remain": 1798122042.4838998,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport": 1798122044.731567,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport/": 1798122044.731567,
+    "title:Benefit 2: More resilient transport networks": 1798122044.731567,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade": 1798122044.7316442,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade/": 1798122044.7316442,
+    "title:Benefit 1: Trade that flows more freely": 1798122044.7316442,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals": 1798122044.7317176,
+    "https://ecfr.eu/special/the-case-for-a-bigger-eu/energy-and-minerals/": 1798122044.7317176,
+    "title:Benefit 3: Minerals and megawatts Europe can count on": 1798122044.7317176
   },
   "events": [
-    {
-      "key": "美無人艇產能擴充",
-      "timestamp": 1797861676.4713643
-    },
-    {
-      "key": "美參議院批准高階防務人事",
-      "timestamp": 1797862843.065632
-    },
     {
       "key": "2026海軍戰略回顧",
       "timestamp": 1797862857.634206
