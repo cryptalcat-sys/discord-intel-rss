@@ -1,22 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1797865276.6948671,
-    "https://www.atlanticcouncil.org/?p=966391": 1797865276.6948671,
-    "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1797865276.6948671,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-nbc-news-article-quoting-governor-christopher-waller": 1797865276.694926,
-    "https://www.atlanticcouncil.org/?p=966345": 1797865276.694926,
-    "title:Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller": 1797865276.694926,
-    "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review": 1797865276.9235544,
-    "https://breakingdefense.com/?p=103712": 1797865276.9235544,
-    "title:From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review": 1797865276.9235544,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-al-jazeera-on-the-g20-summit-and-the-future-of-us-china-relations": 1797866453.8496284,
-    "https://www.atlanticcouncil.org/?p=966827": 1797866453.8496284,
-    "title:Lichfield interviewed on Al Jazeera on the G20 summit and the future of US-China relations": 1797866453.8496284,
-    "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart": 1797866459.8867419,
-    "title:Are the Fed and the ECB drifting apart?": 1797866459.8867419,
-    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china": 1797866460.7273164,
-    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/": 1797866460.7273164,
-    "title:When hedging fails: How the Iran war weakened Gulf states’ ties with China": 1797866460.7273164,
     "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command": 1797867637.777456,
     "https://news.usni.org/?p=127154": 1797867637.777456,
     "title:Report to Congress on U.S. Southern Command": 1797867637.777456,
@@ -1772,7 +1755,10 @@
     "title:Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China": 1798124460.5054262,
     "https://ecfr.eu/article/where-does-the-afd-go-next": 1798124460.5056763,
     "https://ecfr.eu/article/where-does-the-afd-go-next/": 1798124460.5056763,
-    "title:Where does the AfD go next?": 1798124460.5056763
+    "title:Where does the AfD go next?": 1798124460.5056763,
+    "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels": 1798125643.8094463,
+    "https://news.usni.org/?p=127288": 1798125643.8094463,
+    "title:EU Funds Continental Development for Corvettes, Unmanned Surface Vessels": 1798125643.8094463
   },
   "events": [
     {
@@ -2094,6 +2080,10 @@
     {
       "key": "美晶片法案涉台",
       "timestamp": 1798113730.3908284
+    },
+    {
+      "key": "歐盟護衛艦無人艇研發",
+      "timestamp": 1798125658.4920263
     }
   ]
 }
