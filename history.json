@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy": 1797867662.2025824,
-    "https://www.navalnews.com/?p=95092": 1797867662.2025824,
-    "title:Leidos to Supply More Than 40 Sea Dart UUVs to US Navy": 1797867662.2025824,
     "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership": 1797868864.8942554,
     "https://breakingdefense.com/?p=104342": 1797868864.8942554,
     "title:American Rheinmetall, Port Tampa Bay unveil frigate shipyard partnership": 1797868864.8942554,
@@ -1758,13 +1755,23 @@
     "title:When hedging fails: How the Iran war weakened Gulf states’ ties with China": 1798126849.399006,
     "https://www.cna.com.tw/news/acn/202612240366.aspx": 1798126849.7536144,
     "CNA/2026-12-24/202612240366": 1798126849.7536144,
-    "title:美晶片出口管制 分析：中國DUV製造技術仍遠落後": 1798126849.7536144
+    "title:美晶片出口管制 分析：中國DUV製造技術仍遠落後": 1798126849.7536144,
+    "https://www.piie.com/blogs/realtime-economics/2026/if-markets-turn-france-hard-choices-eurozone": 1798127950.0622528,
+    "title:If markets turn on France: Hard choices for the eurozone": 1798127950.0622528,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-washington-sun-on-the-shift-from-the-precautionary-models-at-previous-summits-on-ai-to-security-and-oversight": 1798127951.1960092,
+    "https://www.atlanticcouncil.org/?p=967216": 1798127951.1960092,
+    "title:Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight": 1798127951.1960092,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-the-washington-sun-on-the-g20-summit-revolving-around-trump": 1798127951.1962898,
+    "https://www.atlanticcouncil.org/?p=966742": 1798127951.1962898,
+    "title:Chhangani quoted in The Washington Sun on the G20 summit revolving around Trump": 1798127951.1962898,
+    "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command": 1798127951.685263,
+    "https://news.usni.org/?p=127154": 1798127951.685263,
+    "title:Report to Congress on U.S. Southern Command": 1798127951.685263,
+    "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units": 1798127953.2362957,
+    "https://one.sightlinemg.com/defensenews/?p=89202": 1798127953.2362957,
+    "title:Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units": 1798127953.2362957
   },
   "events": [
-    {
-      "key": "美海軍無人潛航器採購",
-      "timestamp": 1797867686.51543
-    },
     {
       "key": "美德護衛艦船廠合作",
       "timestamp": 1797868873.5037808
