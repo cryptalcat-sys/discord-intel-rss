@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026": 1797876070.476117,
-    "https://news.usni.org/?p=127438": 1797876070.476117,
-    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1797876070.476117,
-    "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight": 1797877259.5956082,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/": 1797877259.5956082,
-    "title:US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight": 1797877259.5956082,
     "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026": 1797877286.4011197,
     "https://news.usni.org/?p=127393": 1797877286.4011197,
     "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1797877286.4011197,
@@ -1750,17 +1744,53 @@
     "title:Braw on TalkTV on potential cyber attacks in the UK": 1798135263.564004,
     "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago": 1798135263.564102,
     "https://www.atlanticcouncil.org/?p=966768": 1798135263.564102,
-    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1798135263.564102
+    "title:Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.": 1798135263.564102,
+    "https://www.foreignaffairs.com/case-technocommunitarianism": 1798136454.6208441,
+    "1135971": 1798136454.6208441,
+    "title:The Case for Technocommunitarianism": 1798136454.6208441,
+    "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat": 1798136454.689807,
+    "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/": 1798136454.689807,
+    "title:North Korea’s Looming Undersea Threat": 1798136454.689807,
+    "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations": 1798136456.134338,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/": 1798136456.134338,
+    "title:Hegseth authorizes more military flights for ICE deportations": 1798136456.134338,
+    "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves": 1798136466.1368318,
+    "https://warontherocks.com/?p=48893": 1798136466.1368318,
+    "title:Money, Machines, and Malice: The AI Race Against Ourselves": 1798136466.1368318,
+    "https://www.lowyinstitute.org/the-interpreter/australia-will-need-new-aukus-champions-in-a-reshuffled-us-congress": 1798136468.0246189,
+    "title:Australia will need new AUKUS champions in a reshuffled US Congress": 1798136468.0246189,
+    "https://www.bruegel.org/node/12486": 1798136468.6516736,
+    "12486 at https://www.bruegel.org": 1798136468.6516736,
+    "title:Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka": 1798136468.6516736,
+    "https://www.bruegel.org/node/12451": 1798136468.6517348,
+    "12451 at https://www.bruegel.org": 1798136468.6517348,
+    "title:Session 2a: Can the EU's better regulation agenda deliver competitiveness?": 1798136468.6517348,
+    "https://www.bruegel.org/node/12382": 1798136468.6517756,
+    "12382 at https://www.bruegel.org": 1798136468.6517756,
+    "title:Lunch": 1798136468.6517756,
+    "https://www.bruegel.org/node/12381": 1798136468.6518152,
+    "12381 at https://www.bruegel.org": 1798136468.6518152,
+    "title:Session 1b: Global monetary issues": 1798136468.6518152,
+    "https://www.bruegel.org/node/12380": 1798136468.6518528,
+    "12380 at https://www.bruegel.org": 1798136468.6518528,
+    "title:Session 2b: What would make the European Economy secure in 2030?": 1798136468.6518528,
+    "https://www.bruegel.org/node/12379": 1798136468.651888,
+    "12379 at https://www.bruegel.org": 1798136468.651888,
+    "title:Coffee break": 1798136468.651888,
+    "https://www.bruegel.org/node/12377": 1798136468.6519222,
+    "12377 at https://www.bruegel.org": 1798136468.6519222,
+    "title:Session 1a: Europe's digital sovereignty: lessons from China's AI quest": 1798136468.6519222,
+    "https://www.bruegel.org/node/12376": 1798136468.6519597,
+    "12376 at https://www.bruegel.org": 1798136468.6519597,
+    "title:Session 6b: Can Europe become more “Schumpeterian” and how?": 1798136468.6519597,
+    "https://www.bruegel.org/node/12375": 1798136468.6519945,
+    "12375 at https://www.bruegel.org": 1798136468.6519945,
+    "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1798136468.6519945,
+    "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government": 1798136473.7810524,
+    "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/": 1798136473.7810524,
+    "title:Old story, new characters: The struggle to strengthen Iraq’s central government": 1798136473.7810524
   },
   "events": [
-    {
-      "key": "美軍艦隊全球部署",
-      "timestamp": 1797876078.183822
-    },
-    {
-      "key": "MQ25艦載無人機首飛",
-      "timestamp": 1797877269.4084585
-    },
     {
       "key": "B21轟炸機戰略定位",
       "timestamp": 1797877296.9334192
@@ -2064,6 +2094,10 @@
     {
       "key": "美艦升級SPY6雷達與電戰",
       "timestamp": 1798132860.8749347
+    },
+    {
+      "key": "美軍機協助遣返行動",
+      "timestamp": 1798136457.739176
     }
   ]
 }
