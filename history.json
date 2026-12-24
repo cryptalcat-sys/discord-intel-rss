@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command": 1797867637.777456,
-    "https://news.usni.org/?p=127154": 1797867637.777456,
-    "title:Report to Congress on U.S. Southern Command": 1797867637.777456,
-    "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2": 1797867637.7780495,
-    "https://news.usni.org/?p=127150": 1797867637.7780495,
-    "title:Report to Congress on U.S. Nuclear Weapons Tests": 1797867637.7780495,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-washington-sun-on-the-shift-from-the-precautionary-models-at-previous-summits-on-ai-to-security-and-oversight": 1797867640.7217026,
-    "https://www.atlanticcouncil.org/?p=967216": 1797867640.7217026,
-    "title:Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight": 1797867640.7217026,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-the-washington-sun-on-the-g20-summit-revolving-around-trump": 1797867640.7224467,
-    "https://www.atlanticcouncil.org/?p=966742": 1797867640.7224467,
-    "title:Chhangani quoted in The Washington Sun on the G20 summit revolving around Trump": 1797867640.7224467,
-    "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help": 1797867643.1341763,
-    "https://breakingdefense.com/?p=104062": 1797867643.1341763,
-    "title:The Pentagon’s acquisition overhaul is stalling. America’s allies can help.": 1797867643.1341763,
-    "https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award": 1797867647.6662266,
-    "https://www.navalnews.com/?p=95302": 1797867647.6662266,
-    "title:Marcurius Wins $28M Award to Build Production USVs for USSOCOM": 1797867647.6662266,
     "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy": 1797867662.2025824,
     "https://www.navalnews.com/?p=95092": 1797867662.2025824,
     "title:Leidos to Supply More Than 40 Sea Dart UUVs to US Navy": 1797867662.2025824,
@@ -1758,13 +1740,27 @@
     "title:Where does the AfD go next?": 1798124460.5056763,
     "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels": 1798125643.8094463,
     "https://news.usni.org/?p=127288": 1798125643.8094463,
-    "title:EU Funds Continental Development for Corvettes, Unmanned Surface Vessels": 1798125643.8094463
+    "title:EU Funds Continental Development for Corvettes, Unmanned Surface Vessels": 1798125643.8094463,
+    "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200": 1798126842.5426335,
+    "https://one.sightlinemg.com/defensenews/?p=89193": 1798126842.5426335,
+    "title:Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200": 1798126842.5426335,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-al-jazeera-on-the-g20-summit-and-the-future-of-us-china-relations": 1798126845.720386,
+    "https://www.atlanticcouncil.org/?p=966827": 1798126845.720386,
+    "title:Lichfield interviewed on Al Jazeera on the G20 summit and the future of US-China relations": 1798126845.720386,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller": 1798126845.721029,
+    "https://www.atlanticcouncil.org/?p=966391": 1798126845.721029,
+    "title:Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller": 1798126845.721029,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-nbc-news-article-quoting-governor-christopher-waller": 1798126845.7212098,
+    "https://www.atlanticcouncil.org/?p=966345": 1798126845.7212098,
+    "title:Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller": 1798126845.7212098,
+    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china": 1798126849.399006,
+    "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/": 1798126849.399006,
+    "title:When hedging fails: How the Iran war weakened Gulf states’ ties with China": 1798126849.399006,
+    "https://www.cna.com.tw/news/acn/202612240366.aspx": 1798126849.7536144,
+    "CNA/2026-12-24/202612240366": 1798126849.7536144,
+    "title:美晶片出口管制 分析：中國DUV製造技術仍遠落後": 1798126849.7536144
   },
   "events": [
-    {
-      "key": "美特種部隊無人艇",
-      "timestamp": 1797867654.2022345
-    },
     {
       "key": "美海軍無人潛航器採購",
       "timestamp": 1797867686.51543
@@ -2084,6 +2080,10 @@
     {
       "key": "歐盟護衛艦無人艇研發",
       "timestamp": 1798125658.4920263
+    },
+    {
+      "key": "美中晶片出口管制",
+      "timestamp": 1798126852.1358542
     }
   ]
 }
