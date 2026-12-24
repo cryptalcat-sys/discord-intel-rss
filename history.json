@@ -1806,7 +1806,10 @@
     "title:F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program": 1798088466.8422127,
     "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan": 1798088466.999754,
     "https://thediplomat.com/2026/11/kidnapping-emerges-as-a-growing-tool-of-militant-pressure-in-pakistan/": 1798088466.999754,
-    "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1798088466.999754
+    "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1798088466.999754,
+    "https://www.cna.com.tw/news/acn/202612240115.aspx": 1798090838.5368638,
+    "CNA/2026-12-24/202612240115": 1798090838.5368638,
+    "title:海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流": 1798090838.5368638
   },
   "events": [
     {
@@ -2124,6 +2127,10 @@
     {
       "key": "中美世貿組織爭端",
       "timestamp": 1798087242.7348568
+    },
+    {
+      "key": "海基會高層赴日交流",
+      "timestamp": 1798090840.054621
     }
   ]
 }
