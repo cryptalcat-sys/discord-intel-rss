@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy": 1797880837.3794074,
-    "https://news.usni.org/?p=127415": 1797880837.3794074,
-    "title:Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails": 1797880837.3794074,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary": 1797880845.551659,
-    "https://www.atlanticcouncil.org/?p=967182": 1797880845.551659,
-    "title:The road back to democracy in Hungary": 1797880845.551659,
     "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day": 1797880861.8177574,
     "https://www.atlanticcouncil.org/?p=967246": 1797880861.8177574,
     "title:The G20 lives to fight another day": 1797880861.8177574,
@@ -1788,13 +1782,15 @@
     "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1798138862.9232275,
     "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1798138862.9236073,
     "https://news.usni.org/?p=127296": 1798138862.9236073,
-    "title:USS John Finn Returns to Japan After 11 Months": 1798138862.9236073
+    "title:USS John Finn Returns to Japan After 11 Months": 1798138862.9236073,
+    "https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027": 1798140043.7644963,
+    "https://warontherocks.com/?p=49207": 1798140043.7644963,
+    "title:Key Challenges for U.S. Defense and Security Policy in 2027": 1798140043.7644963,
+    "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol": 1798140048.263226,
+    "https://news.usni.org/?p=127453": 1798140048.263226,
+    "title:Chinese Carrier Liaoning Wraps Record-Breaking Patrol": 1798140048.263226
   },
   "events": [
-    {
-      "key": "遼寧艦遠海演訓",
-      "timestamp": 1797879723.3071754
-    },
     {
       "key": "匈牙利民主化轉型",
       "timestamp": 1797880853.814916
