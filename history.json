@@ -1,39 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612210099.aspx": 1797832855.629516,
-    "CNA/2026-12-21/202612210099": 1797832855.629516,
-    "title:卓瑪次仁：達賴喇嘛轉世傳承不應由中共政治任命": 1797832855.629516,
-    "https://www.cna.com.tw/news/acn/202612210080.aspx": 1797832903.201345,
-    "CNA/2026-12-21/202612210080": 1797832903.201345,
-    "title:沙丘3觸中共紅線 學者：中共將政治干預延伸至文化領域": 1797832903.201345,
-    "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control": 1797838838.210402,
-    "https://www.navalnews.com/?p=95266": 1797838838.210402,
-    "title:Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control": 1797838838.210402,
-    "https://www.cna.com.tw/news/aopl/202612190114.aspx": 1797838840.8043723,
-    "CNA/2026-12-19/202612190114": 1797838840.8043723,
-    "title:憂心AI安全疑慮 Google再有工程師公開請辭": 1797838840.8043723,
-    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1797840058.0596197,
-    "title:Modi in Canada: trade warms, trust lags": 1797840058.0596197,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1797840058.0599413,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1797840058.0599413,
-    "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya": 1797840058.4093606,
-    "1135801": 1797840058.4093606,
-    "title:The End of Lebanon": 1797840058.4093606,
-    "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd": 1797840058.409652,
-    "1135799": 1797840058.409652,
-    "title:China’s New World Order": 1797840058.409652,
-    "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem": 1797840058.4097157,
-    "1135918": 1797840058.4097157,
-    "title:“Thinking Through the China Problem”": 1797840058.4097157,
-    "https://www.youtube.com/shorts/D9wXMNDqIg0": 1797840059.2865393,
-    "yt:video:D9wXMNDqIg0": 1797840059.2865393,
-    "title:China’s Aircraft Carriers Expose Taiwan’s Eastern Flank | Taiwan Talks #shorts": 1797840059.2865393,
-    "https://www.youtube.com/shorts/YJ2EXYNhmvo": 1797840059.2866037,
-    "yt:video:YJ2EXYNhmvo": 1797840059.2866037,
-    "title:Expert: Philippines Struggles To Track Chinese Ships | Taiwan Talks #shorts": 1797840059.2866037,
-    "https://www.youtube.com/shorts/fAw1JSNNokU": 1797840059.2867198,
-    "yt:video:fAw1JSNNokU": 1797840059.2867198,
-    "title:Expert: India May Seek to Counter China-Pakistan Ties by Backing Manila | Taiwan Talks #shorts": 1797840059.2867198,
     "https://www.cna.com.tw/news/aopl/202612190125.aspx": 1797842447.827737,
     "CNA/2026-12-19/202612190125": 1797842447.827737,
     "title:微軟加速導入後量子加密技術 因應AI威脅": 1797842447.827737,
@@ -1809,17 +1775,27 @@
     "title:Kidnapping Emerges as a Growing Tool of Militant Pressure in Pakistan": 1798088466.999754,
     "https://www.cna.com.tw/news/acn/202612240115.aspx": 1798090838.5368638,
     "CNA/2026-12-24/202612240115": 1798090838.5368638,
-    "title:海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流": 1798090838.5368638
+    "title:海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流": 1798090838.5368638,
+    "https://www.youtube.com/shorts/gtXoCf_fD5g": 1798099256.6308653,
+    "yt:video:gtXoCf_fD5g": 1798099256.6308653,
+    "title:Japanese Expert: US Pressure Helps Tokyo Spend More on Defense | Taiwan Talks #shorts": 1798099256.6308653,
+    "https://www.youtube.com/shorts/ZYXrNqbEpZQ": 1798099266.2608,
+    "yt:video:ZYXrNqbEpZQ": 1798099266.2608,
+    "title:Could ‘Mutually Assured Destruction’ Extend to Space? | Taiwan Talks #shorts": 1798099266.2608,
+    "https://www.youtube.com/shorts/pyatVGOSMos": 1798099266.2608447,
+    "yt:video:pyatVGOSMos": 1798099266.2608447,
+    "title:Ex-Pentagon Official Warns of Chinese ‘Pearl Harbor-Type’ Space Attack | Taiwan Talks #shorts": 1798099266.2608447,
+    "https://www.youtube.com/shorts/J_7wR8zWHUg": 1798099269.226065,
+    "yt:video:J_7wR8zWHUg": 1798099269.226065,
+    "title:一樓不想出錢裝電梯 納公設持分破冰｜ 公共電視 - 尖鋒對話": 1798099269.226065,
+    "https://www.youtube.com/shorts/tCwjNAqITIc": 1798099269.2261071,
+    "yt:video:tCwjNAqITIc": 1798099269.2261071,
+    "title:人老屋也老 加裝電梯扭轉垂直監獄命運｜ 公共電視 - 尖鋒對話": 1798099269.2261071,
+    "https://www.cna.com.tw/news/ait/202612220173.aspx": 1798099272.3705246,
+    "CNA/2026-12-22/202612220173": 1798099272.3705246,
+    "title:AI造AI時代將至 Anthropic估最快2027夏天實現": 1798099272.3705246
   },
   "events": [
-    {
-      "key": "中共達賴轉世認定",
-      "timestamp": 1797832895.200999
-    },
-    {
-      "key": "沙丘3中共紅線",
-      "timestamp": 1797832907.5413733
-    },
     {
       "key": "芬蘭ATMOS自走砲",
       "timestamp": 1797846089.6064103
@@ -2131,6 +2107,10 @@
     {
       "key": "海基會高層赴日交流",
       "timestamp": 1798090840.054621
+    },
+    {
+      "key": "美日防衛合作升級",
+      "timestamp": 1798099258.2600594
     }
   ]
 }
