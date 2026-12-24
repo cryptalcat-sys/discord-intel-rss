@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026": 1797877286.4011197,
-    "https://news.usni.org/?p=127393": 1797877286.4011197,
-    "title:USNI News Western Pacific Pulse: Dec. 18, 2026": 1797877286.4011197,
-    "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months": 1797877286.4014955,
-    "https://news.usni.org/?p=127296": 1797877286.4014955,
-    "title:USS John Finn Returns to Japan After 11 Months": 1797877286.4014955,
-    "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall": 1797877286.6057327,
-    "https://www.twz.com/?p=6618434": 1797877286.6057327,
-    "title:B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall": 1797877286.6057327,
     "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol": 1797879666.4485126,
     "https://news.usni.org/?p=127453": 1797879666.4485126,
     "title:Chinese Carrier Liaoning Wraps Record-Breaking Patrol": 1797879666.4485126,
@@ -1788,13 +1779,12 @@
     "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1798136468.6519945,
     "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government": 1798136473.7810524,
     "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/": 1798136473.7810524,
-    "title:Old story, new characters: The struggle to strengthen Iraq’s central government": 1798136473.7810524
+    "title:Old story, new characters: The struggle to strengthen Iraq’s central government": 1798136473.7810524,
+    "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026": 1798137643.9124527,
+    "https://news.usni.org/?p=127438": 1798137643.9124527,
+    "title:USNI News Fleet and Marine Tracker: Dec. 21, 2026": 1798137643.9124527
   },
   "events": [
-    {
-      "key": "B21轟炸機戰略定位",
-      "timestamp": 1797877296.9334192
-    },
     {
       "key": "遼寧艦遠海演訓",
       "timestamp": 1797879723.3071754
