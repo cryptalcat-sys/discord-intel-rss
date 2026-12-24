@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut": 1797846097.607009,
-    "https://www.navalnews.com/?p=95163": 1797846097.607009,
-    "title:Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target": 1797846097.607009,
-    "https://www.youtube.com/shorts/INC1Z4plQVU": 1797847260.5702531,
-    "yt:video:INC1Z4plQVU": 1797847260.5702531,
-    "title:川習觸及對台軍售？ 學者：美維持既定立場｜ 公共電視 - 尖鋒對話": 1797847260.5702531,
-    "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world": 1797847260.8003545,
-    "1135949": 1797847260.8003545,
-    "title:A U.S. Foreign Policy for a Multipolar World": 1797847260.8003545,
-    "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats": 1797847260.800385,
-    "1135943": 1797847260.800385,
-    "title:America’s Vanishing Diplomats": 1797847260.800385,
     "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology": 1797847264.7666757,
     "https://warontherocks.com/?p=48971": 1797847264.7666757,
     "title:How the Pentagon Opened Its Doors to Commercial Technology": 1797847264.7666757,
@@ -1793,13 +1781,20 @@
     "title:How Sudan’s Conflict Explains the World": 1798105252.7946854,
     "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle": 1798105254.3155072,
     "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle/": 1798105254.3155072,
-    "title:European Commission: The enlargement soufflé": 1798105254.3155072
+    "title:European Commission: The enlargement soufflé": 1798105254.3155072,
+    "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1798106453.4416935,
+    "https://warontherocks.com/?p=49028": 1798106453.4416935,
+    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1798106453.4416935,
+    "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1798106453.4418728,
+    "https://warontherocks.com/?p=48977": 1798106453.4418728,
+    "title:The 2026 War on the Rocks Holiday Reading List": 1798106453.4418728,
+    "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": 1798106455.1005304,
+    "1135962": 1798106455.1005304,
+    "title:Only AI Can Govern AI": 1798106455.1005304,
+    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1798106457.21615,
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1798106457.21615
   },
   "events": [
-    {
-      "key": "芬蘭ATMOS自走砲",
-      "timestamp": 1797846089.6064103
-    },
     {
       "key": "五角大廈生成式AI評估",
       "timestamp": 1797858104.55456
