@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/P-oWwUcU6Fw": 1797952858.3265262,
-    "yt:video:P-oWwUcU6Fw": 1797952858.3265262,
-    "title:Pressure on Putin": 1797952858.3265262,
-    "https://www.cna.com.tw/news/acn/202612220319.aspx": 1797954043.076055,
-    "CNA/2026-12-22/202612220319": 1797954043.076055,
-    "title:美國會通過最嚴晶片管制法案 學者：中國AI發展恐放緩": 1797954043.076055,
-    "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule": 1797954056.8359141,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/": 1797954056.8359141,
-    "title:US Navy’s Virginia-class submarines are 3 years behind schedule": 1797954056.8359141,
     "https://www.twreporter.org/a/disability-art-performance-eternal-city": 1797955258.8966942,
     "title:視覺退位，讓身體感受舞蹈──衛武營《永動城市》的障礙藝術實驗": 1797955258.8966942,
     "https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-2": 1797956439.340311,
@@ -1768,13 +1759,12 @@
     "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1798212045.9644191,
     "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age": 1798212051.129565,
     "https://www.atlanticcouncil.org/?p=966464": 1798212051.129565,
-    "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1798212051.129565
+    "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1798212051.129565,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base": 1798213475.8905427,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/": 1798213475.8905427,
+    "title:Japan to fortify Iwo Jima with new military base": 1798213475.8905427
   },
   "events": [
-    {
-      "key": "美俄地緣戰略博弈",
-      "timestamp": 1797952859.7856517
-    },
     {
       "key": "韓接收第二艘神盾艦",
       "timestamp": 1797957649.4800258
