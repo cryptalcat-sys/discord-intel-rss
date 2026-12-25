@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system": 1797963651.5828311,
-    "https://news.usni.org/?p=127469": 1797963651.5828311,
-    "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1797963651.5828311,
-    "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence": 1797964841.3455768,
-    "https://www.twz.com/?p=6618650": 1797964841.3455768,
-    "title:Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence": 1797964841.3455768,
     "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair": 1797964855.5876133,
     "https://www.twz.com/?p=6617939": 1797964855.5876133,
     "title:Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair": 1797964855.5876133,
@@ -1783,17 +1777,12 @@
     "title:Seven Killed in Three U.S. Strikes on Alleged Drug Boats": 1798220448.4575632,
     "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment": 1798221662.455368,
     "https://news.usni.org/?p=127309": 1798221662.455368,
-    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1798221662.455368
+    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1798221662.455368,
+    "https://www.cna.com.tw/news/ait/202612240008.aspx": 1798224041.868535,
+    "CNA/2026-12-24/202612240008": 1798224041.868535,
+    "title:馬斯克打造光明之路 「盲視」首植人體只待核准": 1798224041.868535
   },
   "events": [
-    {
-      "key": "台艦裝備國產垂直發射系統",
-      "timestamp": 1797963658.3551474
-    },
-    {
-      "key": "烏軍FP7彈道飛彈實戰",
-      "timestamp": 1797964847.5853233
-    },
     {
       "key": "美對沙加英軍售案",
       "timestamp": 1797967246.2250385
