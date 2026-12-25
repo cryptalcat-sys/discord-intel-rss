@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612220134.aspx": 1797921663.5773923,
-    "CNA/2026-12-22/202612220134": 1797921663.5773923,
-    "title:美國會通過AI晶片出口管制法案 中國商務部：將採取反制措施": 1797921663.5773923,
-    "https://www.cna.com.tw/news/acn/202612220107.aspx": 1797921678.641087,
-    "CNA/2026-12-22/202612220107": 1797921678.641087,
-    "title:路透：國際精品在中國市場面臨本土品牌挑戰壓力": 1797921678.641087,
     "https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy": 1797922903.493491,
     "title:Trade openness means little without predictable policy": 1797922903.493491,
     "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1797922903.4939444,
@@ -1760,13 +1754,22 @@
     "title:Meta：有惡意程式鎖定舊版iOS 籲iPhone用戶速更新": 1798172444.8439147,
     "https://www.cna.com.tw/news/ait/202612230167.aspx": 1798180845.6021688,
     "CNA/2026-12-23/202612230167": 1798180845.6021688,
-    "title:評估機構稱AI代理說謊作弊 程度比Anthropic所知嚴重": 1798180845.6021688
+    "title:評估機構稱AI代理說謊作弊 程度比Anthropic所知嚴重": 1798180845.6021688,
+    "https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year": 1798182064.8774037,
+    "title:China claims it can build 100,000 attack drones a year": 1798182064.8774037,
+    "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1798182064.8775434,
+    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1798182064.8775434,
+    "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1798182064.878005,
+    "title:Beyond the perimeter: The missing dimension of mineral security": 1798182064.878005,
+    "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1798182064.878145,
+    "title:As billions flow to deterrence, conflict prevention waits its turn": 1798182064.878145,
+    "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1798182064.8782284,
+    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1798182064.8782284,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1798182067.9487457,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1798182067.9487457,
+    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1798182067.9487457
   },
   "events": [
-    {
-      "key": "美中AI晶片出口管制",
-      "timestamp": 1797921670.6407604
-    },
     {
       "key": "越南反潛護衛艦展示",
       "timestamp": 1797932452.994684
