@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk": 1797967243.673146,
-    "https://breakingdefense.com/?p=104386": 1797967243.673146,
-    "title:State clears potential arms sales for Saudi Arabia, Canada, UK": 1797967243.673146,
     "https://www.atlanticcouncil.org/blogs/menasource/the-middle-easts-hidden-cancer-epidemic-is-a-gendered-crisis": 1797968460.497959,
     "https://www.atlanticcouncil.org/?p=964096": 1797968460.497959,
     "title:The Middle East’s hidden cancer epidemic is a gendered crisis": 1797968460.497959,
@@ -1764,13 +1761,31 @@
     "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1798225269.0778937,
     "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence": 1798225274.0679703,
     "https://www.twz.com/?p=6618650": 1798225274.0679703,
-    "title:Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence": 1798225274.0679703
+    "title:Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence": 1798225274.0679703,
+    "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs": 1798226456.5262809,
+    "https://news.usni.org/?p=127353": 1798226456.5262809,
+    "title:MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs": 1798226456.5262809,
+    "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion": 1798226457.2903616,
+    "https://www.atlanticcouncil.org/?p=966455": 1798226457.2903616,
+    "title:Experts react: Why officials aren’t ruling out ‘sabotage’ after Serbia’s explosion": 1798226457.2903616,
+    "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii": 1798226459.8718731,
+    "https://www.twz.com/?p=6618963": 1798226459.8718731,
+    "title:Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II": 1798226459.8718731,
+    "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter": 1798226459.8721395,
+    "https://www.twz.com/?p=6618112": 1798226459.8721395,
+    "title:Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)": 1798226459.8721395,
+    "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair": 1798226459.8721745,
+    "https://www.twz.com/?p=6617939": 1798226459.8721745,
+    "title:Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair": 1798226459.8721745,
+    "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella": 1798226461.3016086,
+    "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella/": 1798226461.3016086,
+    "title:Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?": 1798226461.3016086,
+    "https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus": 1798226464.607312,
+    "title:Drones give Australia a stronger hand in AUKUS": 1798226464.607312,
+    "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option": 1798226464.6078067,
+    "title:Moscow’s scorched-orbit option": 1798226464.6078067
   },
   "events": [
-    {
-      "key": "美對沙加英軍售案",
-      "timestamp": 1797967246.2250385
-    },
     {
       "key": "美軍AI實戰化應用回顧",
       "timestamp": 1797970857.314949
