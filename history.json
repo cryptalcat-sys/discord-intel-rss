@@ -1,12 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong": 1797957646.826889,
-    "https://www.navalnews.com/?p=95338": 1797957646.826889,
-    "title:South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer": 1797957646.826889,
-    "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election": 1797958860.505963,
-    "title:New Caledonia: the Pacific territory waits on a French election": 1797958860.505963,
-    "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding": 1797958860.5060995,
-    "title:Beijing shouldn’t bet on American restraint holding": 1797958860.5060995,
     "https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now": 1797960040.46921,
     "title:Cryptocalypse now?": 1797960040.46921,
     "https://www.atlanticcouncil.org/blogs/africasource/the-us-drc-minerals-partnership-needs-a-new-definition-of-success": 1797960041.752793,
@@ -1780,13 +1773,12 @@
     "https://www.twreporter.org/a/disability-art-performance-eternal-city": 1798215649.6846004,
     "title:視覺退位，讓身體感受舞蹈──衛武營《永動城市》的障礙藝術實驗": 1798215649.6846004,
     "https://www.lowyinstitute.org/the-interpreter/when-politics-fails-south-asians-still-turn-up-the-music": 1798216838.3621306,
-    "title:When politics fails, South Asians still turn up the music": 1798216838.3621306
+    "title:When politics fails, South Asians still turn up the music": 1798216838.3621306,
+    "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars": 1798218061.287112,
+    "https://one.sightlinemg.com/defensenews/?p=89230": 1798218061.287112,
+    "title:Analysis: 2027, the year of unfinished wars?": 1798218061.287112
   },
   "events": [
-    {
-      "key": "韓接收第二艘神盾艦",
-      "timestamp": 1797957649.4800258
-    },
     {
       "key": "美軍加勒比海緝毒打擊",
       "timestamp": 1797960054.4158444
