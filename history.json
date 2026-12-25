@@ -1,27 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/aopl/202612200058.aspx": 1797914456.3998792,
-    "CNA/2026-12-20/202612200058": 1797914456.3998792,
-    "title:SpaceX星艦第16次試飛 再拚上下節完整回收": 1797914456.3998792,
-    "https://www.cna.com.tw/news/ait/202612170068.aspx": 1797915657.0537462,
-    "CNA/2026-12-17/202612170068": 1797915657.0537462,
-    "title:清大攜國際團隊 「超高速攝影機」捕捉分子變化": 1797915657.0537462,
-    "https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year": 1797915660.3626444,
-    "title:China claims it can build 100,000 attack drones a year": 1797915660.3626444,
-    "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1797915660.3628936,
-    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1797915660.3628936,
-    "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1797915660.3635848,
-    "title:Beyond the perimeter: The missing dimension of mineral security": 1797915660.3635848,
-    "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1797915660.3639753,
-    "title:As billions flow to deterrence, conflict prevention waits its turn": 1797915660.3639753,
-    "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1797915660.3641372,
-    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1797915660.3641372,
-    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1797915661.2452528,
-    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1797915661.2452528,
-    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1797915661.2452528,
-    "https://www.cna.com.tw/news/acn/202612220068.aspx": 1797915661.6549773,
-    "CNA/2026-12-22/202612220068": 1797915661.6549773,
-    "title:時隔3年半 川習三會後中國恢復鎵金屬輸美": 1797915661.6549773,
     "https://www.cna.com.tw/news/acn/202612220134.aspx": 1797921663.5773923,
     "CNA/2026-12-22/202612220134": 1797921663.5773923,
     "title:美國會通過AI晶片出口管制法案 中國商務部：將採取反制措施": 1797921663.5773923,
@@ -1779,13 +1757,12 @@
     "title:紐時：美超微是輝達最老盟友 如今疑成晶片走私中國後門": 1798167658.1228442,
     "https://www.cna.com.tw/news/ait/202612230103.aspx": 1798172444.8439147,
     "CNA/2026-12-23/202612230103": 1798172444.8439147,
-    "title:Meta：有惡意程式鎖定舊版iOS 籲iPhone用戶速更新": 1798172444.8439147
+    "title:Meta：有惡意程式鎖定舊版iOS 籲iPhone用戶速更新": 1798172444.8439147,
+    "https://www.cna.com.tw/news/ait/202612230167.aspx": 1798180845.6021688,
+    "CNA/2026-12-23/202612230167": 1798180845.6021688,
+    "title:評估機構稱AI代理說謊作弊 程度比Anthropic所知嚴重": 1798180845.6021688
   },
   "events": [
-    {
-      "key": "中美稀有金屬貿易",
-      "timestamp": 1797915667.6679676
-    },
     {
       "key": "美中AI晶片出口管制",
       "timestamp": 1797921670.6407604
