@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons": 1797976913.5140395,
-    "https://www.atlanticcouncil.org/?p=967589": 1797976913.5140395,
-    "title:Ukraine’s innovative defense of critical infrastructure offers important lessons": 1797976913.5140395,
-    "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature": 1797978044.729284,
-    "https://www.twz.com/?p=6618734": 1797978044.729284,
-    "title:X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature": 1797978044.729284,
     "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost": 1797978055.4491708,
     "https://www.twz.com/?p=6616820": 1797978055.4491708,
     "title:Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost": 1797978055.4491708,
@@ -1792,17 +1786,15 @@
     "title:Braw in STANDEASY on protecting Ireland’s undersea infrastructure": 1798236070.106186,
     "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order": 1798236070.1076663,
     "https://www.atlanticcouncil.org/?p=967523": 1798236070.1076663,
-    "title:The West must (again) reject Putin’s demands for a new European security order": 1798236070.1076663
+    "title:The West must (again) reject Putin’s demands for a new European security order": 1798236070.1076663,
+    "https://www.atlanticcouncil.org/dispatches/syrias-chemical-weapons-attacks-a-breakthrough-for-justice-in-france": 1798237247.9838197,
+    "https://www.atlanticcouncil.org/?p=968510": 1798237247.9838197,
+    "title:Syria’s chemical weapons attacks: A breakthrough for justice in France": 1798237247.9838197,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies": 1798237248.0001693,
+    "https://www.atlanticcouncil.org/?p=968340": 1798237248.0001693,
+    "title:As Russia probes NATO airspace, Europe debates defending Ukraine’s skies": 1798237248.0001693
   },
   "events": [
-    {
-      "key": "歐洲防空部署",
-      "timestamp": 1797976905.5078063
-    },
-    {
-      "key": "X-BAT垂直起降隱形無人機",
-      "timestamp": 1797978047.4473293
-    },
     {
       "key": "歐風戰機援烏評估",
       "timestamp": 1797978974.001295
