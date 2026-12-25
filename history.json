@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1797936046.7967665,
-    "https://warontherocks.com/?p=48924": 1797936046.7967665,
-    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1797936046.7967665,
-    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1797936046.7969682,
-    "https://warontherocks.com/?p=48860": 1797936046.7969682,
-    "title:The Cyber Conflict We See and the One We Miss": 1797936046.7969682,
-    "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls": 1797936050.335769,
-    "https://www.navalnews.com/?p=95184": 1797936050.335769,
-    "title:Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS": 1797936050.335769,
     "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027": 1797943248.6857715,
     "https://www.navalnews.com/?p=94929": 1797943248.6857715,
     "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1797943248.6857715,
@@ -1759,7 +1750,13 @@
     "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1798194049.8119488,
     "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1798194049.811999,
     "https://warontherocks.com/?p=48989": 1798194049.811999,
-    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1798194049.811999
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1798194049.811999,
+    "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine": 1798195241.3829036,
+    "https://www.navalnews.com/?p=95471": 1798195241.3829036,
+    "title:Japan Approves Record Draft Defense Budget with VLS Submarine Plans": 1798195241.3829036,
+    "https://www.cna.com.tw/news/ait/202612220199.aspx": 1798195260.3023636,
+    "CNA/2026-12-22/202612220199": 1798195260.3023636,
+    "title:美國會通過晶片出口管制法案 東京威力科創、尼康恐受波及": 1798195260.3023636
   },
   "events": [
     {
@@ -2025,6 +2022,10 @@
     {
       "key": "霍爾木茲海峽通航",
       "timestamp": 1798192872.7743175
+    },
+    {
+      "key": "日本垂直發射潛艦國防預算",
+      "timestamp": 1798195243.2870672
     }
   ]
 }
