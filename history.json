@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners": 1797949256.958239,
-    "https://www.twz.com/?p=6617207": 1797949256.958239,
-    "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797949256.958239,
-    "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean": 1797949258.479906,
-    "https://www.atlanticcouncil.org/?p=965981": 1797949258.479906,
-    "title:Ten questions shaping 2027 in Latin America and the Caribbean": 1797949258.479906,
-    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe": 1797950443.008463,
-    "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/": 1797950443.008463,
-    "title:How Beijing drowned out Tusk’s “voice of Europe”": 1797950443.008463,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu": 1797950443.008496,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/": 1797950443.008496,
-    "title:Ode to joining: The geoeconomic case for a bigger EU": 1797950443.008496,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations": 1797950443.0086114,
-    "https://ecfr.eu/special/the-case-for-a-bigger-eu/policy-recommendations/": 1797950443.0086114,
-    "title:How the EU can get enlargement right": 1797950443.0086114,
     "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age": 1797950447.8238509,
     "https://www.atlanticcouncil.org/?p=966464": 1797950447.8238509,
     "title:Dispatch from Miami: It’s time to remake the global order for the Intelligence Age": 1797950447.8238509,
@@ -1759,13 +1744,12 @@
     "title:The Cyber Conflict We See and the One We Miss": 1798196458.5281124,
     "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review": 1798207255.5911903,
     "https://breakingdefense.com/?p=101932": 1798207255.5911903,
-    "title:In space, riding the (solar) storm: 2026 in review": 1798207255.5911903
+    "title:In space, riding the (solar) storm: 2026 in review": 1798207255.5911903,
+    "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027": 1798209638.0704458,
+    "https://www.navalnews.com/?p=94929": 1798209638.0704458,
+    "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1798209638.0704458
   },
   "events": [
-    {
-      "key": "中國衛星軌道武器測試",
-      "timestamp": 1797948106.4613674
-    },
     {
       "key": "美潛艦造艦延宕",
       "timestamp": 1797950456.6764324
