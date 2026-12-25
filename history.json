@@ -1773,7 +1773,10 @@
     "title:Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators": 1798166459.8047764,
     "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims": 1798166459.8048851,
     "https://www.twz.com/?p=6616290": 1798166459.8048851,
-    "title:Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims": 1798166459.8048851
+    "title:Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims": 1798166459.8048851,
+    "https://www.cna.com.tw/news/aopl/202612250026.aspx": 1798167658.1228442,
+    "CNA/2026-12-25/202612250026": 1798167658.1228442,
+    "title:紐時：美超微是輝達最老盟友 如今疑成晶片走私中國後門": 1798167658.1228442
   },
   "events": [
     {
@@ -2051,6 +2054,10 @@
     {
       "key": "中共高層動態傳聞",
       "timestamp": 1798164062.0819535
+    },
+    {
+      "key": "美超微晶片走私中國",
+      "timestamp": 1798167660.303585
     }
   ]
 }
