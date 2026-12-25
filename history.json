@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment": 1797960062.416694,
-    "https://news.usni.org/?p=127309": 1797960062.416694,
-    "title:Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment": 1797960062.416694,
     "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system": 1797963651.5828311,
     "https://news.usni.org/?p=127469": 1797963651.5828311,
     "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1797963651.5828311,
@@ -1775,13 +1772,17 @@
     "title:Beijing shouldn’t bet on American restraint holding": 1798219241.201054,
     "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong": 1798219242.442371,
     "https://www.navalnews.com/?p=95338": 1798219242.442371,
-    "title:South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer": 1798219242.442371
+    "title:South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer": 1798219242.442371,
+    "https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now": 1798220440.7748747,
+    "title:Cryptocalypse now?": 1798220440.7748747,
+    "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy": 1798220448.4574556,
+    "https://news.usni.org/?p=127500": 1798220448.4574556,
+    "title:Japan Revises Security Strategies, Introduces Industrial Base Strategy": 1798220448.4574556,
+    "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats": 1798220448.4575632,
+    "https://news.usni.org/?p=127465": 1798220448.4575632,
+    "title:Seven Killed in Three U.S. Strikes on Alleged Drug Boats": 1798220448.4575632
   },
   "events": [
-    {
-      "key": "美軍加勒比海緝毒打擊",
-      "timestamp": 1797960054.4158444
-    },
     {
       "key": "台艦裝備國產垂直發射系統",
       "timestamp": 1797963658.3551474
