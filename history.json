@@ -1,25 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria": 1797933654.0126777,
-    "1135952": 1797933654.0126777,
-    "title:Israel’s New Foreign Policy Should Start in Syria": 1797933654.0126777,
-    "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy": 1797933654.0127103,
-    "1135946": 1797933654.0127103,
-    "title:What’s Really Wrong With Europe’s Economy": 1797933654.0127103,
-    "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage": 1797933654.0127428,
-    "1135951": 1797933654.0127428,
-    "title:How Ukraine Gained the Advantage": 1797933654.0127428,
-    "https://www.twreporter.org/a/podcast-2026-12-16": 1797933656.3365726,
-    "title:想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河": 1797933656.3365726,
-    "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1797933657.8834724,
-    "https://warontherocks.com/?p=49023": 1797933657.8834724,
-    "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1797933657.8834724,
-    "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1797933657.883528,
-    "https://warontherocks.com/?p=48989": 1797933657.883528,
-    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1797933657.883528,
-    "https://www.cna.com.tw/news/acn/202612220197.aspx": 1797933665.2925801,
-    "CNA/2026-12-22/202612220197": 1797933665.2925801,
-    "title:中共政治局常委會召開會議 研究甘肅會寧抗震救災工作": 1797933665.2925801,
     "https://www.cna.com.tw/news/ait/202612220199.aspx": 1797934842.7989383,
     "CNA/2026-12-22/202612220199": 1797934842.7989383,
     "title:美國會通過晶片出口管制法案 東京威力科創、尼康恐受波及": 1797934842.7989383,
@@ -1758,13 +1738,27 @@
     "title:On AI, Australia must punch up, not just above": 1798190452.587066,
     "https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa": 1798191637.9176416,
     "1135966": 1798191637.9176416,
-    "title:An Even Bigger War in the Horn of Africa": 1798191637.9176416
+    "title:An Even Bigger War in the Horn of Africa": 1798191637.9176416,
+    "https://www.foreignaffairs.com/iran/how-open-strait-hormuz": 1798192865.712393,
+    "1135985": 1798192865.712393,
+    "title:How to Open the Strait of Hormuz": 1798192865.712393,
+    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain": 1798192880.8844595,
+    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/": 1798192880.8844595,
+    "title:India Reforms the Agnipath Military Recruitment Scheme, But Questions Remain": 1798192880.8844595,
+    "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026": 1798192883.1835678,
+    "https://www.navalnews.com/?p=95286": 1798192883.1835678,
+    "title:Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026": 1798192883.1835678,
+    "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure": 1798192889.368034,
+    "https://warontherocks.com/?p=49104": 1798192889.368034,
+    "title:Military Readiness in an Age of Contractor-Managed Infrastructure": 1798192889.368034,
+    "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines": 1798192889.3681157,
+    "https://warontherocks.com/?p=49035": 1798192889.3681157,
+    "title:“Thirty Days, Not Years”: Shortening Workforce Training Pipelines": 1798192889.3681157,
+    "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed": 1798192889.368323,
+    "https://warontherocks.com/?p=49014": 1798192889.368323,
+    "title:AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed": 1798192889.368323
   },
   "events": [
-    {
-      "key": "越南反潛護衛艦展示",
-      "timestamp": 1797932452.994684
-    },
     {
       "key": "中共抗震救災部署",
       "timestamp": 1797933704.4469912
@@ -2032,6 +2026,10 @@
     {
       "key": "美超微晶片走私中國",
       "timestamp": 1798167660.303585
+    },
+    {
+      "key": "霍爾木茲海峽通航",
+      "timestamp": 1798192872.7743175
     }
   ]
 }
