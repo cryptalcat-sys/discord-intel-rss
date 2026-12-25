@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027": 1797943248.6857715,
-    "https://www.navalnews.com/?p=94929": 1797943248.6857715,
-    "title:Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027": 1797943248.6857715,
-    "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race": 1797948063.8090012,
-    "https://one.sightlinemg.com/defensenews/?p=89179": 1797948063.8090012,
-    "title:Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race": 1797948063.8090012,
     "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners": 1797949256.958239,
     "https://www.twz.com/?p=6617207": 1797949256.958239,
     "title:Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners": 1797949256.958239,
@@ -1762,13 +1756,12 @@
     "title:How Iran Adapts to an Increasingly Hostile Iraq": 1798196458.527857,
     "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1798196458.5281124,
     "https://warontherocks.com/?p=48860": 1798196458.5281124,
-    "title:The Cyber Conflict We See and the One We Miss": 1798196458.5281124
+    "title:The Cyber Conflict We See and the One We Miss": 1798196458.5281124,
+    "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review": 1798207255.5911903,
+    "https://breakingdefense.com/?p=101932": 1798207255.5911903,
+    "title:In space, riding the (solar) storm: 2026 in review": 1798207255.5911903
   },
   "events": [
-    {
-      "key": "SPY-6雷達初期作戰能力",
-      "timestamp": 1797943250.453574
-    },
     {
       "key": "中國衛星軌道武器測試",
       "timestamp": 1797948106.4613674
