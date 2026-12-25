@@ -1770,7 +1770,13 @@
     "title:Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment": 1798160463.805035,
     "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight": 1798160463.8054175,
     "https://www.twz.com/?p=6616699": 1798160463.8054175,
-    "title:We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch": 1798160463.8054175
+    "title:We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch": 1798160463.8054175,
+    "https://www.cna.com.tw/news/acn/202612250024.aspx": 1798164060.2654145,
+    "CNA/2026-12-25/202612250024": 1798164060.2654145,
+    "title:港媒：社群媒體誤傳上海市委前書記陳良宇逝世": 1798164060.2654145,
+    "https://www.cna.com.tw/news/ait/202612250018.aspx": 1798164076.648273,
+    "CNA/2026-12-25/202612250018": 1798164076.648273,
+    "title:美通過AI晶片管制案牽連艾司摩爾 擬遊說爭取中國設備維修權": 1798164076.648273
   },
   "events": [
     {
@@ -2048,6 +2054,10 @@
     {
       "key": "美軍機協助遣返行動",
       "timestamp": 1798136457.739176
+    },
+    {
+      "key": "中共高層動態傳聞",
+      "timestamp": 1798164062.0819535
     }
   ]
 }
