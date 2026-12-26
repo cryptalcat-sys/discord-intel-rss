@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/uncategorized/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons": 1798053636.0183434,
-    "https://www.twz.com/?p=6619039": 1798053636.0183434,
-    "title:Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons": 1798053636.0183434,
     "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development": 1798053649.71207,
     "https://www.twz.com/?p=6616443": 1798053649.71207,
     "title:MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development": 1798053649.71207,
@@ -1738,13 +1735,28 @@
     "title:Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons": 1798309873.408666,
     "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount": 1798311662.6135058,
     "https://one.sightlinemg.com/defensenews/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/": 1798311662.6135058,
-    "title:US Navy ship spotted off Cuba as fears of military strike mount": 1798311662.6135058
+    "title:US Navy ship spotted off Cuba as fears of military strike mount": 1798311662.6135058,
+    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1798312837.6462262,
+    "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1798312837.6462262,
+    "title:China Wants to Build the JF-17 of the Stealth Age": 1798312837.6462262,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami": 1798312839.245638,
+    "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/": 1798312839.245638,
+    "title:Shock treatment: What Europeans should tell Xi in Miami": 1798312839.245638,
+    "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war": 1798312839.4508858,
+    "https://warontherocks.com/?p=49180": 1798312839.4508858,
+    "title:A Conversation with Cameron Stanley on AI and the Next Generation of War": 1798312839.4508858,
+    "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1798312842.6627238,
+    "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1798312842.6627238,
+    "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1798312842.6629806,
+    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1798312842.6629806,
+    "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans": 1798312843.428238,
+    "https://www.atlanticcouncil.org/?p=968333": 1798312843.428238,
+    "title:The next EU budget should bring gradual EU integration to the Western Balkans": 1798312843.428238,
+    "https://www.atlanticcouncil.org/dispatches/sports-teams-are-becoming-venture-capitalists-and-reshaping-sports-diplomacy": 1798312843.449463,
+    "https://www.atlanticcouncil.org/?p=966241": 1798312843.449463,
+    "title:Sports teams are becoming venture capitalists and reshaping sports diplomacy": 1798312843.449463
   },
   "events": [
-    {
-      "key": "美軍採購九噸無人半潛艇",
-      "timestamp": 1798053641.71013
-    },
     {
       "key": "星鏈烏戰訊號干擾",
       "timestamp": 1798053672.413132
