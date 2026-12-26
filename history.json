@@ -1,16 +1,5 @@
 {
   "ids": {
-    "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession": 1798036865.0115798,
-    "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/": 1798036865.0115798,
-    "title:Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession": 1798036865.0115798,
-    "https://www.foreignaffairs.com/israel/what-eisenkot-must-do": 1798036867.1697276,
-    "1135977": 1798036867.1697276,
-    "title:What Eisenkot Must Do": 1798036867.1697276,
-    "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work": 1798038063.6624153,
-    "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/": 1798038063.6624153,
-    "title:Factory setting: How the EU can make its India deal work": 1798038063.6624153,
-    "https://www.piie.com/blogs/realtime-economics/2025/trumps-trade-war-timeline-20-date-guide": 1798038065.0883987,
-    "title:Trump's trade war timeline 2.0: An up-to-date guide": 1798038065.0883987,
     "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate": 1798038083.0608704,
     "https://www.navalnews.com/?p=95433": 1798038083.0608704,
     "title:Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate": 1798038083.0608704,
@@ -1756,13 +1745,21 @@
     "title:Is China Winning Without Fighting? | The High Top": 1798296040.5877688,
     "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock": 1798296049.5940514,
     "https://www.atlanticcouncil.org/?p=968551": 1798296049.5940514,
-    "title:How long could Gulf currencies withstand a prolonged economic shock?": 1798296049.5940514
+    "title:How long could Gulf currencies withstand a prolonged economic shock?": 1798296049.5940514,
+    "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness": 1798297256.4145489,
+    "https://news.usni.org/?p=127432": 1798297256.4145489,
+    "title:Report: Assessment of Senior Service College Effectiveness": 1798297256.4145489,
+    "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026": 1798297262.2014337,
+    "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026/": 1798297262.2014337,
+    "title:The year in review: ECFR readers’ top choices of 2026": 1798297262.2014337,
+    "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans": 1798297264.4496353,
+    "https://breakingdefense.com/?p=103714": 1798297264.4496353,
+    "title:DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans": 1798297264.4496353,
+    "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026": 1798297264.6847496,
+    "https://www.atlanticcouncil.org/?p=968485": 1798297264.6847496,
+    "title:The Atlantic Council’s greatest hits of 2026": 1798297264.6847496
   },
   "events": [
-    {
-      "key": "歐洲2026地緣政治回顧",
-      "timestamp": 1798036857.0109212
-    },
     {
       "key": "川普貿易戰2.0",
       "timestamp": 1798038072.8331187
