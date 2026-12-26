@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1798034465.522594,
-    "https://warontherocks.com/?p=48709": 1798034465.522594,
-    "title:Battlefield Power Is Running Short": 1798034465.522594,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1798034465.5226305,
-    "https://warontherocks.com/?p=48759": 1798034465.5226305,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1798034465.5226305,
-    "https://www.cna.com.tw/news/acn/202612230331.aspx": 1798034469.0123343,
-    "CNA/2026-12-23/202612230331": 1798034469.0123343,
-    "title:台青冰雪季活動北京登場 聚焦「首來族」": 1798034469.0123343,
     "https://www.youtube.com/shorts/-X9yzJ1PO6I": 1798034489.0741,
     "yt:video:-X9yzJ1PO6I": 1798034489.0741,
     "title:Is China Winning Without Fighting? | The High Top": 1798034489.0741,
@@ -1756,13 +1747,15 @@
     "yt:video:W0JO8aOsNb0": 1798292444.2644928,
     "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1798292444.2644928,
     "https://www.piie.com/blogs/realtime-economics/2026/piies-most-read-pieces-2026": 1798293128.4424677,
-    "title:PIIE's most read pieces of 2026": 1798293128.4424677
+    "title:PIIE's most read pieces of 2026": 1798293128.4424677,
+    "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review": 1798293680.2285624,
+    "https://breakingdefense.com/?p=102656": 1798293680.2285624,
+    "title:Breaking Defense’s 5 most-clicked stories: 2026 in review": 1798293680.2285624,
+    "https://www.youtube.com/shorts/x5m23Ktr-Gw": 1798293681.1216552,
+    "yt:video:x5m23Ktr-Gw": 1798293681.1216552,
+    "title:Should America Envy China? | The High Top": 1798293681.1216552
   },
   "events": [
-    {
-      "key": "台青北京冰雪季交流",
-      "timestamp": 1798034480.7951186
-    },
     {
       "key": "美軍高級學院評估",
       "timestamp": 1798035656.4913092
