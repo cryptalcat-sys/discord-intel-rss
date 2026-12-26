@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization": 1798039274.190004,
-    "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/": 1798039274.190004,
-    "title:China’s Test an Escalation in Space Weaponization": 1798039274.190004,
-    "https://www.piie.com/newsroom/press-releases/2026/piie-congratulates-pablo-hernandez-de-cos-new-president-european": 1798040445.5428464,
-    "title:PIIE congratulates Pablo Hernández de Cos, new president of the European Central Bank, and Markus K. Brunnermeier, new ECB chief economist": 1798040445.5428464,
-    "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war": 1798040448.7586799,
-    "https://www.atlanticcouncil.org/?p=968152": 1798040448.7586799,
-    "title:Russia, China, and the Iran War": 1798040448.7586799,
     "https://www.atlanticcouncil.org/blogs/africasource/the-drc-is-losing-its-musical-soft-power-but-the-country-can-regain-it": 1798040458.5706768,
     "https://www.atlanticcouncil.org/?p=967685": 1798040458.5706768,
     "title:The DRC is losing its musical soft power, but the country can regain it": 1798040458.5706768,
@@ -1753,17 +1745,21 @@
     "title:Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession": 1798298447.7548053,
     "https://www.cna.com.tw/news/acn/202612260177.aspx": 1798298448.335977,
     "CNA/2026-12-26/202612260177": 1798298448.335977,
-    "title:中國工信部部署2027年工作 整治太陽能鋰電池產能": 1798298448.335977
+    "title:中國工信部部署2027年工作 整治太陽能鋰電池產能": 1798298448.335977,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/tricks-fellowship-announcement-highlighted-in-politicos-jobs-report": 1798299645.1480126,
+    "https://www.atlanticcouncil.org/?p=965154": 1798299645.1480126,
+    "title:Trick’s fellowship announcement highlighted in Politico’s Jobs Report": 1798299645.1480126,
+    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-voice-of-america-about-russias-military-economy-and-budget": 1798299645.1481814,
+    "https://www.atlanticcouncil.org/?p=964726": 1798299645.1481814,
+    "title:Lichfield interviewed on Voice of America about Russia’s military economy and budget": 1798299645.1481814,
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate": 1798299653.3479524,
+    "https://www.navalnews.com/?p=95433": 1798299653.3479524,
+    "title:Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate": 1798299653.3479524,
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing": 1798299653.3480105,
+    "https://www.navalnews.com/?p=95429": 1798299653.3480105,
+    "title:Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation": 1798299653.3480105
   },
   "events": [
-    {
-      "key": "兩岸政權主權爭端",
-      "timestamp": 1798039265.9490776
-    },
-    {
-      "key": "中俄伊朗地緣博弈",
-      "timestamp": 1798040450.5492036
-    },
     {
       "key": "美中秩序博弈",
       "timestamp": 1798044064.8996696
