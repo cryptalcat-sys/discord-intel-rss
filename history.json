@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate": 1798038083.0608704,
-    "https://www.navalnews.com/?p=95433": 1798038083.0608704,
-    "title:Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate": 1798038083.0608704,
-    "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing": 1798038130.964133,
-    "https://www.navalnews.com/?p=95429": 1798038130.964133,
-    "title:Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation": 1798038130.964133,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/tricks-fellowship-announcement-highlighted-in-politicos-jobs-report": 1798038157.034374,
-    "https://www.atlanticcouncil.org/?p=965154": 1798038157.034374,
-    "title:Trick’s fellowship announcement highlighted in Politico’s Jobs Report": 1798038157.034374,
-    "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-voice-of-america-about-russias-military-economy-and-budget": 1798038157.034571,
-    "https://www.atlanticcouncil.org/?p=964726": 1798038157.034571,
-    "title:Lichfield interviewed on Voice of America about Russia’s military economy and budget": 1798038157.034571,
-    "https://www.cna.com.tw/news/acn/202612230362.aspx": 1798039236.8691785,
-    "CNA/2026-12-23/202612230362": 1798039236.8691785,
-    "title:中共高官接連被雙開 私看有嚴重政治問題書籍引熱議": 1798039236.8691785,
-    "https://www.cna.com.tw/news/acn/202612230355.aspx": 1798039255.0815554,
-    "CNA/2026-12-23/202612230355": 1798039255.0815554,
-    "title:國台辦聲稱中華民國已被取代 陸委會：不存在取代或繼承關係": 1798039255.0815554,
     "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization": 1798039274.190004,
     "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/": 1798039274.190004,
     "title:China’s Test an Escalation in Space Weaponization": 1798039274.190004,
@@ -1757,25 +1739,23 @@
     "title:DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans": 1798297264.4496353,
     "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026": 1798297264.6847496,
     "https://www.atlanticcouncil.org/?p=968485": 1798297264.6847496,
-    "title:The Atlantic Council’s greatest hits of 2026": 1798297264.6847496
+    "title:The Atlantic Council’s greatest hits of 2026": 1798297264.6847496,
+    "https://www.piie.com/blogs/realtime-economics/2025/trumps-trade-war-timeline-20-date-guide": 1798298444.4242651,
+    "title:Trump's trade war timeline 2.0: An up-to-date guide": 1798298444.4242651,
+    "https://www.foreignaffairs.com/israel/what-eisenkot-must-do": 1798298446.1860027,
+    "1135977": 1798298446.1860027,
+    "title:What Eisenkot Must Do": 1798298446.1860027,
+    "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work": 1798298447.7547517,
+    "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/": 1798298447.7547517,
+    "title:Factory setting: How the EU can make its India deal work": 1798298447.7547517,
+    "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession": 1798298447.7548053,
+    "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/": 1798298447.7548053,
+    "title:Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession": 1798298447.7548053,
+    "https://www.cna.com.tw/news/acn/202612260177.aspx": 1798298448.335977,
+    "CNA/2026-12-26/202612260177": 1798298448.335977,
+    "title:中國工信部部署2027年工作 整治太陽能鋰電池產能": 1798298448.335977
   },
   "events": [
-    {
-      "key": "川普貿易戰2.0",
-      "timestamp": 1798038072.8331187
-    },
-    {
-      "key": "意海軍FREMM EVO造艦",
-      "timestamp": 1798038122.9637787
-    },
-    {
-      "key": "芬坎蒂尼數位造船",
-      "timestamp": 1798038148.0319953
-    },
-    {
-      "key": "中共高官雙開整肅",
-      "timestamp": 1798039247.0810065
-    },
     {
       "key": "兩岸政權主權爭端",
       "timestamp": 1798039265.9490776
@@ -1927,6 +1907,10 @@
     {
       "key": "台東海域執法監控",
       "timestamp": 1798291253.4737368
+    },
+    {
+      "key": "中國綠能產能調控",
+      "timestamp": 1798298453.2150857
     }
   ]
 }
