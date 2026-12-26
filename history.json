@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612230101.aspx": 1798003268.9109635,
-    "CNA/2026-12-23/202612230101": 1798003268.9109635,
-    "title:港媒指二戰表述美建議稱中華民國 國台辦重彈舊調": 1798003268.9109635,
     "https://www.youtube.com/shorts/eaLzBzyYKuw": 1798009279.079326,
     "yt:video:eaLzBzyYKuw": 1798009279.079326,
     "title:撤校事會議只是第一步 重建信任難度高｜ 公共電視 - 尖鋒對話": 1798009279.079326,
@@ -1774,13 +1771,12 @@
     "title:參考1981年紀錄救援 NASA成功修復旅行家1號恢復傳資料": 1798261259.877175,
     "https://www.cna.com.tw/news/aopl/202612230090.aspx": 1798262460.168959,
     "CNA/2026-12-23/202612230090": 1798262460.168959,
-    "title:美商務部傳擱置黑名單逾1年 Megaspeed早在名單上": 1798262460.168959
+    "title:美商務部傳擱置黑名單逾1年 Megaspeed早在名單上": 1798262460.168959,
+    "https://www.youtube.com/shorts/ZDk747b2l5g": 1798267256.7463846,
+    "yt:video:ZDk747b2l5g": 1798267256.7463846,
+    "title:Indian Scholar: ‘If No One-India Policy, Then No One-China Policy’ | Taiwan Talks #shorts": 1798267256.7463846
   },
   "events": [
-    {
-      "key": "美中二戰歷史表述交鋒",
-      "timestamp": 1798003270.4445417
-    },
     {
       "key": "中國鎵出口管制",
       "timestamp": 1798010457.6739006
