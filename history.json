@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612230055.aspx": 1797998458.0144,
-    "CNA/2026-12-23/202612230055": 1797998458.0144,
-    "title:美加大晶片管制 中國半導體協會喊話反制後刪聲明": 1797998458.0144,
-    "https://www.cna.com.tw/news/aopl/202612210089.aspx": 1798000842.2191277,
-    "CNA/2026-12-21/202612210089": 1798000842.2191277,
-    "title:黃仁勳批Anthropic限制AI研究 馬斯克留言力挺": 1798000842.2191277,
     "https://www.cna.com.tw/news/aopl/202612230090.aspx": 1798002059.7492185,
     "CNA/2026-12-23/202612230090": 1798002059.7492185,
     "title:美商務部傳擱置黑名單逾1年 Megaspeed早在名單上": 1798002059.7492185,
@@ -1774,7 +1768,10 @@
     "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1798256438.1681201,
     "https://www.youtube.com/shorts/LZGs4u0YllI": 1798256438.168202,
     "yt:video:LZGs4u0YllI": 1798256438.168202,
-    "title:A Bird Drone Evaded Air Force Detection": 1798256438.168202
+    "title:A Bird Drone Evaded Air Force Detection": 1798256438.168202,
+    "https://www.cna.com.tw/news/acn/202612260043.aspx": 1798260053.369137,
+    "CNA/2026-12-26/202612260043": 1798260053.369137,
+    "title:中俄邊界問題未平 中國遊客微信談海參崴是中國領土遭俄羅斯罰款": 1798260053.369137
   },
   "events": [
     {
@@ -2004,6 +2001,10 @@
     {
       "key": "印太四國潛艦競賽",
       "timestamp": 1798255239.0778975
+    },
+    {
+      "key": "中俄邊界領土爭議",
+      "timestamp": 1798260055.5632927
     }
   ]
 }
