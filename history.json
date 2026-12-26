@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612230320.aspx": 1798028463.4200466,
-    "CNA/2026-12-23/202612230320": 1798028463.4200466,
-    "title:持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查": 1798028463.4200466,
-    "https://www.cna.com.tw/news/acn/202612230317.aspx": 1798028473.1019871,
-    "CNA/2026-12-23/202612230317": 1798028473.1019871,
-    "title:北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險": 1798028473.1019871,
     "https://www.youtube.com/shorts/W0JO8aOsNb0": 1798029658.1781788,
     "yt:video:W0JO8aOsNb0": 1798029658.1781788,
     "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1798029658.1781788,
@@ -1753,21 +1747,12 @@
     "title:What if the AI boom is a bubble and it bursts?": 1798287645.3520777,
     "https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions": 1798287645.8591063,
     "1135957": 1798287645.8591063,
-    "title:The Real Purpose of Russia Sanctions": 1798287645.8591063
+    "title:The Real Purpose of Russia Sanctions": 1798287645.8591063,
+    "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river": 1798288843.2263796,
+    "https://www.navalnews.com/?p=95399": 1798288843.2263796,
+    "title:First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River": 1798288843.2263796
   },
   "events": [
-    {
-      "key": "MQ-25A無人機測試",
-      "timestamp": 1798028451.193461
-    },
-    {
-      "key": "退役軍警赴陸風險",
-      "timestamp": 1798028465.1016462
-    },
-    {
-      "key": "北京平潭免稅政策",
-      "timestamp": 1798028478.4666903
-    },
     {
       "key": "PIIE年度經濟洞察",
       "timestamp": 1798033276.4638515
