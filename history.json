@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war": 1798017554.1176426,
-    "https://warontherocks.com/?p=49092": 1798017554.1176426,
-    "title:North Korea’s Emerging Drone-Enabled Way of War": 1798017554.1176426,
-    "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation": 1798017554.11775,
-    "https://warontherocks.com/?p=49065": 1798017554.11775,
-    "title:Europe’s Glue: NATO 3.0 and the Risk of Fragmentation": 1798017554.11775,
-    "https://www.youtube.com/shorts/PKePDCS3PFY": 1798017557.3790221,
-    "yt:video:PKePDCS3PFY": 1798017557.3790221,
-    "title:白色巨塔護理師血汗 逾五成萌離職念頭｜ 公共電視 - 尖鋒對話": 1798017557.3790221,
-    "https://www.youtube.com/shorts/aA04_Al6dv4": 1798017557.3790572,
-    "yt:video:aA04_Al6dv4": 1798017557.3790572,
-    "title:護理人員薪資差 給留任獎金仍照走?!｜ 公共電視 - 尖鋒對話": 1798017557.3790572,
     "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract": 1798018860.5322359,
     "https://www.navalnews.com/?p=95374": 1798018860.5322359,
     "title:Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract": 1798018860.5322359,
@@ -1762,13 +1750,18 @@
     "title:2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters": 1798275667.2184474,
     "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint": 1798275667.2187057,
     "https://warontherocks.com/?p=49101": 1798275667.2187057,
-    "title:An Assessment of the U.S. Army’s New Warfighting Blueprint": 1798275667.2187057
+    "title:An Assessment of the U.S. Army’s New Warfighting Blueprint": 1798275667.2187057,
+    "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together": 1798276841.363156,
+    "https://warontherocks.com/?p=49148": 1798276841.363156,
+    "title:The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?": 1798276841.363156,
+    "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine": 1798276848.6174526,
+    "1135973": 1798276848.6174526,
+    "title:What If Europe Abandons Ukraine?": 1798276848.6174526,
+    "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter": 1798276850.186692,
+    "https://www.navalnews.com/?p=95410": 1798276850.186692,
+    "title:Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter": 1798276850.186692
   },
   "events": [
-    {
-      "key": "意購第六艘掃雷艦",
-      "timestamp": 1798016475.0178835
-    },
     {
       "key": "土美造船企業爭奪美艦合約",
       "timestamp": 1798018862.1505513
