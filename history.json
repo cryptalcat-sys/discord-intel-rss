@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness": 1798035649.451683,
-    "https://news.usni.org/?p=127432": 1798035649.451683,
-    "title:Report: Assessment of Senior Service College Effectiveness": 1798035649.451683,
-    "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026": 1798036844.5216684,
-    "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026/": 1798036844.5216684,
-    "title:The year in review: ECFR readers’ top choices of 2026": 1798036844.5216684,
     "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession": 1798036865.0115798,
     "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/": 1798036865.0115798,
     "title:Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession": 1798036865.0115798,
@@ -1756,13 +1750,15 @@
     "title:Battlefield Power Is Running Short": 1798294839.8427565,
     "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1798294839.8427954,
     "https://warontherocks.com/?p=48759": 1798294839.8427954,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1798294839.8427954
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1798294839.8427954,
+    "https://www.youtube.com/shorts/-X9yzJ1PO6I": 1798296040.5877688,
+    "yt:video:-X9yzJ1PO6I": 1798296040.5877688,
+    "title:Is China Winning Without Fighting? | The High Top": 1798296040.5877688,
+    "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock": 1798296049.5940514,
+    "https://www.atlanticcouncil.org/?p=968551": 1798296049.5940514,
+    "title:How long could Gulf currencies withstand a prolonged economic shock?": 1798296049.5940514
   },
   "events": [
-    {
-      "key": "美軍高級學院評估",
-      "timestamp": 1798035656.4913092
-    },
     {
       "key": "歐洲2026地緣政治回顧",
       "timestamp": 1798036857.0109212
