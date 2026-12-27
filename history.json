@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612240066.aspx": 1798087240.5922983,
-    "CNA/2026-12-24/202612240066": 1798087240.5922983,
-    "title:中國商務部發布美國履行WTO義務報告 批關稅戰": 1798087240.5922983,
     "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake": 1798088457.9235957,
     "title:ICJ ruling on Rohingya puts ASEAN’s relevance at stake": 1798088457.9235957,
     "https://www.lowyinstitute.org/the-interpreter/philippines-and-vietnam-move-closer-on-defence-but-not-in-step": 1798088457.923705,
@@ -1760,13 +1757,15 @@
     "title:2025國家正常化研討會》林佳和：假日不只是假日 慎防歷史記憶被鎖入「一個中國」": 1798345264.4795327,
     "https://pourquoi.tw/taiwan-news-20250922-1": 1798345264.479566,
     "https://pourquoi.tw/?p=204051": 1798345264.479566,
-    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1798345264.479566
+    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1798345264.479566,
+    "https://www.cna.com.tw/news/acn/202612270066.aspx": 1798346442.45547,
+    "CNA/2026-12-27/202612270066": 1798346442.45547,
+    "title:元旦春節假期將至 中紀委：嚴查以拜年名義搞串聯": 1798346442.45547,
+    "https://www.cna.com.tw/news/acn/202612270039.aspx": 1798346452.5939517,
+    "CNA/2026-12-27/202612270039": 1798346452.5939517,
+    "title:前上海書記陳吉寧剛落馬 張國清：嚴格規範「一把手」": 1798346452.5939517
   },
   "events": [
-    {
-      "key": "中美世貿組織爭端",
-      "timestamp": 1798087242.7348568
-    },
     {
       "key": "海基會高層赴日交流",
       "timestamp": 1798090840.054621
@@ -1882,6 +1881,14 @@
     {
       "key": "美艦現身古巴近海",
       "timestamp": 1798311665.2796617
+    },
+    {
+      "key": "中共元旦春節風紀",
+      "timestamp": 1798346444.5933259
+    },
+    {
+      "key": "上海一把手換防",
+      "timestamp": 1798346491.708152
     }
   ]
 }
