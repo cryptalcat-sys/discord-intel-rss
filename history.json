@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612240115.aspx": 1798090838.5368638,
-    "CNA/2026-12-24/202612240115": 1798090838.5368638,
-    "title:海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流": 1798090838.5368638,
     "https://www.youtube.com/shorts/gtXoCf_fD5g": 1798099256.6308653,
     "yt:video:gtXoCf_fD5g": 1798099256.6308653,
     "title:Japanese Expert: US Pressure Helps Tokyo Spend More on Defense | Taiwan Talks #shorts": 1798099256.6308653,
@@ -1751,13 +1748,15 @@
     "https://www.lowyinstitute.org/the-interpreter/indonesia-s-fiscal-credibility-can-t-afford-to-hinge-on-one-minister": 1798348851.1475532,
     "title:Indonesia’s fiscal credibility can’t afford to hinge on one minister": 1798348851.1475532,
     "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under": 1798348851.147636,
-    "title:Challenging the Blob, Down Under": 1798348851.147636
+    "title:Challenging the Blob, Down Under": 1798348851.147636,
+    "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash": 1798351258.689108,
+    "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash/": 1798351258.689108,
+    "title:The new right and the greenlash": 1798351258.689108,
+    "https://www.cna.com.tw/news/acn/202612270076.aspx": 1798351264.7434022,
+    "CNA/2026-12-27/202612270076": 1798351264.7434022,
+    "title:學者：晶片管制且民主黨控制國會 2027美中關係不確定性增": 1798351264.7434022
   },
   "events": [
-    {
-      "key": "海基會高層赴日交流",
-      "timestamp": 1798090840.054621
-    },
     {
       "key": "美日防衛合作升級",
       "timestamp": 1798099258.2600594
@@ -1881,6 +1880,10 @@
     {
       "key": "毛澤東冥誕紀念政治效忠",
       "timestamp": 1798347683.0081975
+    },
+    {
+      "key": "美中晶片管制",
+      "timestamp": 1798351266.2344391
     }
   ]
 }
