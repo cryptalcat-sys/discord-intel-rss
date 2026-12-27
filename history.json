@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612240265.aspx": 1798107663.6922357,
-    "CNA/2026-12-24/202612240265": 1798107663.6922357,
-    "title:廈門翔安機場將啟用 陸委會：兩邊有需求就會談": 1798107663.6922357,
-    "https://www.cna.com.tw/news/acn/202612240258.aspx": 1798107687.8335562,
-    "CNA/2026-12-24/202612240258": 1798107687.8335562,
-    "title:陸委會：一國兩制是無法兌現的承諾": 1798107687.8335562,
-    "https://www.cna.com.tw/news/acn/202612240236.aspx": 1798108902.5918157,
-    "CNA/2026-12-24/202612240236": 1798108902.5918157,
-    "title:傳黎智英因病住院 陸委會：港府應盡快對外說明": 1798108902.5918157,
-    "https://www.cna.com.tw/news/acn/202612240233.aspx": 1798108912.4247868,
-    "CNA/2026-12-24/202612240233": 1798108912.4247868,
-    "title:日本前軍官持刀闖中國大使館案判刑 北京稱避重就輕、強烈不滿": 1798108912.4247868,
-    "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships": 1798108963.3270817,
-    "https://www.navalnews.com/?p=94954": 1798108963.3270817,
-    "title:Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships": 1798108963.3270817,
-    "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology": 1798110057.2901604,
-    "https://warontherocks.com/?p=48971": 1798110057.2901604,
-    "title:How the Pentagon Opened Its Doors to Commercial Technology": 1798110057.2901604,
-    "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1798110057.2902427,
-    "https://warontherocks.com/?p=48932": 1798110057.2902427,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1798110057.2902427,
     "https://www.cna.com.tw/news/acn/202612240299.aspx": 1798113652.3246748,
     "CNA/2026-12-24/202612240299": 1798113652.3246748,
     "title:4中國海警船侵擾金門水域 海巡巡防艇併航監控": 1798113652.3246748,
@@ -1760,29 +1739,12 @@
     "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1798366852.696733,
     "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1798366852.6970468,
     "https://warontherocks.com/?p=48977": 1798366852.6970468,
-    "title:The 2026 War on the Rocks Holiday Reading List": 1798366852.6970468
+    "title:The 2026 War on the Rocks Holiday Reading List": 1798366852.6970468,
+    "https://www.cna.com.tw/news/acn/202612270140.aspx": 1798370449.8887281,
+    "CNA/2026-12-27/202612270140": 1798370449.8887281,
+    "title:金門衛生局長張陽揚僅具中國醫師執照 陸委會：學歷不採認": 1798370449.8887281
   },
   "events": [
-    {
-      "key": "廈門機場啟用",
-      "timestamp": 1798107679.8331623
-    },
-    {
-      "key": "兩岸統一與一國兩制博弈",
-      "timestamp": 1798107689.4654467
-    },
-    {
-      "key": "黎智英健康與港府關押",
-      "timestamp": 1798108904.4243321
-    },
-    {
-      "key": "日方前軍官闖館案",
-      "timestamp": 1798108953.0973146
-    },
-    {
-      "key": "雷神推動SPY6整合日本軍艦",
-      "timestamp": 1798108964.899739
-    },
     {
       "key": "金門水域海警侵擾",
       "timestamp": 1798113658.421694
@@ -1890,6 +1852,10 @@
     {
       "key": "海鯤潛艦深潛測試",
       "timestamp": 1798364453.4824677
+    },
+    {
+      "key": "金門衛生局長學歷爭議",
+      "timestamp": 1798370451.9663804
     }
   ]
 }
