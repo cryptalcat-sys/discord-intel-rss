@@ -1700,7 +1700,16 @@
     "title:US launches military attack on Cuba, in what Trump calls ‘precision strikes’": 1798464040.4292173,
     "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba": 1798466463.7232635,
     "https://one.sightlinemg.com/defensenews/news/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/": 1798466463.7232635,
-    "title:Blasts heard in Havana as US strikes Cuba": 1798466463.7232635
+    "title:Blasts heard in Havana as US strikes Cuba": 1798466463.7232635,
+    "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview": 1798467643.8112779,
+    "https://breakingdefense.com/?p=104023": 1798467643.8112779,
+    "title:From congressional investigations to a new drone command: 2027 preview": 1798467643.8112779,
+    "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review": 1798467653.4119391,
+    "https://breakingdefense.com/?p=101932": 1798467653.4119391,
+    "title:In space, riding the (solar) storm: 2026 in review": 1798467653.4119391,
+    "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say": 1798467657.9591494,
+    "https://news.usni.org/?p=127517": 1798467657.9591494,
+    "title:U.S. F-35s Strike Cuban Drone Facilities in Havana, Officials Say": 1798467657.9591494
   },
   "events": [
     {
@@ -1802,6 +1811,10 @@
     {
       "key": "美古衝突與中方表態",
       "timestamp": 1798461658.6130915
+    },
+    {
+      "key": "美軍無人機指揮部與本土防務",
+      "timestamp": 1798467645.4111588
     }
   ]
 }
