@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine": 1798195241.3829036,
-    "https://www.navalnews.com/?p=95471": 1798195241.3829036,
-    "title:Japan Approves Record Draft Defense Budget with VLS Submarine Plans": 1798195241.3829036,
-    "https://www.cna.com.tw/news/ait/202612220199.aspx": 1798195260.3023636,
-    "CNA/2026-12-22/202612220199": 1798195260.3023636,
-    "title:美國會通過晶片出口管制法案 東京威力科創、尼康恐受波及": 1798195260.3023636,
-    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1798196458.527857,
-    "https://warontherocks.com/?p=48924": 1798196458.527857,
-    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1798196458.527857,
-    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1798196458.5281124,
-    "https://warontherocks.com/?p=48860": 1798196458.5281124,
-    "title:The Cyber Conflict We See and the One We Miss": 1798196458.5281124,
     "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review": 1798207255.5911903,
     "https://breakingdefense.com/?p=101932": 1798207255.5911903,
     "title:In space, riding the (solar) storm: 2026 in review": 1798207255.5911903,
@@ -1691,13 +1679,12 @@
     "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1798453972.1208258,
     "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design": 1798453972.120932,
     "https://warontherocks.com/?p=48989": 1798453972.120932,
-    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1798453972.120932
+    "title:Firepower, Signature, Endurance: Primary Factors in Naval Platform Design": 1798453972.120932,
+    "https://www.cna.com.tw/news/ait/202612260140.aspx": 1798456844.7416654,
+    "CNA/2026-12-26/202612260140": 1798456844.7416654,
+    "title:倉頡輸入法發明人朱邦復辭世 享壽89歲": 1798456844.7416654
   },
   "events": [
-    {
-      "key": "日本垂直發射潛艦國防預算",
-      "timestamp": 1798195243.2870672
-    },
     {
       "key": "美軍部署與新型艦隊編組",
       "timestamp": 1798210867.8195672
