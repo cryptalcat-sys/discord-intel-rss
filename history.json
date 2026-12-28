@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above": 1798190452.587066,
-    "title:On AI, Australia must punch up, not just above": 1798190452.587066,
     "https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa": 1798191637.9176416,
     "1135966": 1798191637.9176416,
     "title:An Even Bigger War in the Horn of Africa": 1798191637.9176416,
@@ -1646,7 +1644,46 @@
     "title:BBC記者專文憶薄熙來談話 非民選政府缺乏安全感": 1798448456.9589145,
     "https://www.cna.com.tw/news/acn/202612280147.aspx": 1798448467.9732993,
     "CNA/2026-12-28/202612280147": 1798448467.9732993,
-    "title:辭去江西省副省長1個多月後 任珠峰遭查": 1798448467.9732993
+    "title:辭去江西省副省長1個多月後 任珠峰遭查": 1798448467.9732993,
+    "https://www.foreignaffairs.com/iran/how-iran-made-america-pay": 1798449645.755474,
+    "1135981": 1798449645.755474,
+    "title:How Iran Made America Pay": 1798449645.755474,
+    "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism": 1798449645.7555385,
+    "1135982": 1798449645.7555385,
+    "title:The Myth of Chinese Tech Imperialism": 1798449645.7555385,
+    "https://www.twreporter.org/a/golden-triangle-drug-smuggling-route-trends-southeast-asian-crew-shift": 1798449646.3995478,
+    "title:運毒「斷點」諜對諜：金三角毒品來台海路變化，與東南亞船工受僱軌跡": 1798449646.3995478,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago": 1798449657.6481986,
+    "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/": 1798449657.6481986,
+    "title:Cultivating Indian Army-Navy Jointness on the Philippine Archipelago": 1798449657.6481986,
+    "https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year": 1798449659.49004,
+    "title:China claims it can build 100,000 attack drones a year": 1798449659.49004,
+    "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel": 1798449659.4902506,
+    "title:Europe’s hopes for clean supply chains collides with Indonesia’s nickel": 1798449659.4902506,
+    "https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy": 1798449659.4903798,
+    "title:Trade openness means little without predictable policy": 1798449659.4903798,
+    "https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security": 1798449659.4906142,
+    "title:Beyond the perimeter: The missing dimension of mineral security": 1798449659.4906142,
+    "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough": 1798449659.4906912,
+    "title:Reko Diq: why Pakistan’s security guarantees aren’t enough": 1798449659.4906912,
+    "https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn": 1798449659.4907444,
+    "title:As billions flow to deterrence, conflict prevention waits its turn": 1798449659.4907444,
+    "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan": 1798449659.4908001,
+    "title:Paraguay’s unlikely loyalty: Why a landlocked nation keeps faith with Taiwan": 1798449659.4908001,
+    "https://www.lowyinstitute.org/the-interpreter/sea-lion-falklands-sea-court-deals-argentina-a-legal-defeat": 1798449659.4908283,
+    "title:Sea Lion: Sea court deals Argentina a Falklands legal defeat": 1798449659.4908283,
+    "https://www.youtube.com/shorts/IKZfJ0CxsAU": 1798449662.657746,
+    "yt:video:IKZfJ0CxsAU": 1798449662.657746,
+    "title:AI發展堪比光速 各國法規仍難跟上?!｜ 公共電視 - 尖鋒對話": 1798449662.657746,
+    "https://www.youtube.com/shorts/Lz-Dk5I6ak4": 1798449662.6577785,
+    "yt:video:Lz-Dk5I6ak4": 1798449662.6577785,
+    "title:Muse甫上路頻出包 AI權限失控危機｜ 公共電視 - 尖鋒對話": 1798449662.6577785,
+    "https://www.youtube.com/shorts/Xd7-NT_zX7I": 1798449663.2500389,
+    "yt:video:Xd7-NT_zX7I": 1798449663.2500389,
+    "title:Expert: Japan’s Military Buildup Rattles China, Reassures Taiwan | Taiwan Talks #shorts": 1798449663.2500389,
+    "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming": 1798449663.4187791,
+    "https://warontherocks.com/?p=49143": 1798449663.4187791,
+    "title:Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming": 1798449663.4187791
   },
   "events": [
     {
@@ -1732,6 +1769,10 @@
     {
       "key": "江西副省長任珠峰被查",
       "timestamp": 1798448469.937232
+    },
+    {
+      "key": "金三角跨境毒品走私",
+      "timestamp": 1798449648.163646
     }
   ]
 }
