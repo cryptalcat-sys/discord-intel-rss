@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/iran/how-open-strait-hormuz": 1798192865.712393,
-    "1135985": 1798192865.712393,
-    "title:How to Open the Strait of Hormuz": 1798192865.712393,
-    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain": 1798192880.8844595,
-    "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/": 1798192880.8844595,
-    "title:India Reforms the Agnipath Military Recruitment Scheme, But Questions Remain": 1798192880.8844595,
-    "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026": 1798192883.1835678,
-    "https://www.navalnews.com/?p=95286": 1798192883.1835678,
-    "title:Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026": 1798192883.1835678,
-    "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure": 1798192889.368034,
-    "https://warontherocks.com/?p=49104": 1798192889.368034,
-    "title:Military Readiness in an Age of Contractor-Managed Infrastructure": 1798192889.368034,
-    "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines": 1798192889.3681157,
-    "https://warontherocks.com/?p=49035": 1798192889.3681157,
-    "title:“Thirty Days, Not Years”: Shortening Workforce Training Pipelines": 1798192889.3681157,
-    "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed": 1798192889.368323,
-    "https://warontherocks.com/?p=49014": 1798192889.368323,
-    "title:AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed": 1798192889.368323,
     "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing": 1798194049.8119488,
     "https://warontherocks.com/?p=49023": 1798194049.8119488,
     "title:A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing": 1798194049.8119488,
@@ -1688,13 +1670,15 @@
     "title:On AI, Australia must punch up, not just above": 1798450850.7643604,
     "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay": 1798450852.318227,
     "https://www.navalnews.com/?p=94688": 1798450852.318227,
-    "title:Philippine Navy Tests Minelaying Off Subic Bay": 1798450852.318227
+    "title:Philippine Navy Tests Minelaying Off Subic Bay": 1798450852.318227,
+    "https://www.foreignaffairs.com/china/americas-untapped-advantage-africa": 1798452074.5181541,
+    "1135979": 1798452074.5181541,
+    "title:America’s Untapped Advantage in Africa": 1798452074.5181541,
+    "https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa": 1798452122.1483319,
+    "1135966": 1798452122.1483319,
+    "title:An Even Bigger War in the Horn of Africa": 1798452122.1483319
   },
   "events": [
-    {
-      "key": "霍爾木茲海峽通航",
-      "timestamp": 1798192872.7743175
-    },
     {
       "key": "日本垂直發射潛艦國防預算",
       "timestamp": 1798195243.2870672
@@ -1786,6 +1770,10 @@
     {
       "key": "菲軍蘇比克灣佈雷演練",
       "timestamp": 1798450853.911297
+    },
+    {
+      "key": "美非礦產博弈",
+      "timestamp": 1798452114.1475353
     }
   ]
 }
