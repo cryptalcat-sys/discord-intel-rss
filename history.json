@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa": 1798191637.9176416,
-    "1135966": 1798191637.9176416,
-    "title:An Even Bigger War in the Horn of Africa": 1798191637.9176416,
     "https://www.foreignaffairs.com/iran/how-open-strait-hormuz": 1798192865.712393,
     "1135985": 1798192865.712393,
     "title:How to Open the Strait of Hormuz": 1798192865.712393,
@@ -1683,7 +1680,15 @@
     "title:Expert: Japan’s Military Buildup Rattles China, Reassures Taiwan | Taiwan Talks #shorts": 1798449663.2500389,
     "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming": 1798449663.4187791,
     "https://warontherocks.com/?p=49143": 1798449663.4187791,
-    "title:Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming": 1798449663.4187791
+    "title:Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming": 1798449663.4187791,
+    "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba": 1798450838.658831,
+    "https://www.twz.com/?p=6621600": 1798450838.658831,
+    "title:U.S. Executes Unprecedented Strikes On Cuba": 1798450838.658831,
+    "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above": 1798450850.7643604,
+    "title:On AI, Australia must punch up, not just above": 1798450850.7643604,
+    "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay": 1798450852.318227,
+    "https://www.navalnews.com/?p=94688": 1798450852.318227,
+    "title:Philippine Navy Tests Minelaying Off Subic Bay": 1798450852.318227
   },
   "events": [
     {
@@ -1773,6 +1778,14 @@
     {
       "key": "金三角跨境毒品走私",
       "timestamp": 1798449648.163646
+    },
+    {
+      "key": "美軍空襲古巴飛彈",
+      "timestamp": 1798450840.3987503
+    },
+    {
+      "key": "菲軍蘇比克灣佈雷演練",
+      "timestamp": 1798450853.911297
     }
   ]
 }
