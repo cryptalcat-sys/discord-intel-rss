@@ -1691,7 +1691,13 @@
     "title:The Cyber Conflict We See and the One We Miss": 1798458058.0480454,
     "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine": 1798458060.094143,
     "https://www.navalnews.com/?p=95471": 1798458060.094143,
-    "title:Japan Approves Record Draft Defense Budget with VLS Submarine Plans": 1798458060.094143
+    "title:Japan Approves Record Draft Defense Budget with VLS Submarine Plans": 1798458060.094143,
+    "https://www.cna.com.tw/news/acn/202612280276.aspx": 1798461647.354922,
+    "CNA/2026-12-28/202612280276": 1798461647.354922,
+    "title:港澳生評點制留台核准率逾93% 陸委會：5年新高": 1798461647.354922,
+    "https://www.cna.com.tw/news/aopl/202612280271.aspx": 1798461656.7693353,
+    "CNA/2026-12-28/202612280271": 1798461656.7693353,
+    "title:美國攻擊古巴 中國外交部敦促美方停止軍事行動": 1798461656.7693353
   },
   "events": [
     {
@@ -1785,6 +1791,14 @@
     {
       "key": "美非礦產博弈",
       "timestamp": 1798452114.1475353
+    },
+    {
+      "key": "港澳生留台政策",
+      "timestamp": 1798461648.7689564
+    },
+    {
+      "key": "美古衝突與中方表態",
+      "timestamp": 1798461658.6130915
     }
   ]
 }
