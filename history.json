@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition": 1798309253.1774986,
-    "https://www.twz.com/?p=6621549": 1798309253.1774986,
-    "title:Bunker Talk: Keep An Eye On The Chimney Edition": 1798309253.1774986,
     "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command": 1798309867.359603,
     "https://news.usni.org/?p=127277": 1798309867.359603,
     "title:Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Command": 1798309867.359603,
@@ -1725,7 +1722,10 @@
     "title:European navies expand drone fleets and autonomous units: 2027 preview": 1798564843.8264172,
     "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided": 1798567270.9344106,
     "https://one.sightlinemg.com/defensenews/news/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/": 1798567270.9344106,
-    "title:Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.": 1798567270.9344106
+    "title:Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.": 1798567270.9344106,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war": 1798568459.6351168,
+    "https://www.atlanticcouncil.org/?p=968796": 1798568459.6351168,
+    "title:Europe must act to defend against Russia’s escalating information war": 1798568459.6351168
   },
   "events": [
     {
@@ -1883,6 +1883,10 @@
     {
       "key": "古巴無人機武裝評估",
       "timestamp": 1798567278.5825543
+    },
+    {
+      "key": "歐洲防範俄羅斯資訊戰",
+      "timestamp": 1798568461.132087
     }
   ]
 }
