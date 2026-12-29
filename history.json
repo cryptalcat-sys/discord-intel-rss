@@ -1719,7 +1719,10 @@
     "title:Why Turkey and Romania are building a defense partnership of necessity in the Black Sea": 1798562438.9019978,
     "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion": 1798562444.8600135,
     "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/": 1798562444.8600135,
-    "title:Mightier than the sword: The EU’s legal armoury against US tech coercion": 1798562444.8600135
+    "title:Mightier than the sword: The EU’s legal armoury against US tech coercion": 1798562444.8600135,
+    "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview": 1798564843.8264172,
+    "https://breakingdefense.com/?p=103182": 1798564843.8264172,
+    "title:European navies expand drone fleets and autonomous units: 2027 preview": 1798564843.8264172
   },
   "events": [
     {
@@ -1869,6 +1872,10 @@
     {
       "key": "2026印太防務回顧",
       "timestamp": 1798561298.894226
+    },
+    {
+      "key": "歐洲海軍無人艦隊",
+      "timestamp": 1798564852.5048406
     }
   ]
 }
