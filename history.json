@@ -1,26 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/zmxOd-o5hmg": 1798274452.607554,
-    "yt:video:zmxOd-o5hmg": 1798274452.607554,
-    "title:調查小組身分惹議 如何兼顧透明.公平｜ 公共電視 - 尖鋒對話": 1798274452.607554,
-    "https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7": 1798274453.3513505,
-    "https://warontherocks.com/?p=49125": 1798274453.3513505,
-    "title:“NUTS!” — McAuliffe’s 1944 Christmas Letter": 1798274453.3513505,
-    "https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west": 1798275657.8543282,
-    "1135960": 1798275657.8543282,
-    "title:Russia’s Endless Conflict With the West": 1798275657.8543282,
-    "https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance": 1798275657.8543975,
-    "1135984": 1798275657.8543975,
-    "title:The Real Threat of Chinese Car Dominance": 1798275657.8543975,
-    "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems": 1798275667.2183022,
-    "https://warontherocks.com/?p=49196": 1798275667.2183022,
-    "title:All I Want for Christmas Is Fungible Counter Drone Systems": 1798275667.2183022,
-    "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters": 1798275667.2184474,
-    "https://warontherocks.com/?p=49224": 1798275667.2184474,
-    "title:2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters": 1798275667.2184474,
-    "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint": 1798275667.2187057,
-    "https://warontherocks.com/?p=49101": 1798275667.2187057,
-    "title:An Assessment of the U.S. Army’s New Warfighting Blueprint": 1798275667.2187057,
     "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together": 1798276841.363156,
     "https://warontherocks.com/?p=49148": 1798276841.363156,
     "title:The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?": 1798276841.363156,
@@ -1710,7 +1689,10 @@
     "title:The Intensifying Geopolitics of Southeast Asia’s Military Modernization": 1798533646.9733572,
     "https://thediplomat.com/2026/07/why-china-will-not-sell-5th-generation-j-35-fighter-jets-to-pakistan-yet": 1798533646.9734027,
     "https://thediplomat.com/2026/07/why-china-will-not-sell-5th-generation-j-35-fighter-jets-to-pakistan-yet/": 1798533646.9734027,
-    "title:Why China Will Not Sell 5th-Generation J-35 Fighter Jets to Pakistan (Yet)": 1798533646.9734027
+    "title:Why China Will Not Sell 5th-Generation J-35 Fighter Jets to Pakistan (Yet)": 1798533646.9734027,
+    "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium": 1798534869.493388,
+    "https://www.navalnews.com/?p=95495": 1798534869.493388,
+    "title:Denmark Orders Two ReconCraft Combatant Craft Medium Boats": 1798534869.493388
   },
   "events": [
     {
@@ -1828,6 +1810,10 @@
     {
       "key": "中美晶片技術差距",
       "timestamp": 1798528879.9250598
+    },
+    {
+      "key": "丹麥採購特戰突擊艇",
+      "timestamp": 1798534871.252525
     }
   ]
 }
