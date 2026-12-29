@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612260043.aspx": 1798260053.369137,
-    "CNA/2026-12-26/202612260043": 1798260053.369137,
-    "title:中俄邊界問題未平 中國遊客微信談海參崴是中國領土遭俄羅斯罰款": 1798260053.369137,
-    "https://www.cna.com.tw/news/ait/202612240116.aspx": 1798261259.877175,
-    "CNA/2026-12-24/202612240116": 1798261259.877175,
-    "title:參考1981年紀錄救援 NASA成功修復旅行家1號恢復傳資料": 1798261259.877175,
     "https://www.cna.com.tw/news/aopl/202612230090.aspx": 1798262460.168959,
     "CNA/2026-12-23/202612230090": 1798262460.168959,
     "title:美商務部傳擱置黑名單逾1年 Megaspeed早在名單上": 1798262460.168959,
@@ -1713,13 +1707,21 @@
     "title:The Next Congress Needs to Reclaim Its Oversight of the Department of Defense": 1798518043.8150363,
     "https://warontherocks.com/cogs-of-war/the-machine-staff": 1798518043.8150926,
     "https://warontherocks.com/?p=48183": 1798518043.8150926,
-    "title:The Machine Staff": 1798518043.8150926
+    "title:The Machine Staff": 1798518043.8150926,
+    "https://www.youtube.com/watch": 1798520472.5379813,
+    "yt:video:mOoldfdLq1A": 1798520472.5379813,
+    "title:MQ-25 Stingray | Primarily tanker, but .....": 1798520472.5379813,
+    "https://www.youtube.com/shorts/LNmHcTmg-yM": 1798520495.2731113,
+    "yt:video:LNmHcTmg-yM": 1798520495.2731113,
+    "title:The Deadliest Day In Naval Special Warfare History": 1798520495.2731113,
+    "https://www.youtube.com/shorts/fry41inv8ts": 1798520495.2732408,
+    "yt:video:fry41inv8ts": 1798520495.2732408,
+    "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1798520495.2732408,
+    "https://www.youtube.com/shorts/LZGs4u0YllI": 1798520495.273406,
+    "yt:video:LZGs4u0YllI": 1798520495.273406,
+    "title:A Bird Drone Evaded Air Force Detection": 1798520495.273406
   },
   "events": [
-    {
-      "key": "中俄邊界領土爭議",
-      "timestamp": 1798260055.5632927
-    },
     {
       "key": "台東海域執法監控",
       "timestamp": 1798291253.4737368
@@ -1823,6 +1825,10 @@
     {
       "key": "兩岸ECFA關稅續行",
       "timestamp": 1798516875.221306
+    },
+    {
+      "key": "美軍MQ-25長程轉場",
+      "timestamp": 1798520479.169651
     }
   ]
 }
