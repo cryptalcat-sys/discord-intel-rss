@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612240033.aspx": 1798249258.057512,
-    "CNA/2026-12-24/202612240033": 1798249258.057512,
-    "title:NASA「好奇號」寫下火星探測新紀錄 自拍照見證里程碑": 1798249258.057512,
     "https://www.cna.com.tw/news/acn/202612260022.aspx": 1798254067.873033,
     "CNA/2026-12-26/202612260022": 1798254067.873033,
     "title:向習近平表忠 中共政治局召開年度民主生活會": 1798254067.873033,
@@ -1722,7 +1719,10 @@
     "title:India 2036: the hype, the hubris and the hard work ahead": 1798501250.3338718,
     "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came": 1798507253.889653,
     "https://one.sightlinemg.com/defensenews/news/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/": 1798507253.889653,
-    "title:US prepared for retaliation by Cuba that never came": 1798507253.889653
+    "title:US prepared for retaliation by Cuba that never came": 1798507253.889653,
+    "https://www.cna.com.tw/news/acn/202612290031.aspx": 1798509659.2416644,
+    "CNA/2026-12-29/202612290031": 1798509659.2416644,
+    "title:中國外交部部長助理洪磊據報升任副外長": 1798509659.2416644
   },
   "events": [
     {
@@ -1832,6 +1832,10 @@
     {
       "key": "五角大廈懸賞噴射無人機攔截器",
       "timestamp": 1798491890.2272003
+    },
+    {
+      "key": "中國外長人事調整",
+      "timestamp": 1798509698.495199
     }
   ]
 }
