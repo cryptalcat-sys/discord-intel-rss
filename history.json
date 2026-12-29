@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/shorts/-X9yzJ1PO6I": 1798296040.5877688,
-    "yt:video:-X9yzJ1PO6I": 1798296040.5877688,
-    "title:Is China Winning Without Fighting? | The High Top": 1798296040.5877688,
-    "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock": 1798296049.5940514,
-    "https://www.atlanticcouncil.org/?p=968551": 1798296049.5940514,
-    "title:How long could Gulf currencies withstand a prolonged economic shock?": 1798296049.5940514,
     "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness": 1798297256.4145489,
     "https://news.usni.org/?p=127432": 1798297256.4145489,
     "title:Report: Assessment of Senior Service College Effectiveness": 1798297256.4145489,
@@ -1689,7 +1683,29 @@
     "title:國際太空站太空人再度出艙漫步 繼續更換冷卻泵": 1798554053.8752723,
     "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over": 1798554060.6533546,
     "https://one.sightlinemg.com/defensenews/?p=89313": 1798554060.6533546,
-    "title:The South China Sea cauldron threatens to boil over": 1798554060.6533546
+    "title:The South China Sea cauldron threatens to boil over": 1798554060.6533546,
+    "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3": 1798555244.0175686,
+    "https://news.usni.org/?p=127346": 1798555244.0175686,
+    "title:Report to Congress on U.S.-North Korea Relations": 1798555244.0175686,
+    "https://news.usni.org/2026/12/24/report-to-congress-on-u-s-strategic-command": 1798555257.427368,
+    "https://news.usni.org/?p=127348": 1798555257.427368,
+    "title:Report to Congress on U.S. Strategic Command": 1798555257.427368,
+    "https://www.youtube.com/shorts/x5m23Ktr-Gw": 1798555257.9542956,
+    "yt:video:x5m23Ktr-Gw": 1798555257.9542956,
+    "title:Should America Envy China? | The High Top": 1798555257.9542956,
+    "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review": 1798555263.6133099,
+    "https://breakingdefense.com/?p=102656": 1798555263.6133099,
+    "title:Breaking Defense’s 5 most-clicked stories: 2026 in review": 1798555263.6133099,
+    "https://www.piie.com/blogs/realtime-economics/2026/piies-most-read-pieces-2026": 1798555264.4231813,
+    "title:PIIE's most read pieces of 2026": 1798555264.4231813,
+    "https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways": 1798555264.4233449,
+    "title:Are the Fed and the ECB diverging in worrisome ways?": 1798555264.4233449,
+    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1798555267.0742688,
+    "https://warontherocks.com/?p=48709": 1798555267.0742688,
+    "title:Battlefield Power Is Running Short": 1798555267.0742688,
+    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1798555267.0742993,
+    "https://warontherocks.com/?p=48759": 1798555267.0742993,
+    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1798555267.0742993
   },
   "events": [
     {
@@ -1823,6 +1839,10 @@
     {
       "key": "南海局勢升級風險",
       "timestamp": 1798554073.5860438
+    },
+    {
+      "key": "美朝核武與飛彈對峙",
+      "timestamp": 1798555249.4268146
     }
   ]
 }
