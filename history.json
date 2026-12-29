@@ -1,19 +1,5 @@
 {
   "ids": {
-    "https://www.piie.com/blogs/realtime-economics/2025/trumps-trade-war-timeline-20-date-guide": 1798298444.4242651,
-    "title:Trump's trade war timeline 2.0: An up-to-date guide": 1798298444.4242651,
-    "https://www.foreignaffairs.com/israel/what-eisenkot-must-do": 1798298446.1860027,
-    "1135977": 1798298446.1860027,
-    "title:What Eisenkot Must Do": 1798298446.1860027,
-    "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work": 1798298447.7547517,
-    "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/": 1798298447.7547517,
-    "title:Factory setting: How the EU can make its India deal work": 1798298447.7547517,
-    "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession": 1798298447.7548053,
-    "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/": 1798298447.7548053,
-    "title:Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession": 1798298447.7548053,
-    "https://www.cna.com.tw/news/acn/202612260177.aspx": 1798298448.335977,
-    "CNA/2026-12-26/202612260177": 1798298448.335977,
-    "title:中國工信部部署2027年工作 整治太陽能鋰電池產能": 1798298448.335977,
     "https://www.atlanticcouncil.org/insight-impact/in-the-news/tricks-fellowship-announcement-highlighted-in-politicos-jobs-report": 1798299645.1480126,
     "https://www.atlanticcouncil.org/?p=965154": 1798299645.1480126,
     "title:Trick’s fellowship announcement highlighted in Politico’s Jobs Report": 1798299645.1480126,
@@ -1702,13 +1688,21 @@
     "title:美擴大晶片管制 分析：香港出口高成長2027將減速": 1798556489.3971202,
     "https://www.cna.com.tw/news/acn/202612290334.aspx": 1798556490.59365,
     "CNA/2026-12-29/202612290334": 1798556490.59365,
-    "title:統促黨辦「和平統一」論壇 陸委會：依法了解是否有違法": 1798556490.59365
+    "title:統促黨辦「和平統一」論壇 陸委會：依法了解是否有違法": 1798556490.59365,
+    "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026": 1798557658.9202642,
+    "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026/": 1798557658.9202642,
+    "title:The year in review: ECFR readers’ top choices of 2026": 1798557658.9202642,
+    "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness": 1798557660.202288,
+    "https://news.usni.org/?p=127432": 1798557660.202288,
+    "title:Report: Assessment of Senior Service College Effectiveness": 1798557660.202288,
+    "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans": 1798557663.3454678,
+    "https://breakingdefense.com/?p=103714": 1798557663.3454678,
+    "title:DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans": 1798557663.3454678,
+    "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026": 1798557668.7390501,
+    "https://www.atlanticcouncil.org/?p=968485": 1798557668.7390501,
+    "title:The Atlantic Council’s greatest hits of 2026": 1798557668.7390501
   },
   "events": [
-    {
-      "key": "中國綠能產能調控",
-      "timestamp": 1798298453.2150857
-    },
     {
       "key": "美艦現身古巴近海",
       "timestamp": 1798311665.2796617
