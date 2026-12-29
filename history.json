@@ -1,30 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612260162.aspx": 1798291245.2867227,
-    "CNA/2026-12-26/202612260162": 1798291245.2867227,
-    "title:中國結束侵擾台灣東部海域 海巡署：全程監控反制": 1798291245.2867227,
-    "https://news.usni.org/2026/12/24/report-to-congress-on-u-s-strategic-command": 1798292436.2069812,
-    "https://news.usni.org/?p=127348": 1798292436.2069812,
-    "title:Report to Congress on U.S. Strategic Command": 1798292436.2069812,
-    "https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways": 1798292439.4345007,
-    "title:Are the Fed and the ECB diverging in worrisome ways?": 1798292439.4345007,
-    "https://www.youtube.com/shorts/W0JO8aOsNb0": 1798292444.2644928,
-    "yt:video:W0JO8aOsNb0": 1798292444.2644928,
-    "title:Trump-Xi and Taipei-Shanghai Officials Talk Amid Chinese Incursions Near Taiwan | Talks #shorts": 1798292444.2644928,
-    "https://www.piie.com/blogs/realtime-economics/2026/piies-most-read-pieces-2026": 1798293128.4424677,
-    "title:PIIE's most read pieces of 2026": 1798293128.4424677,
-    "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review": 1798293680.2285624,
-    "https://breakingdefense.com/?p=102656": 1798293680.2285624,
-    "title:Breaking Defense’s 5 most-clicked stories: 2026 in review": 1798293680.2285624,
-    "https://www.youtube.com/shorts/x5m23Ktr-Gw": 1798293681.1216552,
-    "yt:video:x5m23Ktr-Gw": 1798293681.1216552,
-    "title:Should America Envy China? | The High Top": 1798293681.1216552,
-    "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short": 1798294839.8427565,
-    "https://warontherocks.com/?p=48709": 1798294839.8427565,
-    "title:Battlefield Power Is Running Short": 1798294839.8427565,
-    "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment": 1798294839.8427954,
-    "https://warontherocks.com/?p=48759": 1798294839.8427954,
-    "title:The Game Is the Easy Part: Measuring Military Strategic Judgment": 1798294839.8427954,
     "https://www.youtube.com/shorts/-X9yzJ1PO6I": 1798296040.5877688,
     "yt:video:-X9yzJ1PO6I": 1798296040.5877688,
     "title:Is China Winning Without Fighting? | The High Top": 1798296040.5877688,
@@ -1705,13 +1680,18 @@
     "title:What if the AI boom is a bubble and it bursts?": 1798548050.3493974,
     "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river": 1798549263.072651,
     "https://www.navalnews.com/?p=95399": 1798549263.072651,
-    "title:First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River": 1798549263.072651
+    "title:First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River": 1798549263.072651,
+    "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview": 1798554038.4380538,
+    "https://breakingdefense.com/?p=103439": 1798554038.4380538,
+    "title:Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview": 1798554038.4380538,
+    "https://www.cna.com.tw/news/ait/202612270168.aspx": 1798554053.8752723,
+    "CNA/2026-12-27/202612270168": 1798554053.8752723,
+    "title:國際太空站太空人再度出艙漫步 繼續更換冷卻泵": 1798554053.8752723,
+    "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over": 1798554060.6533546,
+    "https://one.sightlinemg.com/defensenews/?p=89313": 1798554060.6533546,
+    "title:The South China Sea cauldron threatens to boil over": 1798554060.6533546
   },
   "events": [
-    {
-      "key": "台東海域執法監控",
-      "timestamp": 1798291253.4737368
-    },
     {
       "key": "中國綠能產能調控",
       "timestamp": 1798298453.2150857
@@ -1835,6 +1815,14 @@
     {
       "key": "海警侵擾金門",
       "timestamp": 1798546869.4223413
+    },
+    {
+      "key": "美海軍無人艇整合",
+      "timestamp": 1798554045.2812884
+    },
+    {
+      "key": "南海局勢升級風險",
+      "timestamp": 1798554073.5860438
     }
   ]
 }
