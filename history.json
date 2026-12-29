@@ -1713,7 +1713,10 @@
     "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet": 1798581679.699847,
     "title:Bougainville independence: PNG parliament says no, Marape says not yet": 1798581679.699847,
     "https://www.lowyinstitute.org/the-interpreter/fiji-s-el-nino-drought-exposes-the-limits-of-its-climate-resilience-plans": 1798581679.7001004,
-    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1798581679.7001004
+    "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1798581679.7001004,
+    "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing": 1798582847.9656389,
+    "https://www.twz.com/?p=6621899": 1798582847.9656389,
+    "title:Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing": 1798582847.9656389
   },
   "events": [
     {
@@ -1879,6 +1882,10 @@
     {
       "key": "F35轟炸古巴造船廠",
       "timestamp": 1798580453.8670354
+    },
+    {
+      "key": "狂怒無人機掛載未知武器",
+      "timestamp": 1798582850.827335
     }
   ]
 }
