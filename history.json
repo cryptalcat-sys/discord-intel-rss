@@ -1764,7 +1764,10 @@
     "title:China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview": 1798651243.2671301,
     "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga": 1798651255.9091957,
     "1135998": 1798651255.9091957,
-    "title:Trump Has No Plan for Cuba": 1798651255.9091957
+    "title:Trump Has No Plan for Cuba": 1798651255.9091957,
+    "https://news.usni.org/2026/12/30/inside-the-navys-new-expeditionary-forces-command": 1798653666.896241,
+    "https://news.usni.org/?p=127557": 1798653666.896241,
+    "title:Inside the Navy’s New Expeditionary Forces Command": 1798653666.896241
   },
   "events": [
     {
@@ -1978,6 +1981,10 @@
     {
       "key": "中俄印太軍事擴張前瞻",
       "timestamp": 1798651245.1717594
+    },
+    {
+      "key": "美軍遠征部隊指揮重組",
+      "timestamp": 1798653675.8824768
     }
   ]
 }
