@@ -1710,7 +1710,22 @@
     "CNA/2026-12-25/202612250200": 1798627236.5806494,
     "title:NASA平安夜分享宇宙「耶誕樹」 五彩恆星宛如閃爍裝飾球": 1798627236.5806494,
     "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1798627241.482183,
-    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1798627241.482183
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1798627241.482183,
+    "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1798628464.0772483,
+    "https://warontherocks.com/?p=49028": 1798628464.0772483,
+    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1798628464.0772483,
+    "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1798628464.0776966,
+    "https://warontherocks.com/?p=48977": 1798628464.0776966,
+    "title:The 2026 War on the Rocks Holiday Reading List": 1798628464.0776966,
+    "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": 1798628467.7087598,
+    "1135962": 1798628467.7087598,
+    "title:Only AI Can Govern AI": 1798628467.7087598,
+    "https://www.cna.com.tw/news/acn/202612300274.aspx": 1798628468.2184358,
+    "CNA/2026-12-30/202612300274": 1798628468.2184358,
+    "title:陸委會：ECFA早收貨品占台灣對陸出口比重降至11.7%": 1798628468.2184358,
+    "https://www.cna.com.tw/news/acn/202612300265.aspx": 1798628477.6514678,
+    "CNA/2026-12-30/202612300265": 1798628477.6514678,
+    "title:美國攻擊古巴 北京在聯合國呼籲美回到對話協商": 1798628477.6514678
   },
   "events": [
     {
@@ -1884,6 +1899,14 @@
     {
       "key": "冰島總理正式訪問中國",
       "timestamp": 1798624867.5704935
+    },
+    {
+      "key": "兩岸ECFA關稅調整",
+      "timestamp": 1798628469.6511006
+    },
+    {
+      "key": "美古衝突與北京表態",
+      "timestamp": 1798628479.0634537
     }
   ]
 }
