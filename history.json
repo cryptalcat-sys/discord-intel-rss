@@ -1751,7 +1751,14 @@
     "title:Pentagon Annual Report on Chinese Military and Security Developments": 1798642860.79994,
     "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35": 1798644047.8512921,
     "https://breakingdefense.com/?p=104474": 1798644047.8512921,
-    "title:Turkey says Russian S-400s have left the country, paving the way for F-35?": 1798644047.8512921
+    "title:Turkey says Russian S-400s have left the country, paving the way for F-35?": 1798644047.8512921,
+    "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery": 1798646461.09534,
+    "https://www.navalnews.com/?p=91405": 1798646461.09534,
+    "title:US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery": 1798646461.09534,
+    "https://www.twreporter.org/a/podcast-2026-12-29": 1798646478.1294918,
+    "title:為何與矮靈有約？一場攸關族群存滅、延續文化命脈的重要祭儀，走進賽夏族十年大祭現場": 1798646478.1294918,
+    "https://www.twreporter.org/a/politicians-accepting-donations-through-livestreaming": 1798646478.1295319,
+    "title:民代直播收「抖內」：政治獻金還是兼職收入？跨黨派立委表態支持修法，各國怎麼管？": 1798646478.1295319
   },
   "events": [
     {
@@ -1957,6 +1964,10 @@
     {
       "key": "五角大樓中國軍報",
       "timestamp": 1798642900.071277
+    },
+    {
+      "key": "美軍靜默鐵砧反潛",
+      "timestamp": 1798646469.607573
     }
   ]
 }
