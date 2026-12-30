@@ -1707,7 +1707,13 @@
     "title:Expert: China Put Words in Trump’s Mouth on Taiwan | Taiwan Talks #shorts": 1798610500.608848,
     "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash": 1798611655.0562766,
     "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash/": 1798611655.0562766,
-    "title:The new right and the greenlash": 1798611655.0562766
+    "title:The new right and the greenlash": 1798611655.0562766,
+    "https://www.cna.com.tw/news/acn/202612300117.aspx": 1798612841.7215786,
+    "CNA/2026-12-30/202612300117": 1798612841.7215786,
+    "title:想想論壇發表中國觀測報告 蔡英文：台灣比任何人更需理解中國": 1798612841.7215786,
+    "https://www.cna.com.tw/news/ait/202612280126.aspx": 1798612861.397836,
+    "CNA/2026-12-28/202612280126": 1798612861.397836,
+    "title:AI教父辛頓警告：AI失控恐釀災 籲比照藥品加強監管": 1798612861.397836
   },
   "events": [
     {
@@ -1877,6 +1883,10 @@
     {
       "key": "台海海上救援與政治互動",
       "timestamp": 1798610485.9262393
+    },
+    {
+      "key": "蔡英文發表中國觀測報告",
+      "timestamp": 1798612850.0604086
     }
   ]
 }
