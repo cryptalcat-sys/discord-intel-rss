@@ -1734,7 +1734,12 @@
     "title:The AI Accidents Waiting to Happen": 1798638043.5611608,
     "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare": 1798638096.4451056,
     "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare/": 1798638096.4451056,
-    "title:Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’": 1798638096.4451056
+    "title:Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’": 1798638096.4451056,
+    "https://www.piie.com/blogs/realtime-economics/2026/can-data-assets-rescue-chinas-cash-strapped-local-governments": 1798639252.912843,
+    "title:Can data assets rescue China's cash-strapped local governments?": 1798639252.912843,
+    "https://www.cna.com.tw/news/acn/202612300306.aspx": 1798639254.5377815,
+    "CNA/2026-12-30/202612300306": 1798639254.5377815,
+    "title:香港港鐵車站發現可疑行李 警拘捕涉案日籍留學生": 1798639254.5377815
   },
   "events": [
     {
@@ -1924,6 +1929,10 @@
     {
       "key": "AI冷戰風險管控",
       "timestamp": 1798638083.0680156
+    },
+    {
+      "key": "港鐵查獲可疑行李",
+      "timestamp": 1798639267.1299224
     }
   ]
 }
