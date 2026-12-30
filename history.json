@@ -1779,7 +1779,13 @@
     "title:US Army accepts first M1E3 Abrams prototype": 1798657259.1293046,
     "https://www.atlanticcouncil.org/dispatches/on-cuba-what-is-trumps-end-goal": 1798658455.3970537,
     "https://www.atlanticcouncil.org/?p=968742": 1798658455.3970537,
-    "title:On Cuba, what is Trump’s end goal?": 1798658455.3970537
+    "title:On Cuba, what is Trump’s end goal?": 1798658455.3970537,
+    "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds": 1798659646.2002823,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/": 1798659646.2002823,
+    "title:SOCOM, Marines get autonomous drone killer that can take out Shaheds": 1798659646.2002823,
+    "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options": 1798659670.5262904,
+    "https://www.twz.com/?p=6622056": 1798659670.5262904,
+    "title:U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Lots Of Options": 1798659670.5262904
   },
   "events": [
     {
@@ -2005,6 +2011,14 @@
     {
       "key": "美軍接收M1E3戰車",
       "timestamp": 1798657271.8643732
+    },
+    {
+      "key": "美軍部署反無人機攔截器",
+      "timestamp": 1798659653.618068
+    },
+    {
+      "key": "美軍遠征海上基地部署古巴",
+      "timestamp": 1798659672.1429663
     }
   ]
 }
