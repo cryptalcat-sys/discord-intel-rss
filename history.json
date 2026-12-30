@@ -1764,7 +1764,10 @@
     "title:Were Cuba’s Drones Really A Threat?": 1798668080.1540914,
     "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon": 1798671661.4629076,
     "https://news.usni.org/?p=127562": 1798671661.4629076,
-    "title:China Studying 6th Generation Carrier Fighter, Says Pentagon": 1798671661.4629076
+    "title:China Studying 6th Generation Carrier Fighter, Says Pentagon": 1798671661.4629076,
+    "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might": 1798672849.9326348,
+    "https://www.atlanticcouncil.org/?p=968860": 1798672849.9326348,
+    "title:The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.": 1798672849.9326348
   },
   "events": [
     {
@@ -1998,6 +2001,10 @@
     {
       "key": "共軍六代艦載機與核動力航母",
       "timestamp": 1798660867.4575264
+    },
+    {
+      "key": "川普涉台言論與美中博弈",
+      "timestamp": 1798672851.7665467
     }
   ]
 }
