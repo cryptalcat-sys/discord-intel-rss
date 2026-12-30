@@ -1739,7 +1739,10 @@
     "title:Can data assets rescue China's cash-strapped local governments?": 1798639252.912843,
     "https://www.cna.com.tw/news/acn/202612300306.aspx": 1798639254.5377815,
     "CNA/2026-12-30/202612300306": 1798639254.5377815,
-    "title:香港港鐵車站發現可疑行李 警拘捕涉案日籍留學生": 1798639254.5377815
+    "title:香港港鐵車站發現可疑行李 警拘捕涉案日籍留學生": 1798639254.5377815,
+    "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview": 1798640446.0690916,
+    "https://breakingdefense.com/?p=103466": 1798640446.0690916,
+    "title:A critical year for Air Force pilot training: 2027 preview": 1798640446.0690916
   },
   "events": [
     {
@@ -1933,6 +1936,10 @@
     {
       "key": "港鐵查獲可疑行李",
       "timestamp": 1798639267.1299224
+    },
+    {
+      "key": "美軍飛行員培訓與2027戰備",
+      "timestamp": 1798640458.5016818
     }
   ]
 }
