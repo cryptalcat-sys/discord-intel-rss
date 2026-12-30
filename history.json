@@ -1785,7 +1785,13 @@
     "title:SOCOM, Marines get autonomous drone killer that can take out Shaheds": 1798659646.2002823,
     "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options": 1798659670.5262904,
     "https://www.twz.com/?p=6622056": 1798659670.5262904,
-    "title:U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Lots Of Options": 1798659670.5262904
+    "title:U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Lots Of Options": 1798659670.5262904,
+    "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview": 1798660858.3547695,
+    "https://breakingdefense.com/?p=103038": 1798660858.3547695,
+    "title:Army leadership changes, autonomous warfare and the XM30: 2027 preview": 1798660858.3547695,
+    "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report": 1798660859.8826299,
+    "https://www.twz.com/?p=6622278": 1798660859.8826299,
+    "title:China Eying Sixth-Generation Naval Fighter: Pentagon Report": 1798660859.8826299
   },
   "events": [
     {
@@ -2019,6 +2025,10 @@
     {
       "key": "美軍遠征海上基地部署古巴",
       "timestamp": 1798659672.1429663
+    },
+    {
+      "key": "共軍六代艦載機與核動力航母",
+      "timestamp": 1798660867.4575264
     }
   ]
 }
