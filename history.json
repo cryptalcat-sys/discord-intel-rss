@@ -1773,7 +1773,10 @@
     "title:China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon": 1798654842.8774877,
     "https://www.atlanticcouncil.org/content-series/fastthinking/whats-next-after-us-airstrikes-on-cuba": 1798656045.521786,
     "https://www.atlanticcouncil.org/?p=968757": 1798656045.521786,
-    "title:What’s next after US airstrikes on Cuba?": 1798656045.521786
+    "title:What’s next after US airstrikes on Cuba?": 1798656045.521786,
+    "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype": 1798657259.1293046,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/": 1798657259.1293046,
+    "title:US Army accepts first M1E3 Abrams prototype": 1798657259.1293046
   },
   "events": [
     {
@@ -1995,6 +1998,10 @@
     {
       "key": "中國軍備出口超越俄羅斯",
       "timestamp": 1798654844.6213498
+    },
+    {
+      "key": "美軍接收M1E3戰車",
+      "timestamp": 1798657271.8643732
     }
   ]
 }
