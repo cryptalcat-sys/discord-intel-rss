@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/how-sudans-conflict-explains-the-world": 1798365666.6338573,
-    "https://warontherocks.com/?p=49040": 1798365666.6338573,
-    "title:How Sudan’s Conflict Explains the World": 1798365666.6338573,
-    "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle": 1798365672.9003534,
-    "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle/": 1798365672.9003534,
-    "title:European Commission: The enlargement soufflé": 1798365672.9003534,
     "https://www.cna.com.tw/news/ait/202612250200.aspx": 1798366840.9908183,
     "CNA/2026-12-25/202612250200": 1798366840.9908183,
     "title:NASA平安夜分享宇宙「耶誕樹」 五彩恆星宛如閃爍裝飾球": 1798366840.9908183,
@@ -1713,13 +1707,15 @@
     "title:Australia’s new energy security agenda appears to miss one big risk": 1798622447.7979603,
     "https://www.foreignaffairs.com/united-states/dont-squander-americas-greatest-strategic-advantage": 1798623638.797717,
     "1135976": 1798623638.797717,
-    "title:Don’t Squander America’s Greatest Strategic Advantage": 1798623638.797717
+    "title:Don’t Squander America’s Greatest Strategic Advantage": 1798623638.797717,
+    "https://www.cna.com.tw/news/acn/202612300242.aspx": 1798624865.9421022,
+    "CNA/2026-12-30/202612300242": 1798624865.9421022,
+    "title:睽違近14年 冰島總理1/5至1/11訪中": 1798624865.9421022,
+    "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial": 1798624876.3628852,
+    "https://www.navalnews.com/?p=95465": 1798624876.3628852,
+    "title:Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial": 1798624876.3628852
   },
   "events": [
-    {
-      "key": "海鯤潛艦深潛測試",
-      "timestamp": 1798364453.4824677
-    },
     {
       "key": "金門衛生局長學歷爭議",
       "timestamp": 1798370451.9663804
@@ -1887,6 +1883,10 @@
     {
       "key": "蔡英文發表中國觀測報告",
       "timestamp": 1798612850.0604086
+    },
+    {
+      "key": "冰島總理正式訪問中國",
+      "timestamp": 1798624867.5704935
     }
   ]
 }
