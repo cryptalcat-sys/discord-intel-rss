@@ -1767,7 +1767,10 @@
     "title:Trump Has No Plan for Cuba": 1798651255.9091957,
     "https://news.usni.org/2026/12/30/inside-the-navys-new-expeditionary-forces-command": 1798653666.896241,
     "https://news.usni.org/?p=127557": 1798653666.896241,
-    "title:Inside the Navy’s New Expeditionary Forces Command": 1798653666.896241
+    "title:Inside the Navy’s New Expeditionary Forces Command": 1798653666.896241,
+    "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon": 1798654842.8774877,
+    "https://breakingdefense.com/?p=104490": 1798654842.8774877,
+    "title:China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon": 1798654842.8774877
   },
   "events": [
     {
@@ -1985,6 +1988,10 @@
     {
       "key": "美軍遠征部隊指揮重組",
       "timestamp": 1798653675.8824768
+    },
+    {
+      "key": "中國軍備出口超越俄羅斯",
+      "timestamp": 1798654844.6213498
     }
   ]
 }
