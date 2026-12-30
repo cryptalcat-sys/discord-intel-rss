@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612270140.aspx": 1798370449.8887281,
-    "CNA/2026-12-27/202612270140": 1798370449.8887281,
-    "title:金門衛生局長張陽揚僅具中國醫師執照 陸委會：學歷不採認": 1798370449.8887281,
-    "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships": 1798371645.0475535,
-    "https://www.navalnews.com/?p=94954": 1798371645.0475535,
-    "title:Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships": 1798371645.0475535,
-    "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology": 1798371646.5384653,
-    "https://warontherocks.com/?p=48971": 1798371646.5384653,
-    "title:How the Pentagon Opened Its Doors to Commercial Technology": 1798371646.5384653,
-    "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1798371646.538567,
-    "https://warontherocks.com/?p=48932": 1798371646.538567,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1798371646.538567,
     "https://www.cna.com.tw/news/acn/202612280005.aspx": 1798402849.2803257,
     "CNA/2026-12-28/202612280005": 1798402849.2803257,
     "title:DeepSeek等中國AI加速轉向華為晶片 減輕輝達依賴": 1798402849.2803257,
@@ -1725,13 +1713,15 @@
     "title:陸委會：ECFA早收貨品占台灣對陸出口比重降至11.7%": 1798628468.2184358,
     "https://www.cna.com.tw/news/acn/202612300265.aspx": 1798628477.6514678,
     "CNA/2026-12-30/202612300265": 1798628477.6514678,
-    "title:美國攻擊古巴 北京在聯合國呼籲美回到對話協商": 1798628477.6514678
+    "title:美國攻擊古巴 北京在聯合國呼籲美回到對話協商": 1798628477.6514678,
+    "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute": 1798633244.8521297,
+    "https://one.sightlinemg.com/defensenews/?p=89352": 1798633244.8521297,
+    "title:Turkey confirms departure of Russian air-defense system at heart of F-35 dispute": 1798633244.8521297,
+    "https://www.cna.com.tw/news/acn/202612300290.aspx": 1798633291.8789396,
+    "CNA/2026-12-30/202612300290": 1798633291.8789396,
+    "title:統促黨辦「一國兩制」論壇 陸委會：幫派化運作盼解散案早日審結": 1798633291.8789396
   },
   "events": [
-    {
-      "key": "金門衛生局長學歷爭議",
-      "timestamp": 1798370451.9663804
-    },
     {
       "key": "中國AI轉向華為晶片",
       "timestamp": 1798402851.630957
@@ -1907,6 +1897,14 @@
     {
       "key": "美古衝突與北京表態",
       "timestamp": 1798628479.0634537
+    },
+    {
+      "key": "土俄S-400撤離",
+      "timestamp": 1798633283.6428084
+    },
+    {
+      "key": "統促黨解散案與統戰",
+      "timestamp": 1798633294.3827996
     }
   ]
 }
