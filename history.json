@@ -1728,7 +1728,13 @@
     "title:How the Pentagon Opened Its Doors to Commercial Technology": 1798634458.832,
     "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america": 1798634458.832095,
     "https://warontherocks.com/?p=48932": 1798634458.832095,
-    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1798634458.832095
+    "title:Rethinking European Collective Defense, Without Relying as Much on America": 1798634458.832095,
+    "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen": 1798638043.5611608,
+    "1135987": 1798638043.5611608,
+    "title:The AI Accidents Waiting to Happen": 1798638043.5611608,
+    "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare": 1798638096.4451056,
+    "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare/": 1798638096.4451056,
+    "title:Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’": 1798638096.4451056
   },
   "events": [
     {
@@ -1914,6 +1920,10 @@
     {
       "key": "統促黨解散案與統戰",
       "timestamp": 1798633294.3827996
+    },
+    {
+      "key": "AI冷戰風險管控",
+      "timestamp": 1798638083.0680156
     }
   ]
 }
