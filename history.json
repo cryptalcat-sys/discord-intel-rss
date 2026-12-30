@@ -1745,7 +1745,10 @@
     "title:A critical year for Air Force pilot training: 2027 preview": 1798640446.0690916,
     "https://www.cna.com.tw/news/acn/202612300317.aspx": 1798641658.2328367,
     "CNA/2026-12-30/202612300317": 1798641658.2328367,
-    "title:中國將推行反間諜實施條例 納入利用AI無人機危害國安行為": 1798641658.2328367
+    "title:中國將推行反間諜實施條例 納入利用AI無人機危害國安行為": 1798641658.2328367,
+    "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3": 1798642860.79994,
+    "https://news.usni.org/?p=127552": 1798642860.79994,
+    "title:Pentagon Annual Report on Chinese Military and Security Developments": 1798642860.79994
   },
   "events": [
     {
@@ -1947,6 +1950,10 @@
     {
       "key": "中國反間諜AI無人機",
       "timestamp": 1798641697.7979877
+    },
+    {
+      "key": "五角大樓中國軍報",
+      "timestamp": 1798642900.071277
     }
   ]
 }
