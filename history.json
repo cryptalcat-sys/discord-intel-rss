@@ -1742,7 +1742,10 @@
     "title:香港港鐵車站發現可疑行李 警拘捕涉案日籍留學生": 1798639254.5377815,
     "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview": 1798640446.0690916,
     "https://breakingdefense.com/?p=103466": 1798640446.0690916,
-    "title:A critical year for Air Force pilot training: 2027 preview": 1798640446.0690916
+    "title:A critical year for Air Force pilot training: 2027 preview": 1798640446.0690916,
+    "https://www.cna.com.tw/news/acn/202612300317.aspx": 1798641658.2328367,
+    "CNA/2026-12-30/202612300317": 1798641658.2328367,
+    "title:中國將推行反間諜實施條例 納入利用AI無人機危害國安行為": 1798641658.2328367
   },
   "events": [
     {
@@ -1940,6 +1943,10 @@
     {
       "key": "美軍飛行員培訓與2027戰備",
       "timestamp": 1798640458.5016818
+    },
+    {
+      "key": "中國反間諜AI無人機",
+      "timestamp": 1798641697.7979877
     }
   ]
 }
