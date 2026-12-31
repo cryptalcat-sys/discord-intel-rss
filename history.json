@@ -1779,7 +1779,10 @@
     "title:Expert: China Used Trump-Xi Talks to Delay Taiwan Arms Sales | Taiwan Talks #shorts": 1798696860.7903583,
     "https://www.youtube.com/shorts/mL2kCfFu1GA": 1798696860.7903981,
     "yt:video:mL2kCfFu1GA": 1798696860.7903981,
-    "title:Scholar: A Chinese Invasion of Taiwan Would Directly Impact India | Taiwan Talks #shorts": 1798696860.7903981
+    "title:Scholar: A Chinese Invasion of Taiwan Would Directly Impact India | Taiwan Talks #shorts": 1798696860.7903981,
+    "https://www.cna.com.tw/news/acn/202612310138.aspx": 1798698041.1936443,
+    "CNA/2026-12-31/202612310138": 1798698041.1936443,
+    "title:經貿關係回暖 中國對加拿大部分農漁產品取消加徵關稅2年": 1798698041.1936443
   },
   "events": [
     {
@@ -2017,6 +2020,10 @@
     {
       "key": "川普涉台言論與美中博弈",
       "timestamp": 1798672851.7665467
+    },
+    {
+      "key": "中加經貿關係回暖",
+      "timestamp": 1798698044.9875674
     }
   ]
 }
