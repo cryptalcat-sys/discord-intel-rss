@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba": 1798483263.4572582,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/": 1798483263.4572582,
-    "title:Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba": 1798483263.4572582,
     "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026": 1798484463.4179795,
     "https://news.usni.org/?p=127521": 1798484463.4179795,
     "title:USNI News Fleet and Marine Tracker: Dec. 28, 2026": 1798484463.4179795,
@@ -1784,13 +1781,12 @@
     "title:Cryptocalypse now?": 1798741236.658149,
     "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba": 1798742438.930839,
     "https://breakingdefense.com/?p=104452": 1798742438.930839,
-    "title:F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba": 1798742438.930839
+    "title:F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba": 1798742438.930839,
+    "https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba": 1798743661.3614817,
+    "https://www.atlanticcouncil.org/?p=968802": 1798743661.3614817,
+    "title:The long economic tail of precision military strikes against Cuba": 1798743661.3614817
   },
   "events": [
-    {
-      "key": "五角大廈增兵關達那摩",
-      "timestamp": 1798483271.4749625
-    },
     {
       "key": "美軍艦隊全球部署",
       "timestamp": 1798484477.260907
