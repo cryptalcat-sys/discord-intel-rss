@@ -1,14 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview": 1798467643.8112779,
-    "https://breakingdefense.com/?p=104023": 1798467643.8112779,
-    "title:From congressional investigations to a new drone command: 2027 preview": 1798467643.8112779,
-    "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review": 1798467653.4119391,
-    "https://breakingdefense.com/?p=101932": 1798467653.4119391,
-    "title:In space, riding the (solar) storm: 2026 in review": 1798467653.4119391,
-    "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say": 1798467657.9591494,
-    "https://news.usni.org/?p=127517": 1798467657.9591494,
-    "title:U.S. F-35s Strike Cuban Drone Facilities in Havana, Officials Say": 1798467657.9591494,
     "https://www.twreporter.org/a/photo-gwangju-biennale-2026-body-and-care": 1798473658.4513655,
     "title:沈柏逸／你必須改變「誰」的生活？第16屆光州雙年展，從革命到復健": 1798473658.4513655,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order": 1798474865.4737043,
@@ -1781,13 +1772,15 @@
     "title:Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war": 1798724439.2633321,
     "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes": 1798725671.8242562,
     "https://breakingdefense.com/?p=104430": 1798725671.8242562,
-    "title:US launches military attack on Cuba, in what Trump calls ‘precision strikes’": 1798725671.8242562
+    "title:US launches military attack on Cuba, in what Trump calls ‘precision strikes’": 1798725671.8242562,
+    "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview": 1798726851.2326272,
+    "https://breakingdefense.com/?p=102358": 1798726851.2326272,
+    "title:Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview": 1798726851.2326272,
+    "https://news.usni.org/2026/12/31/usni-news-2026-a-year-in-photos": 1798726861.5379488,
+    "https://news.usni.org/?p=127338": 1798726861.5379488,
+    "title:USNI News 2026: A Year in Photos": 1798726861.5379488
   },
   "events": [
-    {
-      "key": "美軍無人機指揮部與本土防務",
-      "timestamp": 1798467645.4111588
-    },
     {
       "key": "五角大廈增兵關達那摩",
       "timestamp": 1798483271.4749625
@@ -2031,6 +2024,14 @@
     {
       "key": "俄羅斯暗戰科技威脅",
       "timestamp": 1798724440.8471649
+    },
+    {
+      "key": "美軍太空軍防務預算審查",
+      "timestamp": 1798726852.6115456
+    },
+    {
+      "key": "美軍全球部署與台海演訓",
+      "timestamp": 1798726862.8516922
     }
   ]
 }
