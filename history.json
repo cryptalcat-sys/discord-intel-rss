@@ -1802,7 +1802,13 @@
     "title:國際太空站更換冷卻泵 2太空人成功完成任務[影]": 1798748436.573883,
     "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026": 1798748440.0525007,
     "https://warontherocks.com/?p=49277": 1798748440.0525007,
-    "title:Most Read War on the Rocks Articles of 2026": 1798748440.0525007
+    "title:Most Read War on the Rocks Articles of 2026": 1798748440.0525007,
+    "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba": 1798749640.8044543,
+    "https://www.twz.com/?p=6622521": 1798749640.8044543,
+    "title:Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba": 1798749640.8044543,
+    "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs": 1798749655.3999681,
+    "https://one.sightlinemg.com/defensenews/?p=89336": 1798749655.3999681,
+    "title:DoD wants swarms of X-ray drones to detect nuclear bombs": 1798749655.3999681
   },
   "events": [
     {
@@ -2068,6 +2074,10 @@
     {
       "key": "2026全球衝突與美軍動態",
       "timestamp": 1798748444.5495224
+    },
+    {
+      "key": "美軍重擬伊朗打擊與古巴應變",
+      "timestamp": 1798749642.7446632
     }
   ]
 }
