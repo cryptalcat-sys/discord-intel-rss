@@ -1,13 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy": 1798480865.6856575,
-    "https://news.usni.org/?p=127500": 1798480865.6856575,
-    "title:Japan Revises Security Strategies, Introduces Industrial Base Strategy": 1798480865.6856575,
-    "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats": 1798480865.685799,
-    "https://news.usni.org/?p=127465": 1798480865.685799,
-    "title:Seven Killed in Three U.S. Strikes on Alleged Drug Boats": 1798480865.685799,
-    "https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now": 1798480869.5444405,
-    "title:Cryptocalypse now?": 1798480869.5444405,
     "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba": 1798482041.655978,
     "https://breakingdefense.com/?p=104452": 1798482041.655978,
     "title:F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba": 1798482041.655978,
@@ -1774,7 +1766,17 @@
     "title:Where Soldiers Enjoyed Thanksgiving": 1798738863.097974,
     "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview": 1798738863.1782298,
     "https://breakingdefense.com/?p=103525": 1798738863.1782298,
-    "title:Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview": 1798738863.1782298
+    "title:Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview": 1798738863.1782298,
+    "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election": 1798740062.5245533,
+    "title:New Caledonia: the Pacific territory waits on a French election": 1798740062.5245533,
+    "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding": 1798740062.5247896,
+    "title:Beijing shouldn’t bet on American restraint holding": 1798740062.5247896,
+    "https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker": 1798740067.5407712,
+    "https://www.atlanticcouncil.org/?p=967787": 1798740067.5407712,
+    "title:Venezuela Reform Tracker": 1798740067.5407712,
+    "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why": 1798740069.6688426,
+    "https://www.twz.com/?p=6622468": 1798740069.6688426,
+    "title:China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why": 1798740069.6688426
   },
   "events": [
     {
@@ -2040,6 +2042,10 @@
     {
       "key": "歐洲協同戰鬥無人機推進",
       "timestamp": 1798737644.1613693
+    },
+    {
+      "key": "中國核彈頭產能",
+      "timestamp": 1798740080.1078527
     }
   ]
 }
