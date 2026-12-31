@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612280276.aspx": 1798461647.354922,
-    "CNA/2026-12-28/202612280276": 1798461647.354922,
-    "title:港澳生評點制留台核准率逾93% 陸委會：5年新高": 1798461647.354922,
-    "https://www.cna.com.tw/news/aopl/202612280271.aspx": 1798461656.7693353,
-    "CNA/2026-12-28/202612280271": 1798461656.7693353,
-    "title:美國攻擊古巴 中國外交部敦促美方停止軍事行動": 1798461656.7693353,
     "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes": 1798464040.4292173,
     "https://breakingdefense.com/?p=104430": 1798464040.4292173,
     "title:US launches military attack on Cuba, in what Trump calls ‘precision strikes’": 1798464040.4292173,
@@ -1775,17 +1769,21 @@
     "title:倉頡輸入法發明人朱邦復辭世 享壽89歲": 1798717243.1871085,
     "https://www.foreignaffairs.com/mexico/mexico-alone": 1798719647.7644079,
     "1135980": 1798719647.7644079,
-    "title:Mexico Alone": 1798719647.7644079
+    "title:Mexico Alone": 1798719647.7644079,
+    "https://www.cna.com.tw/news/acn/202612310281.aspx": 1798720848.420492,
+    "CNA/2026-12-31/202612310281": 1798720848.420492,
+    "title:共軍2026無宣布對台大型軍演原因？ 中國國防部不正面回應": 1798720848.420492,
+    "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine": 1798720866.8359404,
+    "https://www.navalnews.com/?p=95471": 1798720866.8359404,
+    "title:Japan Approves Record Draft Defense Budget with VLS Submarine Plans": 1798720866.8359404,
+    "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq": 1798720867.3297114,
+    "https://warontherocks.com/?p=48924": 1798720867.3297114,
+    "title:How Iran Adapts to an Increasingly Hostile Iraq": 1798720867.3297114,
+    "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1798720867.3301961,
+    "https://warontherocks.com/?p=48860": 1798720867.3301961,
+    "title:The Cyber Conflict We See and the One We Miss": 1798720867.3301961
   },
   "events": [
-    {
-      "key": "港澳生留台政策",
-      "timestamp": 1798461648.7689564
-    },
-    {
-      "key": "美古衝突與中方表態",
-      "timestamp": 1798461658.6130915
-    },
     {
       "key": "美軍無人機指揮部與本土防務",
       "timestamp": 1798467645.4111588
@@ -2025,6 +2023,10 @@
     {
       "key": "美台軍事聯繫博弈",
       "timestamp": 1798716056.584863
+    },
+    {
+      "key": "共軍對台軍演動態",
+      "timestamp": 1798720852.1250231
     }
   ]
 }
