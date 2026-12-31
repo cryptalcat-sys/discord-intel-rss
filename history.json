@@ -1,7 +1,5 @@
 {
   "ids": {
-    "https://www.twreporter.org/a/photo-gwangju-biennale-2026-body-and-care": 1798473658.4513655,
-    "title:沈柏逸／你必須改變「誰」的生活？第16屆光州雙年展，從革命到復健": 1798473658.4513655,
     "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order": 1798474865.4737043,
     "https://www.atlanticcouncil.org/?p=968147": 1798474865.4737043,
     "title:The Iran War and an emerging regional order": 1798474865.4737043,
@@ -1787,7 +1785,14 @@
     "title:UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana": 1798728048.5800834,
     "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says": 1798729286.3881578,
     "https://one.sightlinemg.com/defensenews/news/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/": 1798729286.3881578,
-    "title:China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says": 1798729286.3881578
+    "title:China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says": 1798729286.3881578,
+    "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program": 1798732875.0388582,
+    "https://news.usni.org/?p=127565": 1798732875.0388582,
+    "title:Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program": 1798732875.0388582,
+    "https://www.twreporter.org/a/2026-recommend-reports": 1798732925.4617617,
+    "title:2026《報導者》與《少年報導者》年度回顧": 1798732925.4617617,
+    "https://www.twreporter.org/a/2026-local-elections-exposed-crisis-of-trust-in-polling": 1798732925.46182,
+    "title:沉默的選民、失準的數字：2026九合一選舉揭開的台灣民調危機": 1798732925.46182
   },
   "events": [
     {
@@ -2045,6 +2050,10 @@
     {
       "key": "共軍預警即發射核態勢",
       "timestamp": 1798729287.8442383
+    },
+    {
+      "key": "陸軍PrSM超音速反艦測試",
+      "timestamp": 1798732914.0443993
     }
   ]
 }
