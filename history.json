@@ -1796,7 +1796,13 @@
     "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1798746045.4384105,
     "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview": 1798747266.3180318,
     "https://breakingdefense.com/?p=102243": 1798747266.3180318,
-    "title:When the Army’s Next Generation C2 will go big: 2027 preview": 1798747266.3180318
+    "title:When the Army’s Next Generation C2 will go big: 2027 preview": 1798747266.3180318,
+    "https://www.cna.com.tw/news/ait/202612300009.aspx": 1798748436.573883,
+    "CNA/2026-12-30/202612300009": 1798748436.573883,
+    "title:國際太空站更換冷卻泵 2太空人成功完成任務[影]": 1798748436.573883,
+    "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026": 1798748440.0525007,
+    "https://warontherocks.com/?p=49277": 1798748440.0525007,
+    "title:Most Read War on the Rocks Articles of 2026": 1798748440.0525007
   },
   "events": [
     {
@@ -2058,6 +2064,10 @@
     {
       "key": "中國核彈頭產能",
       "timestamp": 1798740080.1078527
+    },
+    {
+      "key": "2026全球衝突與美軍動態",
+      "timestamp": 1798748444.5495224
     }
   ]
 }
