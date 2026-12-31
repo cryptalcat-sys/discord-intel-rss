@@ -1784,7 +1784,10 @@
     "title:From congressional investigations to a new drone command: 2027 preview": 1798728042.3814096,
     "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say": 1798728048.5800834,
     "https://news.usni.org/?p=127517": 1798728048.5800834,
-    "title:UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana": 1798728048.5800834
+    "title:UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana": 1798728048.5800834,
+    "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says": 1798729286.3881578,
+    "https://one.sightlinemg.com/defensenews/news/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/": 1798729286.3881578,
+    "title:China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says": 1798729286.3881578
   },
   "events": [
     {
@@ -2038,6 +2041,10 @@
     {
       "key": "美軍全球部署與台海演訓",
       "timestamp": 1798726862.8516922
+    },
+    {
+      "key": "共軍預警即發射核態勢",
+      "timestamp": 1798729287.8442383
     }
   ]
 }
