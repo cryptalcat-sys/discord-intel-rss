@@ -1,17 +1,5 @@
 {
   "ids": {
-    "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026": 1798484463.4179795,
-    "https://news.usni.org/?p=127521": 1798484463.4179795,
-    "title:USNI News Fleet and Marine Tracker: Dec. 28, 2026": 1798484463.4179795,
-    "https://www.cna.com.tw/news/ait/202612240008.aspx": 1798484486.244497,
-    "CNA/2026-12-24/202612240008": 1798484486.244497,
-    "title:馬斯克打造光明之路 「盲視」首植人體只待核准": 1798484486.244497,
-    "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system": 1798485644.3167748,
-    "https://news.usni.org/?p=127469": 1798485644.3167748,
-    "title:Taiwanese Frigate Displays New Domestic Vertical Launching System": 1798485644.3167748,
-    "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence": 1798485644.6229525,
-    "https://www.twz.com/?p=6618650": 1798485644.6229525,
-    "title:Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence": 1798485644.6229525,
     "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones": 1798491887.8125753,
     "https://one.sightlinemg.com/defensenews/?p=89299": 1798491887.8125753,
     "title:Pentagon offers $300K prize for interceptors to destroy jet-powered drones": 1798491887.8125753,
@@ -1784,13 +1772,15 @@
     "title:F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba": 1798742438.930839,
     "https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba": 1798743661.3614817,
     "https://www.atlanticcouncil.org/?p=968802": 1798743661.3614817,
-    "title:The long economic tail of precision military strikes against Cuba": 1798743661.3614817
+    "title:The long economic tail of precision military strikes against Cuba": 1798743661.3614817,
+    "https://www.foreignaffairs.com/cuba/how-lose-latin-america": 1798744846.4013495,
+    "1135999": 1798744846.4013495,
+    "title:How to Lose Latin America": 1798744846.4013495,
+    "https://www.cna.com.tw/news/ait/202612300008.aspx": 1798744848.20157,
+    "CNA/2026-12-30/202612300008": 1798744848.20157,
+    "title:SpaceX申請美國核准 部署605枚月球通訊衛星": 1798744848.20157
   },
   "events": [
-    {
-      "key": "美軍艦隊全球部署",
-      "timestamp": 1798484477.260907
-    },
     {
       "key": "五角大廈懸賞噴射無人機攔截器",
       "timestamp": 1798491890.2272003
