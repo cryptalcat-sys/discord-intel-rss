@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes": 1798464040.4292173,
-    "https://breakingdefense.com/?p=104430": 1798464040.4292173,
-    "title:US launches military attack on Cuba, in what Trump calls ‘precision strikes’": 1798464040.4292173,
     "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba": 1798466463.7232635,
     "https://one.sightlinemg.com/defensenews/news/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/": 1798466463.7232635,
     "title:Blasts heard in Havana as US strikes Cuba": 1798466463.7232635,
@@ -1781,7 +1778,10 @@
     "title:How Iran Adapts to an Increasingly Hostile Iraq": 1798720867.3297114,
     "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss": 1798720867.3301961,
     "https://warontherocks.com/?p=48860": 1798720867.3301961,
-    "title:The Cyber Conflict We See and the One We Miss": 1798720867.3301961
+    "title:The Cyber Conflict We See and the One We Miss": 1798720867.3301961,
+    "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war": 1798724439.2633321,
+    "https://www.atlanticcouncil.org/?p=968880": 1798724439.2633321,
+    "title:Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war": 1798724439.2633321
   },
   "events": [
     {
@@ -2027,6 +2027,10 @@
     {
       "key": "共軍對台軍演動態",
       "timestamp": 1798720852.1250231
+    },
+    {
+      "key": "俄羅斯暗戰科技威脅",
+      "timestamp": 1798724440.8471649
     }
   ]
 }
