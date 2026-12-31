@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612280174.aspx": 1798448456.9589145,
-    "CNA/2026-12-28/202612280174": 1798448456.9589145,
-    "title:BBC記者專文憶薄熙來談話 非民選政府缺乏安全感": 1798448456.9589145,
     "https://www.cna.com.tw/news/acn/202612280147.aspx": 1798448467.9732993,
     "CNA/2026-12-28/202612280147": 1798448467.9732993,
     "title:辭去江西省副省長1個多月後 任珠峰遭查": 1798448467.9732993,
@@ -1758,13 +1755,12 @@
     "title:Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended": 1798705249.330719,
     "https://www.youtube.com/shorts/hbwgUzkBfZo": 1798706443.9751039,
     "yt:video:hbwgUzkBfZo": 1798706443.9751039,
-    "title:AI潮導致失業成必然 擔憂不如找新契機｜ 公共電視 - 尖鋒對話": 1798706443.9751039
+    "title:AI潮導致失業成必然 擔憂不如找新契機｜ 公共電視 - 尖鋒對話": 1798706443.9751039,
+    "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026": 1798707661.151484,
+    "https://warontherocks.com/?p=49170": 1798707661.151484,
+    "title:Most Read Cogs of War Articles of 2026": 1798707661.151484
   },
   "events": [
-    {
-      "key": "薄熙來專訪與政權安全",
-      "timestamp": 1798448459.9727435
-    },
     {
       "key": "江西副省長任珠峰被查",
       "timestamp": 1798448469.937232
