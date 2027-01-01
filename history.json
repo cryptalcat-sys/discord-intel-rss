@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came": 1798507253.889653,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/": 1798507253.889653,
-    "title:US prepared for retaliation by Cuba that never came": 1798507253.889653,
     "https://www.cna.com.tw/news/acn/202612290031.aspx": 1798509659.2416644,
     "CNA/2026-12-29/202612290031": 1798509659.2416644,
     "title:中國外交部部長助理洪磊據報升任副外長": 1798509659.2416644,
@@ -1757,7 +1754,10 @@
     "title:Does Congress Really Want Its War Powers Back?": 1798762847.2331808,
     "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army": 1798764035.3950021,
     "https://www.twz.com/?p=6622158": 1798764035.3950021,
-    "title:This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)": 1798764035.3950021
+    "title:This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)": 1798764035.3950021,
+    "https://www.cna.com.tw/news/ait/202701010032.aspx": 1798767662.2176995,
+    "CNA/2027-01-01/202701010032": 1798767662.2176995,
+    "title:OpenAI晶片主管談垂直整合 不排除自建晶圓廠": 1798767662.2176995
   },
   "events": [
     {
@@ -2023,6 +2023,10 @@
     {
       "key": "美軍重擬伊朗打擊與古巴應變",
       "timestamp": 1798749642.7446632
+    },
+    {
+      "key": "OpenAI晶片垂直整合",
+      "timestamp": 1798767663.8257575
     }
   ]
 }
