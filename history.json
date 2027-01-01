@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://www.youtube.com/watch": 1798520472.5379813,
-    "yt:video:mOoldfdLq1A": 1798520472.5379813,
-    "title:MQ-25 Stingray | Primarily tanker, but .....": 1798520472.5379813,
-    "https://www.youtube.com/shorts/LNmHcTmg-yM": 1798520495.2731113,
-    "yt:video:LNmHcTmg-yM": 1798520495.2731113,
-    "title:The Deadliest Day In Naval Special Warfare History": 1798520495.2731113,
-    "https://www.youtube.com/shorts/fry41inv8ts": 1798520495.2732408,
-    "yt:video:fry41inv8ts": 1798520495.2732408,
-    "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1798520495.2732408,
-    "https://www.youtube.com/shorts/LZGs4u0YllI": 1798520495.273406,
-    "yt:video:LZGs4u0YllI": 1798520495.273406,
-    "title:A Bird Drone Evaded Air Force Detection": 1798520495.273406,
-    "https://www.cna.com.tw/news/ait/202612240116.aspx": 1798521644.5636861,
-    "CNA/2026-12-24/202612240116": 1798521644.5636861,
-    "title:參考1981年紀錄救援 NASA成功修復旅行家1號恢復傳資料": 1798521644.5636861,
     "https://www.cna.com.tw/news/acn/202612290120.aspx": 1798524068.619263,
     "CNA/2026-12-29/202612290120": 1798524068.619263,
     "title:川習4度會晤 中國外長：元首外交引領中美關係": 1798524068.619263,
@@ -1742,13 +1727,15 @@
     "title:A Tale of Two Markets: A Dickensian Take on the Coming Years in Defense Tech": 1798779664.2214131,
     "https://warontherocks.com/sitting-ducks-or-strategic-shields-what-does-the-small-reactor-promise-mean-for-future-conflicts": 1798779664.2214572,
     "https://warontherocks.com/?p=48325": 1798779664.2214572,
-    "title:Sitting Ducks or Strategic Shields: What Does the Small Reactor Promise Mean for Future Conflicts?": 1798779664.2214572
+    "title:Sitting Ducks or Strategic Shields: What Does the Small Reactor Promise Mean for Future Conflicts?": 1798779664.2214572,
+    "https://www.cna.com.tw/news/acn/202701010121.aspx": 1798782038.6225975,
+    "CNA/2027-01-01/202701010121": 1798782038.6225975,
+    "title:共軍建軍百年 解放軍報：如期實現奮鬥目標": 1798782038.6225975,
+    "https://www.cna.com.tw/news/acn/202701010119.aspx": 1798782050.2729607,
+    "CNA/2027-01-01/202701010119": 1798782050.2729607,
+    "title:陳吉寧、夏林茂等人 被終止中國全國人大代表資格": 1798782050.2729607
   },
   "events": [
-    {
-      "key": "美軍MQ-25長程轉場",
-      "timestamp": 1798520479.169651
-    },
     {
       "key": "川習元首外交",
       "timestamp": 1798524071.5237436
@@ -2008,6 +1995,14 @@
     {
       "key": "香港跨年煙花匯演",
       "timestamp": 1798771257.2184505
+    },
+    {
+      "key": "中共建軍百年目標",
+      "timestamp": 1798782042.2725823
+    },
+    {
+      "key": "中共高層人事清洗",
+      "timestamp": 1798782054.4719787
     }
   ]
 }
