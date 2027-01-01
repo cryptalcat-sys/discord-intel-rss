@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/acn/202612290120.aspx": 1798524068.619263,
-    "CNA/2026-12-29/202612290120": 1798524068.619263,
-    "title:川習4度會晤 中國外長：元首外交引領中美關係": 1798524068.619263,
     "https://www.cna.com.tw/news/ait/202612290143.aspx": 1798528840.6508965,
     "CNA/2026-12-29/202612290143": 1798528840.6508965,
     "title:中芯國際聯合創辦人：中國晶片製造與台積電差距擴大至5、6年": 1798528840.6508965,
@@ -1733,13 +1730,21 @@
     "title:共軍建軍百年 解放軍報：如期實現奮鬥目標": 1798782038.6225975,
     "https://www.cna.com.tw/news/acn/202701010119.aspx": 1798782050.2729607,
     "CNA/2027-01-01/202701010119": 1798782050.2729607,
-    "title:陳吉寧、夏林茂等人 被終止中國全國人大代表資格": 1798782050.2729607
+    "title:陳吉寧、夏林茂等人 被終止中國全國人大代表資格": 1798782050.2729607,
+    "https://www.youtube.com/watch": 1798785668.146494,
+    "yt:video:dgkzgtxYWLU": 1798785668.146494,
+    "title:Q&A 2026 Special - From Old Weapons in Ukraine to Tech, Procurement & \"Perun\"": 1798785668.146494,
+    "https://www.youtube.com/shorts/LNmHcTmg-yM": 1798785668.8744576,
+    "yt:video:LNmHcTmg-yM": 1798785668.8744576,
+    "title:The Deadliest Day In Naval Special Warfare History": 1798785668.8744576,
+    "https://www.youtube.com/shorts/fry41inv8ts": 1798785668.874535,
+    "yt:video:fry41inv8ts": 1798785668.874535,
+    "title:Air Force finally getting modern helmets for fixed-wing aviators.": 1798785668.874535,
+    "https://www.youtube.com/shorts/LZGs4u0YllI": 1798785668.8746347,
+    "yt:video:LZGs4u0YllI": 1798785668.8746347,
+    "title:A Bird Drone Evaded Air Force Detection": 1798785668.8746347
   },
   "events": [
-    {
-      "key": "川習元首外交",
-      "timestamp": 1798524071.5237436
-    },
     {
       "key": "中美晶片技術差距",
       "timestamp": 1798528879.9250598
