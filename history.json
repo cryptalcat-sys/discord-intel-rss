@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided": 1798567270.9344106,
-    "https://one.sightlinemg.com/defensenews/news/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/": 1798567270.9344106,
-    "title:Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.": 1798567270.9344106,
-    "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war": 1798568459.6351168,
-    "https://www.atlanticcouncil.org/?p=968796": 1798568459.6351168,
-    "title:Europe must act to defend against Russia’s escalating information war": 1798568459.6351168,
     "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition": 1798569645.877135,
     "https://www.twz.com/?p=6621549": 1798569645.877135,
     "title:Bunker Talk: Keep An Eye On The Chimney Edition": 1798569645.877135,
@@ -1737,17 +1731,12 @@
     "title:Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?": 1798825254.579106,
     "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview": 1798826452.5572023,
     "https://breakingdefense.com/?p=103182": 1798826452.5572023,
-    "title:European navies expand drone fleets and autonomous units: 2027 preview": 1798826452.5572023
+    "title:European navies expand drone fleets and autonomous units: 2027 preview": 1798826452.5572023,
+    "https://news.usni.org/2027/01/01/usni-news-western-pacific-pulse-jan-1-2027": 1798827665.178457,
+    "https://news.usni.org/?p=127571": 1798827665.178457,
+    "title:USNI News Western Pacific Pulse: Jan. 1, 2027": 1798827665.178457
   },
   "events": [
-    {
-      "key": "古巴無人機武裝評估",
-      "timestamp": 1798567278.5825543
-    },
-    {
-      "key": "歐洲防範俄羅斯資訊戰",
-      "timestamp": 1798568461.132087
-    },
     {
       "key": "北歐核武辯論",
       "timestamp": 1798569688.8765748
@@ -1967,6 +1956,10 @@
     {
       "key": "美台關係國會報告",
       "timestamp": 1798821651.973399
+    },
+    {
+      "key": "美兩棲戒備群南海巡弋",
+      "timestamp": 1798827667.0420597
     }
   ]
 }
