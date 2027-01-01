@@ -1,11 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612290143.aspx": 1798528840.6508965,
-    "CNA/2026-12-29/202612290143": 1798528840.6508965,
-    "title:中芯國際聯合創辦人：中國晶片製造與台積電差距擴大至5、6年": 1798528840.6508965,
-    "https://www.youtube.com/shorts/0Lxv1R_XTcI": 1798530041.8551323,
-    "yt:video:0Lxv1R_XTcI": 1798530041.8551323,
-    "title:犯人.病人量刑不同 精神鑑定成重要依據｜ 公共電視 - 尖鋒對話": 1798530041.8551323,
     "https://www.youtube.com/shorts/ZDk747b2l5g": 1798531270.3933399,
     "yt:video:ZDk747b2l5g": 1798531270.3933399,
     "title:Indian Scholar: ‘If No One-India Policy, Then No One-China Policy’ | Taiwan Talks #shorts": 1798531270.3933399,
@@ -1745,13 +1739,15 @@
     "title:A Bird Drone Evaded Air Force Detection": 1798785668.8746347,
     "https://www.cna.com.tw/news/acn/202701010127.aspx": 1798786859.048723,
     "CNA/2027-01-01/202701010127": 1798786859.048723,
-    "title:中國2026年電影總票房 創下疫情後新低": 1798786859.048723
+    "title:中國2026年電影總票房 創下疫情後新低": 1798786859.048723,
+    "https://www.youtube.com/shorts/OJ91WjFCxqo": 1798790451.6601093,
+    "yt:video:OJ91WjFCxqo": 1798790451.6601093,
+    "title:川普狂言\"台屬中\" 學者籲台勿掉以輕心｜ 公共電視 - 尖鋒對話": 1798790451.6601093,
+    "https://www.youtube.com/shorts/yuMBeXzvbCI": 1798790455.7651007,
+    "yt:video:yuMBeXzvbCI": 1798790455.7651007,
+    "title:Indian Ex-Official: China Can’t Invade India But May Grab Land | Taiwan Talks #shorts": 1798790455.7651007
   },
   "events": [
-    {
-      "key": "中美晶片技術差距",
-      "timestamp": 1798528879.9250598
-    },
     {
       "key": "丹麥採購特戰突擊艇",
       "timestamp": 1798534871.252525
