@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it": 1798580452.2937727,
-    "https://www.twz.com/?p=6622002": 1798580452.2937727,
-    "title:Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It": 1798580452.2937727,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1798581669.576724,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1798581669.576724,
     "title:China Wants to Build the JF-17 of the Stealth Age": 1798581669.576724,
@@ -1740,13 +1737,15 @@
     "title:Why Disorder Suits China | The High Top": 1798834835.3059673,
     "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse": 1798838444.6584032,
     "https://www.atlanticcouncil.org/?p=968846": 1798838444.6584032,
-    "title:The real national security threat from Cuba isn’t drones. It’s societal collapse.": 1798838444.6584032
+    "title:The real national security threat from Cuba isn’t drones. It’s societal collapse.": 1798838444.6584032,
+    "https://www.cna.com.tw/news/ait/202612310013.aspx": 1798839639.5042813,
+    "CNA/2026-12-31/202612310013": 1798839639.5042813,
+    "title:微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件": 1798839639.5042813,
+    "https://news.usni.org/2027/01/01/3rd-mlr-transmits-radar-data-across-the-pacific-as-part-of-project-dynamis": 1798839642.4184594,
+    "https://news.usni.org/?p=127593": 1798839642.4184594,
+    "title:3rd MLR Transmits Radar Data Across the Pacific as Part of Project Dynamis": 1798839642.4184594
   },
   "events": [
-    {
-      "key": "F35轟炸古巴造船廠",
-      "timestamp": 1798580453.8670354
-    },
     {
       "key": "狂怒無人機掛載未知武器",
       "timestamp": 1798582850.827335
@@ -1962,6 +1961,10 @@
     {
       "key": "美兩棲戒備群南海巡弋",
       "timestamp": 1798827667.0420597
+    },
+    {
+      "key": "陸戰遠征跨太平洋雷達傳輸",
+      "timestamp": 1798839644.1038318
     }
   ]
 }
