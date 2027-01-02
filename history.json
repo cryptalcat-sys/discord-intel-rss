@@ -1737,7 +1737,10 @@
     "title:Diplomacy in Iran": 1798863633.8361216,
     "https://www.cna.com.tw/news/ait/202612280065.aspx": 1798863640.051898,
     "CNA/2026-12-28/202612280065": 1798863640.051898,
-    "title:川崎重工社長：人形機器人難取代專用設備 量產效益有限": 1798863640.051898
+    "title:川崎重工社長：人形機器人難取代專用設備 量產效益有限": 1798863640.051898,
+    "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf": 1798864850.5166206,
+    "https://www.twz.com/?p=6622724": 1798864850.5166206,
+    "title:This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf": 1798864850.5166206
   },
   "events": [
     {
@@ -1951,6 +1954,10 @@
     {
       "key": "陸戰遠征跨太平洋雷達傳輸",
       "timestamp": 1798839644.1038318
+    },
+    {
+      "key": "美軍巨型炸彈空襲波斯灣",
+      "timestamp": 1798864852.0539489
     }
   ]
 }
