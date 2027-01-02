@@ -1,20 +1,5 @@
 {
   "ids": {
-    "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing": 1798628464.0772483,
-    "https://warontherocks.com/?p=49028": 1798628464.0772483,
-    "title:Under Prabowo, Indonesia’s Foreign Policy is Failing": 1798628464.0772483,
-    "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list": 1798628464.0776966,
-    "https://warontherocks.com/?p=48977": 1798628464.0776966,
-    "title:The 2026 War on the Rocks Holiday Reading List": 1798628464.0776966,
-    "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": 1798628467.7087598,
-    "1135962": 1798628467.7087598,
-    "title:Only AI Can Govern AI": 1798628467.7087598,
-    "https://www.cna.com.tw/news/acn/202612300274.aspx": 1798628468.2184358,
-    "CNA/2026-12-30/202612300274": 1798628468.2184358,
-    "title:陸委會：ECFA早收貨品占台灣對陸出口比重降至11.7%": 1798628468.2184358,
-    "https://www.cna.com.tw/news/acn/202612300265.aspx": 1798628477.6514678,
-    "CNA/2026-12-30/202612300265": 1798628477.6514678,
-    "title:美國攻擊古巴 北京在聯合國呼籲美回到對話協商": 1798628477.6514678,
     "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute": 1798633244.8521297,
     "https://one.sightlinemg.com/defensenews/?p=89352": 1798633244.8521297,
     "title:Turkey confirms departure of Russian air-defense system at heart of F-35 dispute": 1798633244.8521297,
@@ -1693,17 +1678,23 @@
     "title:2025國家正常化研討會》林佳和：假日不只是假日 慎防歷史記憶被鎖入「一個中國」": 1798886451.4784539,
     "https://pourquoi.tw/taiwan-news-20250922-1": 1798886451.478491,
     "https://pourquoi.tw/?p=204051": 1798886451.478491,
-    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1798886451.478491
+    "title:2025國家正常化研討會》王美琇：大象還在客廳裡 中國國民黨在台灣最不正常": 1798886451.478491,
+    "https://www.cna.com.tw/news/ait/202612310272.aspx": 1798887674.5016587,
+    "CNA/2026-12-31/202612310272": 1798887674.5016587,
+    "title:馬斯克淡化SpaceX疑用Anthropic模型訓練Grok": 1798887674.5016587,
+    "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean": 1798887676.831882,
+    "title:Pathfinding lets Singapore lead on economic security without dividing ASEAN": 1798887676.831882,
+    "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle": 1798887677.3155925,
+    "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle/": 1798887677.3155925,
+    "title:European Commission: The enlargement soufflé": 1798887677.3155925,
+    "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial": 1798887680.3079247,
+    "https://www.navalnews.com/?p=95465": 1798887680.3079247,
+    "title:Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial": 1798887680.3079247,
+    "https://warontherocks.com/how-sudans-conflict-explains-the-world": 1798887683.2179754,
+    "https://warontherocks.com/?p=49040": 1798887683.2179754,
+    "title:How Sudan’s Conflict Explains the World": 1798887683.2179754
   },
   "events": [
-    {
-      "key": "兩岸ECFA關稅調整",
-      "timestamp": 1798628469.6511006
-    },
-    {
-      "key": "美古衝突與北京表態",
-      "timestamp": 1798628479.0634537
-    },
     {
       "key": "土俄S-400撤離",
       "timestamp": 1798633283.6428084
