@@ -1,8 +1,5 @@
 {
   "ids": {
-    "https://www.foreignaffairs.com/united-states/dont-squander-americas-greatest-strategic-advantage": 1798623638.797717,
-    "1135976": 1798623638.797717,
-    "title:Don’t Squander America’s Greatest Strategic Advantage": 1798623638.797717,
     "https://www.cna.com.tw/news/acn/202612300242.aspx": 1798624865.9421022,
     "CNA/2026-12-30/202612300242": 1798624865.9421022,
     "title:睽違近14年 冰島總理1/5至1/11訪中": 1798624865.9421022,
@@ -1652,7 +1649,35 @@
     "title:The new right and the greenlash": 1798878040.917834,
     "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle": 1798881637.4313416,
     "https://www.navalnews.com/?p=95427": 1798881637.4313416,
-    "title:Surge Marine Reveals Whiplash Loitering UUV Concept": 1798881637.4313416
+    "title:Surge Marine Reveals Whiplash Loitering UUV Concept": 1798881637.4313416,
+    "https://www.youtube.com/shorts/gtXoCf_fD5g": 1798882833.1915317,
+    "yt:video:gtXoCf_fD5g": 1798882833.1915317,
+    "title:Japanese Expert: US Pressure Helps Tokyo Spend More on Defense | Taiwan Talks #shorts": 1798882833.1915317,
+    "https://www.cna.com.tw/news/ait/202612280170.aspx": 1798882833.4331238,
+    "CNA/2026-12-28/202612280170": 1798882833.4331238,
+    "title:科技業者看好海上資料中心 利用海洋再生能源降低成本": 1798882833.4331238,
+    "https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy": 1798882836.0397565,
+    "1135978": 1798882836.0397565,
+    "title:A Truth Commission for Trump’s Foreign Policy": 1798882836.0397565,
+    "https://www.youtube.com/shorts/5XiwVicVy7A": 1798882837.1771276,
+    "yt:video:5XiwVicVy7A": 1798882837.1771276,
+    "title:勒朋拜訪梅洛尼 兩個女人各為選票盤算｜ 公共電視 - 尖鋒對話": 1798882837.1771276,
+    "https://www.youtube.com/shorts/Nm8gqE3Z_6Q": 1798882837.1771882,
+    "yt:video:Nm8gqE3Z_6Q": 1798882837.1771882,
+    "title:烏俄戰爭拖垮經濟 民意加速歐向右轉｜ 公共電視 - 尖鋒對話": 1798882837.1771882,
+    "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action": 1798882838.0526042,
+    "https://warontherocks.com/?p=49162": 1798882838.0526042,
+    "title:Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action": 1798882838.0526042,
+    "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6": 1798882838.0526693,
+    "https://warontherocks.com/?p=49129": 1798882838.0526693,
+    "title:The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms": 1798882838.0526693,
+    "https://www.cna.com.tw/news/acn/202701020134.aspx": 1798882840.9567535,
+    "CNA/2027-01-02/202701020134": 1798882840.9567535,
+    "title:中國家庭教會遭突襲 創會長老公開呼籲習近平釋放教徒、政治犯": 1798882840.9567535,
+    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1798882850.445753,
+    "title:Modi in Canada: trade warms, trust lags": 1798882850.445753,
+    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1798882850.4459972,
+    "title:Australia’s new energy security agenda appears to miss one big risk": 1798882850.4459972
   },
   "events": [
     {
@@ -1858,6 +1883,10 @@
     {
       "key": "Whiplash巡邏UUV",
       "timestamp": 1798881647.9082375
+    },
+    {
+      "key": "中國家庭教會遭突襲",
+      "timestamp": 1798882842.1686978
     }
   ]
 }
