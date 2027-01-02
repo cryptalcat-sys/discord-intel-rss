@@ -1,45 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612280170.aspx": 1798618857.6154168,
-    "CNA/2026-12-28/202612280170": 1798618857.6154168,
-    "title:科技業者看好海上資料中心 利用海洋再生能源降低成本": 1798618857.6154168,
-    "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action": 1798620047.5633464,
-    "https://warontherocks.com/?p=49162": 1798620047.5633464,
-    "title:Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action": 1798620047.5633464,
-    "https://www.youtube.com/shorts/Nm8gqE3Z_6Q": 1798620050.260774,
-    "yt:video:Nm8gqE3Z_6Q": 1798620050.260774,
-    "title:烏俄戰爭拖垮經濟 民意加速歐向右轉｜ 公共電視 - 尖鋒對話": 1798620050.260774,
-    "https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy": 1798621263.2683804,
-    "1135978": 1798621263.2683804,
-    "title:A Truth Commission for Trump’s Foreign Policy": 1798621263.2683804,
-    "https://www.cna.com.tw/news/ait/202612250162.aspx": 1798621268.2884102,
-    "CNA/2026-12-25/202612250162": 1798621268.2884102,
-    "title:阿波羅8號意外拍下中國氫彈試爆 近60年後AI揭開謎團": 1798621268.2884102,
-    "https://www.youtube.com/shorts/5XiwVicVy7A": 1798621273.455104,
-    "yt:video:5XiwVicVy7A": 1798621273.455104,
-    "title:勒朋拜訪梅洛尼 兩個女人各為選票盤算｜ 公共電視 - 尖鋒對話": 1798621273.455104,
-    "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6": 1798621275.7048166,
-    "https://warontherocks.com/?p=49129": 1798621275.7048166,
-    "title:The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms": 1798621275.7048166,
-    "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd": 1798622445.391259,
-    "1135799": 1798622445.391259,
-    "title:China’s New World Order": 1798622445.391259,
-    "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya": 1798622445.3912933,
-    "1135801": 1798622445.3912933,
-    "title:The End of Lebanon": 1798622445.3912933,
-    "https://www.youtube.com/shorts/gtXoCf_fD5g": 1798622447.5490057,
-    "yt:video:gtXoCf_fD5g": 1798622447.5490057,
-    "title:Japanese Expert: US Pressure Helps Tokyo Spend More on Defense | Taiwan Talks #shorts": 1798622447.5490057,
-    "https://www.youtube.com/shorts/ZYXrNqbEpZQ": 1798622447.549163,
-    "yt:video:ZYXrNqbEpZQ": 1798622447.549163,
-    "title:Could ‘Mutually Assured Destruction’ Extend to Space? | Taiwan Talks #shorts": 1798622447.549163,
-    "https://www.youtube.com/shorts/pyatVGOSMos": 1798622447.5492027,
-    "yt:video:pyatVGOSMos": 1798622447.5492027,
-    "title:Ex-Pentagon Official Warns of Chinese ‘Pearl Harbor-Type’ Space Attack | Taiwan Talks #shorts": 1798622447.5492027,
-    "https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags": 1798622447.797784,
-    "title:Modi in Canada: trade warms, trust lags": 1798622447.797784,
-    "https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk": 1798622447.7979603,
-    "title:Australia’s new energy security agenda appears to miss one big risk": 1798622447.7979603,
     "https://www.foreignaffairs.com/united-states/dont-squander-americas-greatest-strategic-advantage": 1798623638.797717,
     "1135976": 1798623638.797717,
     "title:Don’t Squander America’s Greatest Strategic Advantage": 1798623638.797717,
@@ -1689,7 +1649,10 @@
     "title:Putin just confirmed at G20 that he has no interest whatsoever in peace": 1798878040.5178607,
     "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash": 1798878040.917834,
     "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash/": 1798878040.917834,
-    "title:The new right and the greenlash": 1798878040.917834
+    "title:The new right and the greenlash": 1798878040.917834,
+    "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle": 1798881637.4313416,
+    "https://www.navalnews.com/?p=95427": 1798881637.4313416,
+    "title:Surge Marine Reveals Whiplash Loitering UUV Concept": 1798881637.4313416
   },
   "events": [
     {
@@ -1891,6 +1854,10 @@
     {
       "key": "美軍巨型炸彈空襲波斯灣",
       "timestamp": 1798864852.0539489
+    },
+    {
+      "key": "Whiplash巡邏UUV",
+      "timestamp": 1798881647.9082375
     }
   ]
 }
