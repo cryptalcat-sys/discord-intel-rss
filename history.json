@@ -1,23 +1,5 @@
 {
   "ids": {
-    "https://www.cna.com.tw/news/ait/202612300028.aspx": 1798597238.2098382,
-    "CNA/2026-12-30/202612300028": 1798597238.2098382,
-    "title:黃仁勳風波未平 路透：輝達對AI市場掌控力鬆動": 1798597238.2098382,
-    "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come": 1798598443.8766825,
-    "https://www.twz.com/?p=6618528": 1798598443.8766825,
-    "title:MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come": 1798598443.8766825,
-    "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba": 1798598444.0479589,
-    "https://www.atlanticcouncil.org/?p=968584": 1798598444.0479589,
-    "title:Why Trump can’t count on a Venezuela model for Cuba": 1798598444.0479589,
-    "https://www.youtube.com/shorts/NXeJWXhHnAs": 1798598450.0469835,
-    "yt:video:NXeJWXhHnAs": 1798598450.0469835,
-    "title:Diplomacy in Iran": 1798598450.0469835,
-    "https://www.cna.com.tw/news/ait/202612250023.aspx": 1798598450.8988829,
-    "CNA/2026-12-25/202612250023": 1798598450.8988829,
-    "title:國際太空站冷卻泵故障 太空人平安夜出艙漫步維修": 1798598450.8988829,
-    "https://www.cna.com.tw/news/acn/202612280044.aspx": 1798599666.6456084,
-    "CNA/2026-12-28/202612280044": 1798599666.6456084,
-    "title:中企抵制Anthropic 理由是拆書掃描且對中國用戶設限": 1798599666.6456084,
     "https://www.cna.com.tw/news/ait/202612280065.aspx": 1798602048.1647263,
     "CNA/2026-12-28/202612280065": 1798602048.1647263,
     "title:川崎重工社長：人形機器人難取代專用設備 量產效益有限": 1798602048.1647263,
@@ -1743,13 +1725,12 @@
     "title:Fiji’s El Niño drought exposes the limits of its climate resilience plans": 1798855260.4672942,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age": 1798855261.3289087,
     "https://thediplomat.com/2026/12/china-wants-to-build-the-jf-17-of-the-stealth-age/": 1798855261.3289087,
-    "title:China Wants to Build the JF-17 of the Stealth Age": 1798855261.3289087
+    "title:China Wants to Build the JF-17 of the Stealth Age": 1798855261.3289087,
+    "https://www.cna.com.tw/news/ait/202612310085.aspx": 1798861235.8218613,
+    "CNA/2026-12-31/202612310085": 1798861235.8218613,
+    "title:領先全球 斯里蘭卡預計開放空中計程車載客觀光": 1798861235.8218613
   },
   "events": [
-    {
-      "key": "輝達晶片市場鬆動",
-      "timestamp": 1798597240.3824492
-    },
     {
       "key": "武漢飛台南復航",
       "timestamp": 1798606861.7288122
